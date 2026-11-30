@@ -2049,6 +2049,8 @@
 | KYO-AT-502 | 교토 | 교토 철도박물관 입장료(초등학생) | 500~600 JPY | A | 예 | 재검증 | [京都鉄道博物館](https://www.kyotorailwaymuseum.jp/guide/) |
 | MAN-AT-501 | 맨체스터 | 국립축구박물관 성인 입장료 | 16~18 GBP | A | 예 | 재검증 | [National Football Museum](https://nationalfootballmuseum.com/visit-us/) |
 | MAN-AT-502 | 맨체스터 | 국립축구박물관 아동 입장료 | 10~12 GBP | A | 예 | 재검증 | [National Football Museum](https://nationalfootballmuseum.com/visit-us/) |
+| PHL-AT-003 | 필라델피아 | 펜실베이니아 미술 아카데미 일반 입장료 (성인) | 25 USD | A | 예 | 재검증 | [Pennsylvania Academy of the Fine Arts](https://www.pafa.org/museum/visit) |
+| PHL-AT-004 | 필라델피아 | 펜실베이니아 미술 아카데미 일반 입장료 (아동) | 0 USD | A | 예 | 재검증 | [Pennsylvania Academy of the Fine Arts](https://www.pafa.org/museum/visit) |
 | RIO-FD-501 | 리우데자네이루 | 비아 카리오카 햄버거 클래식 | 38.9 BRL | A | 예 | 재검증 | [Via Carioca 공식 메뉴](https://viacariocario.com.br/) |
 | RIO-FD-502 | 리우데자네이루 | 수르레알 바 판코 치킨 요리 | 69 BRL | A | 예 | 재검증 | [Surreal Bar 공식 메뉴](https://www.surrealrio.com/) |
 | RIO-FD-503 | 리우데자네이루 | 브라질식 로스트 비프 또는 돼지 뒷다리살 | 44 BRL | A | 예 | 재검증 | [Jóia Carioca 공식 메뉴](https://www.joiacarioca.com.br/en) |

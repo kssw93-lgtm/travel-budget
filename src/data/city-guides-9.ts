@@ -836,10 +836,12 @@ export const NOTES_9: Record<string, Compact> = {
       ['자유의 종 센터', 'Liberty Bell Center', '自由の鐘センター', '독립국립역사공원 안에 있는 전시관으로, 자유의 종과 미국 시민권 역사에 관한 전시를 볼 수 있습니다.', 'A pavilion in Independence National Historical Park displaying the Liberty Bell and exhibits on the history of civil rights.', '独立国立歴史公園内の展示施設で、自由の鐘と市民権の歴史に関する展示を見学できます。'],
       ['독립기념관', 'Independence Hall', '独立記念館', '독립선언서 채택과 미국 헌법 제정 논의가 이루어진 유네스코 세계유산 건물입니다.', 'A UNESCO World Heritage building where the Declaration of Independence was adopted and the U.S. Constitution debated.', '独立宣言の採択とアメリカ合衆国憲法の審議が行われた、ユネスコ世界遺産の建物です。'],
       ['이스턴 주립교도소', 'Eastern State Penitentiary', 'イースタン州立刑務所', '고딕 양식의 옛 교도소 건물과 보존된 감방을 둘러보며 교도소 제도의 역사를 살펴볼 수 있습니다.', 'Explore the Gothic former prison and preserved cellblocks to learn about the history of incarceration.', 'ゴシック様式の旧刑務所と保存された独房棟を見学し、刑務所制度の歴史を学べます。'],
+      ['펜실베이니아 미술 아카데미(PAFA)', 'Pennsylvania Academy of the Fine Arts (PAFA)', 'ペンシルベニア美術アカデミー（PAFA）', '미국에서 가장 오래된 미술관이자 미술학교로, 프랭크 퍼니스가 설계한 역사적인 건물과 미국 미술 컬렉션을 함께 볼 수 있습니다. 일반 입장권은 연결된 두 전시 건물을 모두 포함합니다.', 'America’s oldest art museum and art school, with American art collections in two connected buildings, including a historic Frank Furness design. General admission covers both exhibition buildings.', 'アメリカ最古の美術館・美術学校です。フランク・ファーネス設計の歴史的建物とアメリカ美術のコレクションを見学できます。一般入場券には、連絡通路でつながる2つの展示館が含まれます。'],
     ],
     t: [
       ['식당 메뉴 가격에는 세금(8%)과 팁이 빠져 있습니다. 팁은 18~20%가 일반적입니다.', 'Menu prices exclude 8% sales tax and tip; an 18–20% tip is usual.', '飲食店のメニュー価格には税（8%）とチップが含まれていません。チップは18〜20%が一般的です。'],
       ['공항에서 시내: SEPTA 공항선 열차로 센터 시티까지 갈 수 있으며, 교통카드(SEPTA Key)나 신용카드 탭으로 내면 차내 현금 요금보다 쌉니다.', 'Airport to city: the SEPTA Airport Line runs to Center City; paying with SEPTA Key or a contactless card is cheaper than paying on board.', '空港から市内へ：SEPTA空港線でセンター・シティまで行けます。交通カード（SEPTA Key）やクレジットカードのタッチ決済で払うと車内での支払いより安くなります。'],
+      ['PAFA는 화요일·수요일에 정기 휴관합니다. 금요일은 저녁까지 운영하지만, 공휴일에는 시간이 달라질 수 있으므로 방문일의 운영 일정을 확인하세요.', 'PAFA is regularly closed on Tuesdays and Wednesdays. It stays open later on Fridays, but holiday hours can differ, so check the calendar for your visit date.', 'PAFAは火曜・水曜が休館です。金曜は夜まで開館しますが、祝日は時間が変わることがあるため、訪問日の開館予定を確認してください。'],
     ],
   },
   'new-orleans': {

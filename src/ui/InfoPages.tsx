@@ -1,7 +1,7 @@
 import { fmt, useI18n } from '../i18n';
 import { ExternalLink } from './ExternalLink';
 import { contactEmail } from './pages';
-import { PRIVACY_EFFECTIVE } from './policy';
+import { PRIVACY_EFFECTIVE, TERMS_EFFECTIVE } from './policy';
 import { cities } from '../data/catalog';
 
 /** 문단 안의 http(s) 주소는 외부 링크로 바꾼다 */
@@ -56,6 +56,25 @@ export function Privacy() {
           {s.body.map((b) => (
             <Para key={b} text={b} />
           ))}
+        </section>
+      ))}
+      <Contact />
+    </article>
+  );
+}
+
+export function Terms() {
+  const { t } = useI18n();
+  const terms = t.terms;
+  return (
+    <article className="card prose" data-testid="terms">
+      <h1 tabIndex={-1}>{terms.title}</h1>
+      <p className="muted">{fmt(terms.effective, { date: TERMS_EFFECTIVE })}</p>
+      <p className="lead">{terms.lead}</p>
+      {terms.sections.map((section) => (
+        <section key={section.h}>
+          <h2>{section.h}</h2>
+          {section.body.map((paragraph) => <Para key={paragraph} text={paragraph} />)}
         </section>
       ))}
       <Contact />

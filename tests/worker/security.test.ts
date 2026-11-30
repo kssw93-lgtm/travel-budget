@@ -13,4 +13,12 @@ describe('security response headers', () => {
     expect(response.headers.get('x-content-type-options')).toBe('nosniff');
     expect(response.headers.get('content-security-policy')).toContain("default-src 'self'");
   });
+
+  it('does not overwrite the per-request nonce CSP prepared for HTML pages', async () => {
+    const csp = "default-src 'self'; script-src 'nonce-test-token' 'strict-dynamic' https:";
+    const response = withSecurityHeaders(new Response('page', { headers: { 'content-type': 'text/html', 'content-security-policy': csp } }));
+
+    expect(response.headers.get('content-security-policy')).toBe(csp);
+    expect(response.headers.get('x-content-type-options')).toBe('nosniff');
+  });
 });

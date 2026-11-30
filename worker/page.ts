@@ -2,11 +2,17 @@ import cities from '../src/data/generated/cities.json';
 import type { City } from '../src/core/types';
 import { CITY_JA } from '../src/i18n/places';
 import { shareMeta } from './share-meta';
+import { pageContentSecurityPolicy } from './security';
 
 /** 정식 주소(검색엔진·공유용). workers.dev 로 들어오면 이 주소로 영구 이동한다 */
 export const CANONICAL_ORIGIN = 'https://howmuchthere.com';
 
-const PAGE_PATHS = new Set(['/', '/en', '/ja', '/guides', '/how-it-works', '/compare', '/about', '/privacy']);
+function createNonce(): string {
+  const bytes = crypto.getRandomValues(new Uint8Array(18));
+  return btoa(String.fromCharCode(...bytes));
+}
+
+const PAGE_PATHS = new Set(['/', '/en', '/ja', '/guides', '/how-it-works', '/compare', '/about', '/privacy', '/terms']);
 const isPage = (p: string) => PAGE_PATHS.has(p) || /^\/guide\/[a-z0-9-]+$/.test(p);
 const homeAliasLang = (pathname: string): 'en' | 'ja' | null =>
   pathname === '/en' ? 'en' : pathname === '/ja' ? 'ja' : null;
@@ -103,5 +109,8 @@ export async function page(request: Request, assets: Fetcher): Promise<Response>
   // 본문을 읽은 Response 는 그대로 반환할 수 없으므로 새 응답으로 감싼다.
   const headers = new Headers(res.headers);
   headers.delete('content-length');
+  const nonce = createNonce();
+  html = html.replaceAll('__CSP_NONCE__', nonce);
+  headers.set('Content-Security-Policy', pageContentSecurityPolicy(nonce));
   return new Response(html, { status: res.status, statusText: res.statusText, headers });
 }

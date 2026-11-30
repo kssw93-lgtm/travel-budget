@@ -11,6 +11,7 @@ export const SITE_PAGES: SitePage[] = [
   { file: 'index.html', path: '/' },
   { file: 'about.html', path: '/about' },
   { file: 'privacy.html', path: '/privacy' },
+  { file: 'terms.html', path: '/terms' },
 ];
 
 const LANGS = ['ko', 'en', 'ja'] as const;
@@ -119,10 +120,14 @@ export function adsTxt(publisherId: string | undefined): string | null {
   return `google.com, ${id}, DIRECT, f08c47fec0942fa0\n`;
 }
 
-/**
- * AdSense 사이트 소유권 확인 메타 태그. 게시자 ID 가 있을 때만 모든 페이지 <head> 에 넣는다.
- * 광고 스크립트(adsbygoogle.js)는 넣지 않는다 — 승인 후 광고 단위를 정하고 따로 연결한다.
- */
+/** AdSense 자동 광고·사이트 검토용 표준 스크립트. 게시자 ID가 있을 때 모든 페이지 head에 넣는다. */
+export function adsenseScript(publisherId: string | undefined): string | null {
+  if (adsTxt(publisherId) === null) return null;
+  const id = publisherId!.trim().replace(/^ca-/, '');
+  return `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-${id}" crossorigin="anonymous"></script>`;
+}
+
+/** AdSense 사이트 소유권 확인 메타 태그. 게시자 ID가 있을 때 모든 페이지 <head>에 넣는다. */
 export function adsenseMeta(publisherId: string | undefined): string | null {
   if (adsTxt(publisherId) === null) return null;
   const id = publisherId!.trim().replace(/^ca-/, '');
@@ -194,7 +199,7 @@ export function pageHtml(indexHtml: string, meta: PageMeta, site: string | undef
     .replace(/(<meta property="og:site_name" content=")[^"]*(")/, (_m, before: string, after: string) => `${before}${escapeHtml(OG_SITE_NAME[lang])}${after}`)
     .replace(/(<meta name="twitter:title" content=")[^"]*(")/, (_m, before: string, after: string) => `${before}${t}${after}`)
     .replace(/(<meta name="twitter:description" content=")[^"]*(")/, (_m, before: string, after: string) => `${before}${d}${after}`)
-    .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(meta.ld).replace(/"item":"\//g, `"item":"${site ?? ''}/`).replace(/</g, '\\u003c')}</script>`);
+    .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script nonce="__CSP_NONCE__" type="application/ld+json">${JSON.stringify(meta.ld).replace(/"item":"\//g, `"item":"${site ?? ''}/`).replace(/</g, '\\u003c')}</script>`);
   html = replaceFallback(html, meta.fallbackHtml);
   if (lang !== 'ko') {
     html = html

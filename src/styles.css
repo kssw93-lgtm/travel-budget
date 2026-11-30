@@ -63,10 +63,10 @@ main:focus, h1:focus, h2:focus { outline: none; }
 /* 앵커 이동 시 고정 머리글에 제목이 가리지 않게 */
 h2[id] { scroll-margin-top: 72px; }
 .more { margin: .5rem 0 0; font-size: .92rem; }
-/* 광고 자리(표지만). 높이를 고정해 광고가 들어와도 본문이 움직이지 않게 하고, 고정·오버레이는 쓰지 않는다 */
-/* placeholder: 표지만 있을 때 작게 고정. filled: 실제 광고가 들어오면 레일은 광고 높이에 맞춰 늘어난다(아래 규칙) */
+/* 광고 자리: 내용이 없으면 화면과 레이아웃에서 숨기고, 채워지면 일반 문서 흐름 안에 표시한다. 고정·오버레이는 쓰지 않는다. */
+/* placeholder: 숨김. filled: 실제 광고가 들어오면 레일은 광고 높이에 맞춰 늘어난다(아래 규칙) */
 .ad-slot { border: 1px dashed var(--line); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: .72rem; letter-spacing: .04em; overflow: hidden; }
-.ad-slot[data-state="placeholder"] { contain: layout size; border-color: transparent; }
+.ad-slot[data-state="placeholder"] { display: none; }
 .ad-slot[data-state="placeholder"] .ad-slot__content { display: none; }
 .ad-slot__content { width: 100%; }
 /* 인라인 자리: 모바일 320×50, 태블릿 728×90 표준 크기에 맞춘 고정 높이 */
@@ -76,8 +76,10 @@ h2[id] { scroll-margin-top: 72px; }
 /* 레일에 광고가 채워지면: 높이 자동(160×600 등 세로형이 잘리지 않음), 테두리 없음, 가로는 160px 밖으로 넘치지 않게 잘라 본문을 침범하지 않음 */
 .ad-slot.rail[data-state="filled"] { height: auto; min-height: 0; display: block; border: 0; overflow-x: clip; overflow-y: visible; }
 @media (min-width: 1200px) {
-  .shell { display: grid; grid-template-columns: 160px minmax(0, 760px) 160px; column-gap: 20px; justify-content: center; }
-  .ad-rail { display: block; padding-top: 16px; }
+  .shell { display: grid; grid-template-columns: minmax(0, 760px); column-gap: 20px; justify-content: center; }
+  .shell:has(.ad-rail .ad-slot[data-state="filled"]) { grid-template-columns: 160px minmax(0, 760px) 160px; }
+  .ad-rail { display: none; }
+  .shell:has(.ad-rail .ad-slot[data-state="filled"]) .ad-rail { display: block; padding-top: 16px; }
   .ad-slot.inline { display: none; }
 }
 .summary { color: var(--muted); margin-top: 0; }

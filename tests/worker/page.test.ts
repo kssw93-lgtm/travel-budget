@@ -61,6 +61,21 @@ describe('페이지 요청(Worker)', () => {
     expect(redirect.headers.get('location')).toBe('https://howmuchthere.com/en?lang=en');
     expect(seen).toEqual(['/_l/en/', '/_l/ja/']);
   });
+  it('AdSense 스크립트에는 요청별 CSP nonce가 붙고 표시되지 않은 인라인 스크립트는 신뢰하지 않는다', async () => {
+    const source = '<html><head><script nonce="__CSP_NONCE__" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script><script nonce="__CSP_NONCE__" type="application/ld+json">{}</script></head><body><script>untrusted()</script></body></html>';
+    const { fetcher } = fakeAssets({ '/': source });
+    const response = await page(new Request('https://howmuchthere.com/'), fetcher);
+    const html = await response.text();
+    const csp = response.headers.get('content-security-policy') ?? '';
+    const nonce = /script-src 'nonce-([^']+)'/.exec(csp)?.[1];
+
+    expect(nonce).toBeTruthy();
+    expect(csp).toContain("'strict-dynamic'");
+    expect(html).toContain(`nonce="${nonce}" src="https://pagead2.googlesyndication.com`);
+    expect(html).toContain(`nonce="${nonce}" type="application/ld+json"`);
+    expect(html).toContain('<script>untrusted()</script>');
+    expect(html).not.toContain('__CSP_NONCE__');
+  });
   it('언어 폴더를 직접 열면 404, .html 주소는 확장자 없는 주소로 301 이동', async () => {
     const { fetcher } = fakeAssets({ '/_l/en/guide/tokyo': 'EN' });
     expect((await page(new Request('https://howmuchthere.com/_l/en/guide/tokyo'), fetcher)).status).toBe(404);

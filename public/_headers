@@ -1,4 +1,4 @@
-# Cloudflare Workers 정적 자산 응답 헤더
+# Cloudflare Workers 정적 자산 기본 헤더. Worker가 HTML 응답의 CSP를 요청별 nonce 정책으로 바꾼다.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

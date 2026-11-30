@@ -3,7 +3,7 @@ import { expect, mockRates, test } from './helpers';
 
 /**
  * 레이아웃 수락 기준: 320·375·768·1024·1280·1440px 에서 가로 스크롤·겹침이 없고,
- * 1200px 이상에서만 좌우 160px 광고 레일이 보이며, 본문은 약 760px·전체는 1160px 이내.
+ * 빈 광고 슬롯은 숨기며 실제 레일 콘텐츠가 있을 때만 본문 옆에 보인다.
  */
 type Box = { x: number; y: number; width: number; height: number };
 const overlap = (a: Box, b: Box) => a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
@@ -51,16 +51,11 @@ for (const [name, url] of pages) {
     const rails = await boxes(page, '[data-ad-slot^="rail-"]');
     const inline = await boxes(page, '[data-ad-slot="inline-results"]');
     if (width >= 1200) {
-      expect(rails).toHaveLength(2);
-      for (const r of rails) {
-        expect(Math.round(r.width)).toBe(160);
-        expect(overlap(r, main)).toBe(false);
-      }
+      expect(rails).toHaveLength(0);
       expect(inline).toHaveLength(0);
     } else {
       expect(rails).toHaveLength(0);
-      expect(inline.length).toBeLessThanOrEqual(1); // 결과가 있을 때만 1개
-      for (const r of inline) expect(r.height).toBeLessThanOrEqual(width <= 640 ? 50 : 90);
+      expect(inline).toHaveLength(0);
     }
 
     // 고정·오버레이 광고 없음, 광고 자리는 입력·결과·출처를 가리지 않음
@@ -71,7 +66,8 @@ for (const [name, url] of pages) {
         expect(overlap(ad, target)).toBe(false);
       }
     }
-    expect(await page.locator('script[src*="googlesyndication"], script[src*="googletagmanager"], ins.adsbygoogle').count()).toBe(0);
+    expect(await page.locator('script[src*="googlesyndication"]').count()).toBe(1);
+    expect(await page.locator('script[src*="googletagmanager"], ins.adsbygoogle').count()).toBe(0);
   });
 }
 
@@ -91,12 +87,12 @@ test.describe('광고 레일: 표지 상태와 광고가 채워진 상태', () =
     await page.goto(pages[0][1]);
     await expect(page.getByTestId('total')).toBeVisible();
 
-    // 표지 상태: 작게 고정(160×120)
+    // 광고가 없으면 빈 슬롯과 레일을 화면·레이아웃에서 숨긴다.
     for (const name of ['rail-left', 'rail-right']) {
       const slot = page.locator(`[data-ad-slot="${name}"]`);
       await expect(slot).toHaveAttribute('data-state', 'placeholder');
-      const b = (await slot.boundingBox())!;
-      expect([Math.round(b.width), Math.round(b.height)]).toEqual([160, 120]);
+      await expect(slot).toBeHidden();
+      expect(await slot.boundingBox()).toBeNull();
     }
     const before = { main: (await boxes(page, 'main'))[0]!, form: (await boxes(page, 'main form'))[0]!, total: (await boxes(page, '[data-testid="total"]'))[0]! };
 
@@ -171,6 +167,7 @@ test.describe('광고 레일: 표지 상태와 광고가 채워진 상태', () =
     await expect(slot).toHaveAttribute('data-state', 'filled');
     await page.evaluate(() => document.querySelector('[data-ad-slot="rail-right"] .ad-slot__content')!.replaceChildren());
     await expect(slot).toHaveAttribute('data-state', 'placeholder');
-    expect(Math.round((await slot.boundingBox())!.height)).toBe(120);
+    await expect(slot).toBeHidden();
+    expect(await slot.boundingBox()).toBeNull();
   });
 });

@@ -95,7 +95,7 @@ test.describe('URL 입력 상태 보존', () => {
 });
 
 test.describe('광고 자리 CLS', () => {
-  test('환율이 늦게 와도 레이아웃 이동(CLS)이 0.1 미만이고 광고 자리 높이가 고정돼 있다', async ({ page }, info) => {
+  test('환율이 늦게 와도 레이아웃 이동(CLS)이 0.1 미만이고 빈 광고 자리는 숨긴다', async ({ page }) => {
     await mockRates(page, {}, 800);
     await page.addInitScript(() => {
       (window as unknown as { __cls: number }).__cls = 0;
@@ -111,13 +111,10 @@ test.describe('광고 자리 CLS', () => {
     await page.waitForTimeout(300);
     const cls = await page.evaluate(() => (window as unknown as { __cls: number }).__cls);
     expect(cls).toBeLessThan(0.1);
-    // 넓은 화면은 좌우 레일(120px 표지), 그 밖에는 결과 뒤 인라인 1개(모바일 50px·태블릿 90px)만 보인다
-    const wide = (page.viewportSize()?.width ?? 0) >= 1200;
-    const visible = wide ? ['rail-left', 'rail-right'] : ['inline-results'];
-    for (const slot of visible) {
-      const box = await page.locator(`[data-ad-slot="${slot}"]`).boundingBox();
-      const width = page.viewportSize()!.width;
-      expect(Math.round(box!.height), `${info.project.name} ${slot}`).toBe(wide ? 120 : width <= 640 ? 50 : 90);
+    for (const slot of await page.locator('.ad-slot').all()) {
+      await expect(slot).toHaveAttribute('data-state', 'placeholder');
+      await expect(slot).toHaveAttribute('aria-hidden', 'true');
+      expect(await slot.boundingBox()).toBeNull();
     }
   });
 });
@@ -138,7 +135,7 @@ test.describe('SEO 메타', () => {
   });
 
   test('소개·개인정보 페이지는 정적 HTML 부터 자체 제목·설명을 가진다', async ({ page, request }) => {
-    for (const [file, title] of [['/about.html', '사이트 소개'], ['/privacy.html', '개인정보처리방침']] as const) {
+    for (const [file, title] of [['/about.html', '사이트 소개'], ['/privacy.html', '개인정보처리방침'], ['/terms.html', '이용약관']] as const) {
       const html = await (await request.get(file)).text();
       expect(html).toContain(`<title>${title} — 여행 경비 계산기`);
       expect(html).toContain('application/ld+json');
@@ -149,6 +146,9 @@ test.describe('SEO 메타', () => {
     await page.goto('/privacy?lang=en');
     await expect(page).toHaveTitle(/^Privacy Policy — /);
     await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /[Pp]rivacy/);
+    await page.goto('/terms?lang=ko');
+    await expect(page).toHaveTitle('이용약관 — 여행 경비 계산기');
+    await expect(page.getByTestId('terms')).toContainText('예약이나 결제를 받지 않습니다');
   });
 
   test('robots.txt 와 정적 대체 본문이 있다', async ({ request }) => {
@@ -158,6 +158,7 @@ test.describe('SEO 메타', () => {
     expect(index).toContain('도시·일정·인원에 맞춰 현지 식비·교통비·관광지 입장료를 계산하세요.');
     expect(index).toContain('<h1>현지에서 얼마나 쓸까?</h1>');
     expect(index).toContain('application/ld+json');
+    expect(index).toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
   });
 });
 

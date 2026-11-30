@@ -30,6 +30,9 @@ test.describe('계산기 핵심 흐름', () => {
     await expect(page.locator('#nights')).toHaveValue('');
     await expect(page.locator('#adults')).toHaveValue('');
     await expect(page.getByTestId('start-hint')).toBeVisible();
+    const compareLink = page.getByTestId('start-hint').getByRole('link');
+    await expect(compareLink).toHaveAttribute('href', '/compare?lang=ko');
+    await expect(compareLink).toContainText('성인 1명·3박 4일');
     await expect(page.getByTestId('total')).toHaveCount(0);
     await expect(page.locator('.field-error')).toHaveCount(0);
     const values = await page.locator('#city option').evaluateAll((os) => os.map((o) => (o as HTMLOptionElement).value).filter(Boolean));
@@ -88,11 +91,13 @@ test.describe('계산기 핵심 흐름', () => {
     await expect(page.getByTestId('rates-info')).toContainText('2026-11-27');
     await expect(page.getByTestId('rates-info')).toContainText('ECB');
 
-    // 광고는 자리만(좌우 레일 + 결과 뒤 인라인 1개). 실제 광고 코드·추적 스크립트 없음
+    // AdSense 자동 광고 코드는 있지만, 실제 광고가 없을 때 비어 있는 슬롯은 화면에 숨긴다.
     for (const slot of ['rail-left', 'rail-right', 'inline-results']) {
       await expect(page.locator(`[data-ad-slot="${slot}"]`)).toHaveCount(1);
+      await expect(page.locator(`[data-ad-slot="${slot}"]`)).toBeHidden();
     }
-    expect(await page.locator('script[src*="googlesyndication"], script[src*="googletagmanager"], script[src*="doubleclick"], ins.adsbygoogle').count()).toBe(0);
+    expect(await page.locator('script[src*="googlesyndication"]').count()).toBe(1);
+    expect(await page.locator('script[src*="googletagmanager"], script[src*="doubleclick"], ins.adsbygoogle').count()).toBe(0);
 
     // 계산 결과 화면에는 물가표·현지 비용 메모를 두지 않는다(자료는 계산에만 쓴다)
     for (const id of ['price-guide', 'city-memos']) await expect(page.getByTestId(id)).toHaveCount(0);
@@ -309,6 +314,12 @@ test.describe('사이트 소개·개인정보처리방침', () => {
     await page.getByRole('button', { name: 'English' }).click();
     await expect(page).toHaveURL(/\/privacy\?lang=en$/);
     await expect(privacy.getByRole('heading', { level: 1 })).toHaveText('Privacy Policy');
+    await page.getByRole('contentinfo').getByRole('link', { name: 'Terms' }).click();
+    await expect(page).toHaveURL(/\/terms\?lang=en$/);
+    await expect(page.getByTestId('terms').getByRole('heading', { level: 1 })).toHaveText('Terms of Use');
+    await page.getByRole('button', { name: '日本語' }).click();
+    await expect(page).toHaveURL(/\/terms\?lang=ja$/);
+    await expect(page.getByTestId('terms').getByRole('heading', { level: 1 })).toHaveText('利用規約');
   });
 
   test('예전 방법론 주소로 들어오면 계산기를 보여준다', async ({ page }) => {
@@ -319,7 +330,7 @@ test.describe('사이트 소개·개인정보처리방침', () => {
 });
 
 test.describe('반응형', () => {
-  for (const path of ['/', '/about', '/privacy', '/guides', '/guide/singapore']) {
+  for (const path of ['/', '/about', '/privacy', '/terms', '/guides', '/guide/singapore']) {
     test(`${path} 가로 스크롤이 생기지 않는다`, async ({ page }) => {
       await mockRates(page);
       await page.goto(path);
@@ -446,6 +457,11 @@ test.describe('관광지 입장료 선택·현지 물가', () => {
     await page.goto('/guides?lang=ko');
     const list = page.getByTestId('guides');
     await expect(list.locator('[data-country="Japan"] [data-city="osaka"]')).toBeVisible();
+    const groups = list.locator('section.guide-group');
+    for (const group of await groups.all()) {
+      await expect(group.locator('h2')).toBeVisible();
+      expect(await group.locator('li[data-city]').count()).toBeGreaterThan(0);
+    }
     await page.getByLabel('도시·나라 검색').fill('이탈리아');
     await expect(list.locator('[data-city="rome"]')).toBeVisible();
     await expect(list.locator('[data-city="osaka"]')).toHaveCount(0);

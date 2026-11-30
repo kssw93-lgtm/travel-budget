@@ -54,6 +54,9 @@ export const test = base.extend<{ consoleErrors: string[] }>({
       await page.route('https://upload.wikimedia.org/**', (route) =>
         route.fulfill({ contentType: 'image/png', body: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=', 'base64') }),
       );
+      await page.route('https://pagead2.googlesyndication.com/**', (route) =>
+        route.fulfill({ contentType: 'application/javascript', body: '' }),
+      );
       const errors: string[] = [];
       page.on('console', (msg) => {
         if (msg.type() !== 'error') return;

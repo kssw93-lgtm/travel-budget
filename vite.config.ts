@@ -2,18 +2,18 @@ import { resolve } from 'node:path';
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import { MSG, comparePageMeta, methodPageMeta, guideIndexMeta, guidePageMeta, homeFallbackHtml, type GuideData } from './scripts/guide-pages';
-import { SITE_PAGES, adsTxt, escapeHtml, notFoundHtml, adsenseMeta, headTags, infoFallbackHtml, normalizeSite, pageHtml, replaceFallback, robotsTxt, rssXml, sitemapXml, llmsTxt } from './scripts/site-files';
+import { SITE_PAGES, adsTxt, escapeHtml, notFoundHtml, adsenseMeta, adsenseScript, headTags, infoFallbackHtml, normalizeSite, pageHtml, replaceFallback, robotsTxt, rssXml, sitemapXml, llmsTxt } from './scripts/site-files';
 import { ko } from './src/i18n/ko';
 import { guidePath } from './src/core/guide';
 import { cities, dataDate, dataMeta, extras, foods, memos, samples } from './src/data';
-import { PRIVACY_EFFECTIVE } from './src/ui/policy';
+import { PRIVACY_EFFECTIVE, TERMS_EFFECTIVE } from './src/ui/policy';
 import { KEYWORDS } from './src/core/model-config';
 
 const MODEL_TAX_EXCLUDED = KEYWORDS.taxExcluded;
 
 /**
  * SEO·광고 보조 파일. SITE_URL(예: https://example.com)이 있으면 canonical·hreflang·og:url 과 sitemap.xml,
- * ADSENSE_PUBLISHER_ID 가 있으면 ads.txt 와 모든 페이지의 AdSense 소유권 확인 메타 태그를 만든다.
+ * ADSENSE_PUBLISHER_ID 가 있으면 ads.txt, 모든 페이지의 소유권 확인 메타 태그와 표준 AdSense 스크립트를 만든다.
  * 없으면 robots.txt 만 만든다(값을 지어내지 않는다). 소개·개인정보처리방침 정적 HTML 에는 화면과 같은 전문을 넣는다.
  */
 const seo = (siteUrl: string | undefined, publisherId: string | undefined, contactEmail: string | undefined): Plugin => {
@@ -27,14 +27,18 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
     'index.html': homeFallbackHtml(guideData),
     'about.html': infoFallbackHtml(ko.about, { cities: cities.map((c) => c.nameKo).join('·'), n: cities.length }, contact),
     'privacy.html': infoFallbackHtml(ko.privacy, { date: PRIVACY_EFFECTIVE }, contact),
+    'terms.html': infoFallbackHtml(ko.terms, { date: TERMS_EFFECTIVE }, contact),
   };
   return {
     name: 'seo-files',
     transformIndexHtml(html, ctx) {
       const page = SITE_PAGES.find((p) => ctx.filename.endsWith(p.file)) ?? SITE_PAGES[0]!;
-      const tags = [...(site ? headTags(site, page) : []), ...(adsMeta ? [adsMeta] : [])];
+      const adsScript = adsenseScript(publisherId);
+      const tags = [...(site ? headTags(site, page) : []), ...(adsMeta ? [adsMeta] : []), ...(adsScript ? [adsScript] : [])];
       const withInfo = infoHtml[page.file] ? replaceFallback(html, infoHtml[page.file]!) : html;
-      return tags.length ? withInfo.replace('</head>', `    ${tags.join('\n    ')}\n  </head>`) : withInfo;
+      const withTags = tags.length ? withInfo.replace('</head>', `    ${tags.join('\n    ')}\n  </head>`) : withInfo;
+      // Worker가 HTML 응답마다 임의 nonce로 교체한다. 빌드 시점 고정 nonce는 사용하지 않는다.
+      return withTags.replace(/<script\b(?![^>]*\bnonce=)/gi, '<script nonce="__CSP_NONCE__"');
     },
     generateBundle: {
       // 도시 가이드 정적 HTML 은 빌드된 index.html(스크립트·스타일 경로 포함)을 바탕으로 만드므로 마지막에 실행
@@ -67,6 +71,7 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
             { file: 'index.html', path: '/', title: m.meta.title, description: m.meta.description, html: homeFallbackHtml(data, lang) },
             { file: 'about.html', path: '/about', title: `${m.about.title} — ${m.meta.brand}`, description: m.meta.aboutDescription, html: infoFallbackHtml(m.about, { cities: cities.map((c) => c.nameEn).join(', '), n: cities.length }, contactL) },
             { file: 'privacy.html', path: '/privacy', title: `${m.privacy.title} — ${m.meta.brand}`, description: m.meta.privacyDescription, html: infoFallbackHtml(m.privacy, { date: PRIVACY_EFFECTIVE }, contactL) },
+            { file: 'terms.html', path: '/terms', title: `${m.terms.title} — ${m.meta.brand}`, description: m.meta.termsDescription, html: infoFallbackHtml(m.terms, { date: TERMS_EFFECTIVE }, contactL) },
           ];
           for (const p of info) {
             this.emitFile({ type: 'asset', fileName: `_l/${lang}/${p.file}`, source: pageHtml(index.source, { title: p.title, description: p.description, path: p.path, lang, ld: ld(p.title, p.description), fallbackHtml: p.html }, site) });

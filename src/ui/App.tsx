@@ -3,7 +3,7 @@ import { cities, cityById, dataDate } from '../data/catalog';
 import { I18nProvider, LANG_NAMES, LANGS, detectLang, fmt, messages, type Lang } from '../i18n';
 import { AdSlot } from './AdSlot';
 import { Calculator } from './Calculator';
-import { About, Privacy } from './InfoPages';
+import { About, Privacy, Terms } from './InfoPages';
 import { routeOf } from './pages';
 import { applyMeta } from './meta';
 import { calculatorPath, calcMemory, readLang, withLang } from './urlState';
@@ -130,6 +130,8 @@ export function App() {
               <About />
             ) : page === 'privacy' ? (
               <Privacy />
+            ) : page === 'terms' ? (
+              <Terms />
             ) : page === 'guides' ? (
               <GuideIndex go={go} />
             ) : page === 'compare' ? (
@@ -155,7 +157,8 @@ export function App() {
             <InternalLink to={`/compare?lang=${lang}`} go={go}>{t.compare.navLabel}</InternalLink> ·{' '}
             <InternalLink to={`/how-it-works?lang=${lang}`} go={go}>{t.method.navLabel}</InternalLink> ·{' '}
             <InternalLink to={`/about?lang=${lang}`} go={go}>{t.footer.about}</InternalLink> ·{' '}
-            <InternalLink to={`/privacy?lang=${lang}`} go={go}>{t.footer.privacy}</InternalLink>
+            <InternalLink to={`/privacy?lang=${lang}`} go={go}>{t.footer.privacy}</InternalLink> ·{' '}
+            <InternalLink to={`/terms?lang=${lang}`} go={go}>{t.footer.terms}</InternalLink>
           </p>
         </div>
       </footer>

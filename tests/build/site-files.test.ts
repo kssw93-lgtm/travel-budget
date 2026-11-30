@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { SITE_PAGES, adsTxt, adsenseMeta, headTags, infoFallbackHtml, normalizeSite, pageHtml, robotsTxt, sitemapXml, llmsTxt } from '../../scripts/site-files';
+import { SITE_PAGES, adsTxt, adsenseMeta, adsenseScript, headTags, infoFallbackHtml, normalizeSite, pageHtml, robotsTxt, sitemapXml, llmsTxt } from '../../scripts/site-files';
 import { checkAdsenseReady } from '../../scripts/adsense-ready';
 
 describe('배포 보조 파일', () => {
@@ -8,12 +8,12 @@ describe('배포 보조 파일', () => {
     expect(normalizeSite('  ')).toBeUndefined();
   });
 
-  it('사이트 주소가 있으면 robots 에 sitemap, sitemap 에 3개 페이지 × 2개 언어', () => {
+  it('사이트 주소가 있으면 robots 에 sitemap, sitemap 에 4개 안내 페이지 × 3개 언어', () => {
     const site = normalizeSite('https://example.com/')!;
     expect(robotsTxt(site)).toContain('Sitemap: https://example.com/sitemap.xml');
     const xml = sitemapXml(site);
     expect(xml.match(/<loc>/g)).toHaveLength(SITE_PAGES.length * 3);
-    for (const p of ['/about', '/privacy']) expect(xml).toContain(`<loc>https://example.com${p}?lang=en</loc>`);
+    for (const p of ['/about', '/privacy', '/terms']) expect(xml).toContain(`<loc>https://example.com${p}?lang=en</loc>`);
     expect(xml).toContain('hreflang="ja"');
     expect(xml).not.toContain('<lastmod>');
   });
@@ -37,6 +37,11 @@ describe('배포 보조 파일', () => {
     expect(adsTxt('ca-pub-0000000000000000')).toContain('pub-0000000000000000');
     expect(() => adsTxt('pub-123')).toThrow();
   });
+
+  it('AdSense 스크립트는 ads.txt 와 같은 게시자 ID 를 쓴다', () => {
+    expect(adsenseScript(undefined)).toBeNull();
+    expect(adsenseScript('pub-0000000000000000')).toBe('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>');
+  });
 });
 
 describe('정적 페이지 HTML', () => {
@@ -50,6 +55,7 @@ describe('정적 페이지 HTML', () => {
     expect(html).not.toContain('href="https://a.com/?lang=ko"');
     expect(html).toContain('<h1>도쿄</h1>');
     expect(html).not.toContain('<h1>계산기</h1>');
+    expect(html).toContain('<script nonce="__CSP_NONCE__" type="application/ld+json">');
   });
 
   it('메타 설명 속 통화기호 $를 바꾸거나 지우지 않는다', () => {
@@ -74,6 +80,12 @@ describe('AdSense 신청 준비', () => {
     expect(adsenseMeta('pub-1234567890123456')).toBe('<meta name="google-adsense-account" content="ca-pub-1234567890123456" />');
     expect(adsenseMeta('ca-pub-1234567890123456')).toContain('content="ca-pub-1234567890123456"');
     expect(() => adsenseMeta('pub-1')).toThrow();
+  });
+
+  it('자동 광고 스크립트는 등록된 게시자 ID로만 표준 head 코드를 만든다', () => {
+    expect(adsenseScript(undefined)).toBeNull();
+    expect(adsenseScript('pub-1234567890123456')).toBe('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234567890123456" crossorigin="anonymous"></script>');
+    expect(() => adsenseScript('pub-1')).toThrow();
   });
 
   it('안내 페이지 정적 본문: 화면과 같은 문구·자리표시자 채움·이스케이프·문의처', () => {

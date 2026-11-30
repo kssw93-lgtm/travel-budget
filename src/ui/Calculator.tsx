@@ -177,9 +177,10 @@ export function Calculator() {
       ) : (
         <>
           {!parsed.trip || !city ? (
-            <p className="card start-hint" data-testid="start-hint">
-              {t.home.startHint}
-            </p>
+            <div className="card start-hint" data-testid="start-hint">
+              <p>{t.home.startHint}</p>
+              <p className="more"><a href={`/compare?lang=${lang}`}>{t.home.compareLink}</a></p>
+            </div>
           ) : null}
           <RatesNotice rates={rates} display={form.currency} />
         </>

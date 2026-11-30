@@ -7,6 +7,7 @@ export const en: Messages = {
     description: 'Estimate local meal, transport and attraction costs for your dates and group. Add your own flight and lodging totals to plan your full trip budget.',
     aboutDescription: 'What the travel budget calculator shows, where its prices come from and how the site is run.',
     privacyDescription: 'Privacy policy of the travel budget calculator: inputs, browser storage and advertising cookies.',
+    termsDescription: 'Terms for the travel budget calculator: estimate limits, external and affiliate links, and service use.',
   },
   nav: { calculator: 'Calculator', guides: 'City guides', language: 'Language', skip: 'Skip to content', main: 'Main menu' },
   home: {
@@ -14,6 +15,7 @@ export const en: Messages = {
     startHint: 'Enter a city, visit date, nights and adults to see your estimated local costs here.',
     loadingData: 'Loading price data…',
     dataLoadError: 'Could not load price data. Please refresh the page.',
+    compareLink: 'See daily city cost examples for 1 adult and 4 days / 3 nights',
     lead: 'Choose a city and trip details to get a min–max estimate for food, local transport and attractions. A shopping/gift budget, flights and lodging are added only if you enter them yourself.',
   },
   form: {
@@ -424,7 +426,7 @@ export const en: Messages = {
         'Exchange rates come from a fixed table built into the site, so no separate request is sent for them. Our hosting provider (Cloudflare) may process access records such as IP addresses to operate and secure the service.',
       ] },
       { h: 'Advertising and cookies', body: [
-        'This site may show third-party advertising such as Google AdSense in the future. When ads are shown, third-party vendors, including Google, may use cookies to serve ads based on your prior visits to this website or other websites.',
+        'A Google AdSense script is installed on this site. Ads may appear depending on the account and site status. If ads are served, Google and other vendors may use cookies to show ads based on visits to this or other sites.',
         'Google\'s use of advertising cookies enables it to serve personalized ads. You can opt out of personalized advertising in Google Ads Settings (https://adssettings.google.com), and opt out of third-party vendors\' cookies at https://www.aboutads.info.',
         'Visitors from the European Economic Area, the UK and Switzerland are asked for consent through a Google-certified consent message before ad cookies are used. You can decline, or change your choice later under “Manage options”.',
         'Visitors in certain US states (such as California) can opt out of the sale or sharing of personal information for personalised ads through Google’s privacy message.',
@@ -436,6 +438,28 @@ export const en: Messages = {
       ] },
       { h: 'Changes', body: [
         'If this policy changes, we will post the update on this page with its effective date.',
+      ] },
+    ],
+  },
+  terms: {
+    title: 'Terms of Use',
+    effective: 'Effective date: {date}',
+    lead: 'howmuchthere.com provides a free calculator and city guides to help you estimate local travel costs and plan a trip. By using the site, you agree to these terms.',
+    sections: [
+      { h: 'Service scope', body: [
+        'Results are reference estimates based on published price samples and the trip details, group size and travel style you enter. This site does not take bookings or payments for flights, accommodation or attractions. Flight and lodging costs are added only when you enter them.',
+      ] },
+      { h: 'Prices and travel information', body: [
+        'Prices and guidance reflect information checked as of the displayed data date, but can change with sellers, operating schedules and local conditions. Check the latest details with the seller or operator before purchase or a visit. Estimates do not guarantee actual spending or availability.',
+      ] },
+      { h: 'External and affiliate links', body: [
+        'When you follow a link to an external organization or business, its own terms and privacy policy apply. We may earn a commission when a booking is completed through a Trip.com affiliate link. Affiliate relationships do not affect calculator results or displayed prices.',
+      ] },
+      { h: 'Content and use', body: [
+        'Site text, data and photos may be subject to their applicable copyright and licence terms. Check the linked original page for photo attribution and licence details. Do not use the site to disrupt the service or violate the law.',
+      ] },
+      { h: 'Changes and contact', body: [
+        'If these terms change, this page will show the updated text and effective date. For questions, use the contact details on the About page.',
       ] },
     ],
   },
@@ -510,5 +534,5 @@ export const en: Messages = {
       'If a total looks too high or low, open the day-by-day breakdown to check unit prices and counts, and adjust meals or transport to match your plans.',
     ],
   },
-  footer: { about: 'About', privacy: 'Privacy', disclaimer: 'Amounts are reference ranges built from published price samples and do not guarantee actual spending.', data: 'Price data as of {date}' },
+  footer: { about: 'About', privacy: 'Privacy', terms: 'Terms', disclaimer: 'Amounts are reference ranges built from published price samples and do not guarantee actual spending.', data: 'Price data as of {date}' },
 };

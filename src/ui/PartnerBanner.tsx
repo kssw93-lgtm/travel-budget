@@ -1,11 +1,12 @@
 import { useI18n } from '../i18n';
 import { ExternalLink } from './ExternalLink';
-import { hasCitySpecificPartnerLink, tripPartnerLink, type PartnerLinkKind } from '../data/partner-links';
+import { hasCitySpecificPartnerLink, tripPartnerLink, TRIP_AFFILIATE_LINKS_ENABLED, type PartnerLinkKind } from '../data/partner-links';
 
 const bannerLinks: PartnerLinkKind[] = ['flight', 'hotel'];
 
 export function PartnerBanner({ cityId }: { cityId: string }) {
   const { t, lang } = useI18n();
+  if (!TRIP_AFFILIATE_LINKS_ENABLED) return null;
   const hotelHint = hasCitySpecificPartnerLink('hotel', cityId) ? t.partners.hints.hotelCity : t.partners.hints.hotel;
   return (
     <section className="card partner-banner" aria-labelledby="partner-banner-title" data-testid="partner-banner">

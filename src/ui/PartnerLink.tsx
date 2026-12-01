@@ -1,9 +1,10 @@
-import { hasCitySpecificPartnerLink, tripPartnerLink, type PartnerLinkKind } from '../data/partner-links';
+import { hasCitySpecificPartnerLink, tripPartnerLink, TRIP_AFFILIATE_LINKS_ENABLED, type PartnerLinkKind } from '../data/partner-links';
 import { useI18n } from '../i18n';
 import { ExternalLink } from './ExternalLink';
 
 export function PartnerLink({ kind, cityId }: { kind: PartnerLinkKind; cityId?: string }) {
   const { t, lang } = useI18n();
+  if (!TRIP_AFFILIATE_LINKS_ENABLED) return null;
   const hasCityTarget = hasCitySpecificPartnerLink(kind, cityId);
   const hint = hasCityTarget
     ? kind === 'hotel' ? t.partners.hints.hotelCity : t.partners.hints.toursCity

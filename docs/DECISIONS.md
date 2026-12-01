@@ -740,3 +740,8 @@
 - 후쿠오카·나하·헬싱키·탈린·상하이·멜버른 가이드의 공항 팁을 한국어·영어·일본어로 구체화했다. 국제선-국내선 터미널 셔틀과 지하철 출입구, 모노레일 연결통로, 공항 철도역 층위와 구역 티켓, 공항별·터미널별 지하철 노선, 트램 승차센터, SkyBus 터미널별 탑승·하차 차이를 확인해 문장에 반영했다. 요금은 본문에 추가하지 않았다.
 - 공항별 출발지에서 기본 숙소 권역까지의 기존 지도 경로를 유지하고, 실제 탑승 지점을 Google 지도 검색으로 따로 열도록 했다. 가능한 곳은 운영사 노선도·공항 터미널 지도·공식 운행 안내를 함께 연결했다. 나하에는 `monorail station` 지도 유형을 추가했고, 영어의 `light rail station` 표시가 DLR로만 표현되던 번역도 트램·경전철로 바로잡았다. 화면에 출처 목록을 노출하지 않고 지도·운행 안내 버튼만 제공한다.
 - 공식 확인 자료: [후쿠오카공항 지하철 접근](https://www.fukuoka-airport.jp/en/access/subway.html), [후쿠오카 공항 간 무료 셔틀](https://www.fukuoka-airport.jp/en/access/bus2.html), [나하공항 모노레일 안내](https://www.naha-airport.co.jp/en/faq/), [나하공항 층별 지도](https://www.naha-airport.co.jp/common/uploads/f9a0d7c82f6e46339f875bc54a0ddf81.pdf), [유이레일 노선도](https://yui-rail.co.jp/en/routemap/), [HSL 공항 열차 안내](https://www.hsl.fi/en/travelling/visitors/airport-train), [탈린공항 대중교통](https://airport.ee/en/public-transport/), [탈린 공식 경로 검색](https://transport.tallinn.ee/?l=en&transport_id=search), [상하이공항 터미널별 지하철](https://www.shanghaiairport.com/ensh/gdjt/index.html), [멜버른공항 버스 안내](https://www.melbourneairport.com.au/bus-services), [SkyBus 터미널별 승차 위치](https://www.skybus.com.au/melbourne-airport/).
+
+## 2026-12-01: AdSense 검토 중 Trip.com 제휴 링크 임시 중단
+- 운영자 요청에 따라 계산기·결과·도시 가이드에 놓인 Trip.com 제휴 링크와 자체 배너를 모두 숨겼다. 공통 비활성화 상수 `TRIP_AFFILIATE_LINKS_ENABLED`를 `false`로 두어 한 곳에서 제어한다.
+- 발급된 제휴 추적 URL은 삭제하거나 변경하지 않고 `src/data/partner-links.ts`에 보존한다. AdSense 검토가 끝나면 상수를 `true`로 바꾸고 기존 제휴 고지 및 `rel="sponsored"`를 다시 표시한다.
+- 한·영·일 소개·개인정보처리방침·이용약관을 현재 링크가 노출되지 않는 상태에 맞춰 수정했다.

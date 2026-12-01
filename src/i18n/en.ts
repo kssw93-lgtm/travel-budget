@@ -7,7 +7,7 @@ export const en: Messages = {
     description: 'Estimate local meal, transport and attraction costs for your dates and group. Add your own flight and lodging totals to plan your full trip budget.',
     aboutDescription: 'What the travel budget calculator shows, where its prices come from and how the site is run.',
     privacyDescription: 'Privacy policy of the travel budget calculator: inputs, browser storage and advertising cookies.',
-    termsDescription: 'Terms for the travel budget calculator: estimate limits, external and affiliate links, and service use.',
+    termsDescription: 'Terms for the travel budget calculator: estimate limits, external links, and service use.',
   },
   nav: { calculator: 'Calculator', guides: 'City guides', language: 'Language', skip: 'Skip to content', main: 'Main menu' },
   home: {
@@ -406,7 +406,7 @@ export const en: Messages = {
         'Flights and lodging are not searched live. Enter costs you already know to include them with your local trip estimate.',
       ] },
       { h: 'How we operate', body: [
-        'This site does not take bookings or process payments. If you complete a booking through a Trip.com affiliate link, we may earn a commission. It does not affect the calculator results.',
+        'This site does not take bookings or process payments, and partner booking links are currently unavailable. If they are restored, we will disclose them; any commission will not affect calculator results.',
         'Amounts are reference ranges built from published price samples and do not guarantee actual spending. Prices vary by season, day and seller, so check the latest price at each source before important decisions.',
       ] },
     ],
@@ -433,7 +433,7 @@ export const en: Messages = {
       ] },
       { h: 'External links', body: [
         'Price sources and food recommendation sources link to the sites of those organisations and businesses, whose own privacy policies apply.',
-        'Trip.com affiliate links include referral tracking information. When you follow one, Trip.com handles your visit and any booking under its own privacy policy; we may earn a commission if a booking is completed.',
+        'This site currently does not display Trip.com affiliate links. If they are restored, they may include referral tracking information; Trip.com will handle visits and bookings under its own privacy policy, and we may earn a commission if a booking is completed.',
         'Food photos in the city guides are loaded directly from Wikimedia Commons (upload.wikimedia.org), so your browser connects to Wikimedia servers when it shows them, and the Wikimedia Foundation privacy policy (https://foundation.wikimedia.org/wiki/Policy:Privacy_policy) applies.',
       ] },
       { h: 'Changes', body: [
@@ -453,7 +453,7 @@ export const en: Messages = {
         'Prices and guidance reflect information checked as of the displayed data date, but can change with sellers, operating schedules and local conditions. Check the latest details with the seller or operator before purchase or a visit. Estimates do not guarantee actual spending or availability.',
       ] },
       { h: 'External and affiliate links', body: [
-        'When you follow a link to an external organization or business, its own terms and privacy policy apply. We may earn a commission when a booking is completed through a Trip.com affiliate link. Affiliate relationships do not affect calculator results or displayed prices.',
+        'When you follow a link to an external organization or business, its own terms and privacy policy apply. Partner booking links are currently unavailable. If they are restored, any commission will not affect calculator results or displayed prices.',
       ] },
       { h: 'Content and use', body: [
         'Site text, data and photos may be subject to their applicable copyright and licence terms. Check the linked original page for photo attribution and licence details. Do not use the site to disrupt the service or violate the law.',

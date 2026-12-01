@@ -1529,4 +1529,9 @@ export const GUIDE_SOURCES: Record<string, string> = {
   'malmo:h5': 'https://www.visitmalmo.se/en/tourist-attractions-in-malmo/',
   'nha-trang:h5': 'https://vietnam.travel/place-to-go/south-central-coast-central-highlands/nha-trang/',
   'phu-quoc:h5': 'https://vinwonders.com/en/vinpearl-safari-phu-quoc/?lang=en',
+  'kota-kinabalu:h6': 'https://sabahtourism.com/destination/kota-kinabalu-central-market-2/',
+  'kota-kinabalu:t6': 'https://sabahtourism.com/article/7-helpful-ways-to-fill-time-before-your-departure-flight/',
+  'florence:t6': 'https://www.uffizi.it/en/events/free-entry-sunday',
+  'florence:t7': 'https://mobilita.comune.fi.it/muoversi/muoversi/ztl.html',
+  'manchester:t5': 'https://www.visitmanchester.com/visitor-information/travel-information/getting-around/',
 };

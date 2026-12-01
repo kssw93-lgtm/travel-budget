@@ -745,3 +745,9 @@
 - 운영자 요청에 따라 계산기·결과·도시 가이드에 놓인 Trip.com 제휴 링크와 자체 배너를 모두 숨겼다. 공통 비활성화 상수 `TRIP_AFFILIATE_LINKS_ENABLED`를 `false`로 두어 한 곳에서 제어한다.
 - 발급된 제휴 추적 URL은 삭제하거나 변경하지 않고 `src/data/partner-links.ts`에 보존한다. AdSense 검토가 끝나면 상수를 `true`로 바꾸고 기존 제휴 고지 및 `rel="sponsored"`를 다시 표시한다.
 - 한·영·일 소개·개인정보처리방침·이용약관을 현재 링크가 노출되지 않는 상태에 맞춰 수정했다.
+
+
+## 2026-12-01: 검색 의도에 맞춘 도시 가이드 실용 정보 보강
+- Search Console에서 노출이 높았던 코타키나발루 물가·먹거리·지도, 피렌체 물가, 맨체스터 물가·볼거리 검색 의도에 맞춰 기존 세 도시 가이드의 빈틈을 채웠다. 별도 범용 섹션을 늘리지 않고 기존 명소·팁 영역 안에 한·영·일 정보를 추가했다.
+- 코타키나발루에는 중앙시장과 East Coast Food Court의 위치·먹거리 종류·결제 준비를, 피렌체에는 우피치 소속 시설의 매월 첫째 일요일 무료입장 조건과 ZTL 차량 진입 주의를, 맨체스터에는 무료 시내버스 두 노선의 주요 연결 역과 공식 노선도 확인 방법을 넣었다.
+- 확인 자료: [Sabah Tourism Central Market](https://sabahtourism.com/destination/kota-kinabalu-central-market-2/), [Sabah Tourism food options](https://sabahtourism.com/article/7-helpful-ways-to-fill-time-before-your-departure-flight/), [Uffizi free Sundays](https://www.uffizi.it/en/events/free-entry-sunday), [Florence ZTL](https://mobilita.comune.fi.it/muoversi/muoversi/ztl.html), [Visit Manchester transport](https://www.visitmanchester.com/visitor-information/travel-information/getting-around/).

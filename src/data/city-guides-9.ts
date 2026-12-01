@@ -130,7 +130,7 @@ export const NOTES_9: Record<string, Compact> = {
     t: [
       ['헬싱키와 탈린은 페리로 약 2시간 거리입니다. 두 도시를 함께 여행한다면 공식 운항 시간표를 확인하세요.', 'Ferries between Helsinki and Tallinn take about two hours. Check the operators’ schedules if visiting both cities.', 'ヘルシンキとタリンはフェリーで約2時間です。両方を訪れる場合は運航会社の時刻表を確認しましょう。'],
       ['에스토니아에서는 대부분의 가게가 직불·신용카드와 비접촉 결제를 받습니다.', 'Most businesses in Estonia accept debit and credit cards, including contactless payments.', 'エストニアでは多くの店舗がデビットカードやクレジットカード、非接触決済に対応しています。'],
-      ['공항에서 시내: 탈린 공항에서 트램 4번을 타면 구시가지 근처까지 20분 안팎입니다.', 'Airport to city: tram 4 runs from Tallinn Airport to near the old town in about 20 minutes.', '空港から市内へ：タリン空港からトラム4番で旧市街の近くまで20分ほどです。'],
+      ['입국장 도착 후 엘리베이터·에스컬레이터와 연결 통로를 따라 터미널 북쪽(도심 쪽) 대중교통센터로 이동합니다. 여기서 트램 T2는 올드 시티 하버(Old City Harbour)를 거쳐 Kopli, T4는 Tondi 방향으로 운행합니다. 숙소 위치에 맞는 노선을 고르고, 공사에 따른 임시 변경은 출발 당일 공식 시간표에서 확인하세요.', 'From Arrivals, follow the walkway and lift or escalator to the public transport centre at the terminal’s north, city-facing end. Tram T2 runs via Old City Harbour toward Kopli; T4 runs toward Tondi. Choose by your stay’s location and check the official timetable for temporary construction changes on the day.', '到着ロビーから連絡通路とエレベーターまたはエスカレーターを使い、ターミナル北側（市街地側）の公共交通センターへ進みます。トラムT2はオールド・シティ・ハーバー（Old City Harbour）経由でKopli方面、T4はTondi方面へ運行します。宿の場所に合う路線を選び、工事による臨時変更は当日の公式時刻表で確認してください。'],
     ],
   },
   edinburgh: {

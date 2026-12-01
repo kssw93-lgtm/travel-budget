@@ -187,7 +187,7 @@ export const ja: Messages = {
     stayTitle: '{city}の宿はどこに取る？',
     airportAccessTitle: '空港から宿泊先への行き方',
     airportMapLink: '地図で{mode}を検索',
-    airportModes: { 'bus stop': '空港バス乗り場', 'train station': '空港の鉄道駅', 'metro station': '空港の地下鉄駅', 'light rail station': '空港のライトレール駅', 'public transport stop': '空港の公共交通乗り場' },
+    airportModes: { 'bus stop': '空港バス乗り場', 'train station': '空港の鉄道駅', 'metro station': '空港の地下鉄駅', 'light rail station': '空港のトラム・ライトレール停留所', 'monorail station': '空港のモノレール駅', 'public transport stop': '空港の公共交通乗り場' },
     airportBoardingTitle: '空港の公共交通乗り場・路線図',
     airportLineMapLink: '公式公共交通路線図',
     airportTerminalMapLink: '空港公式ターミナル乗り場案内図',

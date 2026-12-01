@@ -183,7 +183,7 @@ export const en: Messages = {
     stayTitle: 'Where to stay in {city}',
     airportAccessTitle: 'Getting from the airport to your stay',
     airportMapLink: 'Search map for {mode}',
-    airportModes: { 'bus stop': 'airport bus stops', 'train station': 'airport train stations', 'metro station': 'airport metro stations', 'light rail station': 'airport DLR stations', 'public transport stop': 'airport transit stops' },
+    airportModes: { 'bus stop': 'airport bus stops', 'train station': 'airport train stations', 'metro station': 'airport metro stations', 'light rail station': 'airport tram/light-rail stops', 'monorail station': 'airport monorail stations', 'public transport stop': 'airport transit stops' },
     airportBoardingTitle: 'Airport transit boarding point and route maps',
     airportLineMapLink: 'Official transit route map',
     airportTerminalMapLink: 'Official airport terminal boarding map',

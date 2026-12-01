@@ -28,7 +28,7 @@ export const NOTES_3: Record<string, Compact> = {
     t: [
       ['시내 중심의 무료 트램 구역 안에서는 트램을 무료로 탈 수 있습니다.', 'Trams are free within the city-centre Free Tram Zone.', '市中心部のフリートラムゾーン内はトラムが無料です。'],
       ['하루에 사계절이 있다는 말이 있을 만큼 날씨가 자주 바뀌니 겉옷을 챙기세요.', 'Weather can change several times a day; carry a layer.', '1日に四季があると言われるほど天気が変わりやすいので、上着を持参しましょう。'],
-      ['공항에서 시내: 멜버른 공항에는 아직 철도가 없어 스카이버스(서던크로스역행)나 택시를 이용합니다.', 'Airport to city: Melbourne Airport has no rail link yet, so take the SkyBus to Southern Cross Station or a taxi.', '空港から市内へ：メルボルン空港にはまだ鉄道がないため、サザンクロス駅行きのスカイバスかタクシーを使います。'],
+      ['공항에서 시내: SkyBus City Express는 T1·T3·T4 터미널 바깥 차도변 승차장에서 탈 수 있고 서던크로스역으로 갑니다. T1·T3에는 승하차 정류장이 있지만 T4는 공항에서 시내로 가는 승차만 가능합니다. 터미널별 표지와 최신 운행 안내를 확인하세요.', 'Airport to city: Board SkyBus City Express at the kerbside outside Terminals 1, 3 or 4 for Southern Cross Station. T1 and T3 serve both pick-ups and drop-offs; T4 is pick-up only for city-bound passengers. Follow terminal signs and check the latest service information.', '空港から市内へ：SkyBus City Expressは第1・第3・第4ターミナル外の車寄せからサザンクロス駅へ向かいます。第1・第3ターミナルは乗降の両方に対応しますが、第4ターミナルは空港発の乗車のみです。ターミナルの案内表示と最新の運行情報を確認してください。'],
     ],
   },
   munich: {

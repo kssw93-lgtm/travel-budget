@@ -87,7 +87,7 @@ export const NOTES_7: Record<string, Compact> = {
     t: [
       ['결제는 알리페이·위챗페이가 기본이라 출국 전에 외국 카드 연동을 해 두면 편합니다.', 'Alipay and WeChat Pay are the norm; link a foreign card before you go.', '支払いはアリペイ・WeChatペイが基本。出発前に海外カードを連携しておくと便利です。'],
       ['샤오룽바오는 피를 살짝 찢어 국물을 먼저 마시면 덜 뜨겁게 먹을 수 있습니다.', 'Nibble a xiaolongbao and sip the soup first to avoid burns.', '小籠包は皮を少し破ってスープを先に飲むと、やけどしにくいです。'],
-      ['푸둥공항 1·2터미널에서는 지하철 2호선을 탈 수 있고, 홍차오공항 2터미널까지 연결됩니다.', 'Metro Line 2 serves Terminals 1 and 2 at Pudong Airport and connects to Terminal 2 at Hongqiao Airport.', '浦東空港の第1・第2ターミナルからは地下鉄2号線に乗れ、虹橋空港第2ターミナルまでつながっています。'],
+      ['푸둥공항(PVG)은 T1·T2 모두 지하철 2호선, 홍차오공항(SHA)은 T1에서 10호선, T2에서 2·10호선을 이용합니다. 푸둥의 2호선은 홍차오 T2까지 연결됩니다. 공항·터미널마다 역과 노선이 다르니 도착 후 Metro 표지판에서 터미널을 확인하고 숙소 주소 기준으로 환승 경로를 고르세요.', 'At Pudong (PVG), Metro Line 2 serves both T1 and T2. At Hongqiao (SHA), use Line 10 at T1 and Lines 2 or 10 at T2. Line 2 connects Pudong with Hongqiao T2. Stations and lines vary by terminal, so follow Metro signs for your terminal and plan transfers using your stay address.', '浦東空港（PVG）は第1・第2ターミナルとも地下鉄2号線、虹橋空港（SHA）は第1ターミナルが10号線、第2ターミナルが2号線・10号線です。2号線は浦東空港と虹橋T2を結びます。空港・ターミナルによって駅と路線が異なるため、到着後に地下鉄の案内でターミナルを確認し、宿の住所から乗り換えを調べてください。'],
     ],
   },
   fukuoka: {
@@ -99,7 +99,7 @@ export const NOTES_7: Record<string, Compact> = {
       ['후쿠오카 타워', 'Fukuoka Tower', '福岡タワー', '바닷가에 선 234m 타워로, 전망대에서 하카타만과 시내 야경을 볼 수 있습니다.', 'A 234 m seaside tower with views over Hakata Bay and the city lights.', '海辺に建つ234mのタワーで、展望室から博多湾と市内の夜景が見られます。'],
     ],
     t: [
-      ['공항에서 시내(하카타역)까지 지하철로 몇 정거장이라 이동이 매우 빠릅니다.', 'The airport is only a few subway stops from Hakata Station.', '空港から博多駅まで地下鉄で数駅と、とても近いです。'],
+      ['국내선은 도착층에서 남쪽 엘리베이터·에스컬레이터로 지하 2층 후쿠오카공항역 개찰구에 바로 갈 수 있습니다. 국제선 도착자는 1층의 무료 국내선 연결 셔틀을 타고 국내선 남쪽에서 내린 뒤, 지하철 표지와 1A·1B 출입구를 따라 역으로 이동하세요. 하카타·텐진행 시내버스도 각 터미널 1층 승차장에서 탈 수 있습니다.', 'From the Domestic Terminal, take the South Elevator or escalator from Arrivals to the Fukuoka Airport Station gates on B2F. From the International Terminal, take the free inter-terminal shuttle to the Domestic Terminal South, then follow subway signs to entrances 1A or 1B and go down to the station. City buses for Hakata and Tenjin also leave from 1F stops at both terminals.', '国内線ターミナルは、到着階から南エレベーターまたはエスカレーターで地下2階の福岡空港駅改札へ直結しています。国際線ターミナルからは1階の無料連絡バスで国内線南側へ移動し、地下鉄の案内と1A・1B出入口に従って駅へ下りてください。博多・天神行きの路線バスも各ターミナル1階の乗り場から出ています。'],
       ['돈코쓰 라멘은 면 굵기와 익힘 정도를 고르고, 면만 추가(가에다마)할 수 있습니다.', 'At tonkotsu ramen shops you choose noodle firmness and can order extra noodles (kaedama).', '豚骨ラーメンは麺の硬さを選べ、替え玉もできます。'],
       ['도시 간 이동: 하카타역에서 산요 신칸센을 타면 히로시마 1시간 남짓, 신오사카 2시간 반 안팎입니다. 규슈 안에서는 규슈 신칸센으로 구마모토·가고시마까지 갑니다.', 'Between cities: the Sanyo Shinkansen from Hakata reaches Hiroshima in just over an hour and Shin-Osaka in about 2.5 hours; the Kyushu Shinkansen heads south to Kumamoto and Kagoshima.', '都市間の移動：博多駅から山陽新幹線で広島まで1時間あまり、新大阪まで2時間半ほどです。九州内は九州新幹線で熊本・鹿児島へ行けます。'],
     ],

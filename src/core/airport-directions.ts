@@ -17,7 +17,7 @@ export interface AirportOrigin {
   officialPlannerUrl?: string;
 }
 
-export type AirportTransitMode = 'bus stop' | 'train station' | 'metro station' | 'light rail station' | 'public transport stop';
+export type AirportTransitMode = 'bus stop' | 'train station' | 'metro station' | 'light rail station' | 'monorail station' | 'public transport stop';
 
 /** Official, confirmed one-way airport fares that can be shown alongside the route guidance. */
 export function airportFareRows(cityId: string, extras: ExtraSample[]): ExtraSample[] {
@@ -59,7 +59,18 @@ const AIRPORT_ORIGINS: Record<string, AirportOrigin[]> = {
     officialBoardingMapUrl: 'https://www.edinburghairport.com/prepare/airport-maps',
     officialPlannerUrl: 'https://www.edinburghairport.com/transport-links/trams',
   }],
-  fukuoka: [{ label: 'Fukuoka Airport', query: 'Fukuoka Airport' }],
+  fukuoka: [{
+    label: 'Fukuoka Airport',
+    query: 'Fukuoka Airport',
+    boardingQueries: [
+      { mode: 'bus stop', query: 'Fukuoka Airport International Terminal free inter-terminal shuttle bus stop' },
+      { mode: 'metro station', query: 'Fukuoka-kuko Airport Subway Station Domestic Terminal B2F' },
+      { mode: 'bus stop', query: 'Fukuoka Airport Domestic Terminal 1F Hakata Tenjin bus stops' },
+    ],
+    officialRouteMapUrl: 'https://www.fukuoka-airport.jp/en/access/bus2.html',
+    officialBoardingMapUrl: 'https://www.fukuoka-airport.jp/en/map/',
+    officialPlannerUrl: 'https://www.fukuoka-airport.jp/en/access/subway.html',
+  }],
   florence: [{
     label: 'Florence Airport (Peretola)',
     query: 'Florence Airport Peretola',
@@ -82,6 +93,15 @@ const AIRPORT_ORIGINS: Record<string, AirportOrigin[]> = {
     officialBoardingMapUrl: 'https://mahbseadrmprodsa.blob.core.windows.net/passenger-prod-cms/2024-06/KotaKinabalu-Airport-Guide-compressed.pdf',
   }],
   kyoto: [{ label: 'Kansai International Airport', query: 'Kansai International Airport' }],
+  helsinki: [{
+    label: 'Helsinki Airport (HEL)',
+    query: 'Helsinki Airport',
+    boardingQueries: [
+      { mode: 'train station', query: 'Helsinki Airport railway station underground terminal arrivals departures' },
+    ],
+    officialRouteMapUrl: 'https://www.hsl.fi/en/travelling/route_and_station_maps',
+    officialPlannerUrl: 'https://www.hsl.fi/en/travelling/visitors/airport-train',
+  }],
   london: [
     {
       label: 'Heathrow Airport (LHR)',
@@ -149,6 +169,17 @@ const AIRPORT_ORIGINS: Record<string, AirportOrigin[]> = {
     boardingQuery: 'Manchester Airport The Station train station bus station coach station',
     officialPlannerUrl: 'https://www.manchesterairport.co.uk/getting-to-and-from/',
   }],
+  melbourne: [{
+    label: 'Melbourne Tullamarine Airport (MEL)',
+    query: 'Melbourne Airport MEL',
+    boardingQueries: [
+      { mode: 'bus stop', query: 'SkyBus City Express Melbourne Airport Terminal 1 kerbside stop' },
+      { mode: 'bus stop', query: 'SkyBus City Express Melbourne Airport Terminal 3 kerbside stop' },
+      { mode: 'bus stop', query: 'SkyBus City Express Melbourne Airport Terminal 4 baggage claim kerbside stop' },
+    ],
+    officialBoardingMapUrl: 'https://www.skybus.com.au/melbourne-airport/',
+    officialPlannerUrl: 'https://www.melbourneairport.com.au/bus-services',
+  }],
   osaka: [
     { label: 'Kansai International Airport (KIX)', query: 'Kansai International Airport' },
     { label: 'Osaka Itami Airport (ITM)', query: 'Osaka International Airport Itami' },
@@ -167,8 +198,24 @@ const AIRPORT_ORIGINS: Record<string, AirportOrigin[]> = {
     { label: 'Gimpo International Airport (GMP)', query: 'Gimpo International Airport' },
   ],
   shanghai: [
-    { label: 'Shanghai Pudong International Airport (PVG)', query: 'Shanghai Pudong International Airport' },
-    { label: 'Shanghai Hongqiao International Airport (SHA)', query: 'Shanghai Hongqiao International Airport' },
+    {
+      label: 'Shanghai Pudong International Airport (PVG)',
+      query: 'Shanghai Pudong International Airport',
+      boardingQueries: [
+        { mode: 'metro station', query: 'Shanghai Pudong Airport Terminal 1 Metro Line 2 station' },
+        { mode: 'metro station', query: 'Shanghai Pudong Airport Terminal 2 Metro Line 2 station' },
+      ],
+      officialBoardingMapUrl: 'https://www.shanghaiairport.com/ensh/gdjt/index.html',
+    },
+    {
+      label: 'Shanghai Hongqiao International Airport (SHA)',
+      query: 'Shanghai Hongqiao International Airport',
+      boardingQueries: [
+        { mode: 'metro station', query: 'Shanghai Hongqiao Airport Terminal 1 Metro Line 10 station' },
+        { mode: 'metro station', query: 'Shanghai Hongqiao Airport Terminal 2 Metro Lines 2 and 10 station' },
+      ],
+      officialBoardingMapUrl: 'https://www.shanghaiairport.com/ensh/gdjt/index.html',
+    },
   ],
   singapore: [{ label: 'Singapore Changi Airport', query: 'Singapore Changi Airport' }],
   taipei: [
@@ -185,6 +232,15 @@ const AIRPORT_ORIGINS: Record<string, AirportOrigin[]> = {
     boardingQuery: 'Chinggis Khaan International Airport terminal first floor west side public bus ticket kiosk',
     officialPlannerUrl: 'https://en.ulaanbaatar-airport.mn/public-transportation-service',
   }],
+  tallinn: [{
+    label: 'Tallinn Airport (TLL)',
+    query: 'Tallinn Airport',
+    boardingQueries: [
+      { mode: 'public transport stop', query: 'Tallinn Airport Lennujaam tram stop public transport centre north city side terminal' },
+    ],
+    officialBoardingMapUrl: 'https://airport.ee/en/airport-map/',
+    officialPlannerUrl: 'https://transport.tallinn.ee/?l=en&transport_id=search',
+  }],
   turku: [
     {
       label: 'Turku Airport',
@@ -194,6 +250,16 @@ const AIRPORT_ORIGINS: Record<string, AirportOrigin[]> = {
       officialPlannerUrl: 'https://reittiopas.foli.fi/',
     },
   ],
+  okinawa: [{
+    label: 'Naha Airport (OKA)',
+    query: 'Naha Airport',
+    boardingQueries: [
+      { mode: 'monorail station', query: 'Naha Airport Station Yui Rail monorail terminal 2F connecting passage' },
+    ],
+    officialRouteMapUrl: 'https://yui-rail.co.jp/en/routemap/',
+    officialBoardingMapUrl: 'https://www.naha-airport.co.jp/common/uploads/f9a0d7c82f6e46339f875bc54a0ddf81.pdf',
+    officialPlannerUrl: 'https://www.yui-rail.co.jp/en/',
+  }],
   zurich: [{ label: 'Zurich Airport', query: 'Zurich Airport' }],
 };
 

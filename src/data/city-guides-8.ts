@@ -43,7 +43,7 @@ export const NOTES_8: Record<string, Compact> = {
     t: [
       ['여름에는 해가 밤늦게까지 지지 않아 저녁 시간을 길게 쓸 수 있습니다.', 'In summer the sun sets very late, leaving long evenings for sightseeing.', '夏は夜遅くまで日が沈まないので、夕方の時間を長く使えます。'],
       ['핀란드식 사우나는 공공 사우나에서도 체험할 수 있어 여행자에게 인기가 많습니다.', 'Public saunas let visitors try a real Finnish sauna.', '公衆サウナでフィンランド式サウナを体験でき、旅行者に人気です。'],
-      ['공항에서 시내까지 기차가 다니며, 시내 교통권(ABC 구역)으로 탈 수 있습니다.', 'Trains run from the airport to the centre on a regular ABC-zone ticket.', '空港から市内まで電車が走り、市内交通の切符（ABCゾーン）で乗れます。'],
+      ['도착 홀에서 Train 표지를 따라 엘리베이터나 에스컬레이터로 터미널 바로 아래 역에 내려갑니다. I·P 열차가 공항과 헬싱키 중심부를 오가며, 중앙역까지는 공항 C구역과 중앙역 A구역을 포함하는 ABC 티켓이 필요합니다. 숙소 주소를 HSL 경로 안내에 넣어 열차·버스 환승을 확인하세요.', 'Follow the Train signs from Arrivals and take a lift or escalator to the station directly below the terminal. I and P trains connect the airport with central Helsinki. Travel to Central Railway Station requires an ABC ticket, covering airport zone C and central zone A. Enter your stay address in HSL’s journey planner to check train and bus transfers.', '到着ロビーからTrainの案内に従い、エレベーターまたはエスカレーターでターミナル直下の駅へ下ります。I・P列車が空港とヘルシンキ中心部を結びます。中央駅までは空港のCゾーンと中心部のAゾーンを含むABCチケットが必要です。HSLの経路検索に宿の住所を入力して、列車やバスの乗り換えを確認しましょう。'],
     ],
   },
   dublin: {

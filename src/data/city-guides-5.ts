@@ -129,7 +129,7 @@ export const NOTES_5: Record<string, Compact> = {
     ],
     t: [
       ['북부 명소는 대중교통이 불편해 렌터카를 많이 빌립니다. 운전은 왼쪽 차선입니다.', 'Northern sights are hard to reach by bus, so many rent a car; driving is on the left.', '北部の名所は公共交通が不便なのでレンタカーが多いです。左側通行です。'],
-      ['나하 시내는 모노레일(유이레일)로 공항과 주요 지역을 오갈 수 있습니다.', 'In Naha, the Yui Rail monorail links the airport and main areas.', '那覇市内はゆいレールで空港と主要エリアを移動できます。'],
+      ['나하공항 도착 후 국내선 구역 2층 연결통로에서 모노레일 표지를 따라가면 나하공항역에 닿습니다. 유이레일은 아사히바시(나하 버스터미널)와 마키시(국제거리 북쪽 입구) 등 시내 주요 지역으로 이어져, 숙소 위치에 맞춰 내릴 역을 고르기 좋습니다.', 'After arriving at Naha Airport, follow the monorail signs along the connecting passage on the domestic area’s 2nd floor to Naha Airport Station. Yui Rail serves central stops including Asahibashi (beside Naha Bus Terminal) and Makishi (the north entrance to Kokusai-dori), so choose the stop nearest your stay.', '那覇空港に到着したら、国内線エリア2階の連絡通路でモノレールの案内に従うと那覇空港駅に着きます。ゆいレールは旭橋（那覇バスターミナル近く）や牧志（国際通り北側の入口）など市内の主要エリアを通るため、宿の場所に近い駅を選びましょう。'],
     ],
   },
   nagoya: {

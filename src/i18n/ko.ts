@@ -182,7 +182,7 @@ export const ko = {
     stayTitle: '{city} 숙소, 어디에 잡을까',
     airportAccessTitle: '공항에서 숙소까지',
     airportMapLink: '지도에서 {mode} 위치 검색',
-    airportModes: { 'bus stop': '공항 버스 승차장', 'train station': '공항 철도역', 'metro station': '공항 지하철역', 'light rail station': '공항 경전철역', 'public transport stop': '공항 대중교통 승차 위치' },
+    airportModes: { 'bus stop': '공항 버스 승차장', 'train station': '공항 철도역', 'metro station': '공항 지하철역', 'light rail station': '공항 트램·경전철 정류장', 'monorail station': '공항 모노레일역', 'public transport stop': '공항 대중교통 승차 위치' },
     airportBoardingTitle: '공항 대중교통 승차 위치와 노선 지도',
     airportLineMapLink: '공식 대중교통 노선도',
     airportTerminalMapLink: '공항 공식 터미널 탑승 위치도',

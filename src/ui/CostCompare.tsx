@@ -1,5 +1,10 @@
 import { useMemo, useState } from 'react';
-import { convertAmount, costComparison, formatCompareMoney } from '../core/compare';
+
+import { estimateTrip } from '../core/estimate';
+import type { Range, TravelStyle } from '../core/types';
+import { currencyLabel, currencyOptions } from './currencies';
+import { convertRange, RangeText } from './money';
+import { COMPARE_TRIP, convertAmount, costComparison, formatCompareMoney, type CompareRow } from '../core/compare';
 import { guidePath } from '../core/guide';
 import { STATIC_RATES } from '../core/rates/static';
 import { cities, dataDate, extras, samples } from '../data';
@@ -31,6 +36,7 @@ export function CostComparePage({ go }: { go: Go }) {
     <article className="card prose" data-testid="compare">
       <h1 tabIndex={-1}>{m.title}</h1>
       <p className="lead">{fmt(m.lead, { n: rows.length, date: dataDate, rate: STATIC_RATES.asOf })}</p>
+      <CityPair rows={rows} />
       <div className="field guide-search">
         <label htmlFor="compare-search">{m.filterLabel}</label>
         <input id="compare-search" type="search" value={query} placeholder={m.filterPlaceholder} onChange={(e) => setQuery(e.target.value)} />
@@ -88,5 +94,78 @@ export function CostComparePage({ go }: { go: Go }) {
         </InternalLink>
       </p>
     </article>
+  );
+}
+
+const styles: TravelStyle[] = ['budget', 'standard', 'comfort'];
+
+function CityPair({ rows }: { rows: CompareRow[] }) {
+  const { t, lang, locale } = useI18n();
+  const m = t.compare.pair;
+  const [aId, setA] = useState(rows[0]?.city.id ?? '');
+  const [bId, setB] = useState(rows[1]?.city.id ?? '');
+  const currencies = currencyOptions(STATIC_RATES, []).filter((code) => code in STATIC_RATES.rates);
+  const [currency, setCurrency] = useState(() => {
+    const saved = displayCurrency(lang);
+    return currencies.includes(saved) ? saved : 'USD';
+  });
+  const a = rows.find(({ city }) => city.id === aId);
+  const b = rows.find(({ city }) => city.id === bId);
+  const percent = new Intl.NumberFormat(locale, { style: 'percent', maximumFractionDigits: 1, signDisplay: 'exceptZero' });
+  const cityField = (id: string, label: string, value: string, change: (value: string) => void) => (
+    <div className="field">
+      <label htmlFor={id}>{label}</label>
+      <select id={id} value={value} onChange={(event) => change(event.target.value)}>
+        {rows.map(({ city }) => <option key={city.id} value={city.id}>{cityName(city, lang)} · {countryName(city, lang)}</option>)}
+      </select>
+    </div>
+  );
+  const asRange = (value: number | null): Range | null => value === null ? null : { min: value, max: value };
+  const daily = (row: CompareRow, style: TravelStyle): Range | null => {
+    if (style === 'standard') return row.perDay;
+    const result = estimateTrip({ ...COMPARE_TRIP, cityId: row.city.id, visitDate: guideRefDate, style }, row.city, samples, extras);
+    return result.total && { min: result.total.min / result.days, max: result.total.max / result.days };
+  };
+  const metrics: [string, (row: CompareRow) => Range | null][] = [
+    [t.compare.colDay, (row) => row.perDay],
+    [t.compare.colMeal, (row) => asRange(row.meal)],
+    [t.compare.colRide, (row) => asRange(row.ride)],
+    ...styles.map((style): [string, (row: CompareRow) => Range | null] => [t.styles[style].name, (row) => daily(row, style)]),
+  ];
+  const display = (row: CompareRow, metric: (row: CompareRow) => Range | null) => {
+    const range = metric(row);
+    return range && convertRange(range, row.city.currency, currency, STATIC_RATES);
+  };
+  return (
+    <section aria-labelledby="compare-pair-title" data-testid="compare-pair">
+      <h2 id="compare-pair-title">{m.title}</h2>
+      <p className="hint">{m.note}</p>
+      <div className="compare-pair-fields">
+        {cityField('compare-city-a', m.a, aId, setA)}
+        {cityField('compare-city-b', m.b, bId, setB)}
+        <div className="field">
+          <label htmlFor="compare-currency">{m.currency}</label>
+          <select id="compare-currency" value={currency} onChange={(event) => setCurrency(event.target.value)}>
+            {currencies.map((code) => <option key={code} value={code}>{currencyLabel(code, locale)}</option>)}
+          </select>
+        </div>
+      </div>
+      {a && b && aId !== bId ? (
+        <div className="table-wrap" tabIndex={0}>
+          <table className="compare-table">
+            <thead><tr><th scope="col">{t.result.item}</th><th scope="col">{cityName(a.city, lang)}</th><th scope="col">{cityName(b.city, lang)}</th><th scope="col">{m.difference}</th></tr></thead>
+            <tbody>
+              {metrics.map(([label, metric]) => {
+                const x = display(a, metric);
+                const y = display(b, metric);
+                const base = x && x.min + x.max;
+                const ratio = base && y ? (y.min + y.max) / base - 1 : null;
+                return <tr key={label}><th scope="row">{label}</th><td><RangeText range={x} currency={currency} /></td><td><RangeText range={y} currency={currency} /></td><td>{ratio === null ? '–' : percent.format(ratio)}</td></tr>;
+              })}
+            </tbody>
+          </table>
+        </div>
+      ) : <p role="status">{m.same}</p>}
+    </section>
   );
 }

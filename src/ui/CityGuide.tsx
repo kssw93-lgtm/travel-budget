@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { cityGuide, guidePath, type CityGuide as CityGuideData } from '../core/guide';
-import { airportBoardingMapUrl, airportBoardingQueries, airportDirectionsUrl, airportFareRows, airportOrigins, airportPlannerUrl } from '../core/airport-directions';
+import { airportBoardingMapUrl, airportBoardingQueries, airportDirectionsUrl, airportOrigins, airportPlannerUrl } from '../core/airport-directions';
 import { formatMoney } from '../core/money';
 import type { City, PriceSample } from '../core/types';
 import { allCities, cities, dataDate, extras, foods, memos, samples } from '../data';
@@ -15,6 +15,7 @@ import { travelSafetySource } from '../core/travel-safety';
 import { fmt, localName, useI18n, type Lang } from '../i18n';
 import { InternalLink, type Go } from './App';
 import { CityMemos } from './CityMemos';
+import { AirportFares, LocalPaymentRules } from './LocalCosts';
 import { ExternalLink } from './ExternalLink';
 import { PartnerLink } from './PartnerLink';
 import { FoodSection } from './FoodSection';
@@ -133,7 +134,7 @@ function AirportAccess({ city }: { city: City }) {
     : [{ query: area, label: city.nameEn }];
   const airportTip = note.tips[index]!;
   const origins = airportOrigins(city, airportTip.en);
-  const fares = airportFareRows(city.id, extras);
+
   return (
     <section id="airport" className="card prose airport-access" aria-labelledby="guide-airport-title" data-testid="guide-airport">
       <h2 id="guide-airport-title">{t.cityGuide.airportAccessTitle}</h2>
@@ -186,32 +187,7 @@ function AirportAccess({ city }: { city: City }) {
           </div>
         ))}
       </div>
-      {fares.length > 0 && (
-        <>
-          <h3>{t.cityGuide.airportFareTitle}</h3>
-          <p className="hint">{t.cityGuide.airportFareLead}</p>
-          <table className="guide-table stack" data-testid="airport-fares">
-            <thead>
-              <tr>
-                <th scope="col">{t.cityGuide.airportFareRoute}</th>
-                <th scope="col">{t.cityGuide.airportFarePrice}</th>
-                <th scope="col">{t.cityGuide.airportFareUnit}</th>
-                <th scope="col">{t.cityGuide.airportFareSource}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {fares.map((fare) => (
-                <tr key={fare.id}>
-                  <th scope="row">{localName(lang, fare.nameKo, fare.nameEn, fare.nameJa)}</th>
-                  <td><RangeText range={{ min: fare.min, max: fare.max }} currency={fare.currency} /></td>
-                  <td>{localizeUnit(lang, fare.unit)}</td>
-                  <td><ExternalLink href={fare.sourceUrl}>{fare.sourceName}</ExternalLink> <small className="muted">{fare.checkedAt}</small></td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </>
-      )}
+      <AirportFares city={city} extras={extras} date={guideRefDate} />
       <p className="hint">{t.cityGuide.airportAccessHint}</p>
       <PartnerLink kind="airportPickup" />
     </section>
@@ -618,7 +594,9 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
       <Highlights city={city} />
       <StayAreas city={city} />
       <PartnerLink kind="hotel" cityId={city.id} />
-      <AirportAccess city={city} />
+      {airportTipIndex(city.id) >= 0
+        ? <AirportAccess city={city} />
+        : <section className="card prose"><AirportFares city={city} extras={extras} date={guideRefDate} /></section>}
       <div id="transport">
         <PassTips guide={guide} />
       </div>
@@ -626,6 +604,7 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
         <FoodSection city={city} foods={foods} />
       </div>
       <TipsAndCautions city={city} />
+      <LocalPaymentRules city={city} memos={memos} date={guideRefDate} />
       <p className="guide-cta">
         <InternalLink className="button" to={calc} go={go}>
           {ctaText}

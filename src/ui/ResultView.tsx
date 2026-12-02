@@ -1,6 +1,8 @@
+import { useState } from 'react';
+import { lodgingReferences, nightlyLodging } from '../data/lodging';
 import { CATEGORIES, MODEL, minSamplesForCategory } from '../core/model-config';
 import { formatMoney, isSupported } from '../core/money';
-import type { Category, CategoryEstimate, City, Estimate, PriceSample, Range, TripInput, Warning } from '../core/types';
+import type { Category, CategoryEstimate, City, CityMemo, Estimate, ExtraSample, PriceSample, Range, TripInput, Warning } from '../core/types';
 import { fmt, localName, useI18n, type Lang } from '../i18n';
 import { AdSlot } from './AdSlot';
 import { CategoryDetail } from './CategoryDetail';
@@ -9,6 +11,8 @@ import { ShareButton } from './ShareButton';
 import type { RatesState } from './useRates';
 import { cityName } from './TripForm';
 import { ExternalLink } from './ExternalLink';
+import { AirportFares, LocalPaymentRules } from './LocalCosts';
+
 
 interface Props {
   estimate: Estimate;
@@ -17,6 +21,8 @@ interface Props {
   display: string;
   rates: RatesState;
   samples: PriceSample[];
+  extras: ExtraSample[];
+  memos: CityMemo[];
   direct: { flight: number; lodging: number; currency: string };
   /** 사용자가 정한 쇼핑·선물 예산(표시 통화). 0 이면 없음 */
   shopping?: number;
@@ -67,7 +73,7 @@ function warningText(w: Warning, byId: Map<string, PriceSample>, lang: Lang, t: 
   return fmt(t.warnings[w.code], { names, min: MODEL.minSamplesPerCategory, rate, basket, n: w.n ?? 0 });
 }
 
-export function ResultView({ estimate: e, trip, city, display, rates, samples, direct, shopping = 0 }: Props) {
+export function ResultView({ estimate: e, trip, city, display, rates, samples, extras, memos, direct, shopping = 0 }: Props) {
   const { t, lang, locale } = useI18n();
   const ratesData = rates.status === 'ok' ? rates.data : null;
   const byId = new Map(samples.map((s) => [s.id, s]));
@@ -134,6 +140,10 @@ export function ResultView({ estimate: e, trip, city, display, rates, samples, d
           {e.missing.length > 0 && <p>{fmt(t.result.holdMissing, { list: holdList })}</p>}
           <p className="hint">{fmt(t.result.holdFill, { min: MODEL.minSamplesPerCategory, rate: Math.round(MODEL.minFillRate * 100), fill: fillPct })}</p>
         </div>
+      )}
+
+      {e.computable && stayTotal && trip.nights > 0 && (
+        <LodgingTotal key={city.id} city={city} trip={trip} total={stayTotal} days={e.days} display={display} rates={rates} manual={direct.lodging > 0} />
       )}
 
       {entered > 0 && (
@@ -338,7 +348,45 @@ export function ResultView({ estimate: e, trip, city, display, rates, samples, d
       </div>
       <RatesNotice rates={rates} display={display} />
       </details>
+      <AirportFares city={city} extras={extras} date={trip.visitDate} />
+      <LocalPaymentRules city={city} memos={memos} date={trip.visitDate} />
       <AdSlot name="inline-results" />
+    </section>
+  );
+}
+
+function LodgingTotal({ city, trip, total, days, display, rates, manual }: {
+  city: City; trip: TripInput; total: Range; days: number; display: string; rates: RatesState; manual: boolean;
+}) {
+  const { t } = useI18n();
+  const m = t.lodgingEstimate;
+  const [enabled, setEnabled] = useState(false);
+  const reference = lodgingReferences[city.id]?.[trip.style];
+  const active = enabled && Boolean(reference) && !manual;
+  const nightly = reference && nightlyLodging(reference, trip.adults + trip.children);
+  const lodging = nightly && { min: nightly.min * trip.nights, max: nightly.max * trip.nights };
+  const combined = lodging && sumRange(total, lodging);
+  return (
+    <section className="direct" data-testid="lodging-estimate">
+      <div className="check-field">
+        <label>
+          <input type="checkbox" checked={active} disabled={!reference || manual} onChange={(event) => setEnabled(event.target.checked)} />
+          {m.toggle}
+        </label>
+      </div>
+      <p className="hint">{manual ? m.manual : !reference ? m.unavailable : fmt(m.notice, { tier: m.tiers[trip.style] })}</p>
+      {active && reference && nightly && combined && (
+        <>
+          <dl className="amounts">
+            <div><dt>{m.nightly}</dt><dd><Amount range={nightly} local={reference.currency} display={display} rates={rates} /></dd></div>
+            <div><dt>{m.daily}</dt><dd><Amount range={{ min: combined.min / days, max: combined.max / days }} local={city.currency} display={display} rates={rates} /></dd></div>
+            <div><dt>{m.trip}</dt><dd><Amount range={combined} local={city.currency} display={display} rates={rates} /></dd></div>
+          </dl>
+          <ul className="hint">
+            {reference.sources.map((source) => <li key={source.url}><ExternalLink href={source.url}>{source.name}</ExternalLink></li>)}
+          </ul>
+        </>
+      )}
     </section>
   );
 }

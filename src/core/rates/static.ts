@@ -21,3 +21,4 @@ export function staticRates(): RatesPayload {
 }
 
 export const STATIC_RATES: RatesPayload = staticRates();
+export const supportedCurrencyCount = Object.keys(STATIC_RATES.rates).length;

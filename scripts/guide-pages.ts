@@ -6,7 +6,9 @@ import { cityGuide, guidePath } from '../src/core/guide';
 import { airportBoardingMapUrl, airportBoardingQueries, airportDirectionsUrl, airportFareRows, airportOrigins, airportPlannerUrl } from '../src/core/airport-directions';
 import { convertAmount, costComparison, formatCompareMoney } from '../src/core/compare';
 import { methodExample } from '../src/core/method';
-import { STATIC_RATES } from '../src/core/rates/static';
+import { localPaymentRules } from '../src/core/local-payment';
+import { airportTaxiFares } from '../src/data/airport-taxis';
+import { STATIC_RATES, supportedCurrencyCount } from '../src/core/rates/static';
 import { formatMoney } from '../src/core/money';
 import { methodContent } from '../src/ui/method-content';
 import { CITY_GUIDES } from '../src/data/city-guides';
@@ -49,7 +51,7 @@ const S = {
     perDay: '1인 1일 {v}',
     descTail: '참고 물가: {facts}(대표값).',
     homeH2: '이 계산기로 할 수 있는 것',
-    homeList: ['도시·날짜·인원·여행 스타일(절약·일반·여유)에 맞춘 현지 체류비 범위', '가고 싶은 관광지를 골라 공식 입장료(성인·아동) 더하기', '교통 이용 방식(1회권·이용권), 하루 끼니 수, 음주까지 내 일정에 맞게 조정', '현지 통화와 원화·달러·엔화 환산을 함께 표시'],
+    homeList: ['도시·날짜·인원·여행 스타일(절약·일반·여유)에 맞춘 현지 체류비 범위', '가고 싶은 관광지를 골라 공식 입장료(성인·아동) 더하기', '교통 이용 방식(1회권·이용권), 하루 끼니 수, 음주까지 내 일정에 맞게 조정', '현지 통화와 함께 {currencies}개 표시 통화 지원'],
     homeSource: '모든 금액은 교통 운영사·관광지·식당의 공식 페이지에서 확인한 가격 표본으로 계산하며, 각 가격에는 출처와 확인일이 붙어 있습니다. 가격 자료 기준일 {date}.',
     homeGuides: '도시별 여행 경비 가이드 ({n}개 도시)',
     homeFact: '한 끼 {meal}',
@@ -64,7 +66,7 @@ const S = {
     perDay: '{v} per person per day',
     descTail: 'Typical prices: {facts}.',
     homeH2: 'What this calculator does',
-    homeList: ['A min–max range of local costs for your city, dates, party size and travel style (budget, standard, comfort)', 'Add official admission prices (adult and child) for the attractions you pick', 'Fine-tune transport (single tickets or passes), meals per day and drinks', 'Shows local currency alongside KRW, USD and JPY conversions'],
+    homeList: ['A min–max range of local costs for your city, dates, party size and travel style (budget, standard, comfort)', 'Add official admission prices (adult and child) for the attractions you pick', 'Fine-tune transport (single tickets or passes), meals per day and drinks', 'Shows local prices alongside conversions in {currencies} supported currencies'],
     homeSource: 'Every amount comes from price samples checked on official pages of transit operators, attractions and restaurants, each with its source and check date. Prices as of {date}.',
     homeGuides: 'City travel cost guides ({n} cities)',
     homeFact: 'meal {meal}',
@@ -79,7 +81,7 @@ const S = {
     perDay: '1人1日 {v}',
     descTail: '参考物価：{facts}（代表値）。',
     homeH2: 'この計算機でできること',
-    homeList: ['都市・日付・人数・旅行スタイル（節約・標準・ゆとり）に合わせた現地滞在費の範囲', '行きたい観光地を選んで公式入場料（大人・子ども）を追加', '交通の使い方（1回券・パス）、1日の食事回数、飲酒まで日程に合わせて調整', '現地通貨とウォン・ドル・円の換算を併記'],
+    homeList: ['都市・日付・人数・旅行スタイル（節約・標準・ゆとり）に合わせた現地滞在費の範囲', '行きたい観光地を選んで公式入場料（大人・子ども）を追加', '交通の使い方（1回券・パス）、1日の食事回数、飲酒まで日程に合わせて調整', '現地通貨とあわせて{currencies}種類の表示通貨に対応'],
     homeSource: 'すべての金額は交通事業者・観光地・飲食店の公式ページで確認した価格サンプルで計算し、各価格に出典と確認日を付けています。価格データ基準日 {date}。',
     homeGuides: '都市別 旅行費用ガイド（{n}都市）',
     homeFact: '1食 {meal}',
@@ -131,11 +133,19 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
   const airportTip = airportIndex >= 0 ? note?.tips[airportIndex] : undefined;
   const airportArea = intro?.s[0]?.[1] ?? `${city.nameEn} city centre`;
   const airportAreaLabel = intro?.s[0]?.[IDX[lang]] ?? (lang === 'ko' ? `${name} 중심부` : lang === 'ja' ? `${name}中心部` : `${name} city centre`);
+  const local = MSG[lang].localCosts;
+  const localRules = localPaymentRules(city, d.memos, lang, d.refDate)
+    .map(({ value, source }, index) => `<li><strong>${e(local.ruleLabels[index] ?? '')}</strong> · ${e(value ?? local.ruleFallbacks[index] ?? '')}${source ? ` <a href="${e(source)}" rel="noopener noreferrer">${e(local.source)}</a>` : ''}</li>`)
+    .join('');
+  const taxiRows = airportTaxiFares(city.id, d.refDate)
+    .map((fare) => `<tr><th scope="row">${e(local.taxi)} · ${e(fare.airport)}</th><td>${e(range(fare, fare.currency))}</td><td>${e(local.perTaxi)}</td><td><a href="${e(fare.sourceUrl)}" rel="noopener noreferrer">${e(local.source)}</a></td></tr>`)
+    .join('');
   const airportFares = airportFareRows(city.id, d.extras)
+    .filter((fare) => (!fare.validFrom || fare.validFrom <= d.refDate) && (!fare.validTo || fare.validTo >= d.refDate))
     .map((fare) => `<tr><th scope="row">${e(pick(lang, fare.nameKo, fare.nameEn, fare.nameJa))}</th><td>${e(range(fare, fare.currency))}</td><td>${e(localizeUnit(lang, fare.unit))}</td><td><a href="${e(fare.sourceUrl)}" target="_blank" rel="noopener noreferrer">${e(fare.sourceName)}</a> <small>${e(fare.checkedAt)}</small></td></tr>`)
     .join('');
-  const airportFareTable = airportFares
-    ? `<h3>${e(t.airportFareTitle)}</h3><p>${e(t.airportFareLead)}</p><table><thead><tr><th>${e(t.airportFareRoute)}</th><th>${e(t.airportFarePrice)}</th><th>${e(t.airportFareUnit)}</th><th>${e(t.airportFareSource)}</th></tr></thead><tbody>${airportFares}</tbody></table>`
+  const airportFareTable = airportFares || taxiRows
+    ? `<h3>${e(t.airportFareTitle)}</h3><p>${e(t.airportFareLead)}</p><table><thead><tr><th>${e(t.airportFareRoute)}</th><th>${e(t.airportFarePrice)}</th><th>${e(t.airportFareUnit)}</th><th>${e(t.airportFareSource)}</th></tr></thead><tbody>${airportFares}${taxiRows}</tbody></table>`
     : '';
   const boardingMaps = airportOrigins(city, airportTip?.en)
     .map((origin) => {
@@ -256,7 +266,8 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
     when,
     sights,
     stay,
-    airportAccess,
+    airportAccess || airportFareTable,
+    `<h2>${e(local.rulesTitle)}</h2><ul>${localRules}</ul>`,
     passTips && `        <h2>${e(t.passTipTitle)}</h2><p>${e(fill(t.passTipLead, { ride: money(ride!.median, cur) }))}</p><ul>${passTips}</ul>`,
     foods && `        <h2>${e(fill(MSG[lang].foods.title, { city: name }))}</h2><ul>${foods}</ul>`,
     tips,
@@ -410,7 +421,7 @@ export function homeFallbackHtml(d: GuideData, lang: Lang = 'ko'): string {
     `        <h1>${e(t.home.title)}</h1>`,
     `        <p>${e(t.home.lead)}</p>`,
     `        <h2>${e(s.homeH2)}</h2>`,
-    `        <ul>${s.homeList.map((x) => `<li>${e(x)}</li>`).join('')}</ul>`,
+    `        <ul>${s.homeList.map((x) => `<li>${e(fill(x, { currencies: supportedCurrencyCount }))}</li>`).join('')}</ul>`,
     `        <p>${e(fill(s.homeSource, { date: d.updated }))}</p>`,
     `        <ul><li><a href="/compare?lang=${lang}">${e(t.compare.title)}</a></li><li><a href="/how-it-works?lang=${lang}">${e(t.method.title)}</a></li></ul>`,
     `        <h2>${e(fill(s.homeGuides, { n: d.cities.length }))}</h2>`,

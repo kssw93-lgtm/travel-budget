@@ -3,6 +3,7 @@ import { ExternalLink } from './ExternalLink';
 import { contactEmail } from './pages';
 import { PRIVACY_EFFECTIVE, TERMS_EFFECTIVE } from './policy';
 import { cities } from '../data/catalog';
+import { supportedCurrencyCount } from '../core/rates/static';
 
 /** 문단 안의 http(s) 주소는 외부 링크로 바꾼다 */
 function Para({ text }: { text: string }) {
@@ -34,7 +35,7 @@ export function About() {
       {a.sections.map((s) => (
         <section key={s.h}>
           <h2>{s.h}</h2>
-          {s.body.map((b) => <Para key={b} text={fmt(b, { n: cities.length })} />)}
+          {s.body.map((b) => <Para key={b} text={fmt(b, { n: cities.length, currencies: supportedCurrencyCount })} />)}
         </section>
       ))}
       <Contact />

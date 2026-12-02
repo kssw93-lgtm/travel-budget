@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import { estimateTrip } from '../core/estimate';
-import type { ExtraSample, FoodRecommendation, PriceSample } from '../core/types';
+import type { calculatorData } from '../data/calculator';
 import { cityById, cities, upcomingCities } from '../data/catalog';
-import { DEFAULT_CURRENCY, useI18n } from '../i18n';
+import { DEFAULT_CURRENCY, fmt, useI18n } from '../i18n';
+import { supportedCurrencyCount } from '../core/rates/static';
 import { AttractionPicker } from './AttractionPicker';
 import { ExtrasPicker } from './ExtrasPicker';
 import { FoodSection } from './FoodSection';
@@ -60,7 +61,7 @@ export function Calculator() {
       drinkPicks: fromUrl.drinkPicks ?? [],
     };
   });
-  const [priceData, setPriceData] = useState<{ extras: ExtraSample[]; foods: FoodRecommendation[]; samples: PriceSample[] } | null>(null);
+  const [priceData, setPriceData] = useState<typeof calculatorData | null>(null);
   const [priceDataError, setPriceDataError] = useState(false);
 
   // 첫 화면에는 무거운 가격 JSON을 받지 않고, 사용자가 도시를 고른 뒤 한 번 불러온다.
@@ -120,7 +121,7 @@ export function Calculator() {
     <>
       <section className="hero">
         <h1 tabIndex={-1}>{t.home.title}</h1>
-        <p>{t.home.lead}</p>
+        <p>{t.home.lead} {fmt(t.home.currencySupport, { currencies: supportedCurrencyCount })}</p>
       </section>
       <TripForm form={form} onChange={patch} errors={parsed.errors} cities={cities} upcoming={upcomingCities} rates={rates.status === 'ok' ? rates.data : null} />
       {city && !priceData && !priceDataError && <p className="card" role="status">{t.home.loadingData}</p>}
@@ -168,6 +169,8 @@ export function Calculator() {
             display={form.currency}
             rates={rates}
             samples={priceData.samples}
+            extras={priceData.extras}
+            memos={priceData.memos}
             direct={{ ...parsed.direct, currency: form.directCurrency }}
             shopping={parsed.shopping}
           />

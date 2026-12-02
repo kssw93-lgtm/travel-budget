@@ -655,3 +655,43 @@ test.describe('음주 자세히', () => {
     await expect(page).not.toHaveURL(/dpd=|dk=/);
   });
 });
+
+test.describe('글로벌 여행 경비', () => {
+  test('두 도시를 같은 통화로 비교하고 동일 도시를 처리한다', async ({ page }) => {
+    await page.goto('/compare?lang=en');
+    const pair = page.getByTestId('compare-pair');
+    await pair.getByLabel('City A', { exact: true }).selectOption('tokyo');
+    await pair.getByLabel('City B', { exact: true }).selectOption('paris');
+    await pair.getByLabel('Display currency').selectOption('EUR');
+    await expect(pair.getByLabel('Display currency').locator('option')).toHaveCount(41);
+    await expect(pair.getByRole('columnheader', { name: 'Paris' })).toBeVisible();
+    await expect(pair.locator('tbody tr')).toHaveCount(6);
+    await expect(pair.locator('tbody tr').first().locator('td').last()).toContainText('%');
+    await pair.getByLabel('City B', { exact: true }).selectOption('tokyo');
+    await expect(pair.getByRole('status')).toHaveText('Choose two different cities.');
+  });
+
+  test('숙박비를 합산하고 수동 숙박비가 있으면 중복을 막는다', async ({ page }) => {
+    const query = '/?lang=en&city=tokyo&date=2026-12-02&nights=3&adults=1&style=budget&cur=JPY';
+    await page.goto(query);
+    const lodging = page.getByTestId('lodging-estimate');
+    const toggle = lodging.getByRole('checkbox');
+    await toggle.check();
+    await expect(lodging).toContainText('Daily average with lodging');
+    await expect(lodging).toContainText('Edo Tokyo Hostel');
+    await expect(lodging).toContainText('¥3,000 ~ ¥4,620');
+    await expect(page.getByTestId('local-payment-rules').locator('li')).toHaveCount(3);
+    await expect(page.getByTestId('airport-fares').locator('tbody tr').first()).toBeVisible();
+    await page.goto(query + '&lodging=10000&dcur=JPY');
+    await expect(toggle).toBeDisabled();
+    await expect(lodging).toContainText('Your manually entered lodging total is applied');
+  });
+
+  test('파리 가이드에서 차량 단위 공항 택시와 현지 결제 안내를 표시한다', async ({ page }) => {
+    await page.goto('/guide/paris?lang=ja');
+    await expect(page.getByTestId('airport-fares')).toContainText('1台・片道');
+    await expect(page.getByTestId('local-payment-rules')).toContainText('現地の支払い・チップ・税金');
+    await page.goto('/about?lang=ja');
+    await expect(page.getByTestId('about')).toContainText('41種類');
+  });
+});

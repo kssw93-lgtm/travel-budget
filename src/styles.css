@@ -281,3 +281,10 @@ details:not([open]) > summary .toggle-hint .when-open, details[open] > summary .
 
 #christmas { scroll-margin-top: 16px; }
 .when-to-go h2 { margin-top: 0; }
+
+.compare-pair-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: .75rem;
+  margin-block: 1rem;
+}

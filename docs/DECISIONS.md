@@ -751,3 +751,9 @@
 - Search Console에서 노출이 높았던 코타키나발루 물가·먹거리·지도, 피렌체 물가, 맨체스터 물가·볼거리 검색 의도에 맞춰 기존 세 도시 가이드의 빈틈을 채웠다. 별도 범용 섹션을 늘리지 않고 기존 명소·팁 영역 안에 한·영·일 정보를 추가했다.
 - 코타키나발루에는 중앙시장과 East Coast Food Court의 위치·먹거리 종류·결제 준비를, 피렌체에는 우피치 소속 시설의 매월 첫째 일요일 무료입장 조건과 ZTL 차량 진입 주의를, 맨체스터에는 무료 시내버스 두 노선의 주요 연결 역과 공식 노선도 확인 방법을 넣었다.
 - 확인 자료: [Sabah Tourism Central Market](https://sabahtourism.com/destination/kota-kinabalu-central-market-2/), [Sabah Tourism food options](https://sabahtourism.com/article/7-helpful-ways-to-fill-time-before-your-departure-flight/), [Uffizi free Sundays](https://www.uffizi.it/en/events/free-entry-sunday), [Florence ZTL](https://mobilita.comune.fi.it/muoversi/muoversi/ztl.html), [Visit Manchester transport](https://www.visitmanchester.com/visitor-information/travel-information/getting-around/).
+
+### 2026-12-02 — 도시 비교와 숙박·현지 비용 안내
+
+- 도시 1:1 비교는 기존 3박 4일·성인 1명 조건과 고정 환율표를 사용한다. B의 차이는 A를 기준으로 표시하고 범위는 중간값으로 비교한다.
+- 숙박비는 공식 요금이 확인된 도시·여행 스타일만 제시한다. 도쿄부터 적용하며 사용자가 숙박비를 입력하면 수동 금액을 우선한다. 숙박비는 실제 숙박 수만큼 더하고 하루 평균은 일정 전체 일수로 나눈다.
+- 공항 택시의 차량당 요금은 1인 교통 요금과 별도로 표시한다. 결제·팁·세금은 기존 도시 메모와 나라별 안내를 우선하고 자료가 없는 항목은 확인 방법을 안내한다.

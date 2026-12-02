@@ -2,6 +2,7 @@ import { resolve } from 'node:path';
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import { MSG, comparePageMeta, methodPageMeta, guideIndexMeta, guidePageMeta, homeFallbackHtml, type GuideData } from './scripts/guide-pages';
+import { supportedCurrencyCount } from './src/core/rates/static';
 import { SITE_PAGES, adsTxt, escapeHtml, notFoundHtml, adsenseMeta, adsenseScript, headTags, infoFallbackHtml, normalizeSite, pageHtml, replaceFallback, robotsTxt, rssXml, sitemapXml, llmsTxt } from './scripts/site-files';
 import { ko } from './src/i18n/ko';
 import { guidePath } from './src/core/guide';
@@ -25,7 +26,7 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
   const guideData: GuideData = { cities, samples, foods, extras, memos, refDate: dataMeta.date || dataDate, updated: dataDate };
   const infoHtml: Record<string, string> = {
     'index.html': homeFallbackHtml(guideData),
-    'about.html': infoFallbackHtml(ko.about, { cities: cities.map((c) => c.nameKo).join('·'), n: cities.length }, contact),
+    'about.html': infoFallbackHtml(ko.about, { cities: cities.map((c) => c.nameKo).join('·'), n: cities.length, currencies: supportedCurrencyCount }, contact),
     'privacy.html': infoFallbackHtml(ko.privacy, { date: PRIVACY_EFFECTIVE }, contact),
     'terms.html': infoFallbackHtml(ko.terms, { date: TERMS_EFFECTIVE }, contact),
   };
@@ -69,7 +70,7 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
           const contactL = { title: m.info.contactTitle, label: m.info.contactLabel, email };
           const info = [
             { file: 'index.html', path: '/', title: m.meta.title, description: m.meta.description, html: homeFallbackHtml(data, lang) },
-            { file: 'about.html', path: '/about', title: `${m.about.title} — ${m.meta.brand}`, description: m.meta.aboutDescription, html: infoFallbackHtml(m.about, { cities: cities.map((c) => c.nameEn).join(', '), n: cities.length }, contactL) },
+            { file: 'about.html', path: '/about', title: `${m.about.title} — ${m.meta.brand}`, description: m.meta.aboutDescription, html: infoFallbackHtml(m.about, { cities: cities.map((c) => c.nameEn).join(', '), n: cities.length, currencies: supportedCurrencyCount }, contactL) },
             { file: 'privacy.html', path: '/privacy', title: `${m.privacy.title} — ${m.meta.brand}`, description: m.meta.privacyDescription, html: infoFallbackHtml(m.privacy, { date: PRIVACY_EFFECTIVE }, contactL) },
             { file: 'terms.html', path: '/terms', title: `${m.terms.title} — ${m.meta.brand}`, description: m.meta.termsDescription, html: infoFallbackHtml(m.terms, { date: TERMS_EFFECTIVE }, contactL) },
           ];

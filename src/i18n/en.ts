@@ -11,12 +11,13 @@ export const en: Messages = {
   },
   nav: { calculator: 'Calculator', guides: 'City guides', language: 'Language', skip: 'Skip to content', main: 'Main menu' },
   home: {
+    currencySupport: 'Choose from {currencies} display currencies.',
     title: 'How much will you spend there?',
     startHint: 'Enter a city, visit date, nights and adults to see your estimated local costs here.',
     loadingData: 'Loading price data…',
     dataLoadError: 'Could not load price data. Please refresh the page.',
     compareLink: 'See daily city cost examples for 1 adult and 4 days / 3 nights',
-    lead: 'Choose a city and trip details to get a min–max estimate for food, local transport and attractions. A shopping/gift budget, flights and lodging are added only if you enter them yourself.',
+    lead: 'Choose a city and trip details to get a min–max estimate for food, local transport and attractions. Enter shopping and flight costs yourself. Enter lodging or add an estimate where verified rates are available.',
   },
   form: {
     title: 'Trip details',
@@ -394,7 +395,7 @@ export const en: Messages = {
     lead: 'Not sure how much to set aside for a trip? This free calculator gives you a starting estimate based on your destination and plans. See meals, local transport and admission to the attractions you choose in one place, then add a shopping budget of your own.',
     sections: [
       { h: 'What it shows', body: [
-        'Typical prices for each city, such as a meal or a single public transport ride, and the estimated local spending for your whole trip. Results are shown in the local currency, your selected currency and a USD reference.',
+        'Typical prices for each city, such as a meal or a single public transport ride, and the estimated local spending for your whole trip. Results show the local currency and your choice of {currencies} display currencies.',
         'Tick the attractions and theme parks you want to visit to add their official admission (adult and child), and open each item to see day-by-day details and its contingency.',
       ] },
       { h: 'Where prices come from', body: [
@@ -447,7 +448,7 @@ export const en: Messages = {
     lead: 'howmuchthere.com provides a free calculator and city guides to help you estimate local travel costs and plan a trip. By using the site, you agree to these terms.',
     sections: [
       { h: 'Service scope', body: [
-        'Results are reference estimates based on published price samples and the trip details, group size and travel style you enter. This site does not take bookings or payments for flights, accommodation or attractions. Flight and lodging costs are added only when you enter them.',
+        'Results are reference estimates based on published price samples and the trip details, group size and travel style you enter. This site does not take bookings or payments for flights, accommodation or attractions. You can enter flight and lodging costs. In some cities you can also add an estimate based on published lodging rates.',
       ] },
       { h: 'Prices and travel information', body: [
         'Prices and guidance reflect information checked as of the displayed data date, but can change with sellers, operating schedules and local conditions. Check the latest details with the seller or operator before purchase or a visit. Estimates do not guarantee actual spending or availability.',
@@ -475,7 +476,10 @@ export const en: Messages = {
     none: 'N/A',
     sourceLink: 'Exchange rate source {source} (opens in a new window)',
   },
+  localCosts: {"rulesTitle":"Local payments, tips and taxes","ruleLabels":["Tips","Lodging tax and VAT","Payment"],"ruleFallbacks":["Check whether a service charge is included and whether an extra tip is customary.","Check whether local lodging tax and VAT are included before booking.","Check card acceptance and carry some cash where needed."],"source":"Source","taxi":"Taxi","perTaxi":"Per vehicle, one way","noAirport":"Verified airport transfer fares are unavailable."},
+  lodgingEstimate: {"toggle":"Include estimated lodging","manual":"Your manually entered lodging total is applied.","unavailable":"Verified nightly rates are unavailable for this city and style. You can enter lodging manually.","notice":"Based on published {tier} rates. Confirm your dates, taxes and child policies with the property. The estimate uses a bed per guest at hostels, or rooms for two plus a single for an odd guest at hotels. Airfare is excluded.","tiers":{"budget":"Budget (hostel/low-cost)","standard":"Standard (3-star equivalent)","comfort":"Comfort (4-star and up)"},"nightly":"Nightly lodging for your group","daily":"Daily average with lodging","trip":"Trip total with lodging"},
   compare: {
+    pair: {"title":"City A vs City B","a":"City A","b":"City B","currency":"Display currency","difference":"B vs A (%)","note":"One adult, three nights and four days. Style differences use the midpoints of daily ranges. Lodging, flights and admission are excluded.","same":"Choose two different cities."},
     title: 'Daily travel costs by city',
     navLabel: 'Cost comparison',
     description: 'Daily on-the-ground costs (meals, local transport and a reserve) for {n} cities, calculated under the same conditions from official price samples and ranked from cheapest. Also see example prices for a meal, transit ride, coffee and bottled water.',
@@ -509,7 +513,7 @@ export const en: Messages = {
       'Snacks and drinks: budget {s1}, standard {s2}, comfort {s3} a day. Alcohol is added only if you choose “include drinks”: {d1}–{d3} per adult a day.',
       'Local transport: budget {r1}, standard {r2}, comfort {r3} single rides a day. Choosing a pass or rides per day under “More settings” switches to that.',
       'Attractions: only the places you pick, once each, at official adult and child prices. If you pick none, it is zero.',
-      'Airport transfers, car rental, flights, hotels and shopping: added only when you choose or enter them.',
+      'Airport transfers and car rental are selectable. Enter flights and shopping yourself, and enter lodging or use an available estimate.',
       'In cities where menu prices exclude tax and tip (such as the US), tax and a tip range are added to reach the amount you actually pay.',
       'Finally a {cont}% reserve is added and the result is shown as a minimum–maximum range.',
     ],

@@ -2,9 +2,9 @@ import type { Messages } from './ko';
 
 export const en: Messages = {
   meta: {
-    title: 'Travel Budget Calculator | Costs in 100+ Cities',
+    title: 'Travel Budget Calculator | Costs in 189 Cities',
     brand: 'Travel Budget Calculator',
-    description: 'Estimate local meal, transport and attraction costs for your dates and group. Add your own flight and lodging totals to plan your full trip budget.',
+    description: 'Estimate meals, transit and attraction costs in 189 cities across 41 currencies. Set your dates and group, then add lodging and flights to plan a trip budget.',
     aboutDescription: 'What the travel budget calculator shows, where its prices come from and how the site is run.',
     privacyDescription: 'Privacy policy of the travel budget calculator: inputs, browser storage and advertising cookies.',
     termsDescription: 'Terms for the travel budget calculator: estimate limits, external links, and service use.',

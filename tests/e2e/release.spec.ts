@@ -1,4 +1,5 @@
 import AxeBuilder from '@axe-core/playwright';
+import { readFileSync } from 'node:fs';
 import type { Page } from '@playwright/test';
 import { expect, fillTrip, mockRates, test } from './helpers';
 
@@ -123,15 +124,24 @@ test.describe('SEO 메타', () => {
   test('계산기: 언어별 제목·설명·OG·lang 이 바뀐다', async ({ page }) => {
     await mockRates(page);
     await page.goto('/?lang=ko');
-    await expect(page).toHaveTitle('여행 경비 계산기 | 100개 이상 도시 현지 물가');
+    await expect(page).toHaveTitle('여행 경비 계산기 | 189개 도시 현지 물가');
     await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /식비·교통비·관광지 입장료/);
-    await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', '여행 경비 계산기 | 100개 이상 도시 현지 물가');
+    await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', '여행 경비 계산기 | 189개 도시 현지 물가');
     await expect(page.locator('meta[property="og:locale"]')).toHaveAttribute('content', 'ko_KR');
+    await expect(page.locator('meta[property="og:locale:alternate"][content="en_US"]')).toHaveCount(1);
+    await expect(page.locator('meta[property="og:locale:alternate"][content="ja_JP"]')).toHaveCount(1);
     await page.getByRole('button', { name: 'English' }).click();
     await expect(page).toHaveTitle(/Travel Budget Calculator/);
-    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /meal, transport and attraction costs/);
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /meals, transit and attraction costs in 189 cities across 41 currencies/);
     await expect(page.locator('meta[property="og:locale"]')).toHaveAttribute('content', 'en_US');
+    await expect(page.locator('meta[property="og:locale:alternate"]')).toHaveCount(2);
+    await expect(page.locator('meta[property="og:locale:alternate"][content="ko_KR"]')).toHaveCount(1);
+    await expect(page.locator('meta[property="og:locale:alternate"][content="ja_JP"]')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+    await page.getByRole('button', { name: '日本語' }).click();
+    await expect(page.locator('meta[property="og:locale"]')).toHaveAttribute('content', 'ja_JP');
+    await expect(page.locator('meta[property="og:locale:alternate"][content="ko_KR"]')).toHaveCount(1);
+    await expect(page.locator('meta[property="og:locale:alternate"][content="en_US"]')).toHaveCount(1);
   });
 
   test('소개·개인정보 페이지는 정적 HTML 부터 자체 제목·설명을 가진다', async ({ page, request }) => {
@@ -154,11 +164,28 @@ test.describe('SEO 메타', () => {
   test('robots.txt 와 정적 대체 본문이 있다', async ({ request }) => {
     expect(await (await request.get('/robots.txt')).text()).toContain('User-agent: *');
     const index = await (await request.get('/')).text();
-    expect(index).toContain('<title>여행 경비 계산기 | 100개 이상 도시 현지 물가</title>');
-    expect(index).toContain('도시·일정·인원에 맞춰 현지 식비·교통비·관광지 입장료를 계산하세요.');
+    expect(index).toContain('<title>여행 경비 계산기 | 189개 도시 현지 물가</title>');
+    expect(index).toContain('189개 도시의 식비·교통비·관광지 입장료를 41개 통화로 계산하세요.');
     expect(index).toContain('<h1>현지에서 얼마나 쓸까?</h1>');
     expect(index).toContain('application/ld+json');
     expect(index).toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
+  });
+
+  test('도시 가이드와 번역 홈은 페이지·언어에 맞는 JSON-LD를 내보낸다', async () => {
+    // Vite preview does not run the Worker that maps public language URLs to these assets.
+    const guideHtml = readFileSync('dist/_l/en/guide/rome.html', 'utf8');
+    const guideJson = guideHtml.match(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i)?.[1];
+    expect(guideJson).toBeTruthy();
+    const guideSchema = JSON.parse(guideJson!);
+    expect(guideSchema['@graph']).toEqual(expect.arrayContaining([
+      expect.objectContaining({ '@type': 'Article', inLanguage: 'en' }),
+    ]));
+
+    const homeHtml = readFileSync('dist/_l/ja/index.html', 'utf8');
+    const homeJson = homeHtml.match(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i)?.[1];
+    expect(homeJson).toBeTruthy();
+    const homeSchema = JSON.parse(homeJson!);
+    expect(homeSchema).toMatchObject({ '@type': 'WebApplication', inLanguage: 'ja' });
   });
 });
 

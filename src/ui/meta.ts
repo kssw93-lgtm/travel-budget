@@ -6,6 +6,12 @@ import { fmt, LOCALES, messages, type Lang } from '../i18n';
 import { cityName } from './TripForm';
 import { routePath, type Route } from './pages';
 
+const OG_LOCALE_ALTERNATES = {
+  ko: ['en_US', 'ja_JP'],
+  en: ['ko_KR', 'ja_JP'],
+  ja: ['ko_KR', 'en_US'],
+} as const;
+
 function setMeta(attr: 'name' | 'property', key: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
   if (!el) {
@@ -52,6 +58,13 @@ export function applyMeta(lang: Lang, route: Route, city?: City) {
   setMeta('property', 'og:description', description);
   setMeta('property', 'og:site_name', t.meta.brand);
   setMeta('property', 'og:locale', LOCALES[lang].replace('-', '_'));
+  document.head.querySelectorAll('meta[property="og:locale:alternate"]').forEach((el) => el.remove());
+  for (const locale of OG_LOCALE_ALTERNATES[lang]) {
+    const alternate = document.createElement('meta');
+    alternate.setAttribute('property', 'og:locale:alternate');
+    alternate.content = locale;
+    document.head.appendChild(alternate);
+  }
   setMeta('name', 'twitter:title', title);
   setMeta('name', 'twitter:description', description);
   const socialCard = {

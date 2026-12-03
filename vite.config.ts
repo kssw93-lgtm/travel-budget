@@ -66,7 +66,8 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
         // 영어·일본어 정적 HTML(같은 주소 ?lang=en|ja 로 Worker 가 골라 보낸다). /_l/ 는 직접 열 수 없다
         for (const lang of ['en', 'ja'] as const) {
           const m = MSG[lang];
-          const ld = (name: string, description: string) => ({ '@context': 'https://schema.org', '@type': 'WebPage', name, description, inLanguage: lang });
+          const pageLd = (name: string, description: string, type: 'AboutPage' | 'WebPage' = 'WebPage') => ({ '@context': 'https://schema.org', '@type': type, name, description, inLanguage: lang });
+          const appLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: m.meta.brand, applicationCategory: 'TravelApplication', operatingSystem: 'Any', inLanguage: lang, isAccessibleForFree: true, description: m.meta.description };
           const contactL = { title: m.info.contactTitle, label: m.info.contactLabel, email };
           const info = [
             { file: 'index.html', path: '/', title: m.meta.title, description: m.meta.description, html: homeFallbackHtml(data, lang) },
@@ -75,7 +76,8 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
             { file: 'terms.html', path: '/terms', title: `${m.terms.title} — ${m.meta.brand}`, description: m.meta.termsDescription, html: infoFallbackHtml(m.terms, { date: TERMS_EFFECTIVE }, contactL) },
           ];
           for (const p of info) {
-            this.emitFile({ type: 'asset', fileName: `_l/${lang}/${p.file}`, source: pageHtml(index.source, { title: p.title, description: p.description, path: p.path, lang, ld: ld(p.title, p.description), fallbackHtml: p.html }, site) });
+            const ld = p.file === 'index.html' ? appLd : pageLd(p.title, p.description, p.file === 'about.html' ? 'AboutPage' : 'WebPage');
+            this.emitFile({ type: 'asset', fileName: `_l/${lang}/${p.file}`, source: pageHtml(index.source, { title: p.title, description: p.description, path: p.path, lang, ld, fallbackHtml: p.html }, site) });
           }
           this.emitFile({ type: 'asset', fileName: `_l/${lang}/guides.html`, source: pageHtml(index.source, guideIndexMeta(data, lang), site) });
           this.emitFile({ type: 'asset', fileName: `_l/${lang}/how-it-works.html`, source: pageHtml(index.source, methodPageMeta(data, lang), site) });

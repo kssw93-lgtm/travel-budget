@@ -58,12 +58,14 @@ describe('배포 보조 파일', () => {
 });
 
 describe('정적 페이지 HTML', () => {
-  const index = '<html lang="ko"><head><title>계산기</title><meta name="description" content="x" /><meta property="og:title" content="x" /><meta property="og:site_name" content="여행 경비 계산기" /><script type="application/ld+json">{}</script><link rel="canonical" data-base="https://a.com" href="https://a.com/?lang=ko" /></head><body><div id="root"><div class="fallback"><h1>계산기</h1><noscript>js</noscript></div></div></body></html>';
+  const index = '<html lang="ko"><head><title>계산기</title><meta name="description" content="x" /><meta property="og:title" content="x" /><meta property="og:site_name" content="여행 경비 계산기" /><meta property="og:locale" content="ko_KR" /><meta property="og:locale:alternate" content="en_US" /><script nonce="__CSP_NONCE__" type="application/ld+json">{"@type":"WebApplication"}</script><link rel="canonical" data-base="https://a.com" href="https://a.com/?lang=ko" /></head><body><div id="root"><div class="fallback"><h1>계산기</h1><noscript>js</noscript></div></div></body></html>';
   it('제목·설명·JSON-LD·canonical·본문을 페이지 것으로 바꾸고 스크립트는 둔다', () => {
     const html = pageHtml(index, { title: '도쿄 <가이드>', description: '"설명"', path: '/guide/tokyo', ld: { a: '</script>' }, fallbackHtml: '<h1>도쿄</h1>' }, 'https://a.com');
     expect(html).toContain('<title>도쿄 &lt;가이드&gt;</title>');
     expect(html).toContain('content="&quot;설명&quot;"');
     expect(html).not.toContain('</script></script>');
+    expect(html).toContain('{"a":"\\u003c/script>"}');
+    expect(html).not.toContain('"@type":"WebApplication"');
     expect(html).toContain('href="https://a.com/guide/tokyo?lang=ko"');
     expect(html).not.toContain('href="https://a.com/?lang=ko"');
     expect(html).toContain('<h1>도쿄</h1>');
@@ -81,8 +83,16 @@ describe('정적 페이지 HTML', () => {
     const ja = pageHtml(index, { title: '旅行費用計算機', description: '現地の旅行費用を計算します。', path: '/', lang: 'ja', ld: {}, fallbackHtml: '<h1>旅行費用計算機</h1>' }, 'https://a.com');
     expect(en).toContain('<meta property="og:site_name" content="Travel Budget Calculator" />');
     expect(en).toContain('<meta property="og:image" content="https://a.com/og-image-en.png?v=20261110" />');
+    expect(en).toContain('<meta property="og:locale:alternate" content="ko_KR" />');
+    expect(en).toContain('<meta property="og:locale:alternate" content="ja_JP" />');
+    expect(en).not.toContain('<meta property="og:locale:alternate" content="en_US" />');
     expect(ja).toContain('<meta property="og:site_name" content="旅行費用計算機" />');
     expect(ja).toContain('<meta property="og:image" content="https://a.com/og-image-ja.png?v=20261110" />');
+    expect(ja).toContain('<meta property="og:locale:alternate" content="ko_KR" />');
+    expect(ja).toContain('<meta property="og:locale:alternate" content="en_US" />');
+    expect(ja).not.toContain('<meta property="og:locale:alternate" content="ja_JP" />');
+    expect(en.match(/property="og:locale:alternate"/g)).toHaveLength(2);
+    expect(ja.match(/property="og:locale:alternate"/g)).toHaveLength(2);
     expect(en.match(/name="twitter:image:alt"/g)).toHaveLength(1);
   });
 });

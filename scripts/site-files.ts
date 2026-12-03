@@ -181,6 +181,11 @@ export interface PageMeta {
 }
 
 const OG_LOCALE = { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP' } as const;
+const OG_LOCALE_ALTERNATES = {
+  ko: ['en_US', 'ja_JP'],
+  en: ['ko_KR', 'ja_JP'],
+  ja: ['ko_KR', 'en_US'],
+} as const;
 
 export const escapeHtml = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -201,7 +206,13 @@ export function pageHtml(indexHtml: string, meta: PageMeta, site: string | undef
     .replace(/(<meta property="og:site_name" content=")[^"]*(")/, (_m, before: string, after: string) => `${before}${escapeHtml(OG_SITE_NAME[lang])}${after}`)
     .replace(/(<meta name="twitter:title" content=")[^"]*(")/, (_m, before: string, after: string) => `${before}${t}${after}`)
     .replace(/(<meta name="twitter:description" content=")[^"]*(")/, (_m, before: string, after: string) => `${before}${d}${after}`)
-    .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script nonce="__CSP_NONCE__" type="application/ld+json">${JSON.stringify(meta.ld).replace(/"item":"\//g, `"item":"${site ?? ''}/`).replace(/</g, '\\u003c')}</script>`);
+    .replace(/<script\b(?=[^>]*\btype="application\/ld\+json")[^>]*>[\s\S]*?<\/script>/i, `<script nonce="__CSP_NONCE__" type="application/ld+json">${JSON.stringify(meta.ld).replace(/"item":"\//g, `"item":"${site ?? ''}/`).replace(/</g, '\\u003c')}</script>`);
+  const alternateLocaleTags = OG_LOCALE_ALTERNATES[lang]
+    .map((locale) => `<meta property="og:locale:alternate" content="${locale}" />`)
+    .join('\n    ');
+  html = html
+    .replace(/\s*<meta property="og:locale:alternate"[^>]*\/?>/g, '')
+    .replace(/(<meta property="og:locale"[^>]*>)/, (_match, tag: string) => `${tag}\n    ${alternateLocaleTags}`);
   html = replaceFallback(html, meta.fallbackHtml);
   if (lang !== 'ko') {
     html = html

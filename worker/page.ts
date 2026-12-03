@@ -3,6 +3,7 @@ import type { City } from '../src/core/types';
 import { CITY_JA } from '../src/i18n/places';
 import { shareMeta } from './share-meta';
 import { pageContentSecurityPolicy } from './security';
+import { localizedPagePath, type SiteLanguage } from '../src/core/site-url';
 
 /** 정식 주소(검색엔진·공유용). workers.dev 로 들어오면 이 주소로 영구 이동한다 */
 export const CANONICAL_ORIGIN = 'https://howmuchthere.com';
@@ -51,15 +52,28 @@ function localizedOgUrl(html: string, url: URL): string {
   }
 
   if (url.pathname === '/' || aliasLang) {
-    const canonicalUrl = new URL('/' + lang, url);
+    const canonicalUrl = new URL(url);
+    canonicalUrl.pathname = localizedPagePath('/', lang);
+    canonicalUrl.search = '';
     canonicalUrl.searchParams.set('lang', lang);
     const escapedCanonical = canonicalUrl.toString().replace(/&/g, '&amp;').replace(/"/g, '&quot;');
     result = result.replace(/(<link rel="canonical"[^>]*href=")[^"]*(")/, (_match, prefix, suffix) => prefix + escapedCanonical + suffix);
-    result = result.replace(/(<link rel="alternate" hreflang="en" href=")[^"]*(")/, (_match, prefix, suffix) => {
-      const englishUrl = new URL('/en', url);
-      englishUrl.searchParams.set('lang', 'en');
-      return prefix + englishUrl.toString().replace(/&/g, '&amp;') + suffix;
-    });
+    const homeLanguageUrl = (language: SiteLanguage) => {
+      const alternateUrl = new URL(url);
+      alternateUrl.pathname = localizedPagePath('/', language);
+      alternateUrl.search = '';
+      alternateUrl.searchParams.set('lang', language);
+      return alternateUrl.toString().replace(/&/g, '&amp;');
+    };
+    for (const language of ['ko', 'en', 'ja'] as const) {
+      const escapedAlternate = homeLanguageUrl(language);
+      result = result.replace(
+        new RegExp(`(<link rel="alternate" hreflang="${language}" href=")[^"]*(")`),
+        (_match, prefix, suffix) => prefix + escapedAlternate + suffix,
+      );
+    }
+    const escapedDefault = homeLanguageUrl('ko');
+    result = result.replace(/(<link rel="alternate" hreflang="x-default" href=")[^"]*(")/, (_match, prefix, suffix) => prefix + escapedDefault + suffix);
   }
   return result;
 }

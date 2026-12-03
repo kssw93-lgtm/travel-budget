@@ -11,6 +11,7 @@ import { airportTaxiFares } from '../src/data/airport-taxis';
 import { STATIC_RATES, supportedCurrencyCount } from '../src/core/rates/static';
 import { formatMoney } from '../src/core/money';
 import { methodContent } from '../src/ui/method-content';
+import { localizedPagePath } from '../src/core/site-url';
 import { CITY_GUIDES } from '../src/data/city-guides';
 import { CITY_SEASON_EVENTS } from '../src/data/city-season-events';
 import { CITY_INTROS } from '../src/data/city-intros';
@@ -207,9 +208,10 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
       `<p>${e(t.countryNotesHint)}</p>`
     : '';
   const ctaText = days ? fill(t.ctaNights, { city: name, n: days.nights, d: days.nights + 1 }) : fill(t.cta, { city: name });
-  const cta = `        <p><a href="/?lang=${lang}&amp;city=${e(city.id)}${days ? `&amp;nights=${days.nights}` : ''}">${e(ctaText)}</a></p>`;
+  const calcBase = `${localizedPagePath('/', lang)}?lang=${lang}`;
+  const cta = `        <p><a href="${calcBase}&amp;city=${e(city.id)}${days ? `&amp;nights=${days.nights}` : ''}">${e(ctaText)}</a></p>`;
   const presetNights = days?.nights ?? 3;
-  const quickStart = `<section class="guide-quickstart" aria-labelledby="guide-quickstart-title"><h2 id="guide-quickstart-title">${e(t.quickStartTitle)}</h2><p>${e(fill(t.quickStartLead, { nights: presetNights, days: presetNights + 1 }))}</p><div class="guide-quickstart-links"><a href="/?lang=${lang}&amp;city=${e(city.id)}&amp;nights=${presetNights}&amp;adults=2&amp;children=0&amp;style=standard">${e(fill(t.quickStartCouple, { nights: presetNights, days: presetNights + 1 }))}</a><a href="/?lang=${lang}&amp;city=${e(city.id)}&amp;nights=${presetNights}&amp;adults=2&amp;children=1&amp;style=standard">${e(fill(t.quickStartFamily, { nights: presetNights, days: presetNights + 1 }))}</a></div></section>`;
+  const quickStart = `<section class="guide-quickstart" aria-labelledby="guide-quickstart-title"><h2 id="guide-quickstart-title">${e(t.quickStartTitle)}</h2><p>${e(fill(t.quickStartLead, { nights: presetNights, days: presetNights + 1 }))}</p><div class="guide-quickstart-links"><a href="${calcBase}&amp;city=${e(city.id)}&amp;nights=${presetNights}&amp;adults=2&amp;children=0&amp;style=standard">${e(fill(t.quickStartCouple, { nights: presetNights, days: presetNights + 1 }))}</a><a href="${calcBase}&amp;city=${e(city.id)}&amp;nights=${presetNights}&amp;adults=2&amp;children=1&amp;style=standard">${e(fill(t.quickStartFamily, { nights: presetNights, days: presetNights + 1 }))}</a></div></section>`;
   const attractions = g.attractions
     .map((o) => {
       const x = o.adult.sample;

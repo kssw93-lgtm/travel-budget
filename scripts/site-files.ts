@@ -1,3 +1,5 @@
+import { localizedPageUrl } from '../src/core/site-url';
+
 /**
  * 배포용 보조 파일(robots.txt, sitemap.xml, ads.txt)과 canonical 태그를 만든다.
  * 주소·광고 계정이 환경변수로 주어지지 않으면 해당 파일을 만들지 않는다(값을 지어내지 않는다).
@@ -33,7 +35,7 @@ export function robotsTxt(site: string | undefined): string {
 
 /** AI 검색·답변 엔진용 사이트 안내(llms.txt). 영어로 쓰고 영어 주소를 건다 */
 export function llmsTxt(site: string, guides: Array<{ path: string; name: string; country: string }>, date: string): string {
-  const u = (path: string) => `${site}${path}?lang=en`;
+  const u = (path: string) => localizedPageUrl(site, path, 'en');
   return [
     '# Travel Budget Calculator (howmuchthere.com)',
     '',
@@ -56,8 +58,8 @@ export function sitemapXml(site: string, pages: SitePage[] = SITE_PAGES): string
   const urls = pages.flatMap((p) =>
     LANGS.map(
       (lang) =>
-        `  <url><loc>${site}${p.path}?lang=${lang}</loc>` +
-        LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${site}${p.path}?lang=${l}"/>`).join('') +
+        `  <url><loc>${localizedPageUrl(site, p.path, lang)}</loc>` +
+        LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${localizedPageUrl(site, p.path, l)}"/>`).join('') +
         `</url>`,
     ),
   );
@@ -92,7 +94,7 @@ export function rssXml(site: string, items: RssItem[], updated: string): string 
 }
 
 export function headTags(site: string, page: SitePage, lang: (typeof LANGS)[number] = 'ko'): string[] {
-  const url = (l: string) => `${site}${page.path}?lang=${l}`;
+  const url = (l: (typeof LANGS)[number]) => localizedPageUrl(site, page.path, l);
   const card = OG_CARD[lang];
   const image = `${site}/${card.file}`;
   return [
@@ -239,7 +241,7 @@ export function notFoundHtml(esc: (s: string) => string = escapeHtml): string {
     <main>
       <h1>페이지를 찾을 수 없습니다</h1>
       <p>주소가 바뀌었거나 아직 준비되지 않은 페이지입니다. / This page does not exist.</p>
-      <p><a href="/?lang=ko">여행 경비 계산기</a> · <a href="/guides?lang=ko">도시별 여행 가이드</a> · <a href="/?lang=en">Travel Budget (English)</a> · <a href="/?lang=ja">日本語</a></p>
+      <p><a href="/?lang=ko">여행 경비 계산기</a> · <a href="/guides?lang=ko">도시별 여행 가이드</a> · <a href="/en?lang=en">Travel Budget (English)</a> · <a href="/ja?lang=ja">日本語</a></p>
     </main>
   </body>
 </html>

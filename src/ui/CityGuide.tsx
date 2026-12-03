@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { cityGuide, guidePath, type CityGuide as CityGuideData } from '../core/guide';
 import { airportBoardingMapUrl, airportBoardingQueries, airportDirectionsUrl, airportOrigins, airportPlannerUrl } from '../core/airport-directions';
 import { formatMoney } from '../core/money';
+import { localizedPagePath } from '../core/site-url';
 import type { City, PriceSample } from '../core/types';
 import { allCities, cities, dataDate, extras, foods, memos, samples } from '../data';
 import { localizeUnit } from '../i18n/unit';
@@ -516,10 +517,11 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
   const name = cityName(city, lang);
   const intro = CITY_INTROS[city.id];
   const days = tripDays(city.id);
-  const calc = `/?lang=${lang}&city=${city.id}${days ? `&nights=${days.nights}` : ''}`;
+  const calcBase = `${localizedPagePath('/', lang)}?lang=${lang}`;
+  const calc = `${calcBase}&city=${city.id}${days ? `&nights=${days.nights}` : ''}`;
   const presetNights = days?.nights ?? 3;
-  const coupleCalc = `/?lang=${lang}&city=${city.id}&nights=${presetNights}&adults=2&children=0&style=standard`;
-  const familyCalc = `/?lang=${lang}&city=${city.id}&nights=${presetNights}&adults=2&children=1&style=standard`;
+  const coupleCalc = `${calcBase}&city=${city.id}&nights=${presetNights}&adults=2&children=0&style=standard`;
+  const familyCalc = `${calcBase}&city=${city.id}&nights=${presetNights}&adults=2&children=1&style=standard`;
   const ctaText = days ? fmt(g.ctaNights, { city: name, n: days.nights, d: days.nights + 1 }) : fmt(g.cta, { city: name });
   const hasTransport = !!guide.prices.find((p) => p.basket === 'ride') && guide.passTips.length > 0;
   const toc: Array<[string, string, boolean]> = [

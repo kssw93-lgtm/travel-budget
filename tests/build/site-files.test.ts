@@ -13,6 +13,9 @@ describe('배포 보조 파일', () => {
     expect(robotsTxt(site)).toContain('Sitemap: https://example.com/sitemap.xml');
     const xml = sitemapXml(site);
     expect(xml.match(/<loc>/g)).toHaveLength(SITE_PAGES.length * 3);
+    expect(xml).toContain('<loc>https://example.com/en?lang=en</loc>');
+    expect(xml).toContain('<loc>https://example.com/ja?lang=ja</loc>');
+    expect(xml).toContain('hreflang="en" href="https://example.com/en?lang=en"');
     for (const p of ['/about', '/privacy', '/terms']) expect(xml).toContain(`<loc>https://example.com${p}?lang=en</loc>`);
     expect(xml).toContain('hreflang="ja"');
     expect(xml).not.toContain('<lastmod>');
@@ -21,6 +24,16 @@ describe('배포 보조 파일', () => {
   it('canonical 태그는 페이지 경로를 쓴다', () => {
     const tags = headTags('https://example.com', SITE_PAGES.find((p) => p.file === 'privacy.html')!);
     expect(tags[0]).toBe('<link rel="canonical" data-base="https://example.com" href="https://example.com/privacy?lang=ko" />');
+  });
+
+  it('홈 canonical과 언어 대체 주소는 영어·일본어 경로 별칭을 쓴다', () => {
+    const home = SITE_PAGES[0]!;
+    const en = headTags('https://example.com', home, 'en');
+    const ja = headTags('https://example.com', home, 'ja');
+    expect(en[0]).toBe('<link rel="canonical" data-base="https://example.com" href="https://example.com/en?lang=en" />');
+    expect(en).toContain('<link rel="alternate" hreflang="ko" href="https://example.com/?lang=ko" />');
+    expect(en).toContain('<link rel="alternate" hreflang="ja" href="https://example.com/ja?lang=ja" />');
+    expect(ja[0]).toBe('<link rel="canonical" data-base="https://example.com" href="https://example.com/ja?lang=ja" />');
   });
 
   it('공유 이미지는 언어별 파일을 가리킨다', () => {

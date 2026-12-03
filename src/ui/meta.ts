@@ -1,4 +1,5 @@
 import type { City } from '../core/types';
+import { localizedPageUrl } from '../core/site-url';
 import { cities } from '../data/catalog';
 import { citySeoCopy } from '../data/city-seo';
 import { fmt, LOCALES, messages, type Lang } from '../i18n';
@@ -64,5 +65,5 @@ export function applyMeta(lang: Lang, route: Route, city?: City) {
   setMeta('name', 'twitter:image:alt', socialCard.alt);
   // canonical 은 빌드 시 SITE_URL 이 있을 때만 존재한다(data-base 에 사이트 주소)
   const canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"][data-base]');
-  if (canonical) canonical.href = `${canonical.dataset.base}${routePath(route)}?lang=${lang}`;
+  if (canonical) canonical.href = localizedPageUrl(canonical.dataset.base ?? '', routePath(route), lang);
 }

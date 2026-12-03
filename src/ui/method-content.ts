@@ -1,5 +1,6 @@
 import { METHOD_EXAMPLE, type MethodExample } from '../core/method';
 import { MODEL } from '../core/model-config';
+import { localizedPagePath, type SiteLanguage } from '../core/site-url';
 import type { Range } from '../core/types';
 import type { Messages } from '../i18n/ko';
 
@@ -18,7 +19,7 @@ const band = ([a, b]: readonly [number, number]) => `${Math.round(a * 100)}~${Ma
 
 export function methodContent(
   m: Messages['method'],
-  opts: { lang: string; samples: number; cities: number; cityName: string; date: string; money: (r: Range) => string },
+  opts: { lang: SiteLanguage; samples: number; cities: number; cityName: string; date: string; money: (r: Range) => string },
   ex: MethodExample | null,
 ): MethodContent {
   const u = MODEL.usage;
@@ -54,7 +55,7 @@ export function methodContent(
       ex.ride && fill(m.exRide, { unit: opts.money(ex.ride.unit), per: ex.ride.perDay, days: ex.days, adults, total: opts.money(ex.ride.total) }),
       fill(m.exSum, { sub: opts.money(ex.subtotal), cont, c: opts.money(ex.contingency), total: opts.money(ex.total) }),
     ].filter((x): x is string => !!x),
-    href: `/?lang=${opts.lang}&city=${ex.city.id}&date=${ex.refDate}&nights=${nights}&adults=${adults}&style=${METHOD_EXAMPLE.style}`,
+    href: `${localizedPagePath('/', opts.lang)}?lang=${opts.lang}&city=${ex.city.id}&date=${ex.refDate}&nights=${nights}&adults=${adults}&style=${METHOD_EXAMPLE.style}`,
   };
   return {
     srcBody: m.srcBody.map((s) => fill(s, { n: opts.samples.toLocaleString(), cities: opts.cities })),

@@ -18,6 +18,15 @@ export const en: Messages = {
     dataLoadError: 'Could not load price data. Please refresh the page.',
     compareLink: 'See daily city cost examples for 1 adult and 4 days / 3 nights',
     lead: 'Choose a city and trip details to get a min–max estimate for food, local transport and attractions. Enter shopping and flight costs yourself. Enter lodging or add an estimate where verified rates are available.',
+    evidenceTitle: 'How this estimate is built',
+    evidenceLead: 'We calculate from checked local price samples and your trip settings instead of applying one average to every destination.',
+    evidenceItems: [
+      'Open meal, transport and admission items to see their source and check date.',
+      'Only attractions you select are counted; flights, shopping and lodging use your entries or a verified lodging sample.',
+      'When official prices or enough samples are unavailable, we show missing data instead of an invented estimate.',
+    ],
+    methodLink: 'See the calculation method and price rules',
+    guidesLink: 'Browse {n} city guides and local price examples',
   },
   form: {
     title: 'Trip details',
@@ -401,6 +410,10 @@ export const en: Messages = {
       { h: 'Where prices come from', body: [
         'We use price samples researched primarily from the official pages of whoever actually sells or operates the service: transport operators, attractions, restaurants and brands. Every price has a source and a check date, shown under "Price evidence, sources and warnings" in the results.',
         'We never import averages from other travel budget sites or fill gaps with estimates. Items without enough samples are shown as missing instead of as an amount.',
+      ] },
+      { h: 'Price checks and corrections', body: [
+        'For each listed price, we record the official seller or operator, check date, item and unit, and show the date with the price. We do not fill unclear records with guesses.',
+        'If you find an outdated or incorrect item, email us the city and item name. We recheck the source before deciding whether to update it.',
       ] },
       { h: 'Destinations and city guides', body: [
         'Explore {n} cities across Asia, Europe, the Americas, Africa and Oceania. Search for a destination in the calculator or city guide instead of scanning a long list of names. City guides bring together practical pre-trip information such as local transport, places to stay, seasonal notes, sights and local food.',

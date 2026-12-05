@@ -8,6 +8,7 @@ import { routeOf } from './pages';
 import { applyMeta } from './meta';
 import { calculatorPath, calcMemory, readLang, withLang } from './urlState';
 import { currentLoc, isPreview, pushLoc, replaceLoc, type Loc } from './router';
+import { hasPublisherContent } from '../core/ad-policy';
 
 /** 머리글 사이트 이름 */
 const BRAND: Record<Lang, string> = { ko: '여행 경비 계산', en: 'Travel Budget', ja: '旅行費用計算' };
@@ -36,10 +37,12 @@ function useLocation(): [Loc, Go] {
   return [loc, go];
 }
 
-/** 같은 사이트 안의 링크는 새로고침 없이 이동한다(수정 키·가운데 클릭은 브라우저 기본 동작). */
+/** 광고 대상 페이지와 도구·탐색 페이지 사이에서는 새 문서로 이동해 페이지별 광고 정책을 적용한다. */
 export function InternalLink({ to, go, children, ...rest }: { to: string; go: Go; children: ReactNode; className?: string; 'aria-current'?: 'page' }) {
   const onClick = (e: MouseEvent<HTMLAnchorElement>) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    const target = new URL(to, window.location.href);
+    if (!isPreview && hasPublisherContent(currentLoc().pathname) !== hasPublisherContent(target.pathname)) return;
     e.preventDefault();
     go(to);
   };

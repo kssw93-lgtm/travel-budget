@@ -8,7 +8,7 @@ import { convertAmount, costComparison, formatCompareMoney } from '../src/core/c
 import { methodExample } from '../src/core/method';
 import { localPaymentRules } from '../src/core/local-payment';
 import { airportTaxiFares } from '../src/data/airport-taxis';
-import { STATIC_RATES, supportedCurrencyCount } from '../src/core/rates/static';
+import { STATIC_RATES } from '../src/core/rates/static';
 import { formatMoney } from '../src/core/money';
 import { methodContent } from '../src/ui/method-content';
 import { localizedPagePath } from '../src/core/site-url';
@@ -51,11 +51,6 @@ const S = {
     ride: '대중교통 1회 {v}',
     perDay: '1인 1일 {v}',
     descTail: '참고 물가: {facts}(대표값).',
-    homeH2: '이 계산기로 할 수 있는 것',
-    homeList: ['도시·날짜·인원·여행 스타일(절약·일반·여유)에 맞춘 현지 체류비 범위', '가고 싶은 관광지를 골라 공식 입장료(성인·아동) 더하기', '교통 이용 방식(1회권·이용권), 하루 끼니 수, 음주까지 내 일정에 맞게 조정', '현지 통화와 함께 {currencies}개 표시 통화 지원'],
-    homeSource: '모든 금액은 교통 운영사·관광지·식당의 공식 페이지에서 확인한 가격 표본으로 계산하며, 각 가격에는 출처와 확인일이 붙어 있습니다. 가격 자료 기준일 {date}.',
-    homeGuides: '도시별 여행 경비 가이드 ({n}개 도시)',
-    homeFact: '한 끼 {meal}',
   },
   en: {
     menuTitle: 'Real menu prices in {city}',
@@ -66,11 +61,6 @@ const S = {
     ride: 'a transit ride {v}',
     perDay: '{v} per person per day',
     descTail: 'Typical prices: {facts}.',
-    homeH2: 'What this calculator does',
-    homeList: ['A min–max range of local costs for your city, dates, party size and travel style (budget, standard, comfort)', 'Add official admission prices (adult and child) for the attractions you pick', 'Fine-tune transport (single tickets or passes), meals per day and drinks', 'Shows local prices alongside conversions in {currencies} supported currencies'],
-    homeSource: 'Every amount comes from price samples checked on official pages of transit operators, attractions and restaurants, each with its source and check date. Prices as of {date}.',
-    homeGuides: 'City travel cost guides ({n} cities)',
-    homeFact: 'meal {meal}',
   },
   ja: {
     menuTitle: '{city}の飲食店の実際のメニュー価格',
@@ -81,11 +71,6 @@ const S = {
     ride: '公共交通1回 {v}',
     perDay: '1人1日 {v}',
     descTail: '参考物価：{facts}（代表値）。',
-    homeH2: 'この計算機でできること',
-    homeList: ['都市・日付・人数・旅行スタイル（節約・標準・ゆとり）に合わせた現地滞在費の範囲', '行きたい観光地を選んで公式入場料（大人・子ども）を追加', '交通の使い方（1回券・パス）、1日の食事回数、飲酒まで日程に合わせて調整', '現地通貨とあわせて{currencies}種類の表示通貨に対応'],
-    homeSource: 'すべての金額は交通事業者・観光地・飲食店の公式ページで確認した価格サンプルで計算し、各価格に出典と確認日を付けています。価格データ基準日 {date}。',
-    homeGuides: '都市別 旅行費用ガイド（{n}都市）',
-    homeFact: '1食 {meal}',
   },
 } satisfies Record<Lang, Record<string, string | string[]>>;
 
@@ -403,30 +388,15 @@ export function methodPageMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
   };
 }
 
-/** 계산기(첫 화면)의 정적 본문: 무엇을 하는 도구인지와 도시별 가이드 목록(JS 실행 전 크롤러·심사용) */
+/** 정적 홈 본문은 React 화면과 같은 안내를 사용해 검색·비활성 JS 방문자에게도 같은 정보를 제공한다. */
 export function homeFallbackHtml(d: GuideData, lang: Lang = 'ko'): string {
   const t = MSG[lang];
-  const s = S[lang];
-  const money = (n: number, cur: string) => formatMoney(n, cur, LOCALE[lang]);
-  const items = grouped(d.cities, lang)
-    .map(([country, list]) => {
-      const li = list
-        .map((c) => {
-          const meal = cityGuide(c, d.samples, d.refDate, d.extras).prices.find((p) => p.basket === 'meal');
-          return `<li><a href="${guidePath(c.id)}?lang=${lang}">${e(fill(t.cityGuide.title, { city: cityLabel(c, lang) }))}</a>${meal ? ` — ${e(fill(s.homeFact, { meal: money(meal.median, c.currency) }))}` : ''}</li>`;
-        })
-        .join('');
-      return `        <h3>${e(country)}</h3><ul>${li}</ul>`;
-    })
-    .join('\n');
   return [
-    `        <h1>${e(t.home.title)}</h1>`,
-    `        <p>${e(t.home.lead)}</p>`,
-    `        <h2>${e(s.homeH2)}</h2>`,
-    `        <ul>${s.homeList.map((x) => `<li>${e(fill(x, { currencies: supportedCurrencyCount }))}</li>`).join('')}</ul>`,
-    `        <p>${e(fill(s.homeSource, { date: d.updated }))}</p>`,
-    `        <ul><li><a href="/compare?lang=${lang}">${e(t.compare.title)}</a></li><li><a href="/how-it-works?lang=${lang}">${e(t.method.title)}</a></li></ul>`,
-    `        <h2>${e(fill(s.homeGuides, { n: d.cities.length }))}</h2>`,
-    items,
+    '<h1>' + e(t.home.title) + '</h1>',
+    '<p>' + e(t.home.lead) + '</p>',
+    '<h2>' + e(t.home.evidenceTitle) + '</h2>',
+    '<p>' + e(t.home.evidenceLead) + '</p>',
+    '<ul>' + t.home.evidenceItems.map((item) => '<li>' + e(item) + '</li>').join('') + '</ul>',
+    '<p><a href="/how-it-works?lang=' + lang + '">' + e(t.home.methodLink) + '</a> · <a href="/guides?lang=' + lang + '">' + e(fill(t.home.guidesLink, { n: d.cities.length })) + '</a></p>',
   ].join('\n');
 }

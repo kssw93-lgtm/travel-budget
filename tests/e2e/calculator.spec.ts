@@ -91,12 +91,12 @@ test.describe('계산기 핵심 흐름', () => {
     await expect(page.getByTestId('rates-info')).toContainText('2026-11-27');
     await expect(page.getByTestId('rates-info')).toContainText('ECB');
 
-    // AdSense 자동 광고 코드는 있지만, 실제 광고가 없을 때 비어 있는 슬롯은 화면에 숨긴다.
+    // 계산기 화면은 도구 화면이므로 AdSense 자동 광고 코드를 싣지 않는다.
     for (const slot of ['rail-left', 'rail-right', 'inline-results']) {
       await expect(page.locator(`[data-ad-slot="${slot}"]`)).toHaveCount(1);
       await expect(page.locator(`[data-ad-slot="${slot}"]`)).toBeHidden();
     }
-    expect(await page.locator('script[src*="googlesyndication"]').count()).toBe(1);
+    expect(await page.locator('script[src*="googlesyndication"]').count()).toBe(0);
     expect(await page.locator('script[src*="googletagmanager"], script[src*="doubleclick"], ins.adsbygoogle').count()).toBe(0);
 
     // 계산 결과 화면에는 물가표·현지 비용 메모를 두지 않는다(자료는 계산에만 쓴다)

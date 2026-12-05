@@ -188,6 +188,16 @@ export function Calculator() {
           <RatesNotice rates={rates} display={form.currency} />
         </>
       )}
+      <section className="card prose" aria-labelledby="estimate-evidence-title">
+        <h2 id="estimate-evidence-title">{t.home.evidenceTitle}</h2>
+        <p>{t.home.evidenceLead}</p>
+        <ul>{t.home.evidenceItems.map((item) => <li key={item}>{item}</li>)}</ul>
+        <p className="more">
+          <a href={'/how-it-works?lang=' + lang}>{t.home.methodLink}</a>
+          {' · '}
+          <a href={'/guides?lang=' + lang}>{fmt(t.home.guidesLink, { n: cities.length })}</a>
+        </p>
+      </section>
     </>
   );
 }

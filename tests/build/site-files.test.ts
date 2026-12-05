@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { SITE_PAGES, adsTxt, adsenseMeta, adsenseScript, headTags, infoFallbackHtml, normalizeSite, pageHtml, robotsTxt, sitemapXml, llmsTxt } from '../../scripts/site-files';
 import { checkAdsenseReady } from '../../scripts/adsense-ready';
+import { hasPublisherContent } from '../../src/core/ad-policy';
 
 describe('배포 보조 파일', () => {
   it('사이트 주소가 없으면 sitemap 줄 없는 robots.txt', () => {
@@ -52,8 +53,19 @@ describe('배포 보조 파일', () => {
   });
 
   it('AdSense 스크립트는 ads.txt 와 같은 게시자 ID 를 쓴다', () => {
-    expect(adsenseScript(undefined)).toBeNull();
-    expect(adsenseScript('pub-0000000000000000')).toBe('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>');
+    expect(adsenseScript(undefined, '/guide/rome')).toBeNull();
+    expect(adsenseScript('pub-0000000000000000', '/')).toBeNull();
+    expect(adsenseScript('pub-0000000000000000', '/guides')).toBeNull();
+    expect(adsenseScript('pub-0000000000000000', '/guide/rome?lang=en')).toBe('<script nonce="__CSP_NONCE__" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>');
+  });
+
+  it('본문이 충분한 페이지에서만 자동 광고를 허용한다', () => {
+    expect(hasPublisherContent('/how-it-works?lang=en')).toBe(true);
+    expect(hasPublisherContent('/compare')).toBe(true);
+    expect(hasPublisherContent('/guide/rome.html')).toBe(true);
+    for (const path of ['/', '/about', '/guides', '/privacy', '/terms', '/404.html']) {
+      expect(hasPublisherContent(path)).toBe(false);
+    }
   });
 });
 
@@ -106,9 +118,10 @@ describe('AdSense 신청 준비', () => {
   });
 
   it('자동 광고 스크립트는 등록된 게시자 ID로만 표준 head 코드를 만든다', () => {
-    expect(adsenseScript(undefined)).toBeNull();
-    expect(adsenseScript('pub-1234567890123456')).toBe('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234567890123456" crossorigin="anonymous"></script>');
-    expect(() => adsenseScript('pub-1')).toThrow();
+    expect(adsenseScript(undefined, '/compare')).toBeNull();
+    expect(adsenseScript('pub-1234567890123456', '/compare')).toBe('<script nonce="__CSP_NONCE__" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234567890123456" crossorigin="anonymous"></script>');
+    expect(adsenseScript('pub-1234567890123456', '/about')).toBeNull();
+    expect(() => adsenseScript('pub-1', '/guide/tokyo')).toThrow();
   });
 
   it('안내 페이지 정적 본문: 화면과 같은 문구·자리표시자 채움·이스케이프·문의처', () => {

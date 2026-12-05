@@ -4,6 +4,7 @@
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { hasPublisherContent } from '../src/core/ad-policy';
 
 export interface CheckResult {
   ok: boolean;
@@ -38,6 +39,11 @@ export function checkAdsenseReady(dir: string): CheckResult[] {
   // /_l/en|ja/ 경로의 실제 서비스 HTML도 빠짐없이 확인한다.
   const all = htmlFiles(dir);
   const html = Object.fromEntries(all.map((f) => [f, read(dir, f)]));
+  const adsScript = 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-';
+  const pagePath = (file: string) => {
+    const local = file.replace(/^_l\/(?:en|ja)\//, '').replace(/\.html$/, '');
+    return local === 'index' ? '/' : '/' + local;
+  };
 
   add(pages.every((f) => html[f]), '빌드 결과에 계산기·소개·개인정보처리방침·이용약관·가이드 목록 페이지가 있음', 'npm run build 를 먼저 실행하세요.');
 
@@ -71,8 +77,14 @@ export function checkAdsenseReady(dir: string): CheckResult[] {
     '모든 페이지에 AdSense 사이트 소유권 확인 태그가 있음',
     missingMeta.length === all.length ? 'ADSENSE_PUBLISHER_ID 를 넣고 다시 빌드하세요.' : `태그가 빠진 페이지: ${missingMeta.join(', ')}`,
   );
-  const missingAdsScript = all.filter((f) => html[f] && !html[f]!.includes('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-'));
-  add(missingAdsScript.length === 0 && all.length > 0, '모든 공개 언어·도시 페이지에 표준 AdSense 스크립트가 있음', `스크립트가 빠진 페이지: ${missingAdsScript.join(', ')} — 게시자 ID와 빌드 설정을 확인하세요.`);
+  const eligible = all.filter((f) => hasPublisherContent(pagePath(f)));
+  const missingAdsScript = eligible.filter((f) => html[f] && !html[f]!.includes(adsScript));
+  const misplacedAdsScript = all.filter((f) => !hasPublisherContent(pagePath(f)) && html[f]?.includes(adsScript));
+  add(
+    missingAdsScript.length === 0 && misplacedAdsScript.length === 0 && eligible.length > 0,
+    '자동 광고 스크립트가 계산 방법·비교·도시 가이드 본문에만 있음',
+    '본문 페이지 누락: ' + missingAdsScript.join(', ') + '; 도구·탐색 페이지에 포함됨: ' + misplacedAdsScript.join(', ') + ' — 페이지별 광고 범위를 확인하세요.',
+  );
 
   const shortGuides = guides.filter((f) => fallbackText(read(dir, f) ?? '').length < 800);
   add(guides.length >= 10 && shortGuides.length === 0, `도시 가이드 ${guides.length}개에 정적 본문 800자 이상 있음(고유 가치·품질 판정은 아님)`, shortGuides.length ? `본문이 짧은 가이드: ${shortGuides.join(', ')}` : '도시 가이드가 10개 미만입니다.');

@@ -1,4 +1,5 @@
 import { localizedPageUrl } from '../src/core/site-url';
+import { hasPublisherContent } from '../src/core/ad-policy';
 
 /**
  * 배포용 보조 파일(robots.txt, sitemap.xml, ads.txt)과 canonical 태그를 만든다.
@@ -122,11 +123,11 @@ export function adsTxt(publisherId: string | undefined): string | null {
   return `google.com, ${id}, DIRECT, f08c47fec0942fa0\n`;
 }
 
-/** AdSense 자동 광고·사이트 검토용 표준 스크립트. 게시자 ID가 있을 때 모든 페이지 head에 넣는다. */
-export function adsenseScript(publisherId: string | undefined): string | null {
-  if (adsTxt(publisherId) === null) return null;
+/** 자동 광고 스크립트는 안내·탐색·계산기 화면을 제외한 본문 페이지에만 둔다. */
+export function adsenseScript(publisherId: string | undefined, path: string): string | null {
+  if (!hasPublisherContent(path) || adsTxt(publisherId) === null) return null;
   const id = publisherId!.trim().replace(/^ca-/, '');
-  return `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-${id}" crossorigin="anonymous"></script>`;
+  return '<script nonce="__CSP_NONCE__" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-' + id + '" crossorigin="anonymous"></script>';
 }
 
 /** AdSense 사이트 소유권 확인 메타 태그. 게시자 ID가 있을 때 모든 페이지 <head>에 넣는다. */

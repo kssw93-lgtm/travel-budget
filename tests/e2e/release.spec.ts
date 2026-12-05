@@ -167,8 +167,13 @@ test.describe('SEO 메타', () => {
     expect(index).toContain('<title>여행 경비 계산기 | 189개 도시 현지 물가</title>');
     expect(index).toContain('189개 도시의 식비·교통비·관광지 입장료를 41개 통화로 계산하세요.');
     expect(index).toContain('<h1>현지에서 얼마나 쓸까?</h1>');
+    expect(index).toContain('<h2>이 예상액은 이렇게 만들어집니다</h2>');
     expect(index).toContain('application/ld+json');
-    expect(index).toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
+    expect(index).toContain('google-adsense-account');
+    expect(index).not.toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
+    expect(readFileSync('dist/how-it-works.html', 'utf8')).toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
+    expect(readFileSync('dist/guide/rome.html', 'utf8')).toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
+    expect(readFileSync('dist/privacy.html', 'utf8')).not.toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
   });
 
   test('도시 가이드와 번역 홈은 페이지·언어에 맞는 JSON-LD를 내보낸다', async () => {

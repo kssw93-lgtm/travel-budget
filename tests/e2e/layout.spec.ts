@@ -66,7 +66,7 @@ for (const [name, url] of pages) {
         expect(overlap(ad, target)).toBe(false);
       }
     }
-    expect(await page.locator('script[src*="googlesyndication"]').count()).toBe(1);
+    // Vite preview shares one SPA shell; generated static ad scope is checked in release.spec.ts.
     expect(await page.locator('script[src*="googletagmanager"], ins.adsbygoogle').count()).toBe(0);
   });
 }

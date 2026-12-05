@@ -23,6 +23,10 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
   const adsMeta = adsenseMeta(publisherId);
   const email = contactEmail?.trim() || null;
   const contact = { title: ko.info.contactTitle, label: ko.info.contactLabel, email };
+  const addPageAdsScript = (html: string, path: string) => {
+    const script = adsenseScript(publisherId, path);
+    return script ? html.replace('</head>', '    ' + script + '\n  </head>') : html;
+  };
   const guideData: GuideData = { cities, samples, foods, extras, memos, refDate: dataMeta.date || dataDate, updated: dataDate };
   const infoHtml: Record<string, string> = {
     'index.html': homeFallbackHtml(guideData),
@@ -34,7 +38,7 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
     name: 'seo-files',
     transformIndexHtml(html, ctx) {
       const page = SITE_PAGES.find((p) => ctx.filename.endsWith(p.file)) ?? SITE_PAGES[0]!;
-      const adsScript = adsenseScript(publisherId);
+      const adsScript = adsenseScript(publisherId, page.path);
       const tags = [...(site ? headTags(site, page) : []), ...(adsMeta ? [adsMeta] : []), ...(adsScript ? [adsScript] : [])];
       const withInfo = infoHtml[page.file] ? replaceFallback(html, infoHtml[page.file]!) : html;
       const withTags = tags.length ? withInfo.replace('</head>', `    ${tags.join('\n    ')}\n  </head>`) : withInfo;
@@ -57,11 +61,11 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
           const rssItems = [guideIndexMeta(data), methodPageMeta(data), comparePageMeta(data), ...cities.map((c) => guidePageMeta(c, data))].map((m) => ({ title: m.title, path: m.path, description: m.description }));
           this.emitFile({ type: 'asset', fileName: 'rss.xml', source: rssXml(site, rssItems, data.updated) });
         }
-        this.emitFile({ type: 'asset', fileName: 'guides.html', source: pageHtml(index.source, guideIndexMeta(data), site) });
-        this.emitFile({ type: 'asset', fileName: 'how-it-works.html', source: pageHtml(index.source, methodPageMeta(data), site) });
-        this.emitFile({ type: 'asset', fileName: 'compare.html', source: pageHtml(index.source, comparePageMeta(data), site) });
+        this.emitFile({ type: 'asset', fileName: 'guides.html', source: addPageAdsScript(pageHtml(index.source, guideIndexMeta(data), site), '/guides') });
+        this.emitFile({ type: 'asset', fileName: 'how-it-works.html', source: addPageAdsScript(pageHtml(index.source, methodPageMeta(data), site), '/how-it-works') });
+        this.emitFile({ type: 'asset', fileName: 'compare.html', source: addPageAdsScript(pageHtml(index.source, comparePageMeta(data), site), '/compare') });
         for (const c of cities) {
-          this.emitFile({ type: 'asset', fileName: `guide/${c.id}.html`, source: pageHtml(index.source, guidePageMeta(c, data), site) });
+          this.emitFile({ type: 'asset', fileName: 'guide/' + c.id + '.html', source: addPageAdsScript(pageHtml(index.source, guidePageMeta(c, data), site), guidePath(c.id)) });
         }
         // 영어·일본어 정적 HTML(같은 주소 ?lang=en|ja 로 Worker 가 골라 보낸다). /_l/ 는 직접 열 수 없다
         for (const lang of ['en', 'ja'] as const) {
@@ -80,10 +84,10 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
             this.emitFile({ type: 'asset', fileName: `_l/${lang}/${p.file}`, source: pageHtml(index.source, { title: p.title, description: p.description, path: p.path, lang, ld, fallbackHtml: p.html }, site) });
           }
           this.emitFile({ type: 'asset', fileName: `_l/${lang}/guides.html`, source: pageHtml(index.source, guideIndexMeta(data, lang), site) });
-          this.emitFile({ type: 'asset', fileName: `_l/${lang}/how-it-works.html`, source: pageHtml(index.source, methodPageMeta(data, lang), site) });
-          this.emitFile({ type: 'asset', fileName: `_l/${lang}/compare.html`, source: pageHtml(index.source, comparePageMeta(data, lang), site) });
+          this.emitFile({ type: 'asset', fileName: '_l/' + lang + '/how-it-works.html', source: addPageAdsScript(pageHtml(index.source, methodPageMeta(data, lang), site), '/how-it-works') });
+          this.emitFile({ type: 'asset', fileName: '_l/' + lang + '/compare.html', source: addPageAdsScript(pageHtml(index.source, comparePageMeta(data, lang), site), '/compare') });
           for (const c of cities) {
-            this.emitFile({ type: 'asset', fileName: `_l/${lang}/guide/${c.id}.html`, source: pageHtml(index.source, guidePageMeta(c, data, lang), site) });
+            this.emitFile({ type: 'asset', fileName: '_l/' + lang + '/guide/' + c.id + '.html', source: addPageAdsScript(pageHtml(index.source, guidePageMeta(c, data, lang), site), guidePath(c.id)) });
           }
         }
         this.emitFile({ type: 'asset', fileName: '404.html', source: notFoundHtml(escapeHtml) });

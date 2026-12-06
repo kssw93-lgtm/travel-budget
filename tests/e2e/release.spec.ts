@@ -121,6 +121,18 @@ test.describe('광고 자리 CLS', () => {
 });
 
 test.describe('SEO 메타', () => {
+  test('홈의 도시 표·3박 4일 예시·FAQ가 화면에도 보이고 빈 광고·제휴 링크는 없다', async ({ page }) => {
+    await mockRates(page);
+    await page.goto('/?lang=ko&city=tokyo&date=2026-11-04&nights=3&adults=1&children=0&style=standard&cur=JPY');
+    const reference = page.getByTestId('home-reference');
+    await expect(reference).toBeVisible();
+    await expect(reference.locator('[data-home-city]')).toHaveCount(6);
+    await expect(page.getByTestId('home-trip-example')).toContainText('오사카 3박 4일 계산 예시');
+    await expect(page.getByTestId('home-faq').locator('details')).toHaveCount(5);
+    await expect(page.locator('[data-ad-slot]:visible')).toHaveCount(0);
+    await expect(page.locator('a[href*="Allianceid"], a[href*="trip_sub"]')).toHaveCount(0);
+  });
+
   test('계산기: 언어별 제목·설명·OG·lang 이 바뀐다', async ({ page }) => {
     await mockRates(page);
     await page.goto('/?lang=ko');
@@ -170,10 +182,38 @@ test.describe('SEO 메타', () => {
     expect(index).toContain('<h2>이 예상액은 이렇게 만들어집니다</h2>');
     expect(index).toContain('application/ld+json');
     expect(index).toContain('google-adsense-account');
-    expect(index).not.toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
+    const homeHead = index.match(/<head>([\s\S]*?)<\/head>/i)?.[1] ?? '';
+    expect(homeHead).toContain('<script nonce="__CSP_NONCE__" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8704899603701516" crossorigin="anonymous"></script>');
+    expect(homeHead.match(/adsbygoogle\.js/g)).toHaveLength(1);
+    expect(index.match(/data-home-city=/g)).toHaveLength(6);
+    for (const cityId of ['tokyo', 'osaka', 'bangkok', 'paris', 'new-york', 'rome']) expect(index).toContain(`data-home-city="${cityId}"`);
+    expect(index).toContain('오사카 3박 4일 계산 예시');
+    expect(index).toContain('자주 묻는 질문');
+    expect(index.match(/<summary>/g)?.length).toBeGreaterThanOrEqual(4);
+    for (const [lang, file] of [['en', 'dist/_l/en/index.html'], ['ja', 'dist/_l/ja/index.html']] as const) {
+      const localizedHome = readFileSync(file, 'utf8');
+      const localizedHead = localizedHome.match(/<head>([\s\S]*?)<\/head>/i)?.[1] ?? '';
+      expect(localizedHead).toContain('adsbygoogle.js?client=ca-pub-8704899603701516');
+      expect(localizedHead.match(/adsbygoogle\.js/g)).toHaveLength(1);
+      expect(localizedHome.match(/data-home-city=/g)).toHaveLength(6);
+      expect(localizedHome).toContain(lang === 'en' ? 'Frequently asked questions' : 'よくある質問');
+      expect(localizedHome.match(/<summary>/g)?.length).toBeGreaterThanOrEqual(4);
+    }
     expect(readFileSync('dist/how-it-works.html', 'utf8')).toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
     expect(readFileSync('dist/guide/rome.html', 'utf8')).toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
-    expect(readFileSync('dist/privacy.html', 'utf8')).not.toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
+    for (const file of [
+      'dist/about.html', 'dist/privacy.html', 'dist/terms.html', 'dist/guides.html',
+      'dist/_l/en/about.html', 'dist/_l/en/privacy.html', 'dist/_l/en/terms.html', 'dist/_l/en/guides.html',
+      'dist/_l/ja/about.html', 'dist/_l/ja/privacy.html', 'dist/_l/ja/terms.html', 'dist/_l/ja/guides.html',
+    ]) {
+      expect(readFileSync(file, 'utf8')).not.toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
+    }
+    for (const file of ['dist/guides.html', 'dist/_l/en/guides.html', 'dist/_l/ja/guides.html']) {
+      const html = readFileSync(file, 'utf8');
+      const groups = [...html.matchAll(/<h2[^>]*>[\s\S]*?<\/h2>\s*<ul>([\s\S]*?)<\/ul>/gi)];
+      expect(groups.length).toBeGreaterThan(0);
+      expect(groups.every((group) => /<li>/.test(group[1] ?? ''))).toBe(true);
+    }
   });
 
   test('도시 가이드와 번역 홈은 페이지·언어에 맞는 JSON-LD를 내보낸다', async () => {

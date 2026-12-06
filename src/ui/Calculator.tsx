@@ -12,6 +12,7 @@ import { parseForm, type FormState } from './form';
 import { RatesNotice, ResultView } from './ResultView';
 import { TripForm } from './TripForm';
 import { PartnerBanner } from './PartnerBanner';
+import { HomeReference } from './HomeReference';
 import { useRates } from './useRates';
 import { calculatorPath, calcMemory, formToSearch, readForm } from './urlState';
 import { currentLoc, replaceLoc } from './router';
@@ -105,6 +106,11 @@ export function Calculator() {
   useEffect(() => {
     const search = formToSearch(form, lang);
     calcMemory.search = search;
+    try {
+      sessionStorage.setItem('calculator-search', search);
+    } catch {
+      /* 저장소를 쓸 수 없는 환경에서도 URL 입력은 유지한다 */
+    }
     const loc = currentLoc();
     const pathname = calculatorPath(loc.pathname, lang);
     if (loc.search !== search || loc.pathname !== pathname) replaceLoc(`${pathname}${search}${loc.hash}`);
@@ -198,6 +204,7 @@ export function Calculator() {
           <a href={'/guides?lang=' + lang}>{fmt(t.home.guidesLink, { n: cities.length })}</a>
         </p>
       </section>
+      <HomeReference />
     </>
   );
 }

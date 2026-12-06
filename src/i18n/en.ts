@@ -27,6 +27,20 @@ export const en: Messages = {
     ],
     methodLink: 'See the calculation method and price rules',
     guidesLink: 'Browse {n} city guides and local price examples',
+    referenceTitle: 'One-day cost examples for six cities',
+    referenceLead: 'One adult, standard style: three meals, two snacks, three transit rides and one major paid attraction. Price data checked through {date}. Local currencies shown; buffer, lodging and flights are excluded.',
+    referenceCity: 'City', referenceFood: 'Food', referenceTransport: 'Transit', referenceAttraction: 'Major attraction ticket', referenceTotal: 'One-day total',
+    tripExampleTitle: '{city}: a real 3-night, 4-day example',
+    tripExampleLead: '{adults} adults, standard style, using prices checked through {date}. Local food and transit plus a 10% buffer; admission, flights, lodging and shopping are excluded.',
+    tripExampleItem: 'Item', tripExampleAmount: 'Estimated amount', tripExampleFood: 'Food', tripExampleTransport: 'Local transport', tripExampleBuffer: 'Buffer', tripExampleTotal: 'Total', tripExampleLink: 'Open the calculator with these settings',
+    faqTitle: 'Frequently asked questions',
+    faqs: [
+      { question: 'What is included in each one-day city total?', answer: 'It combines food for one adult in the standard style (three meals and two snacks), three local transit rides and one major attraction ticket. It excludes the buffer, lodging, flights and shopping.' },
+      { question: 'Is the 3-night, 4-day example based on real prices?', answer: 'Yes. It uses checked price samples and the same calculation engine as the calculator. The example is for two adults in Osaka, standard style, with local food and transit plus a 10% buffer.' },
+      { question: 'Are lodging and flights included automatically?', answer: 'No. Add lodging from a verified sample where available or enter your own amount. Flight and shopping budgets can also be entered manually.' },
+      { question: 'Where can I see the price sources and check dates?', answer: 'Open a city guide from the table. Each price item shows its official seller, transit operator or attraction source and the date it was checked.' },
+      { question: 'Will I pay exactly the amount shown?', answer: 'Not necessarily. Prices, visit dates, usage and local taxes or tips can change the final cost, so estimates are shown as ranges. Confirm current terms with the official provider before paying.' },
+    ],
   },
   form: {
     title: 'Trip details',
@@ -447,7 +461,7 @@ export const en: Messages = {
       ] },
       { h: 'External links', body: [
         'Price sources and food recommendation sources link to the sites of those organisations and businesses, whose own privacy policies apply.',
-        'This site currently does not display Trip.com affiliate links. If they are restored, they may include referral tracking information; Trip.com will handle visits and bookings under its own privacy policy, and we may earn a commission if a booking is completed.',
+        'Affiliate links may appear depending on the site setting. Displayed links may include referral tracking information; Trip.com handles visits and bookings under its own privacy policy, and we may earn a commission if a booking is completed.',
         'Food photos in the city guides are loaded directly from Wikimedia Commons (upload.wikimedia.org), so your browser connects to Wikimedia servers when it shows them, and the Wikimedia Foundation privacy policy (https://foundation.wikimedia.org/wiki/Policy:Privacy_policy) applies.',
       ] },
       { h: 'Changes', body: [

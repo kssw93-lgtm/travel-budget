@@ -123,7 +123,7 @@ export function adsTxt(publisherId: string | undefined): string | null {
   return `google.com, ${id}, DIRECT, f08c47fec0942fa0\n`;
 }
 
-/** 자동 광고 스크립트는 안내·탐색·계산기 화면을 제외한 본문 페이지에만 둔다. */
+/** 자동 광고 스크립트는 의미 있는 정적 본문이 있는 홈·방법·비교·도시 가이드에만 둔다. */
 export function adsenseScript(publisherId: string | undefined, path: string): string | null {
   if (!hasPublisherContent(path) || adsTxt(publisherId) === null) return null;
   const id = publisherId!.trim().replace(/^ca-/, '');

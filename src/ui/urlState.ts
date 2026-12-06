@@ -166,4 +166,16 @@ export function calculatorPath(pathname: string, lang: Lang): string {
 }
 
 /** 다른 페이지(소개·개인정보)에 다녀와도 계산기 입력이 유지되도록 마지막 계산기 쿼리를 기억한다. */
-export const calcMemory = { search: '' };
+function initialCalculatorSearch(): string {
+  if (typeof window === 'undefined') return '';
+  try {
+    const search = window.location.search;
+    const q = new URLSearchParams(search);
+    if (Object.values(KEYS).some((key) => q.has(key))) return search;
+    return window.sessionStorage.getItem('calculator-search') ?? '';
+  } catch {
+    return '';
+  }
+}
+
+export const calcMemory = { search: initialCalculatorSearch() };

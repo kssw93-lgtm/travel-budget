@@ -61,6 +61,7 @@ export function App() {
   const page = route.page;
   const guideCity = route.cityId ? cityById(route.cityId) : undefined;
   const first = useRef(true);
+  const aboutSearch = page === 'calculator' && calcMemory.search ? withLang(calcMemory.search, lang) : `?lang=${lang}`;
 
   // 언어·페이지가 바뀌면 문서 언어와 SEO 메타를 갱신하고 언어 선택을 기억한다
   useEffect(() => {
@@ -107,7 +108,7 @@ export function App() {
           <nav aria-label={t.nav.main}>
             <InternalLink to={calcHref} go={go} aria-current={page === 'calculator' ? 'page' : undefined}>{t.nav.calculator}</InternalLink>
             <InternalLink to={`/guides?lang=${lang}`} go={go} aria-current={page === 'guides' || page === 'guide' || page === 'compare' ? 'page' : undefined}>{t.nav.guides}</InternalLink>
-            <InternalLink to={`/about?lang=${lang}`} go={go} aria-current={page === 'about' ? 'page' : undefined}>{t.footer.about}</InternalLink>
+            <InternalLink to={`/about${aboutSearch}`} go={go} aria-current={page === 'about' ? 'page' : undefined}>{t.footer.about}</InternalLink>
           </nav>
           <div className="lang" role="group" aria-label={t.nav.language}>
             {LANGS.map((l) => (

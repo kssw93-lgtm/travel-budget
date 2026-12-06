@@ -54,16 +54,17 @@ describe('배포 보조 파일', () => {
 
   it('AdSense 스크립트는 ads.txt 와 같은 게시자 ID 를 쓴다', () => {
     expect(adsenseScript(undefined, '/guide/rome')).toBeNull();
-    expect(adsenseScript('pub-0000000000000000', '/')).toBeNull();
+    expect(adsenseScript('pub-0000000000000000', '/')).toContain('adsbygoogle.js?client=ca-pub-0000000000000000');
     expect(adsenseScript('pub-0000000000000000', '/guides')).toBeNull();
     expect(adsenseScript('pub-0000000000000000', '/guide/rome?lang=en')).toBe('<script nonce="__CSP_NONCE__" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>');
   });
 
   it('본문이 충분한 페이지에서만 자동 광고를 허용한다', () => {
+    expect(hasPublisherContent('/?lang=ja')).toBe(true);
     expect(hasPublisherContent('/how-it-works?lang=en')).toBe(true);
     expect(hasPublisherContent('/compare')).toBe(true);
     expect(hasPublisherContent('/guide/rome.html')).toBe(true);
-    for (const path of ['/', '/about', '/guides', '/privacy', '/terms', '/404.html']) {
+    for (const path of ['/about', '/guides', '/privacy', '/terms', '/404.html']) {
       expect(hasPublisherContent(path)).toBe(false);
     }
   });

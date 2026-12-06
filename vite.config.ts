@@ -6,6 +6,7 @@ import { supportedCurrencyCount } from './src/core/rates/static';
 import { SITE_PAGES, adsTxt, escapeHtml, notFoundHtml, adsenseMeta, adsenseScript, headTags, infoFallbackHtml, normalizeSite, pageHtml, replaceFallback, robotsTxt, rssXml, sitemapXml, llmsTxt } from './scripts/site-files';
 import { ko } from './src/i18n/ko';
 import { guidePath } from './src/core/guide';
+import { buildHomeReferenceData } from './src/core/home-reference';
 import { cities, dataDate, dataMeta, extras, foods, memos, samples } from './src/data';
 import { PRIVACY_EFFECTIVE, TERMS_EFFECTIVE } from './src/ui/policy';
 import { KEYWORDS } from './src/core/model-config';
@@ -14,7 +15,7 @@ const MODEL_TAX_EXCLUDED = KEYWORDS.taxExcluded;
 
 /**
  * SEO·광고 보조 파일. SITE_URL(예: https://example.com)이 있으면 canonical·hreflang·og:url 과 sitemap.xml,
- * ADSENSE_PUBLISHER_ID 가 있으면 ads.txt, 모든 페이지의 소유권 확인 메타 태그와 표준 AdSense 스크립트를 만든다.
+ * ADSENSE_PUBLISHER_ID 가 있으면 ads.txt, 모든 페이지의 소유권 메타 태그와 콘텐츠 페이지용 AdSense 스크립트를 만든다.
  * 없으면 robots.txt 만 만든다(값을 지어내지 않는다). 소개·개인정보처리방침 정적 HTML 에는 화면과 같은 전문을 넣는다.
  */
 const seo = (siteUrl: string | undefined, publisherId: string | undefined, contactEmail: string | undefined): Plugin => {
@@ -36,10 +37,16 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
   };
   return {
     name: 'seo-files',
+    resolveId(id) {
+      return id === 'virtual:home-reference' ? '\0virtual:home-reference' : null;
+    },
+    load(id) {
+      if (id !== '\0virtual:home-reference') return null;
+      return `export const homeReference = ${JSON.stringify(buildHomeReferenceData(cities, samples, extras, guideData.refDate))};`;
+    },
     transformIndexHtml(html, ctx) {
       const page = SITE_PAGES.find((p) => ctx.filename.endsWith(p.file)) ?? SITE_PAGES[0]!;
-      const adsScript = adsenseScript(publisherId, page.path);
-      const tags = [...(site ? headTags(site, page) : []), ...(adsMeta ? [adsMeta] : []), ...(adsScript ? [adsScript] : [])];
+      const tags = [...(site ? headTags(site, page) : []), ...(adsMeta ? [adsMeta] : [])];
       const withInfo = infoHtml[page.file] ? replaceFallback(html, infoHtml[page.file]!) : html;
       const withTags = tags.length ? withInfo.replace('</head>', `    ${tags.join('\n    ')}\n  </head>`) : withInfo;
       // Worker가 HTML 응답마다 임의 nonce로 교체한다. 빌드 시점 고정 nonce는 사용하지 않는다.
@@ -56,16 +63,18 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
         if (site) this.emitFile({ type: 'asset', fileName: 'llms.txt', source: llmsTxt(site, cities.map((c) => ({ path: guidePath(c.id), name: c.nameEn, country: c.countryEn })), guideData.updated) });
         const index = bundle['index.html'];
         if (index?.type !== 'asset' || typeof index.source !== 'string') return;
+        const baseIndexHtml = index.source;
+        index.source = addPageAdsScript(baseIndexHtml, '/');
         const data = guideData;
         if (site) {
           const rssItems = [guideIndexMeta(data), methodPageMeta(data), comparePageMeta(data), ...cities.map((c) => guidePageMeta(c, data))].map((m) => ({ title: m.title, path: m.path, description: m.description }));
           this.emitFile({ type: 'asset', fileName: 'rss.xml', source: rssXml(site, rssItems, data.updated) });
         }
-        this.emitFile({ type: 'asset', fileName: 'guides.html', source: addPageAdsScript(pageHtml(index.source, guideIndexMeta(data), site), '/guides') });
-        this.emitFile({ type: 'asset', fileName: 'how-it-works.html', source: addPageAdsScript(pageHtml(index.source, methodPageMeta(data), site), '/how-it-works') });
-        this.emitFile({ type: 'asset', fileName: 'compare.html', source: addPageAdsScript(pageHtml(index.source, comparePageMeta(data), site), '/compare') });
+        this.emitFile({ type: 'asset', fileName: 'guides.html', source: addPageAdsScript(pageHtml(baseIndexHtml, guideIndexMeta(data), site), '/guides') });
+        this.emitFile({ type: 'asset', fileName: 'how-it-works.html', source: addPageAdsScript(pageHtml(baseIndexHtml, methodPageMeta(data), site), '/how-it-works') });
+        this.emitFile({ type: 'asset', fileName: 'compare.html', source: addPageAdsScript(pageHtml(baseIndexHtml, comparePageMeta(data), site), '/compare') });
         for (const c of cities) {
-          this.emitFile({ type: 'asset', fileName: 'guide/' + c.id + '.html', source: addPageAdsScript(pageHtml(index.source, guidePageMeta(c, data), site), guidePath(c.id)) });
+          this.emitFile({ type: 'asset', fileName: 'guide/' + c.id + '.html', source: addPageAdsScript(pageHtml(baseIndexHtml, guidePageMeta(c, data), site), guidePath(c.id)) });
         }
         // 영어·일본어 정적 HTML(같은 주소 ?lang=en|ja 로 Worker 가 골라 보낸다). /_l/ 는 직접 열 수 없다
         for (const lang of ['en', 'ja'] as const) {
@@ -81,13 +90,14 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
           ];
           for (const p of info) {
             const ld = p.file === 'index.html' ? appLd : pageLd(p.title, p.description, p.file === 'about.html' ? 'AboutPage' : 'WebPage');
-            this.emitFile({ type: 'asset', fileName: `_l/${lang}/${p.file}`, source: pageHtml(index.source, { title: p.title, description: p.description, path: p.path, lang, ld, fallbackHtml: p.html }, site) });
+            const localizedHtml = pageHtml(baseIndexHtml, { title: p.title, description: p.description, path: p.path, lang, ld, fallbackHtml: p.html }, site);
+            this.emitFile({ type: 'asset', fileName: `_l/${lang}/${p.file}`, source: addPageAdsScript(localizedHtml, p.path) });
           }
-          this.emitFile({ type: 'asset', fileName: `_l/${lang}/guides.html`, source: pageHtml(index.source, guideIndexMeta(data, lang), site) });
-          this.emitFile({ type: 'asset', fileName: '_l/' + lang + '/how-it-works.html', source: addPageAdsScript(pageHtml(index.source, methodPageMeta(data, lang), site), '/how-it-works') });
-          this.emitFile({ type: 'asset', fileName: '_l/' + lang + '/compare.html', source: addPageAdsScript(pageHtml(index.source, comparePageMeta(data, lang), site), '/compare') });
+          this.emitFile({ type: 'asset', fileName: `_l/${lang}/guides.html`, source: pageHtml(baseIndexHtml, guideIndexMeta(data, lang), site) });
+          this.emitFile({ type: 'asset', fileName: '_l/' + lang + '/how-it-works.html', source: addPageAdsScript(pageHtml(baseIndexHtml, methodPageMeta(data, lang), site), '/how-it-works') });
+          this.emitFile({ type: 'asset', fileName: '_l/' + lang + '/compare.html', source: addPageAdsScript(pageHtml(baseIndexHtml, comparePageMeta(data, lang), site), '/compare') });
           for (const c of cities) {
-            this.emitFile({ type: 'asset', fileName: '_l/' + lang + '/guide/' + c.id + '.html', source: addPageAdsScript(pageHtml(index.source, guidePageMeta(c, data, lang), site), guidePath(c.id)) });
+            this.emitFile({ type: 'asset', fileName: '_l/' + lang + '/guide/' + c.id + '.html', source: addPageAdsScript(pageHtml(baseIndexHtml, guidePageMeta(c, data, lang), site), guidePath(c.id)) });
           }
         }
         this.emitFile({ type: 'asset', fileName: '404.html', source: notFoundHtml(escapeHtml) });

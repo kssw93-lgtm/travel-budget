@@ -6,6 +6,7 @@ import { cityGuide, guidePath } from '../src/core/guide';
 import { airportBoardingMapUrl, airportBoardingQueries, airportDirectionsUrl, airportFareRows, airportOrigins, airportPlannerUrl } from '../src/core/airport-directions';
 import { convertAmount, costComparison, formatCompareMoney } from '../src/core/compare';
 import { methodExample } from '../src/core/method';
+import { buildHomeReferenceData } from '../src/core/home-reference';
 import { localPaymentRules } from '../src/core/local-payment';
 import { airportTaxiFares } from '../src/data/airport-taxis';
 import { STATIC_RATES } from '../src/core/rates/static';
@@ -301,6 +302,7 @@ function grouped(list: City[], lang: Lang): Array<[string, City[]]> {
   const map = new Map<string, City[]>();
   for (const c of list) map.set(countryLabel(c, lang), [...(map.get(countryLabel(c, lang)) ?? []), c]);
   return [...map.entries()]
+    .filter(([, cities]) => cities.length > 0)
     .sort(([a], [b]) => a.localeCompare(b, lang))
     .map(([k, v]) => [k, v.sort((a, b) => cityLabel(a, lang).localeCompare(cityLabel(b, lang), lang))]);
 }
@@ -388,9 +390,33 @@ export function methodPageMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
   };
 }
 
-/** 정적 홈 본문은 React 화면과 같은 안내를 사용해 검색·비활성 JS 방문자에게도 같은 정보를 제공한다. */
+/** 홈 본문은 React 화면과 같은 수치·안내를 포함해 검색·비활성 JS 방문자에게도 같은 정보를 제공한다. */
 export function homeFallbackHtml(d: GuideData, lang: Lang = 'ko'): string {
   const t = MSG[lang];
+  const reference = buildHomeReferenceData(d.cities, d.samples, d.extras, d.refDate);
+  const money = (amount: number, currency: string) => formatMoney(amount, currency, LOCALE[lang]);
+  const range = (value: { min: number; max: number }, currency: string) =>
+    value.min === value.max ? money(value.min, currency) : `${money(value.min, currency)}–${money(value.max, currency)}`;
+  const tableRows = reference.rows.map((row) =>
+    `<tr data-home-city="${e(row.cityId)}"><th scope="row"><a href="${e(guidePath(row.cityId))}?lang=${lang}">${e(row.cityName[lang])}</a></th>` +
+    `<td>${e(range(row.food, row.currency))}</td><td>${e(range(row.transport, row.currency))}</td>` +
+    `<td><a class="ext" href="${e(row.attraction.sourceUrl)}" target="_blank" rel="noopener noreferrer">${e(row.attraction.name[lang])}<span class="sr-only"> ${e(t.foods.newWindow)}</span></a> · ${e(range(row.attraction.price, row.currency))}</td>` +
+    `<td><strong>${e(range(row.total, row.currency))}</strong></td></tr>`,
+  ).join('');
+  const example = reference.tripExample;
+  const tripExample = example
+    ? `<section class="card prose home-trip-example" data-testid="home-trip-example"><h2>${e(fill(t.home.tripExampleTitle, { city: example.cityName[lang] }))}</h2>` +
+      `<p>${e(fill(t.home.tripExampleLead, { nights: example.nights, days: example.days, adults: example.adults, date: example.refDate }))}</p>` +
+      `<table><thead><tr><th>${e(t.home.tripExampleItem)}</th><th>${e(t.home.tripExampleAmount)}</th></tr></thead><tbody>` +
+      `<tr><th scope="row">${e(t.home.tripExampleFood)}</th><td>${e(range(example.food, example.currency))}</td></tr>` +
+      `<tr><th scope="row">${e(t.home.tripExampleTransport)}</th><td>${e(range(example.transport, example.currency))}</td></tr>` +
+      `<tr><th scope="row">${e(t.home.tripExampleBuffer)}</th><td>${e(range(example.contingency, example.currency))}</td></tr>` +
+      `<tr><th scope="row">${e(t.home.tripExampleTotal)}</th><td><strong>${e(range(example.total, example.currency))}</strong></td></tr></tbody></table>` +
+      `<p><a href="${e(localizedPagePath('/', lang))}?lang=${lang}&amp;city=${e(example.cityId)}&amp;date=${e(example.refDate)}&amp;nights=${example.nights}&amp;adults=${example.adults}&amp;style=standard">${e(t.home.tripExampleLink)}</a></p></section>`
+    : '';
+  const faqs = `<section class="card prose home-faq" aria-labelledby="home-faq-title" data-testid="home-faq"><h2 id="home-faq-title">${e(t.home.faqTitle)}</h2>` +
+    t.home.faqs.map((item) => `<details><summary>${e(item.question)}</summary><p>${e(item.answer)}</p></details>`).join('') +
+    '</section>';
   return [
     '<h1>' + e(t.home.title) + '</h1>',
     '<p>' + e(t.home.lead) + '</p>',
@@ -398,5 +424,12 @@ export function homeFallbackHtml(d: GuideData, lang: Lang = 'ko'): string {
     '<p>' + e(t.home.evidenceLead) + '</p>',
     '<ul>' + t.home.evidenceItems.map((item) => '<li>' + e(item) + '</li>').join('') + '</ul>',
     '<p><a href="/how-it-works?lang=' + lang + '">' + e(t.home.methodLink) + '</a> · <a href="/guides?lang=' + lang + '">' + e(fill(t.home.guidesLink, { n: d.cities.length })) + '</a></p>',
+    '<section class="card prose home-reference" aria-labelledby="home-reference-title" data-testid="home-reference">',
+    '<h2 id="home-reference-title">' + e(t.home.referenceTitle) + '</h2>',
+    '<p>' + e(fill(t.home.referenceLead, { date: reference.refDate })) + '</p>',
+    '<div class="table-wrap home-reference-table"><table><thead><tr><th scope="col">' + e(t.home.referenceCity) + '</th><th scope="col">' + e(t.home.referenceFood) + '</th><th scope="col">' + e(t.home.referenceTransport) + '</th><th scope="col">' + e(t.home.referenceAttraction) + '</th><th scope="col">' + e(t.home.referenceTotal) + '</th></tr></thead><tbody>' + tableRows + '</tbody></table></div>',
+    '</section>',
+    tripExample,
+    faqs,
   ].join('\n');
 }

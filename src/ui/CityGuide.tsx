@@ -45,7 +45,7 @@ export function GuideIndex({ go }: { go: Go }) {
   const groups = cityGroups(
     cities.filter((c) => matchCity(c, query)),
     lang,
-  );
+  ).filter((group) => group.items.length > 0);
   return (
     <article className="card prose" data-testid="guides">
       <h1 tabIndex={-1}>{g.indexTitle}</h1>

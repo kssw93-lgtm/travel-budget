@@ -63,6 +63,10 @@ main:focus, h1:focus, h2:focus { outline: none; }
 /* 앵커 이동 시 고정 머리글에 제목이 가리지 않게 */
 h2[id] { scroll-margin-top: 72px; }
 .more { margin: .5rem 0 0; font-size: .92rem; }
+.home-reference-table table { min-width: 46rem; }
+.home-faq details { border-top: 1px solid var(--line); padding: 12px 0; }
+.home-faq details:last-child { border-bottom: 1px solid var(--line); }
+.home-faq details p { margin: 8px 0 0; }
 /* 광고 자리: 내용이 없으면 화면과 레이아웃에서 숨기고, 채워지면 일반 문서 흐름 안에 표시한다. 고정·오버레이는 쓰지 않는다. */
 /* placeholder: 숨김. filled: 실제 광고가 들어오면 레일은 광고 높이에 맞춰 늘어난다(아래 규칙) */
 .ad-slot { border: 1px dashed var(--line); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: .72rem; letter-spacing: .04em; overflow: hidden; }

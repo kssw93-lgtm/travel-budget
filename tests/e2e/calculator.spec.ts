@@ -91,12 +91,13 @@ test.describe('계산기 핵심 흐름', () => {
     await expect(page.getByTestId('rates-info')).toContainText('2026-11-27');
     await expect(page.getByTestId('rates-info')).toContainText('ECB');
 
-    // 계산기 화면은 도구 화면이므로 AdSense 자동 광고 코드를 싣지 않는다.
+    // 홈은 정적 HTML부터 AdSense 표준 스크립트를 싣지만 빈 광고 슬롯은 숨긴다.
     for (const slot of ['rail-left', 'rail-right', 'inline-results']) {
       await expect(page.locator(`[data-ad-slot="${slot}"]`)).toHaveCount(1);
       await expect(page.locator(`[data-ad-slot="${slot}"]`)).toBeHidden();
     }
-    expect(await page.locator('script[src*="googlesyndication"]').count()).toBe(0);
+    expect(await page.locator('script[src*="googlesyndication"]').count()).toBe(1);
+    await expect(page.locator('head script[src*="adsbygoogle.js?client=ca-pub-8704899603701516"]')).toHaveCount(1);
     expect(await page.locator('script[src*="googletagmanager"], script[src*="doubleclick"], ins.adsbygoogle').count()).toBe(0);
 
     // 계산 결과 화면에는 물가표·현지 비용 메모를 두지 않는다(자료는 계산에만 쓴다)
@@ -305,7 +306,9 @@ test.describe('사이트 소개·개인정보처리방침', () => {
     await expect(page.getByTestId('about')).toContainText('가격은 어디에서 오나요');
     await page.getByRole('navigation').getByRole('link', { name: '계산기' }).click();
     await expect(page).toHaveURL(/127\.0\.0\.1:4173\/\?lang=ko/);
-    await page.getByRole('contentinfo').getByRole('link', { name: '개인정보처리방침' }).click();
+    const privacyLink = page.getByRole('contentinfo').getByRole('link', { name: '개인정보처리방침' });
+    await privacyLink.focus();
+    await page.keyboard.press('Enter');
     await expect(page).toHaveURL(/\/privacy\?lang=ko$/);
     const privacy = page.getByTestId('privacy');
     await expect(privacy).toContainText('2026-11-17');
@@ -372,7 +375,9 @@ test.describe('관광지 입장료 선택·현지 물가', () => {
   test('입장료 목록은 성인·아동 요금, 변동 범위, 재검증 표시와 출처를 보여준다', async ({ page }) => {
     await mockRates(page);
     await page.goto('/?lang=en&city=london&date=2026-11-04&nights=3&adults=1&children=0&style=standard&cur=USD');
-    await page.getByTestId('attractions').locator('summary').click();
+    const summary = page.getByTestId('attractions').locator('summary');
+    await summary.focus();
+    await page.keyboard.press('Enter');
     const eye = page.locator('[data-attraction="LON-AT-003"]');
     await expect(eye).toContainText('Adult £29.00 ~ £39.00');
     await expect(eye).toContainText('Child £26.00 ~ £35.00');

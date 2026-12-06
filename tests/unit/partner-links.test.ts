@@ -1,7 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { hasCitySpecificPartnerLink, tripPartnerLink } from '../../src/data/partner-links';
+import { affiliateLinksEnabled, hasCitySpecificPartnerLink, tripPartnerLink } from '../../src/data/partner-links';
 
 describe('Trip.com 숙소 제휴 링크', () => {
+  it('제휴 링크는 VITE_TRIP_AFFILIATE_LINKS_ENABLED=true 일 때만 켠다', () => {
+    expect(affiliateLinksEnabled(undefined)).toBe(false);
+    expect(affiliateLinksEnabled('false')).toBe(false);
+    expect(affiliateLinksEnabled('true')).toBe(true);
+  });
+
   it.each([
     ['tokyo', 'tokyo-hotels-list-228'],
     ['london', 'london-hotels-list-338'],

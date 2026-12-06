@@ -82,7 +82,7 @@ export function checkAdsenseReady(dir: string): CheckResult[] {
   const misplacedAdsScript = all.filter((f) => !hasPublisherContent(pagePath(f)) && html[f]?.includes(adsScript));
   add(
     missingAdsScript.length === 0 && misplacedAdsScript.length === 0 && eligible.length > 0,
-    '자동 광고 스크립트가 계산 방법·비교·도시 가이드 본문에만 있음',
+    '자동 광고 스크립트가 홈·계산 방법·비교·도시 가이드 본문에만 있음',
     '본문 페이지 누락: ' + missingAdsScript.join(', ') + '; 도구·탐색 페이지에 포함됨: ' + misplacedAdsScript.join(', ') + ' — 페이지별 광고 범위를 확인하세요.',
   );
 

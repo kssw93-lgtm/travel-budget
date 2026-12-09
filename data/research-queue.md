@@ -1083,6 +1083,172 @@
 | KNZ-AT-801 | 가나자와 | 가나자와성 공원 | 0 JPY | A | 예 | 재검증 | [이시카와현 가나자와성·겐로쿠엔 관리사무소 공식](https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/info/open.php) |
 | BER-AT-801 | 베를린 | 테러의 지형 문서센터 | 0 EUR | A | 예 | 재검증 | [테러의 지형 문서센터 공식 사이트](https://www.topographie.de/en/) |
 | CHI-AT-801 | 시카고 | 링컨 파크 동물원 | 0 USD | A | 예 | 재검증 | [링컨 파크 동물원 공식 사이트](https://www.lpzoo.org/) |
+| GLA-AT-801 | 글래스고 | 켈빙그로브 미술관·박물관 | 0 GBP | A | 예 | 재검증 | [글래스고 라이프 켈빙그로브 공식](https://www.glasgowlife.org.uk/museums/venues/kelvingrove-art-gallery-and-museum) |
+| GLA-FD-501 | 글래스고 | 풀치넬라 2코스 런치 | 12.95 GBP | A | 예 | 재검증, 세금·서비스료 별도 | [풀치넬라 글래스고 공식 런치 메뉴](https://www.pulcinella.co.uk/lunch-menu) |
+| GLA-FD-502 | 글래스고 | 디슘 글래스고 스위프트 바이탤리티 런치 | 15 GBP | A | 예 | 재검증 | [디슘 글래스고 공식 런치 세트 메뉴](https://www.dishoom.com/menu/lunch-set-menu-glasgow/) |
+| GLA-FD-503 | 글래스고 | 로야 3 마즈 메제 런치 | 18.95 GBP | A | 예 | 재검증 | [로야 글래스고 공식 익스프레스 런치](https://www.royarestaurant.co.uk/express-lunch-glasgow) |
+| GLA-FD-504 | 글래스고 | 보시 글래스고 2플레이트 런치 | 19 GBP | A | 예 | 재검증 | [보시 글래스고 공식 런치 메뉴(PDF)](https://bothyglasgow.co.uk/menu/bothy-glasgow-lunch-menu.pdf) |
+| GLA-FD-505 | 글래스고 | 호텔 뒤 뱅 2코스 런치 | 36.95 GBP | A | 예 | 재검증 | [호텔 뒤 뱅 글래스고 공식 레스토랑 메뉴](https://www.hotelduvin.com/locations/glasgow/the-restaurant/menus/) |
+| BNA-FD-501 | 내슈빌 | 레즈 핫치킨 치킨 샌드위치 (단품) | 11 USD | A | 예 | 재검증, 세금·서비스료 별도 | [레즈 핫치킨 공식 메뉴](https://redshotchicken.com/menu/) |
+| BNA-FD-502 | 내슈빌 | 레즈 핫치킨 스낵 박스 텐더 | 12 USD | A | 예 | 재검증, 세금·서비스료 별도 | [레즈 핫치킨 공식 메뉴](https://redshotchicken.com/menu/) |
+| BNA-FD-503 | 내슈빌 | 레즈 핫치킨 치킨 샌드위치 세트 | 16 USD | A | 예 | 재검증, 세금·서비스료 별도 | [레즈 핫치킨 공식 메뉴](https://redshotchicken.com/menu/) |
+| BNA-FD-504 | 내슈빌 | 더 로우 핫치킨 샌드위치 | 16.99 USD | A | 예 | 재검증, 세금·서비스료 별도 | [더 로우 키친 앤 펍 내슈빌 공식 메뉴](https://www.therownashville.com/items/hot-chicken-sandwich) |
+| BNA-FD-505 | 내슈빌 | 아메리고 파스타 앤 샐러드 | 13 USD | A | 예 | 재검증, 세금·서비스료 별도 | [아메리고 내슈빌 공식 런치 메뉴](https://amerigo.net/nashville/menu/lunch/) |
+| MSY-FD-501 | 뉴올리언스 | 마더스 페르디 스페셜 하프 | 11 USD | A | 예 | 재검증, 세금·서비스료 별도 | [마더스 레스토랑 공식 메뉴(PDF)](https://mothersrestaurant.net/wp-content/uploads/2026/09/Mothers_Menu_Aug_2026.pdf) |
+| MSY-FD-502 | 뉴올리언스 | 버번 하우스 프라이드 슈림프 포보이 | 14 USD | A | 예 | 재검증, 세금·서비스료 별도 | [버번 하우스 공식 런치 메뉴](https://www.bourbonhouse.com/menu/lunch/) |
+| MSY-FD-503 | 뉴올리언스 | 나폴레옹 하우스 앨리게이터 소시지 포보이 | 14.5 USD | A | 예 | 재검증, 세금·서비스료 별도 | [나폴레옹 하우스 공식 메인 메뉴](https://www.napoleonhouse.com/main-menu/) |
+| MSY-FD-504 | 뉴올리언스 | 마더스 슈림프 포보이 | 16 USD | A | 예 | 재검증, 세금·서비스료 별도 | [마더스 레스토랑 공식 홈페이지 메뉴](https://mothersrestaurant.net/) |
+| MSY-FD-505 | 뉴올리언스 | 맘보스 클래식 치즈버거 | 17 USD | A | 예 | 재검증, 세금·서비스료 별도 | [맘보스 뉴올리언스 공식 메뉴](https://www.mambosnola.com/menus/) |
+| DLI-FD-501 | 달랏 | 트윈 빈스 팜 돼지고기 조림 정식 | 110000 VND | A | 예 | 재검증 | [트윈 빈스 팜 달랏 공식 메뉴](https://twinbeansfarm.com/food/) |
+| DLI-FD-502 | 달랏 | 봉봉방 반쎄오 튀김 | 120000 VND | A | 예 | 재검증 | [봉봉방 달랏 공식 메뉴](https://bongbang.vn/menu/text) |
+| DLI-FD-503 | 달랏 | 짬 중 칠 해산물 볶음밥 | 120000 VND | A | 예 | 재검증 | [짬 중 칠 달랏 공식 메뉴](https://tramdungchill.vn/menu.html) |
+| DLI-FD-504 | 달랏 | 봉봉방 철갑상어 국수 | 130000 VND | A | 예 | 재검증 | [봉봉방 달랏 공식 메뉴](https://bongbang.vn/menu/text) |
+| DLI-FD-505 | 달랏 | 트윈 빈스 팜 점심 세트 | 150000 VND | A | 예 | 재검증 | [트윈 빈스 팜 달랏 공식 메뉴](https://twinbeansfarm.com/food/) |
+| DLI-FD-506 | 달랏 | 소셜하우스 달랏 소호 빅 브렉퍼스트 | 150000 VND | A | 예 | 재검증 | [소셜하우스 달랏 공식 메뉴](https://socialhousedalat.com/vi/menu/) |
+| LUC-FD-501 | 루체른 | 르 피아프 데일리 점심메뉴 | 22 CHF | A | 예 | 재검증 | [레스토랑 르 피아프 뤼체른 공식 점심메뉴](https://www.lepiaf-luzern.ch/menu/mittagsmenu/) |
+| LUC-FD-502 | 루체른 | 호텔 레스토랑 안커 점심메뉴 | 22.9 CHF | A | 예 | 재검증 | [호텔 레스토랑 안커 뤼체른 공식 식사 페이지](https://www.hotel-restaurant-anker.ch/essen) |
+| LUC-FD-503 | 루체른 | 라트하우스 브로이어라이 타게스텔러 | 23 CHF | A | 예 | 재검증 | [라트하우스 브로이어라이 뤼체른 공식 주간메뉴](https://www.rathausbrauerei.ch/de/wochenmenu/) |
+| LUC-FD-504 | 루체른 | 라트하우스 브로이어라이 점심메뉴 | 25 CHF | A | 예 | 재검증 | [라트하우스 브로이어라이 뤼체른 공식 주간메뉴](https://www.rathausbrauerei.ch/de/wochenmenu/) |
+| LUC-FD-505 | 루체른 | 레스토랑 오푸스 비즈니스런치 메뉴1 | 23.9 CHF | A | 예 | 재검증 | [레스토랑 오푸스 뤼체른 공식 미타크스메뉴](https://www.restaurant-opus.ch/preiswerte-mittagsmenues-business-lunch) |
+| LUC-FD-506 | 루체른 | 빌덴 만 2코스 점심메뉴 | 28 CHF | A | 예 | 재검증 | [호텔 빌덴 만 뤼체른 공식 점심 카르테(PDF)](https://www.wilden-mann.ch/pdf/essen/Mittagsmenue.pdf) |
+| LVP-FD-501 | 리버풀 | 이즈가라 런치 세트 2코스 | 16.5 GBP | A | 예 | 재검증 | [이즈가라 리버풀 공식 런치 세트](https://www.izgaraliverpool.co.uk/) |
+| LVP-FD-502 | 리버풀 | 마투 2코스 런치 | 16.95 GBP | A | 조건부 | 조건부, 재검증 | [마투 리버풀 공식 런치 메뉴](https://www.matou.co.uk/lunch-menu-liverpool) |
+| LVP-FD-503 | 리버풀 | 루냐 런치 딜 3타파스 | 18 GBP | A | 예 | 재검증 | [루냐 리버풀 공식 아 라 카르테 메뉴](https://lunya.co.uk/a-la-carte-menu-lunya-hanover-street/) |
+| LVP-FD-504 | 리버풀 | 비스트로 프랑 세트 런치 2코스 | 19.5 GBP | A | 예 | 재검증 | [비스트로 프랑 리버풀 공식 메뉴](https://bistrofranc.co.uk/dine) |
+| LVP-FD-505 | 리버풀 | 솔트 하우스 3플레이트 런치 | 20.95 GBP | A | 예 | 재검증, 세금·서비스료 별도 | [솔트 하우스 타파스 리버풀 공식 런치 메뉴(PDF)](https://salthousetapas.co.uk/wp-content/uploads/2026/10/Liverpool-A4-LUNCH_SEP26_v1.pdf) |
+| MAN-FD-501 | 맨체스터 | 디슘 스위프트 바이탤리티 런치 | 15 GBP | A | 예 | 재검증 | [디슘 맨체스터 공식 런치 세트 메뉴](https://www.dishoom.com/menu/lunch-set-menu-manchester/) |
+| MAN-FD-502 | 맨체스터 | 앨버트 셰드 2코스 런치 | 16.5 GBP | A | 예 | 재검증, 세금·서비스료 별도 | [앨버트 셰드 맨체스터 공식 런치 메뉴](https://alberts-restaurants.com/shed/) |
+| MAN-FD-503 | 맨체스터 | 톱스 뷔페 금요일 런치 | 17.95 GBP | A | 예 | 재검증, 세금·서비스료 별도 | [톱스 레스토랑 맨체스터 공식 가격 페이지](https://www.tops-restaurants.co.uk/prices/) |
+| MAN-FD-504 | 맨체스터 | 더 컷 앤 크래프트 1코스 런치 | 19 GBP | A | 예 | 재검증 | [더 컷 앤 크래프트 맨체스터 공식 런치 메뉴](https://www.thecutandcraft.co.uk/manchester/lunch/) |
+| MAN-FD-505 | 맨체스터 | 마레이 평일 런치 | 20.95 GBP | A | 예 | 재검증 | [마레이 맨체스터 공식 예약 페이지](https://maray.co.uk/book/manchester/) |
+| WAW-AT-801 | 바르샤바 | 바지엔키 왕립공원 | 0 PLN | A | 예 | 재검증 | [바지엔키 왕립박물관 공식](https://lazienki-krolewskie.pl/pl/zwiedzanie/godziny-otwarcia) |
+| WAW-FD-501 | 바르샤바 | 파르샤바 피에로기 루스키에 8개 | 25.9 PLN | A | 예 | 재검증 | [피에로가르니아 파르샤바 공식 메뉴](https://farszawa.pl/pl/menu) |
+| WAW-FD-502 | 바르샤바 | 카차 네오비스트로 감자전 | 35 PLN | A | 예 | 재검증 | [카차 네오비스트로 공식 메뉴](https://www.kaczaneobistro.pl/menu/) |
+| WAW-FD-503 | 바르샤바 | 바닐리오바 고기 피에로기 8개 | 36 PLN | A | 예 | 재검증 | [레스토랑 바닐리오바 공식 메뉴](https://www.waniliowa.pl/restauracja/waniliowa-2) |
+| WAW-FD-504 | 바르샤바 | 카차 네오비스트로 소고기·오리 피에로기 | 42 PLN | A | 예 | 재검증 | [카차 네오비스트로 공식 메뉴](https://www.kaczaneobistro.pl/menu/) |
+| WAW-FD-505 | 바르샤바 | 레스토랑 폴카 수제 피에로기 | 49 PLN | A | 예 | 재검증 | [레스토랑 폴카 바르샤바 공식 메뉴](https://warszawa.restauracjapolka.pl/menu) |
+| VAL-AT-801 | 발렌시아 | 투리아 정원(옛 강바닥 공원) | 0 EUR | A | 예 | 재검증 | [발렌시아시 공식 인포시우다드](https://www.valencia.es/es/-/infociudad-jard%C3%8Dn-del-turia.-tramo-vii) |
+| VAL-FD-501 | 발렌시아 | 엘 포르캇 메뉴 델 디아 | 20 EUR | A | 예 | 재검증 | [레스토랑 엘 포르캇 공식 메뉴](https://elforcat.com/es/menus) |
+| VAL-FD-502 | 발렌시아 | 아테네오 평일 메뉴 델 디아 | 19.5 EUR | A | 예 | 재검증 | [레스토랑 아테네오 공식 메뉴 델 디아](https://ateneorestaurant.com/menu-del-dia) |
+| VAL-FD-503 | 발렌시아 | 푸에르타 데 이에로 메뉴 델 디아 1 | 15 EUR | A | 예 | 재검증 | [레스토랑 푸에르타 데 이에로 공식 홈페이지](https://restaurantepuertadehierro.com/) |
+| VAL-FD-504 | 발렌시아 | LIA 발렌시아 메뉴 메디오디아 | 14.9 EUR | A | 예 | 재검증 | [LIA 발렌시아 공식 메뉴 디아리오](https://www.liavalencia.es/menu-diario/) |
+| VAL-FD-505 | 발렌시아 | KASTA 메뉴 메디오디아 | 17 EUR | A | 예 | 재검증 | [KASTA 발렌시아 공식 카르타](https://kastarte-valencia.es/carta/) |
+| VAL-FD-506 | 발렌시아 | 아트모스페르 평일 메뉴 델 디아 | 29 EUR | A | 예 | 재검증 | [레스토랑 아트모스페르 공식 메뉴 델 디아](https://restauranteatmosphere.es/menu-del-dia/) |
+| YYJ-FD-501 | 빅토리아 | 페리스 런치 스페셜 | 15 CAD | A | 예 | 재검증 | [페리스 오이스터바 빅토리아 공식 메뉴](https://www.ferrisoysterbar.com/menu) |
+| YYJ-FD-502 | 빅토리아 | 반타이 런치 팟타이 | 15 CAD | A | 예 | 재검증 | [반타이 다운타운 빅토리아 공식 메뉴](https://baanthaiwokandbar.ca/menu/downtown-victoria/) |
+| YYJ-FD-503 | 빅토리아 | 올드 스파게티 팩토리 런치 라자냐 | 15.95 CAD | A | 예 | 재검증 | [올드 스파게티 팩토리 빅토리아 공식 메뉴](https://oldspaghettifactory.ca/locations/victoria/) |
+| YYJ-FD-504 | 빅토리아 | 파트 앤 파슬 차드 브로콜리 샌드위치 | 17 CAD | A | 예 | 재검증 | [파트 앤 파슬 빅토리아 공식 런치 메뉴](https://www.partandparcel.ca/lunch) |
+| YYJ-FD-505 | 빅토리아 | 패덤 클럽하우스 | 27 CAD | A | 예 | 재검증 | [패덤 빅토리아 공식 푸드 메뉴](https://www.fathomvictoria.com/food) |
+| BIO-FD-501 | 빌바오 | 라 루다 메뉴 델 디아 | 14.9 EUR | A | 예 | 재검증 | [라 루다 빌바오 공식 메뉴](https://www.larudabilbao.es/menus/) |
+| BIO-FD-502 | 빌바오 | 카스코 평일 메뉴 델 디아 | 16 EUR | A | 예 | 재검증 | [레스토랑 카스코 빌바오 공식 메뉴](https://restaurantekasko.com/menus-del-dia/) |
+| BIO-FD-503 | 빌바오 | 바초키 레칼데 메뉴 델 디아 | 16.9 EUR | A | 예 | 재검증 | [바초키 레칼데 공식 홈페이지](https://batzokirekalde.eus/) |
+| BIO-FD-504 | 빌바오 | 라루스 메뉴 델 디아 | 18.9 EUR | A | 예 | 재검증 | [라루스 빌바오 공식 메뉴 델 디아](https://www.larruzzbilbao.com/que-comer/menu-del-dia/) |
+| BIO-FD-505 | 빌바오 | 카프리초 데 빌바오 메뉴 델 디아 | 19 EUR | A | 예 | 재검증 | [카프리초 데 빌바오 공식 메뉴 델 디아](https://caprichodebilbao.es/menus/menus-del-dia/) |
+| SAO-FD-501 | 상파울루 | 바르두스 프랑고 필레 정식 | 28 BRL | A | 예 | 재검증 | [바르두스 공식 메뉴](https://www.bardus.com.br/menus) |
+| SAO-FD-502 | 상파울루 | 퀸탈 두 아사두 프랑고 필레 정식 | 33 BRL | A | 예 | 재검증 | [퀸탈 두 아사두 공식 점심 메뉴](https://quintaldoassado.com.br/cardapioalmoco/) |
+| SAO-FD-503 | 상파울루 | 알데아 피카지뉴 | 44.9 BRL | A | 예 | 재검증 | [알데아 쿨리나리아 이베리카 공식 점심 메뉴](https://menu.aldeaculinariaiberica.com.br/menu-almoco/) |
+| SAO-FD-504 | 상파울루 | 토르데시야스 PF 파울리스타 | 49 BRL | A | 예 | 재검증 | [토르데시야스 공식 메뉴](https://www.tordesilhas.com/0000) |
+| SAO-FD-505 | 상파울루 | 카지냐 미네이라 프랑고 아사두 | 49 BRL | A | 예 | 재검증 | [카지냐 미네이라 공식 홈페이지 점심 메뉴](https://www.casinhamineira.com/) |
+| SAN-FD-501 | 샌디에이고 | 바하 베티스 런치 익스프레스 | 9.99 USD | A | 예 | 재검증 | [바하 베티스 샌디에이고 공식 런치 메뉴](https://bajabettyssd.com/more-food/lunch-express/) |
+| SAN-FD-502 | 샌디에이고 | 루페스 미니 타코 5개 | 12 USD | A | 예 | 재검증 | [루페스 샌디에이고 공식 메뉴](https://www.eatlupes.com/menu/san-diego-lunch-dinner/) |
+| SAN-FD-503 | 샌디에이고 | 라 푸엔테 비리아 타코 2개 | 12 USD | A | 예 | 재검증 | [라 푸엔테 힐크레스트 공식 메뉴](https://lafuentehillcrest.com/menu) |
+| SAN-FD-504 | 샌디에이고 | 우디스 바하 피시 타코 | 16 USD | A | 예 | 재검증 | [우디스 퍼시픽 비치 공식 런치·디너 메뉴](https://www.woodyssd.com/lunch-dinner-menu/) |
+| SAN-FD-505 | 샌디에이고 | 푸에블로 크리스피 프라이드 피시 타코 | 19 USD | A | 예 | 재검증 | [푸에블로 퍼시픽 비치 공식 런치 메뉴](https://pueblopb.com/menus/lunch/) |
+| ADL-AT-801 | 애들레이드 | 애들레이드 식물원 | 0 AUD | A | 예 | 재검증 | [사우스오스트레일리아 식물원 공식](https://www.botanicgardens.sa.gov.au/visit/adelaide-botanic-garden/plan-your-visit) |
+| ADL-FD-501 | 애들레이드 | 프랭키스 라비올리 알 포모도로 | 19 AUD | A | 예 | 재검증 | [프랭키스 온 프랭클린 공식 메뉴](https://www.frankiesonfranklin.com.au/menu) |
+| ADL-FD-502 | 애들레이드 | 프랭키스 아말피 산도 | 19 AUD | A | 예 | 재검증 | [프랭키스 온 프랭클린 공식 메뉴](https://www.frankiesonfranklin.com.au/menu) |
+| ADL-FD-503 | 애들레이드 | 라 보카 익스프레스 런치 | 22.5 AUD | A | 예 | 재검증 | [라 보카 바&그릴 애들레이드 공식 런치 메뉴](https://www.laboca.com.au/adelaide/menus/express-lunch/) |
+| ADL-FD-504 | 애들레이드 | 레노스 미트볼 포카치아 | 22 AUD | A | 예 | 재검증 | [레노스 비스트로 공식 메뉴](https://www.renosbistro.com/renos-bistro-menus) |
+| ADL-FD-505 | 애들레이드 | 가르송 블루 프리픽스 2코스 | 55 AUD | A | 예 | 재검증 | [가르송 블루 애들레이드 공식 프리픽스 런치](https://garconbleu.com.au/menus/prix-fixe-lunch-offers/) |
+| YEG-AT-801 | 에드먼턴 | 앨버타 주의회 무료 가이드 투어 | 0 CAD | A | 예 | 재검증 | [앨버타 주의회 공식](https://www.assembly.ab.ca/visit/plan-your-visit) |
+| YEG-FD-501 | 에드먼턴 | 캐니언 그릴 수프 앤 샌드위치 | 12.95 CAD | A | 예 | 재검증 | [캐니언 그릴 에드먼턴 공식 런치 메뉴](https://canyon-grill.ca/lunch/) |
+| YEG-FD-502 | 에드먼턴 | 캐니언 그릴 캐니언 버거 | 14.95 CAD | A | 예 | 재검증 | [캐니언 그릴 에드먼턴 공식 런치 메뉴](https://canyon-grill.ca/lunch/) |
+| YEG-FD-503 | 에드먼턴 | 올드 스파게티 팩토리 런치 스파게티 | 14.95 CAD | A | 예 | 재검증 | [올드 스파게티 팩토리 에드먼턴 다운타운 공식 메뉴](https://oldspaghettifactory.ca/locations/edmonton-downtown/) |
+| YEG-FD-504 | 에드먼턴 | AAA 차이니즈 데일리 런치 스페셜 | 17.95 CAD | A | 예 | 재검증 | [AAA 차이니즈 레스토랑 에드먼턴 공식 메뉴](https://aaachineserestaurant.com/) |
+| YEG-FD-505 | 에드먼턴 | 파드마나디 런치 커리 정식 | 19.95 CAD | A | 예 | 재검증 | [파드마나디 에드먼턴 다운타운 공식 메뉴](https://www.padmanadi.com/downtown?menu=menu) |
+| YEG-FD-506 | 에드먼턴 | 페넥 그릴드 치즈 | 16 CAD | A | 예 | 재검증 | [페넥 키친 앤 바 에드먼턴 공식 런치 메뉴](https://www.fennecyeg.com/lunch) |
+| AUS-FD-501 | 오스틴 | 디케이 마리아 치킨 파히타 타코 런치 | 11.99 USD | A | 예 | 재검증 | [디케이 마리아 텍스멕스 공식 런치 메뉴](https://dkmarias.com/austin-dk-maria-s-legendary-tex-mex-food-menu) |
+| AUS-FD-502 | 오스틴 | 오스틴 카르네 엔 바라 비프 타코 3개 | 12.99 USD | A | 예 | 재검증 | [오스틴 카르네 엔 바라 공식 메뉴](https://www.austintxcarneenvara.com/en/menu) |
+| AUS-FD-503 | 오스틴 | 맷츠 엘 란초 런치 알 파스토르 플레이트 | 13 USD | A | 예 | 재검증 | [맷츠 엘 란초 공식 메뉴](https://mattselrancho.com/menu/) |
+| AUS-FD-504 | 오스틴 | 그린 메스키트 1미트 BBQ 플레이트 | 14.99 USD | A | 예 | 재검증 | [그린 메스키트 BBQ 공식 메뉴](https://thegreenmesquite.com/menu) |
+| AUS-FD-505 | 오스틴 | 프랭클린 브리스킷 샌드위치 | 16 USD | A | 예 | 재검증 | [프랭클린 바비큐 공식 메뉴](https://franklinbbq.com/menu) |
+| YOW-AT-801 | 오타와 | 캐나다 의회 가이드 투어 | 0 CAD | A | 예 | 재검증 | [캐나다 의회 공식 방문 사이트](https://visit.parl.ca/en) |
+| YOW-FD-501 | 오타와 | 카오타이 팟타이 | 20 CAD | A | 예 | 재검증 | [카오타이 오타와 공식 런치 메뉴](https://www.khaothai.ca/menus?menu=lunch-menu) |
+| YOW-FD-502 | 오타와 | 카오타이 콤보2 그린커리 | 24 CAD | A | 예 | 재검증 | [카오타이 오타와 공식 런치 메뉴](https://www.khaothai.ca/menus?menu=lunch-menu) |
+| YOW-FD-503 | 오타와 | 168 스시 뷔페 런치 | 25.95 CAD | A | 예 | 재검증 | [168 스시 뷔페 오타와 공식 메뉴](http://168sushibuffet.ca/menu.asp) |
+| YOW-FD-504 | 오타와 | 스탈링 샌드위치 | 25 CAD | A | 예 | 재검증 | [스탈링 레스토랑 오타와 공식 메뉴](https://www.starlingottawa.ca/menu) |
+| YOW-FD-505 | 오타와 | 조이스 샤토 스매시버거 | 28 CAD | A | 예 | 재검증 | [조이스 오타와(페어몬트 샤토 로리에) 공식 런치 메뉴](https://www.zoesottawa.com/menu/lunch/) |
+| WAS-AT-801 | 워싱턴 D.C. | 스미스소니언 박물관(내셔널 몰) | 0 USD | A | 예 | 재검증 | [스미스소니언 협회 공식](https://www.si.edu/visit/museums) |
+| WAS-FD-501 | 워싱턴 D.C. | 할레오 만체고 치즈 플라우타 | 11 USD | A | 예 | 재검증, 세금·서비스료 별도 | [할레오 워싱턴 D.C. 공식 런치 메뉴](https://www.jaleo.com/menu/lunch-dc/) |
+| WAS-FD-502 | 워싱턴 D.C. | 할레오 트레스 게소스 보카타 | 15 USD | A | 예 | 재검증, 세금·서비스료 별도 | [할레오 워싱턴 D.C. 공식 런치 메뉴](https://www.jaleo.com/menu/lunch-dc/) |
+| WAS-FD-503 | 워싱턴 D.C. | 스테이션4 치킨 알프레도 파스타 | 18 USD | A | 예 | 재검증, 세금·서비스료 별도 | [스테이션4 워싱턴 D.C. 공식 런치 메뉴](https://www.station4dc.com/menu/lunch-menu/) |
+| WAS-FD-504 | 워싱턴 D.C. | 로셀리 치킨 파니노 | 18 USD | A | 예 | 재검증, 세금·서비스료 별도 | [로셀리 워싱턴 D.C. 공식 런치 메뉴](https://www.rossellidc.com/lunch-menu) |
+| WAS-FD-505 | 워싱턴 D.C. | 아멜리 비스트로 런치 프리픽스 | 26 USD | A | 예 | 재검증, 세금·서비스료 별도 | [아멜리 워싱턴 D.C. 공식 런치 메뉴](https://www.ameliewinebar.com/dc/menus/lunch) |
+| WAS-FD-506 | 워싱턴 D.C. | 버번 스테이크 프라임 스테이크 버거 | 28 USD | A | 예 | 재검증, 세금·서비스료 별도 | [버번 스테이크 워싱턴 D.C. 공식 런치 메뉴](https://www.bourbonsteakdc.com/menu/lunch/) |
+| INN-FD-501 | 인스브루크 | 베르히톨트호프 티롤러 그뢰스틀 | 17.2 EUR | A | 예 | 재검증 | [가스트하우스 베르히톨트호프 공식 메뉴](https://www.berchtoldshof.com/) |
+| INN-FD-502 | 인스브루크 | 베르히톨트호프 슈바인슈니첼 | 19.2 EUR | A | 예 | 재검증 | [가스트하우스 베르히톨트호프 공식 메뉴](https://www.berchtoldshof.com/) |
+| INN-FD-503 | 인스브루크 | 베르히톨트호프 비너 슈니첼(송아지) | 26.9 EUR | A | 예 | 재검증 | [가스트하우스 베르히톨트호프 공식 메뉴](https://www.berchtoldshof.com/) |
+| INN-FD-504 | 인스브루크 | 부르키아 티롤러 그뢰스틀 | 23.9 EUR | A | 예 | 재검증 | [레스토랑 부르키아 인스브루크 공식 메뉴](https://www.burkia.at/) |
+| INN-FD-505 | 인스브루크 | 비어슈틴들 오리 가슴살 오렌지 소스 | 21.9 EUR | A | 예 | 재검증 | [비어슈틴들 인스브루크 공식 메뉴(PDF)](https://www.bierstindl.eu/fileadmin/user_upload/docs/speise-getraenke-karten/Speisekarte_DE_EN_IT_Hauptkarte_Feber_2026_.pdf) |
+| YYC-FD-501 | 캘거리 | 토닉 버거 런치 | 16.99 CAD | A | 예 | 재검증 | [토닉 키친+바 공식 메뉴](https://www.tonickitchen.ca/menu/) |
+| YYC-FD-502 | 캘거리 | 더 인 스매시버거 | 24 CAD | A | 예 | 재검증 | [더 인 캘거리 공식 런치 메뉴(PDF)](https://theinncalgary.com/wp-content/uploads/2026/03/2026-Lunch-Feb-FIN.pdf) |
+| YYC-FD-503 | 캘거리 | 호손 BLT 샌드위치 | 24 CAD | A | 예 | 재검증 | [호손 다이닝 룸(페어몬트 팰리저) 공식 런치 메뉴](https://www.hawthorndiningroom.ca/menu/lunch/) |
+| YYC-FD-504 | 캘거리 | 풀치넬라 3코스 런치 | 25 CAD | A | 예 | 재검증 | [풀치넬라 캘거리 공식 메뉴](https://www.pulcinella.ca/menu) |
+| YYC-FD-505 | 캘거리 | 캘커타 크리켓 클럽 익스프레스 런치 탈리 | 25 CAD | A | 예 | 재검증 | [캘커타 크리켓 클럽 공식 메뉴](https://www.calcuttacricketclub.com/indian-food-calgary) |
+| ZQN-FD-501 | 퀸스타운 | 퍼그버거 더 퍼그버거 | 17.2 NZD | A | 예 | 재검증 | [퍼그버거 공식 메뉴](https://www.fergburger.com/) |
+| ZQN-FD-502 | 퀸스타운 | 퍼그버거 퍼그 딜럭스 | 20.9 NZD | A | 예 | 재검증 | [퍼그버거 공식 메뉴](https://www.fergburger.com/) |
+| ZQN-FD-503 | 퀸스타운 | 더 카우 플레인 피자 11인치 | 22.9 NZD | A | 예 | 재검증 | [더 카우 퀸스타운 공식 메뉴(PDF)](https://www.thecowpizza.co.nz/downloads/The-Cow-Queenstown-Menu.pdf) |
+| ZQN-FD-504 | 퀸스타운 | 더 카우 볼로네제 스파게티 | 24.9 NZD | A | 예 | 재검증 | [더 카우 퀸스타운 공식 메뉴(PDF)](https://www.thecowpizza.co.nz/downloads/The-Cow-Queenstown-Menu.pdf) |
+| TNN-FD-501 | 타이난 | 딴딴한바오 카오장치바오 | 47 TWD | A | 예 | 재검증 | [딴딴한바오 공식 메뉴판 이미지](https://dain-dain-hamburger.com/images/DM.jpg) |
+| TNN-FD-502 | 타이난 | 딴딴한바오 시엔추이지투이바오 | 69 TWD | A | 예 | 재검증 | [딴딴한바오 공식 메뉴판 이미지](https://dain-dain-hamburger.com/images/DM.jpg) |
+| TNN-FD-503 | 타이난 | 딴딴한바오 6호 정식 | 99 TWD | A | 예 | 재검증 | [딴딴한바오 공식 메뉴판 이미지](https://dain-dain-hamburger.com/images/DM.jpg) |
+| TNN-FD-504 | 타이난 | 두샤오웨 민족점 단짜미엔 | 60 TWD | A | 예 | 재검증 | [두샤오웨 민족로점 공식 홈페이지 메뉴](https://www.dosye.com.tw/index.php?about_us_id=2&op=about_us_show) |
+| TNN-FD-505 | 타이난 | 타이난 파이이스턴 호텔 카페 평일 런치 뷔페 | 1280 TWD | A | 조건부 | 조건부, 재검증, 세금·서비스료 별도 | [샹그릴라 타이난 파이이스턴 공식 다이닝](https://www.shangri-la.com/tc/tainan/fareasternplazashangrila/dining/restaurants/cafe-at-far-eastern/) |
+| SKG-FD-501 | 테살로니키 | 아카디미아 오르조토 | 10 EUR | A | 예 | 재검증 | [아카디미아 레스토랑 공식 영문 메뉴](https://akadimiarestaurant.gr/main-menu-en/) |
+| SKG-FD-502 | 테살로니키 | 아카디미아 그릴 치킨 필레 | 11 EUR | A | 예 | 재검증 | [아카디미아 레스토랑 공식 영문 메뉴](https://akadimiarestaurant.gr/main-menu-en/) |
+| SKG-FD-503 | 테살로니키 | 아카디미아 비프 버거 | 14 EUR | A | 예 | 재검증 | [아카디미아 레스토랑 공식 영문 메뉴](https://akadimiarestaurant.gr/main-menu-en/) |
+| SKG-FD-504 | 테살로니키 | 마레 에 몬티 마르게리타 | 11 EUR | A | 예 | 재검증 | [마레 에 몬티 공식 영문 메뉴](https://mare-e-monti.gr/en/our-menu/) |
+| SKG-FD-505 | 테살로니키 | 마레 에 몬티 버섯 리조토 | 16 EUR | A | 예 | 재검증 | [마레 에 몬티 공식 영문 메뉴](https://mare-e-monti.gr/en/our-menu/) |
+| SKG-FD-506 | 테살로니키 | 오 키포스 부카티니 카치오 에 페페 | 14 EUR | A | 예 | 재검증 | [오 키포스(리젠시 카지노 테살로니키) 공식 메뉴(PDF)](https://thessaloniki.regencycasinos.gr/wp-content/uploads/2026/05/O-Kipos-MENU-2026-002.pdf) |
+| TRN-FD-501 | 토리노 | 페르마타 니차 프리모+세콘도 점심 | 13 EUR | A | 예 | 재검증 | [트라토리아 페르마타 니차 공식 점심메뉴](https://trattoriafermatanizza.it/) |
+| TRN-FD-502 | 토리노 | 트라토리아 크로토 풀코스 점심 | 14 EUR | A | 예 | 재검증 | [트라토리아 크로토 공식 메뉴](https://www.trattoriacrotto.it/menu/) |
+| TRN-FD-503 | 토리노 | 트라토리아 체레레 점심메뉴 | 15 EUR | A | 예 | 재검증 | [트라토리아 체레레 토리노 공식 메뉴](https://trattoriacereretorino.it/menu/) |
+| TRN-FD-504 | 토리노 | 트라토리아 다 알레 아뇰로티 | 13 EUR | A | 예 | 재검증 | [트라토리아 다 알레 공식 메뉴](https://trattoriadaale.it/?page_id=191) |
+| TRN-FD-505 | 토리노 | 트라토리아 체레레 아로스토 델라 베나 | 17.5 EUR | A | 예 | 재검증 | [트라토리아 체레레 토리노 공식 메뉴](https://trattoriacereretorino.it/menu/) |
+| PYX-FD-501 | 파타야 | 올림피안 피타 수블라키 치킨 | 120 THB | A | 예 | 재검증 | [올림피안 파타야 공식 메뉴](https://pattayaolympian.com/menu/) |
+| PYX-FD-502 | 파타야 | 올림피안 치킨 수블라키 포션 | 250 THB | A | 예 | 재검증 | [올림피안 파타야 공식 메뉴](https://pattayaolympian.com/menu/) |
+| PYX-FD-503 | 파타야 | 메이즈 태국식 피시케이크 | 170 THB | A | 예 | 재검증 | [MAYs 타이 다인 파타야 공식 메뉴](https://www.thisismays.com/mays-pattaya-menu) |
+| PYX-FD-504 | 파타야 | 셰 모니 오렌지 덕 | 320 THB | A | 예 | 재검증 | [셰 모니 파타야 공식 메뉴](https://www.chezmony.com/) |
+| PYX-FD-505 | 파타야 | 릴라 리조트 스파이시 스파게티 | 250 THB | A | 예 | 재검증 | [릴라 리조트 앤 스파 파타야 공식 메뉴](https://theleelaresortpattaya.com/menu-leela-cheva) |
+| PYX-FD-506 | 파타야 | 프레고 탈레지오 트러플 리조토 | 440 THB | A | 예 | 재검증, 세금·서비스료 별도 | [아마리 파타야 프레고 공식 메뉴](https://my.amari.com/pattaya/dine/prego-italian-restaurant) |
+| PER-AT-801 | 퍼스 | 킹스 파크·식물원 | 0 AUD | A | 예 | 재검증 | [웨스턴오스트레일리아 식물원·공원청 공식](https://www.bgpa.wa.gov.au/kings-park) |
+| PER-FD-501 | 퍼스 | 모두 비프 팟 크라파우 | 17 AUD | A | 예 | 재검증 | [모두 바&키친 퍼스 공식 런치 메뉴](https://modubarkitchen.com/menus/) |
+| PER-FD-502 | 퍼스 | 모두 치킨 자장미엔 | 18 AUD | A | 예 | 재검증 | [모두 바&키친 퍼스 공식 런치 메뉴](https://modubarkitchen.com/menus/) |
+| PER-FD-503 | 퍼스 | 구스티 마르게리타 피자 | 27 AUD | A | 예 | 재검증 | [구스티 퍼스 공식 런치 메뉴](https://gustiperth.com.au/menu/lunch/) |
+| PER-FD-504 | 퍼스 | 구스티 피시 앤 칩스 | 29 AUD | A | 예 | 재검증 | [구스티 퍼스 공식 런치 메뉴](https://gustiperth.com.au/menu/lunch/) |
+| PER-FD-505 | 퍼스 | 미스 미 익스프레스 런치 3코스 | 49 AUD | A | 예 | 재검증 | [미스 미 퍼스 공식 런치 메뉴](https://missmiperth.com.au/lunch-menu/) |
+| PDX-FD-501 | 포틀랜드 | 카치카 포테이토 바레니키 | 11 USD | A | 예 | 재검증 | [카치카 포틀랜드 공식 런치 메뉴](https://www.kachkapdx.com/lunch-menu) |
+| PDX-FD-502 | 포틀랜드 | 칼레 비프 라이스 | 11.45 USD | A | 예 | 재검증 | [칼레 포틀랜드 공식 메뉴](https://www.kalepdx.com/menu/) |
+| PDX-FD-503 | 포틀랜드 | 마타도어 15달러 런치 콤보 | 15 USD | A | 예 | 재검증 | [마타도어 노스웨스트 포틀랜드 공식 메뉴](https://www.matadorrestaurants.com/menus/nw-portland) |
+| PDX-FD-504 | 포틀랜드 | 포틀랜드 시티 그릴 치즈버거 | 17 USD | A | 예 | 재검증 | [포틀랜드 시티 그릴 공식 런치 메뉴](https://www.portlandcitygrill.com/menu/lunch-menu/) |
+| PDX-FD-505 | 포틀랜드 | 조피시 조 버거 | 18 USD | A | 예 | 재검증 | [조피시 포틀랜드 공식 런치 메뉴](https://www.jawfishpdx.com/menus/lunch) |
+| PHL-AT-801 | 필라델피아 | 리버티 벨 센터 | 0 USD | A | 예 | 재검증 | [미국 국립공원관리청 독립국립역사공원 공식](https://www.nps.gov/inde/planyourvisit/libertybellcenter.htm) |
+| PHL-FD-501 | 필라델피아 | 크리스피 피자 플레인 치즈스테이크 | 9.6 USD | A | 예 | 재검증 | [크리스피 피자 필라델피아 공식 메뉴](https://www.crispypizzaofphiladelphia.com/) |
+| PHL-FD-502 | 필라델피아 | 소렌토스 치즈스테이크 | 10.99 USD | A | 예 | 재검증 | [소렌토스 피자 필라델피아 공식 메뉴](https://www.sorrentospizzaphiladelphia.com/) |
+| PHL-FD-503 | 필라델피아 | 빌스 피시 플래터 | 12 USD | A | 예 | 재검증 | [빌스 브렉퍼스트 앤 런치 공식 메뉴](https://billsbreakfastlunch.com/menu) |
+| PHL-FD-504 | 필라델피아 | 코스미스 치즈스테이크 | 14.95 USD | A | 예 | 재검증 | [코스미스 델리 공식 메뉴](https://www.cosmisdeli.com/menu?menu=menu) |
+| PHL-FD-505 | 필라델피아 | 소니스 치즈스테이크 | 16.85 USD | A | 예 | 재검증 | [소니스 페이머스 스테이크 공식 메뉴](https://sonnyscheesesteaks.com/menu/) |
+| HEI-FD-501 | 하이델베르크 | 로시니 스파게티 알리오 올리오 | 15.5 EUR | A | 예 | 재검증 | [로시니 하이델베르크 공식 메뉴(PDF)](https://rossini-heidelberg.de/wp-content/uploads/2026/08/Speisekarte-Rossini-Heidelberg.pdf) |
+| HEI-FD-502 | 하이델베르크 | 로시니 펜네 알라 노르마 | 16.5 EUR | A | 예 | 재검증 | [로시니 하이델베르크 공식 메뉴(PDF)](https://rossini-heidelberg.de/wp-content/uploads/2026/08/Speisekarte-Rossini-Heidelberg.pdf) |
+| HEI-FD-503 | 하이델베르크 | 골데너 팔케 케제슈페츨레 | 17.9 EUR | A | 예 | 재검증 | [호텔·레스토랑 골데너 팔케 공식 메뉴(PDF)](https://www.goldener-falke-heidelberg.de/wp-content/uploads/2023/02/restaurant-menu-2026-Winter.pdf) |
+| HEI-FD-504 | 하이델베르크 | 사이공 하이델베르크 포 보 | 18 EUR | A | 예 | 재검증 | [사이공 하이델베르크 공식 영문 메뉴(PDF)](https://www.saigon-heidelberg.de/englisch.pdf) |
+| HEI-FD-505 | 하이델베르크 | 골데너 팔케 슈니첼 비너 아르트 | 21.9 EUR | A | 예 | 재검증 | [호텔·레스토랑 골데너 팔케 공식 메뉴(PDF)](https://www.goldener-falke-heidelberg.de/wp-content/uploads/2023/02/restaurant-menu-2026-Winter.pdf) |
+| HBA-AT-801 | 호바트 | 왕립 태즈메이니아 식물원 | 0 AUD | A | 예 | 재검증 | [태즈메이니아 식물원 공식](https://gardens.tas.gov.au/visit) |
+| HBA-FD-501 | 호바트 | 테소로 오픈 칼조네 | 16 AUD | A | 예 | 재검증 | [테소로 이탈리안 호바트 공식 런치 메뉴](https://tesorohobart.com.au/lunch-menu/) |
+| HBA-FD-502 | 호바트 | 더 메츠 딥팬 피자 런치 슬라이스 | 16 AUD | A | 예 | 재검증 | [더 메츠 호바트 공식 런치 메뉴](https://themetzhobart.com.au/lunch/) |
+| HBA-FD-503 | 호바트 | 아이리시 머피스 런치 스페셜 | 19 AUD | A | 예 | 재검증 | [아이리시 머피스 호바트 공식 메뉴(PDF)](https://www.irishmurphyshobart.com/_files/ugd/87928a_a0b5a19efc1848169d0308037f51a087.pdf) |
+| HBA-FD-504 | 호바트 | 아트리오 치폴레 폴로 파워볼 | 20 AUD | A | 예 | 재검증 | [아트리오 호바트 공식 메뉴](https://www.atriohobart.com/menu) |
+| HBA-FD-505 | 호바트 | 미스터 굿 가이 팟타이 | 27 AUD | A | 예 | 재검증 | [미스터 굿 가이 호바트 공식 런치 메뉴](https://mrgoodguy.com.au/mr-good-guy-hobart-lunch-menu/) |
 | SOK-FD-001 | 속초 | 콩서리 초당순두부 | 14000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 콩서리 순두부](https://m.place.naver.com/restaurant/1562651692/menu/list) |
 | SOK-FD-002 | 속초 | 속초항아리물회 회덮밥 | 19000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 속초항아리물회](https://m.place.naver.com/restaurant/31670414/menu/list) |
 | SOK-TR-001 | 속초 | 속초 시내버스 1회권 | 1700 KRW | A | 예 | 재검증 | [속초시 버스정보시스템](https://bis.sokcho.go.kr/info) |

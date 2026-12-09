@@ -33,8 +33,42 @@ export function normalizeSite(siteUrl: string | undefined): string | undefined {
   return s ? s : undefined;
 }
 
+/**
+ * 계산기 입력을 담은 조합 쿼리 파라미터(무한 조합 URL). 언어(`?lang=ko|en|ja`)만 붙은 주소는 막지 않는다.
+ * 2026-12-09 서치콘솔: 미색인 805건 중 764건이 `/?lang=ko&city=york&nights=1` 같은 계산기 조합이라
+ * `/guide/*` 크롤링 예산이 밀림 → 계산기 파라미터 URL 만 robots 로 차단한다(scripts/ui/urlState.ts KEYS 와 맞춤).
+ */
+export const CALCULATOR_QUERY_PARAMS = [
+  'city',
+  'date',
+  'nights',
+  'adults',
+  'children',
+  'style',
+  'cur',
+  'flight',
+  'lodging',
+  'dcur',
+  'attr',
+  'drink',
+  'shop',
+  'shopamt',
+  'apt',
+  'aptw',
+  'car',
+  'cardays',
+  'tm',
+  'rpd',
+  'tdays',
+  'pass',
+  'meals',
+  'dpd',
+  'dk',
+] as const;
+
 export function robotsTxt(site: string | undefined): string {
-  return ['User-agent: *', 'Allow: /', 'Disallow: /api/', 'Disallow: /_l/', ...(site ? [`Sitemap: ${site}/sitemap.xml`] : [])].join('\n') + '\n';
+  const disallowCalc = CALCULATOR_QUERY_PARAMS.map((p) => `Disallow: /*?*${p}=`);
+  return ['User-agent: *', 'Allow: /', 'Disallow: /api/', 'Disallow: /_l/', ...disallowCalc, ...(site ? [`Sitemap: ${site}/sitemap.xml`] : [])].join('\n') + '\n';
 }
 
 /** AI 검색·답변 엔진용 사이트 안내(llms.txt). 영어로 쓰고 영어 주소를 건다 */

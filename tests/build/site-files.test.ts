@@ -5,8 +5,26 @@ import { hasPublisherContent } from '../../src/core/ad-policy';
 
 describe('배포 보조 파일', () => {
   it('사이트 주소가 없으면 sitemap 줄 없는 robots.txt', () => {
-    expect(robotsTxt(normalizeSite(undefined))).toBe('User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /_l/\n');
+    const robots = robotsTxt(normalizeSite(undefined));
+    expect(robots.startsWith('User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /_l/\n')).toBe(true);
+    expect(robots).not.toContain('Sitemap:');
     expect(normalizeSite('  ')).toBeUndefined();
+  });
+
+  it('robots.txt 는 계산기 조합 쿼리만 막고 언어 쿼리는 통과시킨다', () => {
+    const robots = robotsTxt('https://example.com');
+    for (const p of ['city', 'nights', 'adults', 'children', 'style', 'cur', 'attr', 'apt', 'car', 'shop', 'meals']) expect(robots).toContain(`Disallow: /*?*${p}=`);
+    for (const line of robots.split('\n').filter((l) => l.startsWith('Disallow:'))) expect(line).not.toContain('lang');
+    const blocked = (url: string) =>
+      robots
+        .split('\n')
+        .filter((l) => l.startsWith('Disallow: '))
+        .map((l) => l.slice('Disallow: '.length))
+        .some((pattern) => new RegExp('^' + pattern.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*')).test(url));
+    // 계산기 조합 URL 은 차단
+    for (const url of ['/?lang=ko&city=york&nights=1', '/en?lang=en&city=tokyo&adults=2', '/?city=paris', '/?lang=ko&style=comfort&cur=USD']) expect(blocked(url)).toBe(true);
+    // 언어별 정상 주소는 허용
+    for (const url of ['/guides?lang=ko', '/guide/tokyo?lang=en', '/compare?lang=ja', '/?lang=ko', '/how-it-works?lang=en']) expect(blocked(url)).toBe(false);
   });
 
   it('사이트 주소가 있으면 robots 에 sitemap, sitemap 에 4개 안내 페이지 × 3개 언어', () => {

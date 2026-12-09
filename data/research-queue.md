@@ -1203,7 +1203,9 @@
 | TNN-FD-502 | 타이난 | 딴딴한바오 시엔추이지투이바오 | 69 TWD | A | 예 | 재검증 | [딴딴한바오 공식 메뉴판 이미지](https://dain-dain-hamburger.com/images/DM.jpg) |
 | TNN-FD-503 | 타이난 | 딴딴한바오 6호 정식 | 99 TWD | A | 예 | 재검증 | [딴딴한바오 공식 메뉴판 이미지](https://dain-dain-hamburger.com/images/DM.jpg) |
 | TNN-FD-504 | 타이난 | 두샤오웨 민족점 단짜미엔 | 60 TWD | A | 예 | 재검증 | [두샤오웨 민족로점 공식 홈페이지 메뉴](https://www.dosye.com.tw/index.php?about_us_id=2&op=about_us_show) |
-| TNN-FD-505 | 타이난 | 타이난 파이이스턴 호텔 카페 평일 런치 뷔페 | 1280 TWD | A | 조건부 | 조건부, 재검증, 세금·서비스료 별도 | [샹그릴라 타이난 파이이스턴 공식 다이닝](https://www.shangri-la.com/tc/tainan/fareasternplazashangrila/dining/restaurants/cafe-at-far-eastern/) |
+| TNN-FD-505 | 타이난 | 타이난 실크스 플레이스 로빈스 이탈리안 미트소스 라자냐 | 320 TWD | A | 예 | 재검증, 세금·서비스료 별도 | [타이난 실크스 플레이스 호텔 공식 온라인숍(SilksLife) 메뉴](https://silkslife.com/feast/) |
+| TNN-FD-506 | 타이난 | 타이난 실크스 플레이스 로빈스 훈제연어 샌드위치 | 380 TWD | A | 예 | 재검증, 세금·서비스료 별도 | [타이난 실크스 플레이스 호텔 공식 온라인숍(SilksLife) 메뉴](https://silkslife.com/feast/) |
+| TNN-FD-507 | 타이난 | 타이난 파이이스턴 호텔 카페 평일 런치 뷔페 | 1280 TWD | A | 조건부 | 조건부, 재검증, 세금·서비스료 별도 | [샹그릴라 타이난 파이이스턴 공식 다이닝](https://www.shangri-la.com/tc/tainan/fareasternplazashangrila/dining/restaurants/cafe-at-far-eastern/) |
 | SKG-FD-501 | 테살로니키 | 아카디미아 오르조토 | 10 EUR | A | 예 | 재검증 | [아카디미아 레스토랑 공식 영문 메뉴](https://akadimiarestaurant.gr/main-menu-en/) |
 | SKG-FD-502 | 테살로니키 | 아카디미아 그릴 치킨 필레 | 11 EUR | A | 예 | 재검증 | [아카디미아 레스토랑 공식 영문 메뉴](https://akadimiarestaurant.gr/main-menu-en/) |
 | SKG-FD-503 | 테살로니키 | 아카디미아 비프 버거 | 14 EUR | A | 예 | 재검증 | [아카디미아 레스토랑 공식 영문 메뉴](https://akadimiarestaurant.gr/main-menu-en/) |

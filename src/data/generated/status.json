@@ -617,14 +617,14 @@
   },
   "tainan": {
     "counts": {
-      "food": 4,
+      "food": 6,
       "transport": 1,
       "attraction": 4
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 4,
+      "meal": 6,
       "snack": 3,
       "drink": 3,
       "attraction": 4,
@@ -633,7 +633,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 4,
+      "meal": 6,
       "snack": 3,
       "drink": 3,
       "attraction": 4,
@@ -3277,14 +3277,14 @@
   },
   "taichung": {
     "counts": {
-      "food": 11,
+      "food": 13,
       "transport": 5,
       "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 5,
-      "meal": 11,
+      "meal": 13,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -3293,7 +3293,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 5,
-      "meal": 11,
+      "meal": 13,
       "snack": 3,
       "drink": 3,
       "attraction": 3,

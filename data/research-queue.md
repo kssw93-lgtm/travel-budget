@@ -1069,6 +1069,7 @@
 | BOD-FD-005 | 보르도 | 상스 돼지안심 | 21 EUR | A | 예 | 재검증 | [Sens Bordeaux](https://sens-restaurant-bordeaux.com/carte-menus-sens-bistrot-contemporain/) |
 | BOD-FD-006 | 보르도 | 르 콩투아르 데 장봉 바게트 샌드위치 | 6.5 EUR | A | 예 | 재검증 | [Le Comptoir des Jambons Bordeaux](https://comptoirdesjambons.fr/fr/page/snacking) |
 | BOD-FD-007 | 보르도 | 폼 카크튀스 런치박스 | 9.5 EUR | A | 예 | 재검증 | [Pomme Cactus Bordeaux](https://pommecactus-bordeaux.fr/index.php/click-and-collect/) |
+| PAR-AT-301 | 파리 | 노트르담 대성당 일반 입장 | 0 EUR | A | 예 | 재검증 | [Notre-Dame de Paris](https://www.notredamedeparis.fr/en/visit/) |
 | TYO-SN-830 | 도쿄 | 스타벅스 카페 아메리카노 Tall | 490 JPY | A | 예 | 재검증 | [스타벅스 커피 재팬](https://menu.starbucks.co.jp/4524785000315) |
 | TYO-SN-831 | 도쿄 | 스타벅스 라테 Tall | 500 JPY | A | 예 | 재검증 | [스타벅스 커피 재팬](https://menu.starbucks.co.jp/4524785000223) |
 | TYO-SN-832 | 도쿄 | 털리스 카페 아메리카노 Tall | 450 JPY | A | 예 | 재검증 | [털리스 커피 재팬](https://www.tullys.co.jp/menu/drink/coffee/es_americano.html) |

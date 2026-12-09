@@ -38,6 +38,13 @@ export const fill = (s: string, v: Record<string, string | number>) => s.replace
 const pick = (lang: Lang, k = '', en_ = '', ja_ = '') => (lang === 'ko' ? k : lang === 'ja' ? ja_ || en_ || k : en_ || k);
 const AIRPORT_TIP_PATTERN = /airport|airports|공항|空港|aéroport|aeropuerto|flughafen|lufthavn|lentokenttä|luchthaven/i;
 const isAirportTip = (tip: { ko: string; en: string; ja: string }) => AIRPORT_TIP_PATTERN.test(`${tip.ko} ${tip.en} ${tip.ja}`);
+/** 도시별 물가 등급을 한 번만 계산해 재사용한다(가이드 189개 × 3언어 빌드 비용 절감) */
+let comparisonCache: { key: string; rows: ReturnType<typeof costComparison> } | null = null;
+const comparisonRows = (d: GuideData, lang: Lang) => {
+  const key = `${lang}:${d.refDate}:${d.updated}`;
+  if (!comparisonCache || comparisonCache.key !== key) comparisonCache = { key, rows: costComparison(d.cities, d.samples, d.extras, d.refDate) };
+  return comparisonCache.rows;
+};
 export const cityLabel = (c: City, lang: Lang) => (lang === 'ja' ? (CITY_JA[c.id] ?? c.nameEn) : pick(lang, c.nameKo, c.nameEn));
 export const countryLabel = (c: City, lang: Lang) => (lang === 'ja' ? (COUNTRY_JA[c.countryEn] ?? c.countryEn) : pick(lang, c.country, c.countryEn));
 
@@ -229,6 +236,36 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
   const dailyBudget = dailyBudgetRows
     ? `<h2>${e(fill(t.dailyBudgetTitle, { city: name }))}</h2><p>${e(t.dailyBudgetLead)}</p><table><thead><tr><th>${e(t.dailyBudgetStyle)}</th><th>${e(t.dailyBudgetAmount)}</th></tr></thead><tbody>${dailyBudgetRows}</tbody></table>`
     : '';
+  const scenarioRows = g.scenarios
+    .filter((x) => x.total)
+    .map((x) => {
+      const label = x.nights === 0 ? t.scenarioOneDay : fill(t.scenarioNights, { nights: x.nights, days: x.days });
+      const perDay = x.total ? range({ min: x.total.min / x.days, max: x.total.max / x.days }, cur) : '';
+      return `<tr><th scope="row">${e(label)}</th><td>${e(MSG[lang].styles[x.style].name)}</td><td>${e(range(x.total!, cur))}</td><td>${e(perDay)}</td></tr>`;
+    })
+    .join('');
+  const gradeRow = comparisonRows(d, lang).find((r) => r.city.id === city.id);
+  const gradeText = gradeRow?.grade
+    ? `<p class="price-grade-line"><span class="price-grade price-grade-${gradeRow.grade}">${e(MSG[lang].compare[gradeRow.grade === 'budget' ? 'gradeBudget' : gradeRow.grade === 'expensive' ? 'gradeExpensive' : 'gradeModerate'])}</span> ${e(fill(t.gradeLine, { n: d.cities.length }))}</p>`
+    : '';
+  const scenarios = scenarioRows
+    ? `<h2>${e(fill(t.scenarioTitle, { city: name }))}</h2><p>${e(t.scenarioLead)}</p><table><thead><tr><th>${e(t.scenarioColPlan)}</th><th>${e(t.scenarioColStyle)}</th><th>${e(t.scenarioColTotal)}</th><th>${e(t.scenarioColPerDay)}</th></tr></thead><tbody>${scenarioRows}</tbody></table>`
+    : '';
+  const freeList = g.freeAttractions
+    .map((o) => `<li>${e(pick(lang, o.adult.sample.nameKo, o.adult.sample.nameEn, o.adult.sample.nameJa))}</li>`)
+    .join('');
+  const free = freeList ? `<h2>${e(fill(t.freeTitle, { city: name }))}</h2><p>${e(t.freeLead)}</p><ul>${freeList}</ul>` : '';
+  const stdTotal = g.styles.find((x) => x.style === 'standard')?.total ?? null;
+  const stdPerDay = g.styles.find((x) => x.style === 'standard')?.perDay ?? null;
+  const faqItems: Array<[string, string]> = ([
+    [fill(t.faqQ1, { city: name }), stdPerDay ? fill(t.faqA1, { amount: range(stdPerDay, cur) }) : ''],
+    [fill(t.faqQ2, { city: name }), stdTotal ? fill(t.faqA2, { amount: range(stdTotal, cur), perDay: stdPerDay ? range(stdPerDay, cur) : '' }) : ''],
+    [fill(t.faqQ3, { city: name }), meal ? fill(t.faqA3, { amount: money(meal.median, cur) }) : ''],
+    [fill(t.faqQ4, { city: name }), ride ? fill(t.faqA4, { amount: money(ride.median, cur) }) : ''],
+  ] as Array<[string, string]>).filter(([, a]) => a);
+  const faq = faqItems.length
+    ? `<h2>${e(fill(t.faqTitle, { city: name }))}</h2><dl>${faqItems.map(([q, a]) => `<dt>${e(q)}</dt><dd>${e(a)}</dd>`).join('')}</dl>`
+    : '';
   const m = MSG[lang].memos;
   const memos = d.memos
     .filter((x) => x.cityId === city.id)
@@ -244,13 +281,16 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
     `        <nav><a href="/guides?lang=${lang}">${e(t.indexTitle)}</a> › ${e(country)}</nav>`,
     `        <h1>${e(fill(t.title, { city: name }))}</h1>`,
     `        <p>${e(lead)}</p>`,
+    gradeText,
     days && `        <p>${e(days.min === days.max ? fill(t.daysOne, { n: days.min }) : fill(t.daysRange, { min: days.min, max: days.max }))}</p>`,
     cta,
     quickStart,
     `        <p><a href="/compare?lang=${lang}">${e(MSG[lang].compare.navLabel)}</a></p>`,
     dailyBudget,
+    scenarios,
     localPrices,
     attractions && `        <h2>${e(fill(t.attractionsTitle, { city: name }))}</h2><p>${e(t.attractionsLead)}</p><ul>${attractions}</ul>`,
+    free,
     when,
     sights,
     stay,
@@ -261,6 +301,7 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
     tips,
     borrowedNote,
     memos && `        <h2>${e(fill(m.title, { city: name }))}</h2><p>${e(m.lead)}</p><ul>${memos}</ul>`,
+    faq,
     cta,
     `        <p>${e(fill(t.lead, { city: name, date: d.updated }))}</p>`,
   ]
@@ -291,6 +332,18 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
             { '@type': 'ListItem', position: 2, name: fill(t.title, { city: name }) },
           ],
         },
+        ...(faqItems.length >= 2
+          ? [
+              {
+                '@type': 'FAQPage',
+                mainEntity: faqItems.map(([question, answer]) => ({
+                  '@type': 'Question',
+                  name: question,
+                  acceptedAnswer: { '@type': 'Answer', text: answer },
+                })),
+              },
+            ]
+          : []),
       ],
     },
     fallbackHtml,
@@ -338,7 +391,7 @@ export function comparePageMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
       const cur = r.city.currency;
       const conv = convertAmount(mid, cur, display, rates);
       const day = conv !== null && cur !== display ? `≈ ${money(conv, display)} (${money(r.perDay.min, cur)}~${money(r.perDay.max, cur)})` : money(mid, cur);
-      return `<tr><td>${i + 1}</td><td><a href="${guidePath(r.city.id)}?lang=${lang}">${e(cityLabel(r.city, lang))}</a> ${e(countryLabel(r.city, lang))}</td><td>${e(day)}</td><td>${r.meal !== null ? e(money(r.meal, cur)) : '–'}</td><td>${r.ride !== null ? e(money(r.ride, cur)) : '–'}</td></tr>`;
+      return `<tr><td>${i + 1}</td><td><a href="${guidePath(r.city.id)}?lang=${lang}">${e(cityLabel(r.city, lang))}</a> ${e(countryLabel(r.city, lang))}</td><td>${e(day)}</td><td>${r.meal !== null ? e(money(r.meal, cur)) : '–'}</td><td>${r.ride !== null ? e(money(r.ride, cur)) : '–'}</td><td>${r.grade ? e(m[r.grade === 'budget' ? 'gradeBudget' : r.grade === 'expensive' ? 'gradeExpensive' : 'gradeModerate']) : '–'}</td></tr>`;
     })
     .join('');
   const description = fill(m.description, { n });
@@ -351,7 +404,8 @@ export function comparePageMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
     fallbackHtml: [
       `        <h1>${e(m.title)}</h1>`,
       `        <p>${e(fill(m.lead, { n, date: d.updated, rate: STATIC_RATES.asOf }))}</p>`,
-      `        <table><thead><tr><th>${e(m.colRank)}</th><th>${e(m.colCity)}</th><th>${e(m.colDay)}</th><th>${e(m.colMeal)}</th><th>${e(m.colRide)}</th></tr></thead><tbody>${body}</tbody></table>`,
+      `        <table><thead><tr><th>${e(m.colRank)}</th><th>${e(m.colCity)}</th><th>${e(m.colDay)}</th><th>${e(m.colMeal)}</th><th>${e(m.colRide)}</th><th>${e(m.colGrade)}</th></tr></thead><tbody>${body}</tbody></table>`,
+      `        <p>${e(fill(m.gradeNote, { n }))}</p>`,
       `        <p>${e(m.note)} <a href="/how-it-works?lang=${lang}">${e(MSG[lang].method.navLabel)}</a></p>`,
     ].join('\n'),
   };

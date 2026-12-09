@@ -1,7 +1,7 @@
 import { attractionOptions, type AttractionOption } from './attractions';
 import { classify } from './classify';
 import { cityRows } from './city-rows';
-import { estimateTrip } from './estimate';
+import { estimateTrip, tripDays } from './estimate';
 import { STYLES } from './model-config';
 import { priceGuide, type GuideRow } from './price-guide';
 import { passOptions } from './transport';
@@ -22,6 +22,9 @@ const BREAKDOWN: readonly Exclude<CostCategory, 'attraction'>[] = ['food', 'tran
 /** 도시 가이드의 예시 일정: 성인 1명, 3박 4일. 스타일별 현지 체류비(예비비 포함)를 보여 준다 */
 export const GUIDE_EXAMPLE = { nights: 3, adults: 1, children: 0 } as const;
 
+/** 예산 시나리오 표에 보여 줄 일정 길이(당일치기·1박2일·3박4일) */
+export const SCENARIO_NIGHTS = [0, 1, 3] as const;
+
 export interface CityGuide {
   city: City;
   /** 예시 일정 기준일(가격 자료 기준일). 요일별 요금이 있는 항목은 이 날짜부터 계산된다 */
@@ -40,6 +43,10 @@ export interface CityGuide {
   attractions: AttractionOption[];
   /** 이용권 손익분기: 1회 요금 대표값 기준으로 하루 몇 번 이상 타면 이용권이 이득인지. 1회 요금 표본이 충분할 때만 */
   passTips: PassTip[];
+  /** 일정 길이별(당일치기·1박2일·3박4일) 스타일별 1인 현지 체류비. 예산 시나리오 표에 쓴다 */
+  scenarios: Array<{ nights: number; days: number; style: TravelStyle; total: Range | null }>;
+  /** 공식 입장료가 0원인 관광지(무료로 즐길 수 있는 곳) */
+  freeAttractions: AttractionOption[];
 }
 
 function cityPriceExamples(city: City, samples: PriceSample[], localFoodIds: string[]): CityGuide['priceExamples'] {
@@ -122,14 +129,23 @@ export function cityGuide(city: City, samples: PriceSample[], refDate: string, e
     return { style, total: e.total, perDay: e.total ? { min: e.total.min / days, max: e.total.max / days } : null, breakdown };
   });
   const prices = priceGuide(city, samples);
+  const attractions = attractionOptions(city, samples);
+  const scenarios = SCENARIO_NIGHTS.flatMap((nights) =>
+    STYLES.map((style) => {
+      const e = estimateTrip({ cityId: city.id, visitDate: refDate, nights, adults: 1, children: 0, style }, city, samples, extras);
+      return { nights, days: tripDays(nights), style, total: e.total };
+    }),
+  );
   return {
     city,
     refDate,
     styles,
     prices,
     priceExamples: cityPriceExamples(city, samples, localFoodIds),
-    attractions: attractionOptions(city, samples),
+    attractions,
     passTips: passTips(city, samples, prices.find((p) => p.basket === 'ride')),
+    scenarios,
+    freeAttractions: attractions.filter((o) => o.adult.sample.max === 0),
   };
 }
 

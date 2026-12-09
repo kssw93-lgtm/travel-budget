@@ -185,9 +185,12 @@
 | 호바트 | 1회권 | 1 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 호바트 | 간식·음료 | 2 | 간식·음료 공식 메뉴 가격(선택 바스켓) |
 | 속초 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
+| 속초 | 1회권 | 1 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 통영 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
 | 대구 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
+| 대구 | 1회권 | 1 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 인천 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
+| 인천 | 1회권 | 1 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 고베 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
 | 고베 | 1회권 | 1 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 히로시마 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
@@ -982,6 +985,88 @@
 | REP-AT-103 | 시엠레아프 | 벵 밀리아 1일권 | 10 USD | A | 예 | 재검증 | [Angkor Enterprise](https://www.angkorenterprise.gov.kh/en/available-tickets) |
 | REP-AT-104 | 시엠레아프 | 파레 서커스 공연(성인 12세 이상) | 18~38 USD | A | 예 | 재검증 | [Phare, The Cambodian Circus](https://pharecircus.org/tickets/) |
 | REP-AT-105 | 시엠레아프 | 파레 서커스 공연(아동 5~11세) | 10~18 USD | A | 예 | 재검증 | [Phare, The Cambodian Circus](https://pharecircus.org/tickets/) |
+| SOK-FD-001 | 속초 | 콩서리 초당순두부 | 14000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 콩서리 순두부](https://m.place.naver.com/restaurant/1562651692/menu/list) |
+| SOK-FD-002 | 속초 | 속초항아리물회 회덮밥 | 19000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 속초항아리물회](https://m.place.naver.com/restaurant/31670414/menu/list) |
+| SOK-FD-003 | 속초 | 전복해물뚝배기 | 24000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 속초팔도전복해물뚝배기](https://m.place.naver.com/restaurant/1222930514/menu/list) |
+| SOK-TR-001 | 속초 | 속초 시내버스 1회권 | 1700 KRW | A | 예 | 재검증 | [속초시 버스정보시스템](https://bis.sokcho.go.kr/info) |
+| TGY-FD-001 | 통영 | 뚱보할매김밥집 충무김밥 | 7000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 뚱보할매김밥집](https://m.place.naver.com/restaurant/11694124/menu/list) |
+| TGY-FD-002 | 통영 | 명가충무김밥 충무김밥 | 6500 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 명가충무김밥 본점](https://m.place.naver.com/restaurant/15030236/menu/list) |
+| TGY-FD-003 | 통영 | 원조향토충무할매김밥 굴충무김밥 | 9000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 원조향토충무할매김밥](https://m.place.naver.com/restaurant/15028834/menu/list) |
+| DAE-FD-001 | 대구 | 마루막창 돼지막창 | 13000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 마루막창 수성못점](https://m.place.naver.com/restaurant/13571691/menu/list) |
+| DAE-FD-002 | 대구 | 마루막창 물냉면 | 8000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 마루막창 수성못점](https://m.place.naver.com/restaurant/13571691/menu/list) |
+| DAE-FD-003 | 대구 | 미진삼겹살 비빔냉면 | 6500 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 미진삼겹살 삼덕본점](https://m.place.naver.com/restaurant/1070236507/menu/list) |
+| DAE-FD-004 | 대구 | 미진삼겹살 차돌된장찌개 | 5500 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 미진삼겹살 삼덕본점](https://m.place.naver.com/restaurant/1070236507/menu/list) |
+| DAE-TR-001 | 대구 | 대구 도시철도 1회권 | 1500 KRW | A | 예 | 재검증 | [대구광역시](https://www.daegu.go.kr/english/index.do?menu_id=00939504) |
+| INC-FD-001 | 인천 | 연경 짜장면 | 8000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 연경 차이나타운 본점](https://m.place.naver.com/restaurant/13508698/menu/list) |
+| INC-FD-002 | 인천 | 연경 하얀짜장 | 10000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 연경 차이나타운 본점](https://m.place.naver.com/restaurant/13508698/menu/list) |
+| INC-FD-003 | 인천 | 연경 삼선전복짬뽕 | 13000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 연경 차이나타운 본점](https://m.place.naver.com/restaurant/13508698/menu/list) |
+| INC-TR-001 | 인천 | 인천 도시철도 1회권 | 1550 KRW | A | 예 | 재검증 | [인천교통공사](https://www.ictr.or.kr/main/railway/guidance/fare.jsp) |
+| BOY-FD-001 | 보라카이 | Nonie's Chicken Pork Adobo | 620 PHP | A | 예 | 재검증 | [Nonie's Boracay](https://www.nonies.com.ph/menu) |
+| BOY-FD-002 | 보라카이 | Nonie's BBQ Pork Bowl | 470 PHP | A | 예 | 재검증 | [Nonie's Boracay](https://www.nonies.com.ph/menu) |
+| BOY-FD-003 | 보라카이 | Aloha Boracay Carbonara | 340 PHP | A | 예 | 재검증 | [Aloha Boracay Island Grill](https://alohaboracayhotel.com/aloha-boracay-island-grill/) |
+| BOY-FD-004 | 보라카이 | Aloha Boracay Adobo | 420 PHP | A | 예 | 재검증 | [Aloha Boracay Island Grill](https://alohaboracayhotel.com/aloha-boracay-island-grill/) |
+| BOD-FD-001 | 보르도 | 르 플라나 브라스리 메뉴 | 24 EUR | A | 예 | 재검증 | [Le Plana Bordeaux](https://www.leplana.fr/accueil/nos-menus/) |
+| BOD-FD-002 | 보르도 | 상스 장터 점심 메뉴 | 25 EUR | A | 예 | 재검증 | [Sens Bordeaux](https://sens-restaurant-bordeaux.com/carte-menus-sens-bistrot-contemporain/) |
+| BOD-FD-003 | 보르도 | OST 단품 요리 | 27 EUR | A | 예 | 재검증 | [OST Bordeaux](https://www.ostbordeaux.com/menus-carte/) |
+| MPL-FD-001 | 몽펠리에 | 보리외 오늘의 요리 | 14.9 EUR | A | 예 | 재검증 | [Restaurant Beaulieu](https://www.restaurant-beaulieu.fr/menus-carte/) |
+| MPL-FD-002 | 몽펠리에 | 르 부두아 전채+메인 | 19 EUR | A | 예 | 재검증 | [Le Boudoir Montpelliérain](https://leboudoir-restaurant.fr/carte-et-menus/) |
+| MPL-FD-003 | 몽펠리에 | 르 테르미날 오늘의 제안 | 22 EUR | A | 예 | 재검증 | [Le Terminal Montpellier](https://terminal-montpellier.fr/carte/) |
+| TLS-FD-001 | 툴루즈 | 레 튀르 오늘의 요리 | 11.9 EUR | A | 예 | 재검증 | [Brasserie Les Turres](https://www.brasserielesturres.fr/nos-formules) |
+| TLS-FD-002 | 툴루즈 | 페레 레옹 단품 요리 | 15.5 EUR | A | 예 | 재검증 | [Le Père Léon Toulouse](https://www.pere-leon.com/toulouse/restaurant/menu/carte) |
+| TLS-FD-003 | 툴루즈 | 크리스탈 버거 | 17.9 EUR | A | 예 | 재검증 | [Crystal Restaurant Toulouse](https://www.crystal-restaurant.fr/fr/la-carte/) |
+| SXB-FD-001 | 스트라스부르 | 앙시엔 두안 스트라스부르 샐러드 | 11.9 EUR | A | 예 | 재검증 | [L'Ancienne Douane](https://www.anciennedouane.fr/entres) |
+| SXB-FD-002 | 스트라스부르 | 핑크슈튀벨 양파 타르트 | 12 EUR | A | 예 | 재검증 | [Winstub Fink'Stuebel](https://restaurant-finkstuebel.com/carte-menus-finkstuebel/) |
+| SXB-FD-003 | 스트라스부르 | 앙시엔 두안 부셰 아 라 렌 | 21.9 EUR | A | 예 | 재검증 | [L'Ancienne Douane](https://www.anciennedouane.fr/entres) |
+| GNE-FD-001 | 겐트 | STAM카페 포카치아 샌드위치 | 8.75 EUR | A | 예 | 재검증 | [STAMcafé Gent](https://stamcafe.gent/nl/menu) |
+| GNE-FD-002 | 겐트 | STAM카페 오늘의 수프 | 6.95 EUR | A | 예 | 재검증 | [STAMcafé Gent](https://stamcafe.gent/nl/menu) |
+| GNE-FD-003 | 겐트 | STAM 런치 뷔페 | 23 EUR | A | 예 | 재검증 | [STAMcafé Gent](https://stamcafe.gent/nl/menu) |
+| ANR-FD-001 | 안트베르펜 | 모니코 크로크 무슈 | 13.5 EUR | A | 예 | 재검증 | [Brasserie Monico Meir](https://www.monicomeir.be/menu) |
+| ANR-FD-002 | 안트베르펜 | 모니코 오믈렛 | 12.5 EUR | A | 예 | 재검증 | [Brasserie Monico Meir](https://www.monicomeir.be/menu) |
+| ANR-FD-003 | 안트베르펜 | 헷 클록스케 플란더스 미트볼 | 17 EUR | A | 예 | 재검증 | [Het Klokske Antwerp](https://hetklokske.be/en/) |
+| BRG-FD-001 | 브뤼헤 | 벨포르 스파게티 볼로네제 | 17 EUR | A | 예 | 재검증 | [Le Grand Café Belfort](https://www.restaurantbelfort.be/nl/menu) |
+| BRG-FD-002 | 브뤼헤 | 벨포르 피자 마르게리타 | 15 EUR | A | 예 | 재검증 | [Le Grand Café Belfort](https://www.restaurantbelfort.be/nl/menu) |
+| BRG-FD-003 | 브뤼헤 | 샤갈 오늘의 수프 | 9 EUR | A | 예 | 재검증 | [Restaurant Chagall Brugge](https://www.restaurantchagall.be/nl/kaart) |
+| OOL-FD-001 | 골드코스트 | 아일랜드 골드코스트 평일 런치 | 20 AUD | A | 예 | 재검증 | [The Island Gold Coast](https://theislandgoldcoast.com.au/18-daily-lunch/) |
+| OOL-FD-002 | 골드코스트 | 터건 태번 런치 메뉴 | 16.95 AUD | A | 예 | 재검증 | [Tugun Tavern](https://tuguntavern.com.au/dining/) |
+| OOL-FD-003 | 골드코스트 | 멜테미 코프타 수블라키 | 24 AUD | A | 예 | 재검증 | [Meltemi Broadbeach](https://www.meltemi.com.au/weekday-lunch) |
+| BNE-FD-001 | 브리즈번 | 레일웨이 파스타 | 24 AUD | A | 예 | 재검증 | [The Railway Public House](https://therailwaybrisbane.com.au/menu) |
+| BNE-FD-002 | 브리즈번 | 레일웨이 스테이크 250g | 32 AUD | A | 예 | 재검증 | [The Railway Public House](https://therailwaybrisbane.com.au/menu) |
+| BNE-FD-003 | 브리즈번 | 미기 버거 | 25 AUD | A | 예 | 재검증 | [The Magee](https://themagee.com.au/menu/) |
+| CNS-FD-001 | 케언스 | 엘라 시그니처 버거 | 30 AUD | A | 예 | 재검증 | [Ela Restaurant Cairns](https://www.elacairns.com.au/lunch) |
+| CNS-FD-002 | 케언스 | 오커 브루스케타 | 18 AUD | A | 예 | 재검증 | [Ochre Restaurant Cairns](https://ochrerestaurant.com.au/wp-content/uploads/2026/06/Ochre_Menu-_lunch_GF_JUNE-26.pdf) |
+| CNS-FD-003 | 케언스 | 오커 와틀시드 댐퍼 | 14 AUD | A | 예 | 재검증 | [Ochre Restaurant Cairns](https://ochrerestaurant.com.au/wp-content/uploads/2026/06/Ochre_Menu-_lunch_GF_JUNE-26.pdf) |
+| CHC-FD-001 | 크라이스트처치 | 에디지 와규 버거 | 24 NZD | A | 예 | 재검증 | [Edizi Day Bistro](https://www.edizi.co.nz/lunch) |
+| CHC-FD-002 | 크라이스트처치 | 에디지 스테이크 프리트 | 29 NZD | A | 예 | 재검증 | [Edizi Day Bistro](https://www.edizi.co.nz/lunch) |
+| CHC-FD-003 | 크라이스트처치 | 골드핀치 컬리플라워 파코라 | 20 NZD | A | 예 | 재검증 | [The Goldfinch](https://www.thegoldfinch.co.nz/lunch-menu) |
+| TAO-FD-001 | 칭다오 | 푸린 해물 수타면 | 28 CNY | A | 예 | 재검증 | [Crowne Plaza Qingdao · 富临中餐厅](https://digital.ihg.com/is/content/ihg/crowne-plaza-qingdao-10214043073-original?fmt=pdf) |
+| TAO-FD-002 | 칭다오 | 푸린 해물 수제비탕 | 68 CNY | A | 예 | 재검증 | [Crowne Plaza Qingdao · 富临中餐厅](https://digital.ihg.com/is/content/ihg/crowne-plaza-qingdao-10214043073-original?fmt=pdf) |
+| TAO-FD-003 | 칭다오 | 푸린 새우 군만두 | 78 CNY | A | 예 | 재검증 | [Crowne Plaza Qingdao · 富临中餐厅](https://digital.ihg.com/is/content/ihg/crowne-plaza-qingdao-10214043073-original?fmt=pdf) |
+| DYG-FD-001 | 장가계 | 니모 키친 우와 다리 | 68 CNY | A | 예 | 재검증 | [Nimo Kitchen Zhangjiajie](https://nimokitchen.com/nimo-menu.html) |
+| DYG-FD-002 | 장가계 | 니모 키친 치즈 치킨 샐러드 | 58 CNY | A | 예 | 재검증 | [Nimo Kitchen Zhangjiajie](https://nimokitchen.com/nimo-menu.html) |
+| DYG-FD-003 | 장가계 | 니모 키친 버섯 요리 | 38 CNY | A | 예 | 재검증 | [Nimo Kitchen Zhangjiajie](https://nimokitchen.com/nimo-menu.html) |
+| LEJ-FD-001 | 라이프치히 | 마르켄테린 비너 슈니첼 | 15.9 EUR | A | 예 | 재검증 | [Gasthaus Marketenderin Leipzig](https://gasthaus-marketenderin-leipzig.de/Speisekarte/) |
+| LEJ-FD-002 | 라이프치히 | 아우구스티너 돼지고기 구이 | 15.9 EUR | A | 예 | 재검증 | [Augustiner am Markt Leipzig](https://augustiner-leipzig.de/speisekarte/) |
+| LEJ-FD-003 | 라이프치히 | 바르텔스 호프 샐러드 | 13.2 EUR | A | 예 | 재검증 | [Barthels Hof Leipzig](https://www.barthels-hof.de/speisekarte.php) |
+| DUS-FD-001 | 뒤셀도르프 | 퓍스헨 카레부르스트 | 14.7 EUR | A | 예 | 재검증 | [Brauerei im Füchschen](https://fuechschen.de/speisekarte) |
+| DUS-FD-002 | 뒤셀도르프 | 우어리게 샐러드 | 14.8 EUR | A | 예 | 재검증 | [Brauerei Uerige](https://meinespeisekarten.de/uerige-speisekarte/) |
+| DUS-FD-003 | 뒤셀도르프 | 슈마허 슈니첼 | 24 EUR | A | 예 | 재검증 | [Brauerei Schumacher](https://meinespeisekarten.de/brauerei-schumacher-duesseldorf-speisekarte/) |
+| FRA-FD-001 | 프랑크푸르트 | 바그너 프랑크푸르트 소시지 | 8.3 EUR | A | 예 | 재검증 | [Apfelwein Wagner](https://www.apfelwein-wagner.com/speisen/) |
+| FRA-FD-002 | 프랑크푸르트 | 클라네 작센호이저 그린소스 | 14.9 EUR | A | 예 | 재검증 | [Klaane Sachsehäuser](https://www.klaanesachsehaeuser.com/) |
+| FRA-FD-003 | 프랑크푸르트 | 바그너 슈니첼 | 17.2 EUR | A | 예 | 재검증 | [Apfelwein Wagner](https://www.apfelwein-wagner.com/speisen/) |
+| BKI-FD-001 | 코타키나발루 | 탄중 리아 키친 미 고렝 | 35 MYR | A | 예 | 재검증 | [Hyatt Regency Kinabalu · Tanjung Ria Kitchen](https://www.hyatt.com/content/dam/hotel/propertysites/assets/regency/bkiki/documents/en_US/dining/tanjung-ria-kitchen/Tanjung-Ria-Kitchen-Ala-Carte-Menu.pdf) |
+| BKI-FD-002 | 코타키나발루 | 탄중 리아 키친 치킨 라이스 | 35 MYR | A | 예 | 재검증 | [Hyatt Regency Kinabalu · Tanjung Ria Kitchen](https://www.hyatt.com/content/dam/hotel/propertysites/assets/regency/bkiki/documents/en_US/dining/tanjung-ria-kitchen/Tanjung-Ria-Kitchen-Ala-Carte-Menu.pdf) |
+| BKI-FD-003 | 코타키나발루 | 탄중 리아 키친 죽 | 30 MYR | A | 예 | 재검증 | [Hyatt Regency Kinabalu · Tanjung Ria Kitchen](https://www.hyatt.com/content/dam/hotel/propertysites/assets/regency/bkiki/documents/en_US/dining/tanjung-ria-kitchen/Tanjung-Ria-Kitchen-Ala-Carte-Menu.pdf) |
+| FLR-FD-001 | 피렌체 | 다 조르조 전통 점심 메뉴 | 15 EUR | A | 예 | 재검증 | [Trattoria Da Giorgio](https://www.trattoriadagiorgio.it/) |
+| FLR-FD-002 | 피렌체 | 네로네 스파게티 알 포모도로 | 11 EUR | A | 예 | 재검증 | [Trattoria Nerone](https://trattorianerone.it/en/menu-en/) |
+| FLR-FD-003 | 피렌체 | 네로네 라자냐 | 13 EUR | A | 예 | 재검증 | [Trattoria Nerone](https://trattorianerone.it/en/menu-en/) |
+| VCE-FD-001 | 베네치아 | 일 무로 파스타 알 포모도로 | 10 EUR | A | 예 | 재검증 | [Il Muro Venezia](https://www.murovenezia.com/menu-frari/) |
+| VCE-FD-002 | 베네치아 | 라 비다 스파게티 | 15 EUR | A | 예 | 재검증 | [Ristorante La Vida Venezia](https://www.ristorantelavida.it/) |
+| VCE-FD-003 | 베네치아 | 레온치니 카르보나라 | 13 EUR | A | 예 | 재검증 | [Trattoria ai Leoncini](https://www.leoncinivenice.com/it/menu/) |
+| RVN-FD-001 | 로바니에미 | 카르키아이넨 수프 런치 | 13.7 EUR | A | 예 | 재검증 | [Karkiainen Rovaniemi](https://karkiainen.fi/karkiainen-rovaniemi) |
+| RVN-FD-002 | 로바니에미 | 카페 코티 런치 뷔페 | 15 EUR | A | 예 | 재검증 | [Hostel Café Koti](https://hostelcafekoti.fi/cafe) |
+| RVN-FD-003 | 로바니에미 | 몬테 로사 버거 | 23 EUR | A | 예 | 재검증 | [Restaurant Monte Rosa](https://www.monterosa.fi/lounas) |
+| FLR-FD-004 | 피렌체 | 네로네 파파르델레 | 14 EUR | A | 예 | 재검증 | [Trattoria Nerone](https://trattorianerone.it/en/menu-en/) |
+| VCE-FD-004 | 베네치아 | 바카로 케브라도 카프레제 | 12 EUR | A | 예 | 재검증 | [Bacaro Quebrado Venezia](https://bacaroquebrado.it/en/menu) |
 | TYO-SN-830 | 도쿄 | 스타벅스 카페 아메리카노 Tall | 490 JPY | A | 예 | 재검증 | [스타벅스 커피 재팬](https://menu.starbucks.co.jp/4524785000315) |
 | TYO-SN-831 | 도쿄 | 스타벅스 라테 Tall | 500 JPY | A | 예 | 재검증 | [스타벅스 커피 재팬](https://menu.starbucks.co.jp/4524785000223) |
 | TYO-SN-832 | 도쿄 | 털리스 카페 아메리카노 Tall | 450 JPY | A | 예 | 재검증 | [털리스 커피 재팬](https://www.tullys.co.jp/menu/drink/coffee/es_americano.html) |

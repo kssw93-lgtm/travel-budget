@@ -57,6 +57,7 @@ export function CostComparePage({ go }: { go: Go }) {
                 <th>{m.colRide}</th>
                 <th>{m.colCoffee}</th>
                 <th>{m.colWater}</th>
+                <th>{m.colGrade}</th>
               </tr>
             </thead>
             <tbody>
@@ -80,6 +81,15 @@ export function CostComparePage({ go }: { go: Go }) {
                     <td>{r.ride !== null ? money(r.ride, cur) : '–'}</td>
                     <td>{r.coffee ? `${money(r.coffee.min, cur)}–${money(r.coffee.max, cur)}` : '–'}</td>
                     <td>{r.bottledWater ? `${money(r.bottledWater.min, cur)}–${money(r.bottledWater.max, cur)}` : '–'}</td>
+                    <td>
+                      {r.grade ? (
+                        <span className={`price-grade price-grade-${r.grade}`}>
+                          {m[r.grade === 'budget' ? 'gradeBudget' : r.grade === 'expensive' ? 'gradeExpensive' : 'gradeModerate']}
+                        </span>
+                      ) : (
+                        '–'
+                      )}
+                    </td>
                   </tr>
                 );
               })}
@@ -87,6 +97,7 @@ export function CostComparePage({ go }: { go: Go }) {
           </table>
         </div>
       )}
+      {rows[0]?.grade && <p className="hint">{fmt(m.gradeNote, { n: rows.length })}</p>}
       <p className="hint">
         {m.note}{' '}
         <InternalLink to={`/how-it-works?lang=${lang}`} go={go}>

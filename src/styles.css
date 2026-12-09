@@ -145,6 +145,11 @@ td.insufficient, .insufficient { color: var(--err); }
 .attr-option input[type="checkbox"], .attr-option input[type="radio"] { width: 20px; height: 20px; min-height: 0; margin: 2px 0 0; flex: none; accent-color: var(--brand); }
 .attr-prices { display: flex; flex-wrap: wrap; gap: 2px 16px; margin: 4px 0 0 30px; font-size: .92rem; }
 .attr-meta { margin: 4px 0 0 30px; font-size: .82rem; }
+
+.price-grade { display: inline-block; border-radius: 999px; padding: 1px 8px; font-size: .78rem; font-weight: 600; white-space: nowrap; }
+.price-grade-budget { background: #e7f6ec; color: #1d6b3a; }
+.price-grade-moderate { background: #eef2f7; color: #33475b; }
+.price-grade-expensive { background: #fdecec; color: #8a2b2b; }
 .badge { display: inline-block; border: 1px solid var(--warn-line); background: var(--warn-bg); color: var(--ink); border-radius: 6px; padding: 0 6px; font-size: .78rem; }
 .link-button { margin-top: 10px; background: none; border: 0; padding: 4px 0; color: var(--brand); text-decoration: underline; font: inherit; font-size: .9rem; cursor: pointer; }
 .guide-table td, .guide-table th { font-variant-numeric: tabular-nums; }

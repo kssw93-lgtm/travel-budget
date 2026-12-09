@@ -150,6 +150,8 @@ td.insufficient, .insufficient { color: var(--err); }
 .price-grade-budget { background: #e7f6ec; color: #1d6b3a; }
 .price-grade-moderate { background: #eef2f7; color: #33475b; }
 .price-grade-expensive { background: #fdecec; color: #8a2b2b; }
+.cost-summary { margin: 6px 0 2px; font-weight: 600; }
+.cost-summary + .hint { margin-top: 0; }
 .badge { display: inline-block; border: 1px solid var(--warn-line); background: var(--warn-bg); color: var(--ink); border-radius: 6px; padding: 0 6px; font-size: .78rem; }
 .link-button { margin-top: 10px; background: none; border: 0; padding: 4px 0; color: var(--brand); text-decoration: underline; font: inherit; font-size: .9rem; cursor: pointer; }
 .guide-table td, .guide-table th { font-variant-numeric: tabular-nums; }

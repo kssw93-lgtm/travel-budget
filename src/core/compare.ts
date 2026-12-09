@@ -27,6 +27,10 @@ export interface CompareRow {
   grade?: PriceGrade;
   /** 등급을 매긴 전체 도시 1인 1일 경비(USD) 중앙값 */
   globalMedianUsd?: number;
+  /** 1인 1일 경비(USD 환산)가 싼 순서로 몇 번째인지(1부터). 가이드의 물가 요약에 쓴다 */
+  rankUsd?: number;
+  /** 순위를 매긴 도시 수 */
+  countUsd?: number;
 }
 
 const EXAMPLE_PATTERNS = {
@@ -80,6 +84,15 @@ export function costComparison(cities: City[], samples: PriceSample[], extras: E
       row.grade = v <= low ? 'budget' : v >= high ? 'expensive' : 'moderate';
       row.globalMedianUsd = median;
     }
+    // 물가 요약에 쓸 순위: 1인 1일 경비를 USD로 환산해 싼 순서로 센다.
+    const ordered = out
+      .map((row) => ({ row, usd: convertAmount((row.perDay.min + row.perDay.max) / 2, row.city.currency, 'USD', rates) }))
+      .filter((x): x is { row: CompareRow; usd: number } => x.usd !== null)
+      .sort((a, b) => a.usd - b.usd);
+    ordered.forEach((x, i) => {
+      x.row.rankUsd = i + 1;
+      x.row.countUsd = ordered.length;
+    });
   }
   return out;
 }

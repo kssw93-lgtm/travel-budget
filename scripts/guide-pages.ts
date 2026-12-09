@@ -248,6 +248,15 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
   const gradeText = gradeRow?.grade
     ? `<p class="price-grade-line"><span class="price-grade price-grade-${gradeRow.grade}">${e(MSG[lang].compare[gradeRow.grade === 'budget' ? 'gradeBudget' : gradeRow.grade === 'expensive' ? 'gradeExpensive' : 'gradeModerate'])}</span> ${e(fill(t.gradeLine, { n: d.cities.length }))}</p>`
     : '';
+  const summaryStd = g.styles.find((x) => x.style === 'standard');
+  const summaryParts = [
+    gradeRow?.meal != null ? `${t.costSummaryMeal} ${money(gradeRow.meal, cur)}` : '',
+    summaryStd?.perDay ? `${t.costSummaryDay} ${range(summaryStd.perDay, cur)}` : '',
+    gradeRow?.rankUsd ? fill(t.costSummaryRank, { n: gradeRow.countUsd ?? 0, rank: gradeRow.rankUsd }) : '',
+  ].filter(Boolean);
+  const costSummary = summaryParts.length
+    ? `<p class="cost-summary">${e(summaryParts.join(' · '))}</p><p class="hint">${e(t.costSummaryNote)}</p>`
+    : '';
   const scenarios = scenarioRows
     ? `<h2>${e(fill(t.scenarioTitle, { city: name }))}</h2><p>${e(t.scenarioLead)}</p><table><thead><tr><th>${e(t.scenarioColPlan)}</th><th>${e(t.scenarioColStyle)}</th><th>${e(t.scenarioColTotal)}</th><th>${e(t.scenarioColPerDay)}</th></tr></thead><tbody>${scenarioRows}</tbody></table>`
     : '';
@@ -282,6 +291,7 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
     `        <h1>${e(fill(t.title, { city: name }))}</h1>`,
     `        <p>${e(lead)}</p>`,
     gradeText,
+    costSummary,
     days && `        <p>${e(days.min === days.max ? fill(t.daysOne, { n: days.min }) : fill(t.daysRange, { min: days.min, max: days.max }))}</p>`,
     cta,
     quickStart,

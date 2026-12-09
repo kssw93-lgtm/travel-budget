@@ -985,6 +985,104 @@
 | REP-AT-103 | 시엠레아프 | 벵 밀리아 1일권 | 10 USD | A | 예 | 재검증 | [Angkor Enterprise](https://www.angkorenterprise.gov.kh/en/available-tickets) |
 | REP-AT-104 | 시엠레아프 | 파레 서커스 공연(성인 12세 이상) | 18~38 USD | A | 예 | 재검증 | [Phare, The Cambodian Circus](https://pharecircus.org/tickets/) |
 | REP-AT-105 | 시엠레아프 | 파레 서커스 공연(아동 5~11세) | 10~18 USD | A | 예 | 재검증 | [Phare, The Cambodian Circus](https://pharecircus.org/tickets/) |
+| HIJ-FD-401 | 히로시마 | 미치찬 오코노미야키 소바니쿠타마 | 960 JPY | A | 예 | 재검증 | [오코노미야키 미치찬 총본점 공식 메뉴](https://www.okonomi.co.jp/menu/) |
+| HIJ-FD-402 | 히로시마 | 미치찬 이카 소바니쿠타마 | 1310 JPY | A | 예 | 재검증 | [오코노미야키 미치찬 총본점 공식 메뉴](https://www.okonomi.co.jp/menu/) |
+| HIJ-FD-403 | 히로시마 | 미치찬 스페셜 오코노미야키 | 1500 JPY | A | 예 | 재검증 | [오코노미야키 미치찬 총본점 공식 메뉴](https://www.okonomi.co.jp/menu_english.html) |
+| HKD-FD-401 | 하코다테 | 야스오카상점 시마호케 정식 | 1200 JPY | A | 예 | 재검증 | [하코다테 아사이치 야스오카상점 공식 메뉴](https://www.yasuoka-shoten.com/menu.html) |
+| HKD-FD-402 | 하코다테 | 야스오카상점 해산물덮밥 2종 | 1870 JPY | A | 예 | 재검증 | [하코다테 아사이치 야스오카상점 공식 메뉴](https://www.yasuoka-shoten.com/menu.html) |
+| HKD-FD-403 | 하코다테 | 야스오카상점 해산물덮밥 3종 | 2310 JPY | A | 예 | 재검증 | [하코다테 아사이치 야스오카상점 공식 메뉴](https://www.yasuoka-shoten.com/menu.html) |
+| KNZ-FD-401 | 가나자와 | 고후쿠 일일 오반자이 정식 | 890 JPY | A | 예 | 재검증 | [오미초 시장 순사이와쇼쿠 고후쿠 공식 메뉴](https://www.koufuku-kanazawa.com/list/109323/) |
+| KNZ-FD-402 | 가나자와 | 고후쿠 미니 해산물덮밥 | 1430 JPY | A | 예 | 재검증 | [오미초 시장 순사이와쇼쿠 고후쿠 공식 메뉴](https://www.koufuku-kanazawa.com/list/109323/) |
+| KNZ-FD-403 | 가나자와 | 고후쿠 시장 해산물덮밥 | 2750 JPY | A | 예 | 재검증 | [오미초 시장 순사이와쇼쿠 고후쿠 공식 메뉴](https://www.koufuku-kanazawa.com/list/109323/) |
+| UKB-FD-401 | 고베 | Wing 돼지생강구이 정식 | 750 JPY | A | 예 | 재검증 | [고베 산노미야 요쇼쿠 Wing 공식 런치 메뉴](https://wing-kobe.net/menu/lunchmenu/) |
+| UKB-FD-402 | 고베 | Wing 3종 해산물덮밥 | 800 JPY | A | 예 | 재검증 | [고베 산노미야 요쇼쿠 Wing 공식 런치 메뉴](https://wing-kobe.net/menu/lunchmenu/) |
+| UKB-FD-403 | 고베 | Wing 기가MIX 정식 | 1000 JPY | A | 예 | 재검증 | [고베 산노미야 요쇼쿠 Wing 공식 런치 메뉴](https://wing-kobe.net/menu/lunchmenu/) |
+| UKB-FD-404 | 고베 | 고베 Hiro 어른 아이 런치 A세트 | 1600 JPY | A | 예 | 재검증 | [고베 요쇼쿠 고베Hiro 공식 런치 메뉴](https://www.kobehiro.com/home/) |
+| LYS-FD-401 | 리옹 | 오 프티 부숑 오늘의 정찬 | 12 EUR | A | 예 | 재검증 | [리옹 오 프티 부숑 슈주 공식 카르트](https://www.aupetit-bouchon-chez-georges.fr/carte/) |
+| LYS-FD-402 | 리옹 | 보졸레 조림 소시송 | 12 EUR | A | 예 | 재검증 | [리옹 오 프티 부숑 슈주 공식 카르트](https://www.aupetit-bouchon-chez-georges.fr/carte/) |
+| LYS-FD-403 | 리옹 | 송아지 콩피 뢰뇽 머스터드 소스 | 16 EUR | A | 예 | 재검증 | [리옹 오 프티 부숑 슈주 공식 카르트](https://www.aupetit-bouchon-chez-georges.fr/carte/) |
+| MRS-FD-401 | 마르세유 | 오다 파니스 | 6.5 EUR | A | 예 | 재검증 | [마르세유 레스토랑 Auda 공식 메뉴](https://www.auda-marseille.com/menu/) |
+| MRS-FD-402 | 마르세유 | 오다 반숙달걀 요리 | 8.5 EUR | A | 예 | 재검증 | [마르세유 레스토랑 Auda 공식 메뉴](https://www.auda-marseille.com/menu/) |
+| MRS-FD-403 | 마르세유 | 오다 4종 치즈 피자 | 16.5 EUR | A | 예 | 재검증 | [마르세유 레스토랑 Auda 공식 메뉴](https://www.auda-marseille.com/menu/) |
+| NCE-FD-401 | 니스 | 셰 테레사 팡 바냐 | 6 EUR | A | 예 | 재검증 | [니스 구시가지 셰 테레사 공식 메뉴](https://chez-theresa.fr/) |
+| NCE-FD-402 | 니스 | 오베르주 드 프로방스 니수아즈 샐러드 | 14 EUR | A | 예 | 재검증 | [니스 오베르주 드 프로방스 공식 카르트](https://www.aubergedeprovence.fr/notre-carte) |
+| NCE-FD-403 | 니스 | 오베르주 드 프로방스 오늘의 정찬 | 16 EUR | A | 예 | 재검증 | [니스 오베르주 드 프로방스 공식 카르트](https://www.aubergedeprovence.fr/notre-carte) |
+| MXP-FD-401 | 밀라노 | 파델라 파차 점심 단일 접시 | 9.9 EUR | A | 예 | 재검증 | [밀라노 파델라 파차 이솔라 공식 점심 메뉴](https://padellapazza.it/isola/) |
+| MXP-FD-402 | 밀라노 | 파델라 파차 브레사올라 접시 | 12 EUR | A | 예 | 재검증 | [밀라노 파델라 파차 이솔라 공식 메뉴](https://padellapazza.it/isola/) |
+| MXP-FD-403 | 밀라노 | 파델라 파차 고정 코스 | 14 EUR | A | 예 | 재검증 | [밀라노 파델라 파차 이솔라 공식 메뉴](https://padellapazza.it/isola/) |
+| VRN-FD-401 | 베로나 | 트라토리아 알 메타노 비즈니스런치 1코스 | 14 EUR | A | 예 | 재검증 | [베로나 트라토리아 알 메타노 다 안나 공식](https://trattoriaalmetanoverona.it/business-lunch-verona/) |
+| VRN-FD-402 | 베로나 | 트라토리아 알 메타노 비즈니스런치 2코스 | 16 EUR | A | 예 | 재검증 | [베로나 트라토리아 알 메타노 다 안나 공식](https://trattoriaalmetanoverona.it/business-lunch-verona/) |
+| VRN-FD-403 | 베로나 | 트라토리아 알 메타노 비즈니스런치 풀코스 | 18 EUR | A | 예 | 재검증 | [베로나 트라토리아 알 메타노 다 안나 공식](https://trattoriaalmetanoverona.it/business-lunch-verona/) |
+| MAD-FD-401 | 마드리드 | 뉴트럴 하프 메뉴 | 11 EUR | A | 예 | 재검증 | [마드리드 레스토랑 NEUTRAL 공식 메뉴](https://neutralmadrid.com/menu-del-dia/) |
+| MAD-FD-402 | 마드리드 | 뉴트럴 오늘의 메뉴 | 14.5 EUR | A | 예 | 재검증 | [마드리드 레스토랑 NEUTRAL 공식 메뉴](https://neutralmadrid.com/menu-del-dia/) |
+| MAD-FD-403 | 마드리드 | 엘 티몬 풀 메뉴 | 16.5 EUR | A | 예 | 재검증 | [마드리드 엘 티몬 델 테라사 공식 메뉴](https://eltimondelterraza.com/menu-del-dia/) |
+| SVQ-FD-401 | 세비야 | 엘 콜리브리 살모레호 한 접시 | 8 EUR | A | 예 | 재검증 | [세비야 브라세리아 엘 콜리브리 공식 카르타](https://www.braseria-elcolibri.es/carta) |
+| SVQ-FD-402 | 세비야 | 엘 콜리브리 오늘의 메뉴 | 12 EUR | A | 예 | 재검증 | [세비야 브라세리아 엘 콜리브리 공식 카르타](https://www.braseria-elcolibri.es/carta) |
+| SVQ-FD-403 | 세비야 | 엘 콜리브리 앵거스 버거 | 14 EUR | A | 예 | 재검증 | [세비야 브라세리아 엘 콜리브리 공식 카르타](https://www.braseria-elcolibri.es/carta) |
+| SVQ-FD-404 | 세비야 | 엘 콜리브리 로모 알토 그릴 | 16 EUR | A | 예 | 재검증 | [세비야 브라세리아 엘 콜리브리 공식 카르타](https://www.braseria-elcolibri.es/carta) |
+| GRX-FD-401 | 그라나다 | 엘 브라질리아 세라니토 | 6 EUR | A | 예 | 재검증 | [그라나다 엘 브라질리아 공식 메뉴](https://www.elbrasilia.com/) |
+| GRX-FD-402 | 그라나다 | 엘 브라질리아 콤비나도 | 9.5 EUR | A | 예 | 재검증 | [그라나다 엘 브라질리아 공식 메뉴](https://www.elbrasilia.com/) |
+| GRX-FD-403 | 그라나다 | 엘 브라질리아 칼라마레스 콤비나도 | 11.5 EUR | A | 예 | 재검증 | [그라나다 엘 브라질리아 공식 메뉴](https://www.elbrasilia.com/) |
+| OPO-FD-401 | 포르투 | 스칼라 미니 프란세지냐 | 9.5 EUR | A | 예 | 재검증 | [포르투 레스토랑 스칼라 공식 메뉴](https://restaurante-scala.pt/menu/) |
+| OPO-FD-402 | 포르투 | 스칼라 프란세지냐 | 12 EUR | A | 예 | 재검증 | [포르투 레스토랑 스칼라 공식 메뉴](https://restaurante-scala.pt/menu/) |
+| OPO-FD-403 | 포르투 | 스칼라 프레고 특제 빵 | 13 EUR | A | 예 | 재검증 | [포르투 레스토랑 스칼라 공식 메뉴](https://restaurante-scala.pt/menu/) |
+| BER-FD-401 | 베를린 | 아우구스티너 베를린 감자수프 | 8.5 EUR | A | 예 | 재검증 | [베를린 아우구스티너 암 겐다르멘마르크트 공식 메뉴](https://augustiner-braeu-berlin.de/speisekarte/) |
+| BER-FD-402 | 베를린 | 커리36 클라인 세트 | 11.5 EUR | A | 예 | 재검증 | [커리 36 베를린 중앙역점 자체 주문 페이지](https://www.curry-36-hbf-berlin.de/) |
+| BER-FD-403 | 베를린 | 아우구스티너 베를린식 커리부르스트 | 14.5 EUR | A | 예 | 재검증 | [베를린 아우구스티너 암 겐다르멘마르크트 공식 메뉴](https://augustiner-braeu-berlin.de/speisekarte/) |
+| BER-FD-404 | 베를린 | 아우구스티너 슈바인스브라텐 | 15.9 EUR | A | 예 | 재검증 | [베를린 아우구스티너 암 겐다르멘마르크트 공식 메뉴](https://augustiner-braeu-berlin.de/speisekarte/) |
+| HAM-FD-401 | 함부르크 | 하이피시바 어육 완자 브뢰트헨 | 6.5 EUR | A | 예 | 재검증 | [함부르크 하이피시바 공식 메뉴](https://haifischbar.hamburg/fdm-menu-section/fischbrt/) |
+| HAM-FD-402 | 함부르크 | 피슈바이슬 튀김생선과 감자샐러드 | 19.5 EUR | A | 예 | 재검증 | [함부르크 피슈레스토랑 피슈바이슬 공식 메뉴](https://fischrestaurantfischbeisl.com/Speisekarte/) |
+| HAM-FD-403 | 함부르크 | 아이어카를 함부르크 라프스카우스 | 21.9 EUR | A | 예 | 재검증 | [함부르크 아이어카를 공식 메뉴 PDF](https://www.eiercarl.de/assets/Speisekarte_de.pdf) |
+| ZRH-FD-401 | 취리히 | 셰 셀린 나폴리 파스타 | 21.5 CHF | A | 예 | 재검증 | [취리히 셰 셀린 공식 메뉴](https://chezceline.ch/) |
+| ZRH-FD-402 | 취리히 | 셰 셀린 취리히 게슈네첼테스 | 26.5 CHF | A | 예 | 재검증 | [취리히 셰 셀린 공식 메뉴](https://chezceline.ch/) |
+| ZRH-FD-403 | 취리히 | 가르텐호프 뢰스티팬 | 28 CHF | A | 예 | 재검증 | [취리히 레스토랑 가르텐호프 공식 런치 메뉴](https://www.gartenhof.net/de/lunch) |
+| GVA-FD-401 | 제네바 | 레 브라쇠르 오늘의 요리 | 19.5 CHF | A | 예 | 재검증 | [제네바 레 브라쇠르 공식 메뉴](https://les-brasseurs.ch/etablissements/geneve/) |
+| GVA-FD-402 | 제네바 | 레 브라쇠르 채식 뢰스티 | 24.9 CHF | A | 예 | 재검증 | [제네바 레 브라쇠르 공식 메뉴](https://les-brasseurs.ch/etablissements/geneve/) |
+| GVA-FD-403 | 제네바 | 레 브라쇠르 맥주 퐁뒤 | 26.9 CHF | A | 예 | 재검증 | [제네바 레 브라쇠르 공식 메뉴](https://les-brasseurs.ch/etablissements/geneve/) |
+| TOR-FD-401 | 토론토 | 샐러드킹 팟타이(채소) | 18.25 CAD | A | 예 | 재검증, 세금·서비스료 별도 | [토론토 샐러드킹 공식 메뉴](https://saladking.com/) |
+| TOR-FD-402 | 토론토 | 샐러드킹 그린 커리(치킨) | 19 CAD | A | 예 | 재검증, 세금·서비스료 별도 | [토론토 샐러드킹 공식 메뉴](https://saladking.com/) |
+| TOR-FD-403 | 토론토 | 샐러드킹 카오소이(치킨) | 19.5 CAD | A | 예 | 재검증, 세금·서비스료 별도 | [토론토 샐러드킹 공식 메뉴](https://saladking.com/) |
+| MTL-FD-401 | 몬트리올 | 슈바르츠 칠면조 샌드위치 | 13.95 CAD | A | 예 | 재검증, 세금·서비스료 별도 | [몬트리올 슈바르츠 델리 공식 메뉴](https://schwartzsdeli.com/fr/pages/menu) |
+| MTL-FD-402 | 몬트리올 | 슈바르츠 푸틴 | 15.95 CAD | A | 예 | 재검증, 세금·서비스료 별도 | [몬트리올 슈바르츠 델리 공식 메뉴](https://schwartzsdeli.com/fr/pages/menu) |
+| MTL-FD-403 | 몬트리올 | 슈바르츠 스모크미트 샌드위치 | 17.25 CAD | A | 예 | 재검증, 세금·서비스료 별도 | [몬트리올 슈바르츠 델리 공식 메뉴](https://schwartzsdeli.com/fr/pages/menu) |
+| QUE-FD-401 | 퀘벡 | 코숑댕 게 케이크 | 13.95 CAD | A | 예 | 재검증 | [퀘벡 코숑댕 샹플랭점 공식 점심 메뉴](https://cochondingue.com/restaurants/champlain/menu/lunch-champlain) |
+| QUE-FD-402 | 퀘벡 | 코숑댕 양파맥주 수프 | 15.95 CAD | A | 예 | 재검증 | [퀘벡 코숑댕 샹플랭점 공식 점심 메뉴](https://cochondingue.com/restaurants/champlain/menu/lunch-champlain) |
+| QUE-FD-403 | 퀘벡 | 코숑댕 연어 타르타르 | 17.45 CAD | A | 예 | 재검증 | [퀘벡 코숑댕 샹플랭점 공식 점심 메뉴](https://cochondingue.com/restaurants/champlain/menu/lunch-champlain) |
+| CHI-FD-401 | 시카고 | 페쿼드 시카고 런치 스페셜 7인치 팬피자 | 8.95 USD | A | 예 | 재검증 | [시카고 페쿼드 피자 공식 메뉴](https://pequodspizza.com/chicago/menu/) |
+| CHI-FD-402 | 시카고 | 페쿼드 개인용 팬피자 | 11.75 USD | A | 예 | 재검증 | [시카고 페쿼드 피자 공식 메뉴](https://pequodspizza.com/chicago/menu/) |
+| CHI-FD-403 | 시카고 | 페쿼드 펜네 파스타 | 14.45 USD | A | 예 | 재검증 | [시카고 페쿼드 피자 공식 메뉴](https://pequodspizza.com/chicago/menu/) |
+| BOS-FD-401 | 보스턴 | 차트하우스 보스턴 피시 타코 | 16 USD | A | 예 | 재검증 | [보스턴 차트하우스 공식 런치 메뉴](https://www.chart-house.com/location/chart-house-boston-ma/) |
+| BOS-FD-402 | 보스턴 | 차트하우스 치킨 BLT | 17 USD | A | 예 | 재검증 | [보스턴 차트하우스 공식 런치 메뉴](https://www.chart-house.com/location/chart-house-boston-ma/) |
+| BOS-FD-403 | 보스턴 | 차트하우스 프라임립 프렌치딥 | 19 USD | A | 예 | 재검증 | [보스턴 차트하우스 공식 런치 메뉴](https://www.chart-house.com/location/chart-house-boston-ma/) |
+| SEA-FD-401 | 시애틀 | 세인트존스 골든걸 샌드위치 | 11 USD | A | 예 | 재검증 | [시애틀 세인트존스 바앤이터리 공식 런치 메뉴](https://www.saintjohnsseattle.com/lunch) |
+| SEA-FD-402 | 시애틀 | 세인트존스 버거 | 13 USD | A | 예 | 재검증 | [시애틀 세인트존스 바앤이터리 공식 런치 메뉴](https://www.saintjohnsseattle.com/lunch) |
+| SEA-FD-403 | 시애틀 | 슬랩 12시간 브리스킷 샌드위치 | 17 USD | A | 예 | 재검증 | [시애틀 슬랩 샌드위치 공식 런치 메뉴](https://www.slabsandwich.com/menu) |
+| SFO-FD-401 | 샌프란시스코 | 판초비야 레귤러 부리토 | 11.95 USD | A | 예 | 재검증 | [샌프란시스코 판초비야 공식 메뉴](https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026) |
+| SFO-FD-402 | 샌프란시스코 | 판초비야 에스페시알 부리토 | 14.95 USD | A | 예 | 재검증 | [샌프란시스코 판초비야 공식 메뉴](https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026) |
+| SFO-FD-403 | 샌프란시스코 | 판초비야 슈퍼 부리토 슈프림 | 16.9 USD | A | 예 | 재검증 | [샌프란시스코 판초비야 공식 메뉴](https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026) |
+| MEX-FD-401 | 멕시코시티 | 셰셰크 코시다 코리다 메인 | 114 MXN | A | 예 | 재검증 | [멕시코시티 셰셰크 공식 코시다 코리다 메뉴](https://xexek.com/comida-corrida/) |
+| MEX-FD-402 | 멕시코시티 | 산미겔 오늘의 메뉴 | 130 MXN | A | 예 | 재검증 | [멕시코시티 레스토랑 산미겔 공식 메뉴](https://www.restaurantesanmiguel.com.mx/) |
+| MEX-FD-403 | 멕시코시티 | 셰셰크 코시다 코리다 상위 메인 | 182 MXN | A | 예 | 재검증 | [멕시코시티 셰셰크 공식 코시다 코리다 메뉴](https://xexek.com/comida-corrida/) |
+| AUH-FD-401 | 아부다비 | 더 파운드리 마르게리타 피자 | 60 AED | A | 예 | 재검증 | [아부다비 더 파운드리 공식 런치 메뉴 PDF](https://drsprnoe9nnhf.cloudfront.net/southernsun-04222022/cms/pressroom/the_foundry_a_la_carte_lunch_menu_23_03_2026.pdf) |
+| AUH-FD-402 | 아부다비 | 미카 비즈니스런치 2코스 | 95 AED | A | 예 | 재검증 | [아부다비 미카 공식 비즈니스런치 안내](https://mika.ae/business-lunch-abu-dhabi/) |
+| AUH-FD-403 | 아부다비 | 미카 비즈니스런치 3코스 | 125 AED | A | 예 | 재검증 | [아부다비 미카 공식 비즈니스런치 안내](https://mika.ae/business-lunch-abu-dhabi/) |
+| PEK-FD-401 | 베이징 | JW메리어트 완호헌 우육 단단면 | 68 CNY | A | 예 | 재검증 | [베이징 JW메리어트 호텔 완호헌 공식 메뉴 PDF](https://www.marriott.com.cn/content/dam/marriott-digital/jw/greater-china/hws/b/bjsjc/zh_cn/document/assets/jw-bjsjc-bjsjc-manho-menu-cn-16128.pdf) |
+| PEK-FD-402 | 베이징 | JW메리어트 완호헌 마파두부 | 88 CNY | A | 예 | 재검증 | [베이징 JW메리어트 호텔 완호헌 공식 메뉴 PDF](https://www.marriott.com.cn/content/dam/marriott-digital/jw/greater-china/hws/b/bjsjc/zh_cn/document/assets/jw-bjsjc-bjsjc-manho-menu-cn-16128.pdf) |
+| PEK-FD-403 | 베이징 | JW메리어트 완호헌 볶음면 | 128 CNY | A | 예 | 재검증 | [베이징 JW메리어트 호텔 완호헌 공식 메뉴 PDF](https://www.marriott.com.cn/content/dam/marriott-digital/jw/greater-china/hws/b/bjsjc/zh_cn/document/assets/jw-bjsjc-bjsjc-manho-menu-cn-16128.pdf) |
+| CTU-FD-401 | 청두 | 니콜로 청두 위에쉬안 탄탄면 | 38 CNY | A | 예 | 재검증 | [청두 니콜로 호텔 위에쉬안 공식 메뉴 PDF](https://www.niccolohotels.com/getmedia/51465e38-ea96-4c87-a6b8-bbf1ed1d4414/Yue_Hin_A_La_Carte_Menu_2026.pdf) |
+| CTU-FD-402 | 청두 | 니콜로 청두 위에쉬안 마파두부 | 48 CNY | A | 예 | 재검증 | [청두 니콜로 호텔 위에쉬안 공식 메뉴 PDF](https://www.niccolohotels.com/getmedia/51465e38-ea96-4c87-a6b8-bbf1ed1d4414/Yue_Hin_A_La_Carte_Menu_2026.pdf) |
+| CTU-FD-403 | 청두 | 니콜로 청두 위에쉬안 궁보계정 | 138 CNY | A | 예 | 재검증 | [청두 니콜로 호텔 위에쉬안 공식 메뉴 PDF](https://www.niccolohotels.com/getmedia/51465e38-ea96-4c87-a6b8-bbf1ed1d4414/Yue_Hin_A_La_Carte_Menu_2026.pdf) |
+| HKT-FD-401 | 푸껫 | 아난타라 라살라 가지 샐러드 | 350 THB | A | 예 | 재검증 | [푸껫 아난타라 마이카오 라살라 공식 메뉴 PDF](https://www.anantara.com/uploads/minor/anantara/documents/anantara-mai-khao-phuket-villas/dining/2026/apk_la-sala-food-menu.pdf) |
+| HKT-FD-402 | 푸껫 | 아난타라 라살라 볶음밥 | 390 THB | A | 예 | 재검증 | [푸껫 아난타라 마이카오 라살라 공식 메뉴 PDF](https://www.anantara.com/uploads/minor/anantara/documents/anantara-mai-khao-phuket-villas/dining/2026/apk_la-sala-food-menu.pdf) |
+| HKT-FD-403 | 푸껫 | 아난타라 라살라 똠얌꿍 | 470 THB | A | 예 | 재검증 | [푸껫 아난타라 마이카오 라살라 공식 메뉴 PDF](https://www.anantara.com/uploads/minor/anantara/documents/anantara-mai-khao-phuket-villas/dining/2026/apk_la-sala-food-menu.pdf) |
+| KHH-FD-401 | 가오슝 | 가오슝 인터컨티넨탈 잔루 비즈니스 런치 | 1680 TWD | A | 조건부 | 조건부, 재검증, 세금·서비스료 별도 | [가오슝 인터컨티넨탈 호텔 잔루 중식당 공식 안내](https://ickaohsiung.com/restaurant/zhanlu/) |
+| KHH-FD-402 | 가오슝 | 아탕거 우육면(소) | 130 TWD | A | 예 | 재검증 | [가오슝 아탕거 우육면점 공식 메뉴](https://www.075826947.com/menu) |
+| KHH-FD-403 | 가오슝 | 아탕거 우육면(대) | 150 TWD | A | 예 | 재검증 | [가오슝 아탕거 우육면점 공식 메뉴](https://www.075826947.com/menu) |
+| HIJ-AT-801 | 히로시마 | 히로시마 평화기념공원 | 0 JPY | A | 예 | 재검증 | [히로시마시 공식 홈페이지 평화기념공원](https://www.city.hiroshima.lg.jp/living/park-green/1005983/1026353/1003127.html) |
+| HKD-AT-801 | 하코다테 | 고료카쿠 공원 | 0 JPY | A | 예 | 재검증 | [하코다테 관광 공식 사이트 하코부라](https://www.hakobura.jp/spots/355) |
+| KNZ-AT-801 | 가나자와 | 가나자와성 공원 | 0 JPY | A | 예 | 재검증 | [이시카와현 가나자와성·겐로쿠엔 관리사무소 공식](https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/info/open.php) |
+| BER-AT-801 | 베를린 | 테러의 지형 문서센터 | 0 EUR | A | 예 | 재검증 | [테러의 지형 문서센터 공식 사이트](https://www.topographie.de/en/) |
+| CHI-AT-801 | 시카고 | 링컨 파크 동물원 | 0 USD | A | 예 | 재검증 | [링컨 파크 동물원 공식 사이트](https://www.lpzoo.org/) |
 | SOK-FD-001 | 속초 | 콩서리 초당순두부 | 14000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 콩서리 순두부](https://m.place.naver.com/restaurant/1562651692/menu/list) |
 | SOK-FD-002 | 속초 | 속초항아리물회 회덮밥 | 19000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 속초항아리물회](https://m.place.naver.com/restaurant/31670414/menu/list) |
 | SOK-TR-001 | 속초 | 속초 시내버스 1회권 | 1700 KRW | A | 예 | 재검증 | [속초시 버스정보시스템](https://bis.sokcho.go.kr/info) |

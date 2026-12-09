@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { cityGuide, guidePath, type CityGuide as CityGuideData } from '../core/guide';
+import { costComparison } from '../core/compare';
 import { airportBoardingMapUrl, airportBoardingQueries, airportDirectionsUrl, airportOrigins, airportPlannerUrl } from '../core/airport-directions';
 import { formatMoney } from '../core/money';
 import { localizedPagePath } from '../core/site-url';
@@ -414,16 +415,45 @@ function LocalPriceExamples({ guide }: { guide: CityGuideData }) {
   );
 }
 
+/** 도시 1인 1일 경비(USD 환산) 순위. 전체 도시를 한 번만 계산해 기억한다(가이드 첫 화면에서 1회) */
+let costRankCache: Map<string, { rank: number; count: number }> | null = null;
+function costRank(cityId: string): { rank: number; count: number } | null {
+  if (!costRankCache) {
+    const rows = costComparison(cities, samples, extras, guideRefDate);
+    costRankCache = new Map(rows.filter((r) => r.rankUsd).map((r) => [r.city.id, { rank: r.rankUsd!, count: r.countUsd ?? rows.length }]));
+  }
+  return costRankCache.get(cityId) ?? null;
+}
+
+/** 범위를 한 줄 문장으로: "€12.00 ~ €18.00" */
+function rangeText(range: { min: number; max: number }, currency: string, lang: Lang): string {
+  return `${formatMoney(range.min, currency, lang)} ~ ${formatMoney(range.max, currency, lang)}`;
+}
+
 /** 현지에서 하루에 쓸 수 있는 비용 범위를 여행 스타일별로 간단히 보여 준다. */
 function DailyBudget({ guide, display, rates }: { guide: CityGuideData; display: string; rates: RatesState }) {
   const { t, lang } = useI18n();
   const g = t.cityGuide;
   const rows = guide.styles.filter((style) => style.perDay);
   if (rows.length === 0) return null;
+  const meal = guide.prices.find((p) => p.basket === 'meal');
+  const standard = guide.styles.find((style) => style.style === 'standard');
+  const rank = costRank(guide.city.id);
+  const summary = [
+    meal ? `${g.costSummaryMeal} ${formatMoney(meal.median, guide.city.currency, lang)}` : '',
+    standard?.perDay ? `${g.costSummaryDay} ${rangeText(standard.perDay, guide.city.currency, lang)}` : '',
+    rank ? fmt(g.costSummaryRank, { n: rank.count, rank: rank.rank }) : '',
+  ].filter(Boolean);
   return (
     <section id="daily-budget" className="card" aria-labelledby="guide-daily-budget-title" data-testid="guide-daily-budget">
       <h2 id="guide-daily-budget-title">{fmt(g.dailyBudgetTitle, { city: cityName(guide.city, lang) })}</h2>
       <p className="hint">{g.dailyBudgetLead}</p>
+      {summary.length > 0 && (
+        <>
+          <p className="cost-summary" data-testid="guide-cost-summary">{summary.join(' · ')}</p>
+          <p className="hint">{g.costSummaryNote}</p>
+        </>
+      )}
       <table className="guide-table stack">
         <thead>
           <tr>

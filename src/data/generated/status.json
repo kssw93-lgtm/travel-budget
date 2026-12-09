@@ -3025,42 +3025,14 @@
   },
   "winnipeg": {
     "counts": {
-      "food": 38,
-      "transport": 1,
-      "attraction": 1
-    },
-    "baskets": {
-      "pass": 0,
-      "ride": 1,
-      "meal": 38,
-      "snack": 3,
-      "drink": 3,
-      "attraction": 1,
-      "souvenir": 0
-    },
-    "basketRows": {
-      "pass": 0,
-      "ride": 1,
-      "meal": 38,
-      "snack": 3,
-      "drink": 3,
-      "attraction": 1,
-      "souvenir": 0
-    },
-    "fillRate": 1,
-    "missing": [],
-    "computable": true
-  },
-  "halifax": {
-    "counts": {
-      "food": 38,
+      "food": 4,
       "transport": 1,
       "attraction": 2
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 38,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 2,
@@ -3069,7 +3041,35 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 38,
+      "meal": 4,
+      "snack": 3,
+      "drink": 3,
+      "attraction": 2,
+      "souvenir": 0
+    },
+    "fillRate": 1,
+    "missing": [],
+    "computable": true
+  },
+  "halifax": {
+    "counts": {
+      "food": 4,
+      "transport": 1,
+      "attraction": 2
+    },
+    "baskets": {
+      "pass": 0,
+      "ride": 1,
+      "meal": 4,
+      "snack": 3,
+      "drink": 3,
+      "attraction": 2,
+      "souvenir": 0
+    },
+    "basketRows": {
+      "pass": 0,
+      "ride": 1,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 2,
@@ -3081,26 +3081,26 @@
   },
   "phoenix": {
     "counts": {
-      "food": 58,
+      "food": 4,
       "transport": 1,
-      "attraction": 1
+      "attraction": 2
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 58,
+      "meal": 4,
       "snack": 12,
       "drink": 8,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 58,
+      "meal": 4,
       "snack": 12,
       "drink": 8,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "fillRate": 1,
@@ -3109,14 +3109,14 @@
   },
   "san-antonio": {
     "counts": {
-      "food": 58,
+      "food": 4,
       "transport": 1,
       "attraction": 2
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 58,
+      "meal": 4,
       "snack": 12,
       "drink": 8,
       "attraction": 2,
@@ -3125,10 +3125,10 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 58,
+      "meal": 4,
       "snack": 12,
       "drink": 8,
-      "attraction": 2,
+      "attraction": 3,
       "souvenir": 0
     },
     "fillRate": 1,
@@ -3137,14 +3137,14 @@
   },
   "bath": {
     "counts": {
-      "food": 29,
+      "food": 3,
       "transport": 1,
       "attraction": 1
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 29,
+      "meal": 3,
       "snack": 7,
       "drink": 6,
       "attraction": 1,
@@ -3153,7 +3153,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 30,
+      "meal": 4,
       "snack": 7,
       "drink": 6,
       "attraction": 1,
@@ -3165,26 +3165,26 @@
   },
   "york": {
     "counts": {
-      "food": 29,
+      "food": 4,
       "transport": 1,
-      "attraction": 1
+      "attraction": 2
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 29,
+      "meal": 4,
       "snack": 7,
       "drink": 6,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 30,
+      "meal": 4,
       "snack": 7,
       "drink": 6,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "fillRate": 1,
@@ -3221,26 +3221,26 @@
   },
   "canberra": {
     "counts": {
-      "food": 28,
+      "food": 4,
       "transport": 1,
-      "attraction": 2
+      "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 28,
+      "meal": 4,
       "snack": 2,
       "drink": 3,
-      "attraction": 2,
+      "attraction": 3,
       "souvenir": 0
     },
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 28,
+      "meal": 4,
       "snack": 2,
       "drink": 3,
-      "attraction": 2,
+      "attraction": 3,
       "souvenir": 0
     },
     "fillRate": 1,
@@ -3249,14 +3249,14 @@
   },
   "wellington": {
     "counts": {
-      "food": 11,
+      "food": 4,
       "transport": 1,
       "attraction": 1
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 11,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 1,
@@ -3265,7 +3265,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 11,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 1,
@@ -3277,14 +3277,14 @@
   },
   "taichung": {
     "counts": {
-      "food": 13,
+      "food": 4,
       "transport": 5,
       "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 5,
-      "meal": 13,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -3293,7 +3293,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 5,
-      "meal": 13,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -3361,26 +3361,26 @@
   },
   "melbourne": {
     "counts": {
-      "food": 28,
+      "food": 4,
       "transport": 10,
-      "attraction": 3
+      "attraction": 4
     },
     "baskets": {
       "pass": 0,
       "ride": 10,
-      "meal": 28,
+      "meal": 4,
       "snack": 2,
       "drink": 3,
-      "attraction": 3,
+      "attraction": 4,
       "souvenir": 0
     },
     "basketRows": {
       "pass": 0,
       "ride": 11,
-      "meal": 28,
+      "meal": 4,
       "snack": 2,
       "drink": 3,
-      "attraction": 3,
+      "attraction": 4,
       "souvenir": 0
     },
     "fillRate": 1,
@@ -3641,14 +3641,14 @@
   },
   "graz": {
     "counts": {
-      "food": 9,
+      "food": 4,
       "transport": 1,
       "attraction": 1
     },
     "baskets": {
       "pass": 1,
       "ride": 0,
-      "meal": 9,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 1,
@@ -3657,7 +3657,7 @@
     "basketRows": {
       "pass": 1,
       "ride": 0,
-      "meal": 9,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 1,
@@ -3669,26 +3669,26 @@
   },
   "lausanne": {
     "counts": {
-      "food": 15,
+      "food": 4,
       "transport": 1,
-      "attraction": 1
+      "attraction": 2
     },
     "baskets": {
       "pass": 1,
       "ride": 0,
-      "meal": 15,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "basketRows": {
       "pass": 1,
       "ride": 0,
-      "meal": 15,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "fillRate": 1,
@@ -3697,26 +3697,26 @@
   },
   "bremen": {
     "counts": {
-      "food": 21,
+      "food": 4,
       "transport": 1,
-      "attraction": 1
+      "attraction": 2
     },
     "baskets": {
       "pass": 1,
       "ride": 0,
-      "meal": 21,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "basketRows": {
       "pass": 1,
       "ride": 0,
-      "meal": 21,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "fillRate": 1,
@@ -3725,26 +3725,26 @@
   },
   "gothenburg": {
     "counts": {
-      "food": 3,
+      "food": 4,
       "transport": 1,
-      "attraction": 1
+      "attraction": 2
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "fillRate": 1,
@@ -3753,14 +3753,14 @@
   },
   "aarhus": {
     "counts": {
-      "food": 3,
+      "food": 4,
       "transport": 1,
       "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -3769,7 +3769,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -3781,14 +3781,14 @@
   },
   "cork": {
     "counts": {
-      "food": 3,
+      "food": 4,
       "transport": 1,
       "attraction": 2
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 2,
@@ -3797,7 +3797,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 2,
@@ -3809,26 +3809,26 @@
   },
   "galway": {
     "counts": {
-      "food": 3,
+      "food": 4,
       "transport": 1,
-      "attraction": 2
+      "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
-      "attraction": 2,
+      "attraction": 3,
       "souvenir": 0
     },
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
-      "attraction": 2,
+      "attraction": 3,
       "souvenir": 0
     },
     "fillRate": 1,
@@ -3837,14 +3837,14 @@
   },
   "turku": {
     "counts": {
-      "food": 6,
+      "food": 4,
       "transport": 1,
       "attraction": 1
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 6,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 1,
@@ -3853,7 +3853,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 6,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 1,
@@ -3865,14 +3865,14 @@
   },
   "tartu": {
     "counts": {
-      "food": 3,
+      "food": 4,
       "transport": 1,
       "attraction": 1
     },
     "baskets": {
       "pass": 1,
       "ride": 0,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 1,
@@ -3881,7 +3881,7 @@
     "basketRows": {
       "pass": 1,
       "ride": 0,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 1,
@@ -3893,14 +3893,14 @@
   },
   "stuttgart": {
     "counts": {
-      "food": 21,
+      "food": 4,
       "transport": 1,
       "attraction": 1
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 21,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 1,
@@ -3909,7 +3909,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 21,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 1,
@@ -4173,14 +4173,14 @@
   },
   "san-sebastian": {
     "counts": {
-      "food": 27,
+      "food": 4,
       "transport": 1,
       "attraction": 1
     },
     "baskets": {
       "pass": 1,
       "ride": 0,
-      "meal": 27,
+      "meal": 4,
       "snack": 5,
       "drink": 3,
       "attraction": 1,
@@ -4189,7 +4189,7 @@
     "basketRows": {
       "pass": 1,
       "ride": 0,
-      "meal": 27,
+      "meal": 4,
       "snack": 5,
       "drink": 3,
       "attraction": 1,
@@ -4201,14 +4201,14 @@
   },
   "funchal": {
     "counts": {
-      "food": 11,
+      "food": 4,
       "transport": 1,
       "attraction": 1
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 11,
+      "meal": 4,
       "snack": 3,
       "drink": 5,
       "attraction": 1,
@@ -4217,7 +4217,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 11,
+      "meal": 4,
       "snack": 3,
       "drink": 5,
       "attraction": 1,
@@ -4229,26 +4229,26 @@
   },
   "cordoba": {
     "counts": {
-      "food": 27,
+      "food": 4,
       "transport": 1,
-      "attraction": 1
+      "attraction": 2
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 27,
+      "meal": 4,
       "snack": 5,
       "drink": 3,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 27,
+      "meal": 4,
       "snack": 5,
       "drink": 3,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "fillRate": 1,
@@ -4285,26 +4285,26 @@
   },
   "malmo": {
     "counts": {
-      "food": 3,
+      "food": 4,
       "transport": 1,
-      "attraction": 1
+      "attraction": 2
     },
     "baskets": {
       "pass": 1,
       "ride": 0,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "basketRows": {
       "pass": 1,
       "ride": 0,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
-      "attraction": 1,
+      "attraction": 2,
       "souvenir": 0
     },
     "fillRate": 1,
@@ -4341,14 +4341,14 @@
   },
   "tsushima": {
     "counts": {
-      "food": 67,
+      "food": 4,
       "transport": 1,
       "attraction": 3
     },
     "baskets": {
       "pass": 1,
       "ride": 0,
-      "meal": 67,
+      "meal": 4,
       "snack": 24,
       "drink": 23,
       "attraction": 3,
@@ -4357,7 +4357,7 @@
     "basketRows": {
       "pass": 1,
       "ride": 0,
-      "meal": 72,
+      "meal": 4,
       "snack": 40,
       "drink": 30,
       "attraction": 3,
@@ -4369,14 +4369,14 @@
   },
   "dresden": {
     "counts": {
-      "food": 21,
+      "food": 4,
       "transport": 2,
       "attraction": 3
     },
     "baskets": {
       "pass": 2,
       "ride": 0,
-      "meal": 21,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4385,7 +4385,7 @@
     "basketRows": {
       "pass": 2,
       "ride": 0,
-      "meal": 21,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4397,14 +4397,14 @@
   },
   "nuremberg": {
     "counts": {
-      "food": 21,
+      "food": 4,
       "transport": 1,
       "attraction": 3
     },
     "baskets": {
       "pass": 1,
       "ride": 1,
-      "meal": 21,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4413,7 +4413,7 @@
     "basketRows": {
       "pass": 1,
       "ride": 1,
-      "meal": 21,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4425,14 +4425,14 @@
   },
   "cologne": {
     "counts": {
-      "food": 21,
+      "food": 4,
       "transport": 1,
       "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 21,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4441,7 +4441,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 21,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4481,14 +4481,14 @@
   },
   "colmar": {
     "counts": {
-      "food": 27,
+      "food": 4,
       "transport": 1,
       "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 27,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4497,7 +4497,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 27,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4509,14 +4509,14 @@
   },
   "salzburg": {
     "counts": {
-      "food": 9,
+      "food": 4,
       "transport": 1,
       "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 9,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4525,7 +4525,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 9,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4537,14 +4537,14 @@
   },
   "zagreb": {
     "counts": {
-      "food": 3,
+      "food": 4,
       "transport": 1,
       "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 5,
       "attraction": 3,
@@ -4553,7 +4553,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 3,
+      "meal": 4,
       "snack": 3,
       "drink": 5,
       "attraction": 3,
@@ -4733,14 +4733,14 @@
   },
   "basel": {
     "counts": {
-      "food": 15,
+      "food": 4,
       "transport": 1,
       "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 15,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4749,7 +4749,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 15,
+      "meal": 4,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4789,14 +4789,14 @@
   },
   "gdansk": {
     "counts": {
-      "food": 7,
+      "food": 4,
       "transport": 2,
       "attraction": 3
     },
     "baskets": {
       "pass": 1,
       "ride": 2,
-      "meal": 7,
+      "meal": 4,
       "snack": 2,
       "drink": 1,
       "attraction": 3,
@@ -4805,7 +4805,7 @@
     "basketRows": {
       "pass": 1,
       "ride": 2,
-      "meal": 7,
+      "meal": 4,
       "snack": 2,
       "drink": 1,
       "attraction": 3,

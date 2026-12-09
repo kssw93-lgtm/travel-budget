@@ -987,7 +987,6 @@
 | REP-AT-105 | 시엠레아프 | 파레 서커스 공연(아동 5~11세) | 10~18 USD | A | 예 | 재검증 | [Phare, The Cambodian Circus](https://pharecircus.org/tickets/) |
 | SOK-FD-001 | 속초 | 콩서리 초당순두부 | 14000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 콩서리 순두부](https://m.place.naver.com/restaurant/1562651692/menu/list) |
 | SOK-FD-002 | 속초 | 속초항아리물회 회덮밥 | 19000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 속초항아리물회](https://m.place.naver.com/restaurant/31670414/menu/list) |
-| SOK-FD-003 | 속초 | 전복해물뚝배기 | 24000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 속초팔도전복해물뚝배기](https://m.place.naver.com/restaurant/1222930514/menu/list) |
 | SOK-TR-001 | 속초 | 속초 시내버스 1회권 | 1700 KRW | A | 예 | 재검증 | [속초시 버스정보시스템](https://bis.sokcho.go.kr/info) |
 | TGY-FD-001 | 통영 | 뚱보할매김밥집 충무김밥 | 7000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 뚱보할매김밥집](https://m.place.naver.com/restaurant/11694124/menu/list) |
 | TGY-FD-002 | 통영 | 명가충무김밥 충무김밥 | 6500 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 명가충무김밥 본점](https://m.place.naver.com/restaurant/15030236/menu/list) |
@@ -1005,9 +1004,7 @@
 | BOY-FD-002 | 보라카이 | Nonie's BBQ Pork Bowl | 470 PHP | A | 예 | 재검증 | [Nonie's Boracay](https://www.nonies.com.ph/menu) |
 | BOY-FD-003 | 보라카이 | Aloha Boracay Carbonara | 340 PHP | A | 예 | 재검증 | [Aloha Boracay Island Grill](https://alohaboracayhotel.com/aloha-boracay-island-grill/) |
 | BOY-FD-004 | 보라카이 | Aloha Boracay Adobo | 420 PHP | A | 예 | 재검증 | [Aloha Boracay Island Grill](https://alohaboracayhotel.com/aloha-boracay-island-grill/) |
-| BOD-FD-001 | 보르도 | 르 플라나 브라스리 메뉴 | 24 EUR | A | 예 | 재검증 | [Le Plana Bordeaux](https://www.leplana.fr/accueil/nos-menus/) |
 | BOD-FD-002 | 보르도 | 상스 장터 점심 메뉴 | 25 EUR | A | 예 | 재검증 | [Sens Bordeaux](https://sens-restaurant-bordeaux.com/carte-menus-sens-bistrot-contemporain/) |
-| BOD-FD-003 | 보르도 | OST 단품 요리 | 27 EUR | A | 예 | 재검증 | [OST Bordeaux](https://www.ostbordeaux.com/menus-carte/) |
 | MPL-FD-001 | 몽펠리에 | 보리외 오늘의 요리 | 14.9 EUR | A | 예 | 재검증 | [Restaurant Beaulieu](https://www.restaurant-beaulieu.fr/menus-carte/) |
 | MPL-FD-002 | 몽펠리에 | 르 부두아 전채+메인 | 19 EUR | A | 예 | 재검증 | [Le Boudoir Montpelliérain](https://leboudoir-restaurant.fr/carte-et-menus/) |
 | MPL-FD-003 | 몽펠리에 | 르 테르미날 오늘의 제안 | 22 EUR | A | 예 | 재검증 | [Le Terminal Montpellier](https://terminal-montpellier.fr/carte/) |
@@ -1067,6 +1064,11 @@
 | RVN-FD-003 | 로바니에미 | 몬테 로사 버거 | 23 EUR | A | 예 | 재검증 | [Restaurant Monte Rosa](https://www.monterosa.fi/lounas) |
 | FLR-FD-004 | 피렌체 | 네로네 파파르델레 | 14 EUR | A | 예 | 재검증 | [Trattoria Nerone](https://trattorianerone.it/en/menu-en/) |
 | VCE-FD-004 | 베네치아 | 바카로 케브라도 카프레제 | 12 EUR | A | 예 | 재검증 | [Bacaro Quebrado Venezia](https://bacaroquebrado.it/en/menu) |
+| SOK-FD-004 | 속초 | 콩서리 황태해장국 | 14000 KRW | B | 예 | B등급, 재검증 | [네이버 플레이스 · 콩서리 순두부](https://m.place.naver.com/restaurant/1562651692/menu/list) |
+| BOD-FD-004 | 보르도 | 상스 리조또 | 19 EUR | A | 예 | 재검증 | [Sens Bordeaux](https://sens-restaurant-bordeaux.com/carte-menus-sens-bistrot-contemporain/) |
+| BOD-FD-005 | 보르도 | 상스 돼지안심 | 21 EUR | A | 예 | 재검증 | [Sens Bordeaux](https://sens-restaurant-bordeaux.com/carte-menus-sens-bistrot-contemporain/) |
+| BOD-FD-006 | 보르도 | 르 콩투아르 데 장봉 바게트 샌드위치 | 6.5 EUR | A | 예 | 재검증 | [Le Comptoir des Jambons Bordeaux](https://comptoirdesjambons.fr/fr/page/snacking) |
+| BOD-FD-007 | 보르도 | 폼 카크튀스 런치박스 | 9.5 EUR | A | 예 | 재검증 | [Pomme Cactus Bordeaux](https://pommecactus-bordeaux.fr/index.php/click-and-collect/) |
 | TYO-SN-830 | 도쿄 | 스타벅스 카페 아메리카노 Tall | 490 JPY | A | 예 | 재검증 | [스타벅스 커피 재팬](https://menu.starbucks.co.jp/4524785000315) |
 | TYO-SN-831 | 도쿄 | 스타벅스 라테 Tall | 500 JPY | A | 예 | 재검증 | [스타벅스 커피 재팬](https://menu.starbucks.co.jp/4524785000223) |
 | TYO-SN-832 | 도쿄 | 털리스 카페 아메리카노 Tall | 450 JPY | A | 예 | 재검증 | [털리스 커피 재팬](https://www.tullys.co.jp/menu/drink/coffee/es_americano.html) |

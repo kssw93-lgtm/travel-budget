@@ -253,14 +253,14 @@
   },
   "lyon": {
     "counts": {
-      "food": 16,
+      "food": 18,
       "transport": 1,
       "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 16,
+      "meal": 18,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -269,7 +269,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 16,
+      "meal": 18,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -477,14 +477,14 @@
   },
   "bordeaux": {
     "counts": {
-      "food": 3,
+      "food": 5,
       "transport": 1,
       "attraction": 3
     },
     "baskets": {
       "pass": 1,
       "ride": 0,
-      "meal": 3,
+      "meal": 5,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -493,7 +493,7 @@
     "basketRows": {
       "pass": 1,
       "ride": 0,
-      "meal": 3,
+      "meal": 5,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -589,14 +589,14 @@
   },
   "marseille": {
     "counts": {
-      "food": 16,
+      "food": 18,
       "transport": 1,
       "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 16,
+      "meal": 18,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -605,7 +605,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 16,
+      "meal": 18,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -3473,14 +3473,14 @@
   },
   "nice": {
     "counts": {
-      "food": 16,
+      "food": 18,
       "transport": 8,
       "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 8,
-      "meal": 16,
+      "meal": 18,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -3489,7 +3489,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 8,
-      "meal": 16,
+      "meal": 18,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4481,14 +4481,14 @@
   },
   "colmar": {
     "counts": {
-      "food": 16,
+      "food": 18,
       "transport": 1,
       "attraction": 3
     },
     "baskets": {
       "pass": 0,
       "ride": 1,
-      "meal": 16,
+      "meal": 18,
       "snack": 3,
       "drink": 3,
       "attraction": 3,
@@ -4497,7 +4497,7 @@
     "basketRows": {
       "pass": 0,
       "ride": 1,
-      "meal": 16,
+      "meal": 18,
       "snack": 3,
       "drink": 3,
       "attraction": 3,

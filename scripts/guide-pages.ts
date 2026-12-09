@@ -360,14 +360,14 @@ export function comparePageMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
 /** 계산 방법(/how-it-works)의 정적 HTML: 화면과 같은 문장·같은 계산 예시 */
 export function methodPageMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
   const m = MSG[lang].method;
-  const ex = methodExample(d.cities, d.samples, d.extras, d.refDate);
+  const ex = methodExample(d.cities, d.samples, d.extras, d.refDate, d.updated);
   const money = (r: Range) => {
     const cur = ex?.city.currency ?? 'USD';
     const a = formatMoney(Math.round(r.min), cur, LOCALE[lang]);
     const b = formatMoney(Math.round(r.max), cur, LOCALE[lang]);
     return a === b ? a : `${a}~${b}`;
   };
-  const c = methodContent(m, { lang, samples: d.samples.length, cities: d.cities.length, cityName: ex ? cityLabel(ex.city, lang) : '', date: d.refDate, money }, ex);
+  const c = methodContent(m, { lang, samples: d.samples.length, cities: d.cities.length, cityName: ex ? cityLabel(ex.city, lang) : '', date: d.updated, money }, ex);
   const list = (tag: 'ol' | 'ul', items: string[]) => `<${tag}>${items.map((x) => `<li>${e(x)}</li>`).join('')}</${tag}>`;
   const body = [
     `        <h1>${e(m.title)}</h1>`,
@@ -393,7 +393,7 @@ export function methodPageMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
 /** 홈 본문은 React 화면과 같은 수치·안내를 포함해 검색·비활성 JS 방문자에게도 같은 정보를 제공한다. */
 export function homeFallbackHtml(d: GuideData, lang: Lang = 'ko'): string {
   const t = MSG[lang];
-  const reference = buildHomeReferenceData(d.cities, d.samples, d.extras, d.refDate);
+  const reference = buildHomeReferenceData(d.cities, d.samples, d.extras, d.refDate, d.updated);
   const money = (amount: number, currency: string) => formatMoney(amount, currency, LOCALE[lang]);
   const range = (value: { min: number; max: number }, currency: string) =>
     value.min === value.max ? money(value.min, currency) : `${money(value.min, currency)}–${money(value.max, currency)}`;
@@ -406,7 +406,7 @@ export function homeFallbackHtml(d: GuideData, lang: Lang = 'ko'): string {
   const example = reference.tripExample;
   const tripExample = example
     ? `<section class="card prose home-trip-example" data-testid="home-trip-example"><h2>${e(fill(t.home.tripExampleTitle, { city: example.cityName[lang] }))}</h2>` +
-      `<p>${e(fill(t.home.tripExampleLead, { nights: example.nights, days: example.days, adults: example.adults, date: example.refDate }))}</p>` +
+      `<p>${e(fill(t.home.tripExampleLead, { nights: example.nights, days: example.days, adults: example.adults, date: example.priceDate }))}</p>` +
       `<table><thead><tr><th>${e(t.home.tripExampleItem)}</th><th>${e(t.home.tripExampleAmount)}</th></tr></thead><tbody>` +
       `<tr><th scope="row">${e(t.home.tripExampleFood)}</th><td>${e(range(example.food, example.currency))}</td></tr>` +
       `<tr><th scope="row">${e(t.home.tripExampleTransport)}</th><td>${e(range(example.transport, example.currency))}</td></tr>` +
@@ -426,7 +426,7 @@ export function homeFallbackHtml(d: GuideData, lang: Lang = 'ko'): string {
     '<p><a href="/how-it-works?lang=' + lang + '">' + e(t.home.methodLink) + '</a> · <a href="/guides?lang=' + lang + '">' + e(fill(t.home.guidesLink, { n: d.cities.length })) + '</a></p>',
     '<section class="card prose home-reference" aria-labelledby="home-reference-title" data-testid="home-reference">',
     '<h2 id="home-reference-title">' + e(t.home.referenceTitle) + '</h2>',
-    '<p>' + e(fill(t.home.referenceLead, { date: reference.refDate })) + '</p>',
+    '<p>' + e(fill(t.home.referenceLead, { date: reference.priceDate })) + '</p>',
     '<div class="table-wrap home-reference-table"><table><thead><tr><th scope="col">' + e(t.home.referenceCity) + '</th><th scope="col">' + e(t.home.referenceFood) + '</th><th scope="col">' + e(t.home.referenceTransport) + '</th><th scope="col">' + e(t.home.referenceAttraction) + '</th><th scope="col">' + e(t.home.referenceTotal) + '</th></tr></thead><tbody>' + tableRows + '</tbody></table></div>',
     '</section>',
     tripExample,

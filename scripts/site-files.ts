@@ -1,5 +1,8 @@
-import { localizedPageUrl } from '../src/core/site-url';
+import { localizedPagePath, localizedPageUrl, type SiteLanguage } from '../src/core/site-url';
 import { hasPublisherContent } from '../src/core/ad-policy';
+import { ko } from '../src/i18n/ko';
+import { en } from '../src/i18n/en';
+import { ja } from '../src/i18n/ja';
 
 /**
  * 배포용 보조 파일(robots.txt, sitemap.xml, ads.txt)과 canonical 태그를 만든다.
@@ -55,15 +58,17 @@ export function llmsTxt(site: string, guides: Array<{ path: string; name: string
   ].join('\n');
 }
 
-export function sitemapXml(site: string, pages: SitePage[] = SITE_PAGES): string {
-  const urls = pages.flatMap((p) =>
-    LANGS.map(
+export function sitemapXml(site: string, pages: SitePage[] = SITE_PAGES, lastmod?: (page: SitePage) => string | undefined): string {
+  const urls = pages.flatMap((p) => {
+    const date = lastmod?.(p);
+    const stamp = date ? `<lastmod>${date}</lastmod>` : '';
+    return LANGS.map(
       (lang) =>
-        `  <url><loc>${localizedPageUrl(site, p.path, lang)}</loc>` +
+        `  <url><loc>${localizedPageUrl(site, p.path, lang)}</loc>${stamp}` +
         LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${localizedPageUrl(site, p.path, l)}"/>`).join('') +
         `</url>`,
-    ),
-  );
+    );
+  });
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`;
 }
 
@@ -165,9 +170,36 @@ export function infoFallbackHtml(
   return out.map((l) => `        ${l}`).join('\n');
 }
 
-/** 빌드된 HTML 의 정적 본문(`<div class="fallback">` 안, noscript 앞)을 바꾼다 */
-export const replaceFallback = (html: string, fallbackHtml: string) =>
-  html.replace(/<div class="fallback">[\s\S]*?<noscript>/, `<div class="fallback">\n${fallbackHtml}\n        <noscript>`);
+/** 빌드된 HTML 의 정적 본문(`<div class="fallback">` 안, noscript 앞)을 바꾼다. footerHtml 은 본문 끝에 붙는다 */
+export const replaceFallback = (html: string, fallbackHtml: string, footerHtml = '') =>
+  html.replace(
+    /<div class="fallback">[\s\S]*?<noscript>/,
+    `<div class="fallback">\n${fallbackHtml}\n${footerHtml ? `${footerHtml}\n        ` : ''}<noscript>`,
+  );
+
+const FOOTER_TEXT: Record<SiteLanguage, { nav: string; guides: string }> = {
+  ko: { nav: '사이트 안내', guides: ko.nav.guides },
+  en: { nav: 'Site links', guides: en.nav.guides },
+  ja: { nav: 'サイト案内', guides: ja.nav.guides },
+};
+
+/**
+ * JS 를 실행하지 않는 검색·광고(AdsBot) 크롤러도 소개·정책·가이드 페이지에 닿도록
+ * 정적 본문 끝에 두는 링크 푸터. 화면(React)이 그려지면 fallback 과 함께 사라진다.
+ */
+export function staticFooter(lang: SiteLanguage = 'ko'): string {
+  const text = FOOTER_TEXT[lang];
+  const label = { ko, en, ja }[lang];
+  const link = (path: string, name: string) => `<a href="${localizedPagePath(path, lang)}?lang=${lang}">${name}</a>`;
+  const links = [
+    link('/guides', text.guides),
+    link('/compare', label.compare.navLabel),
+    link('/about', label.footer.about),
+    link('/privacy', label.footer.privacy),
+    link('/terms', label.footer.terms),
+  ];
+  return `        <footer class="fallback-footer" data-static-footer><nav aria-label="${text.nav}">${links.join(' · ')}</nav></footer>`;
+}
 
 export interface PageMeta {
   title: string;
@@ -214,7 +246,7 @@ export function pageHtml(indexHtml: string, meta: PageMeta, site: string | undef
   html = html
     .replace(/\s*<meta property="og:locale:alternate"[^>]*\/?>/g, '')
     .replace(/(<meta property="og:locale"[^>]*>)/, (_match, tag: string) => `${tag}\n    ${alternateLocaleTags}`);
-  html = replaceFallback(html, meta.fallbackHtml);
+  html = replaceFallback(html, meta.fallbackHtml, staticFooter(lang));
   if (lang !== 'ko') {
     html = html
       .replace(/<html lang="[^"]*"/, `<html lang="${lang}"`)

@@ -48,7 +48,7 @@ export function methodContent(
   const { adults, nights } = METHOD_EXAMPLE;
   const example = ex && {
     title: fill(m.exampleTitle, { city: opts.cityName, n: nights, d: ex.days, adults }),
-    lead: fill(m.exampleLead, { date: ex.refDate }),
+    lead: fill(m.exampleLead, { date: ex.priceDate }),
     lines: [
       ex.meal && fill(m.exMeal, { unit: opts.money(ex.meal.unit), per: ex.meal.perDay, edge, adults, total: opts.money(ex.meal.total) }),
       ex.snack && fill(m.exSnack, { unit: opts.money(ex.snack.unit), per: ex.snack.perDay, edge, adults, total: opts.money(ex.snack.total) }),

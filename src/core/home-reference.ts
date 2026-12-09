@@ -31,7 +31,10 @@ export interface HomeTripExample {
   nights: number;
   days: number;
   adults: number;
+  /** 계산기 링크에 넘기는 방문일(내부 계산용 기준일) */
   refDate: string;
+  /** 화면에 보이는 가격 자료 기준일(가장 최근 확인일) */
+  priceDate: string;
   food: Range;
   transport: Range;
   contingency: Range;
@@ -39,7 +42,10 @@ export interface HomeTripExample {
 }
 
 export interface HomeReferenceData {
+  /** 내부 계산용 기준일(표본 적용·방문일 판정) */
   refDate: string;
+  /** 화면에 보이는 가격 자료 기준일(푸터·도시 가이드와 같은 값) */
+  priceDate: string;
   rows: HomeReferenceRow[];
   tripExample: HomeTripExample | null;
 }
@@ -48,8 +54,15 @@ const add = (a: Range, b: Range): Range => ({ min: a.min + b.min, max: a.max + b
 const scale = (a: Range, factor: number): Range => ({ min: a.min * factor, max: a.max * factor });
 const localizedCity = (city: City) => ({ ko: city.nameKo, en: city.nameEn, ja: CITY_JA[city.id] ?? city.nameEn });
 
-/** 홈 가격 표: 계산기와 같은 표본·가정을 쓰는 성인 1명 표준형 1일 계산(3끼·간식·교통 3회·대표 입장권 1장). */
-export function buildHomeReferenceData(cities: City[], samples: PriceSample[], extras: ExtraSample[], refDate: string): HomeReferenceData {
+/** 홈 가격 표: 계산기와 같은 표본·가정을 쓰는 성인 1명 표준형 1일 계산(3끼·간식·교통 3회·대표 입장권 1장).
+ * 계산은 refDate(표본 기준일)로 하고, 화면에 보이는 기준일은 priceDate(가장 최근 확인일)를 쓴다. */
+export function buildHomeReferenceData(
+  cities: City[],
+  samples: PriceSample[],
+  extras: ExtraSample[],
+  refDate: string,
+  priceDate: string = refDate,
+): HomeReferenceData {
   const rows = HOME_CITIES.flatMap(([cityId, attractionId]): HomeReferenceRow[] => {
     const city = cities.find((candidate) => candidate.id === cityId);
     if (!city) return [];
@@ -86,9 +99,10 @@ export function buildHomeReferenceData(cities: City[], samples: PriceSample[], e
     }];
   });
 
-  const example = methodExample(cities, samples, extras, refDate);
+  const example = methodExample(cities, samples, extras, refDate, priceDate);
   return {
     refDate,
+    priceDate,
     rows,
     tripExample: example
       ? {
@@ -99,6 +113,7 @@ export function buildHomeReferenceData(cities: City[], samples: PriceSample[], e
           days: example.days,
           adults: METHOD_EXAMPLE.adults,
           refDate,
+          priceDate,
           food: example.food,
           transport: example.transport,
           contingency: example.contingency,

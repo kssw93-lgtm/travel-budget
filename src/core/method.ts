@@ -7,7 +7,10 @@ export const METHOD_EXAMPLE = { cityId: 'osaka', nights: 3, adults: 2, children:
 
 export interface MethodExample {
   city: City;
+  /** 계산기 링크에 넘기는 방문일(내부 계산용 기준일) */
   refDate: string;
+  /** 화면에 보이는 가격 자료 기준일(가장 최근 확인일) */
+  priceDate: string;
   days: number;
   /** 성인 1회 단가(현지 통화)와 하루 기본 횟수 */
   meal: { unit: Range; perDay: number; total: Range } | null;
@@ -20,8 +23,14 @@ export interface MethodExample {
   total: Range;
 }
 
-/** 예시 계산. 데이터가 부족해 계산할 수 없으면 null */
-export function methodExample(cities: City[], samples: PriceSample[], extras: ExtraSample[], refDate: string): MethodExample | null {
+/** 예시 계산. 데이터가 부족해 계산할 수 없으면 null. 계산은 refDate, 화면 표시는 priceDate */
+export function methodExample(
+  cities: City[],
+  samples: PriceSample[],
+  extras: ExtraSample[],
+  refDate: string,
+  priceDate: string = refDate,
+): MethodExample | null {
   const city = cities.find((c) => c.id === METHOD_EXAMPLE.cityId);
   if (!city) return null;
   const { style, ...rest } = METHOD_EXAMPLE;
@@ -36,6 +45,7 @@ export function methodExample(cities: City[], samples: PriceSample[], extras: Ex
   return {
     city,
     refDate,
+    priceDate,
     days: e.days,
     meal: pick('food', 'meal'),
     snack: pick('food', 'snack'),

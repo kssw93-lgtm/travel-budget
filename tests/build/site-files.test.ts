@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { SITE_PAGES, adsTxt, adsenseMeta, adsenseScript, headTags, infoFallbackHtml, normalizeSite, pageHtml, robotsTxt, sitemapXml, llmsTxt } from '../../scripts/site-files';
+import { SITE_PAGES, adsTxt, adsenseMeta, adsenseScript, headTags, infoFallbackHtml, normalizeSite, pageHtml, replaceFallback, robotsTxt, sitemapXml, staticFooter, llmsTxt } from '../../scripts/site-files';
 import { checkAdsenseReady } from '../../scripts/adsense-ready';
 import { hasPublisherContent } from '../../src/core/ad-policy';
 
@@ -20,6 +20,25 @@ describe('배포 보조 파일', () => {
     for (const p of ['/about', '/privacy', '/terms']) expect(xml).toContain(`<loc>https://example.com${p}?lang=en</loc>`);
     expect(xml).toContain('hreflang="ja"');
     expect(xml).not.toContain('<lastmod>');
+  });
+
+  it('사이트맵 lastmod 는 페이지별 날짜가 있을 때만 넣고 언어 주소마다 같은 값을 준다', () => {
+    const xml = sitemapXml('https://example.com', SITE_PAGES, (p) => (p.path === '/about' ? '2026-11-30' : undefined));
+    expect(xml.match(/<lastmod>2026-11-30<\/lastmod>/g)).toHaveLength(3);
+    for (const lang of ['ko', 'en', 'ja'])
+      expect(xml).toContain(`<loc>https://example.com/about?lang=${lang}</loc><lastmod>2026-11-30</lastmod>`);
+    expect(xml.match(/<lastmod>/g)).toHaveLength(3);
+  });
+
+  it('정적 푸터는 소개·정책·가이드·비교 링크를 JS 없이 보이는 자리에 둔다', () => {
+    const koFooter = staticFooter('ko');
+    for (const path of ['/guides', '/compare', '/about', '/privacy', '/terms']) expect(koFooter).toContain(`href="${path}?lang=ko"`);
+    expect(staticFooter('en')).toContain('href="/privacy?lang=en"');
+    expect(staticFooter('ja')).toContain('href="/terms?lang=ja"');
+    const html = replaceFallback('<div class="fallback"><h1>x</h1><noscript>js</noscript></div>', '<h1>y</h1>', koFooter);
+    expect(html).toContain('<h1>y</h1>');
+    expect(html).toContain('data-static-footer');
+    expect(html.indexOf('data-static-footer')).toBeLessThan(html.indexOf('<noscript>'));
   });
 
   it('canonical 태그는 페이지 경로를 쓴다', () => {

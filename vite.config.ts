@@ -3,7 +3,7 @@ import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import { MSG, comparePageMeta, methodPageMeta, guideIndexMeta, guidePageMeta, homeFallbackHtml, type GuideData } from './scripts/guide-pages';
 import { supportedCurrencyCount } from './src/core/rates/static';
-import { SITE_PAGES, adsTxt, escapeHtml, notFoundHtml, adsenseMeta, adsenseScript, headTags, infoFallbackHtml, normalizeSite, pageHtml, replaceFallback, robotsTxt, rssXml, sitemapXml, llmsTxt } from './scripts/site-files';
+import { SITE_PAGES, adsTxt, escapeHtml, notFoundHtml, adsenseMeta, adsenseScript, headTags, infoFallbackHtml, normalizeSite, pageHtml, replaceFallback, robotsTxt, rssXml, sitemapXml, staticFooter, llmsTxt } from './scripts/site-files';
 import { ko } from './src/i18n/ko';
 import { guidePath } from './src/core/guide';
 import { buildHomeReferenceData } from './src/core/home-reference';
@@ -42,12 +42,12 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
     },
     load(id) {
       if (id !== '\0virtual:home-reference') return null;
-      return `export const homeReference = ${JSON.stringify(buildHomeReferenceData(cities, samples, extras, guideData.refDate))};`;
+      return `export const homeReference = ${JSON.stringify(buildHomeReferenceData(cities, samples, extras, guideData.refDate, guideData.updated))};`;
     },
     transformIndexHtml(html, ctx) {
       const page = SITE_PAGES.find((p) => ctx.filename.endsWith(p.file)) ?? SITE_PAGES[0]!;
       const tags = [...(site ? headTags(site, page) : []), ...(adsMeta ? [adsMeta] : [])];
-      const withInfo = infoHtml[page.file] ? replaceFallback(html, infoHtml[page.file]!) : html;
+      const withInfo = infoHtml[page.file] ? replaceFallback(html, infoHtml[page.file]!, staticFooter('ko')) : html;
       const withTags = tags.length ? withInfo.replace('</head>', `    ${tags.join('\n    ')}\n  </head>`) : withInfo;
       // Worker가 HTML 응답마다 임의 nonce로 교체한다. 빌드 시점 고정 nonce는 사용하지 않는다.
       return withTags.replace(/<script\b(?![^>]*\bnonce=)/gi, '<script nonce="__CSP_NONCE__"');
@@ -58,7 +58,15 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
       handler(_, bundle) {
         const guidePages = [{ file: 'guides.html', path: '/guides' }, { file: 'how-it-works.html', path: '/how-it-works' }, { file: 'compare.html', path: '/compare' }, ...cities.map((c) => ({ file: `guide/${c.id}.html`, path: guidePath(c.id) }))];
         this.emitFile({ type: 'asset', fileName: 'robots.txt', source: robotsTxt(site) });
-        if (site) this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemapXml(site, [...SITE_PAGES, ...guidePages]) });
+        // 사이트맵 lastmod: 도시 가이드는 그 도시 표본의 최근 확인일, 나머지 페이지는 가격 자료 기준일
+        const lastChecked = new Map<string, string>();
+        for (const s of samples) {
+          const prev = lastChecked.get(s.cityId);
+          if (!prev || s.checkedAt > prev) lastChecked.set(s.cityId, s.checkedAt);
+        }
+        const lastmod = (p: { path: string }) =>
+          p.path.startsWith('/guide/') ? (lastChecked.get(p.path.slice('/guide/'.length)) ?? guideData.updated) : guideData.updated;
+        if (site) this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemapXml(site, [...SITE_PAGES, ...guidePages], lastmod) });
         if (ads) this.emitFile({ type: 'asset', fileName: 'ads.txt', source: ads });
         if (site) this.emitFile({ type: 'asset', fileName: 'llms.txt', source: llmsTxt(site, cities.map((c) => ({ path: guidePath(c.id), name: c.nameEn, country: c.countryEn })), guideData.updated) });
         const index = bundle['index.html'];

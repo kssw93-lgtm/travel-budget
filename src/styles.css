@@ -131,6 +131,9 @@ td.insufficient, .insufficient { color: var(--err); }
 @media (min-width: 641px) { .card { padding: 22px 24px; } h1 { font-size: 2.1rem; } .food-list { grid-template-columns: 1fr 1fr; } }
 .rates { min-height: 3.2em; }
 .fallback { padding: 24px 16px; max-width: 880px; margin: 0 auto; }
+/* JS 실행 전·검색 크롤러용 정적 푸터(화면이 그려지면 fallback 과 함께 사라진다) */
+.fallback-footer { margin-top: 24px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+.fallback-footer a { color: inherit; }
 
 /* 관광지 입장료 선택 */
 .attractions summary { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }

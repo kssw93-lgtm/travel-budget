@@ -18,7 +18,7 @@ export function HomeReference() {
     <>
       <section className="card prose home-reference" aria-labelledby="home-reference-title" data-testid="home-reference">
         <h2 id="home-reference-title">{t.home.referenceTitle}</h2>
-        <p>{fmt(t.home.referenceLead, { date: data.refDate })}</p>
+        <p>{fmt(t.home.referenceLead, { date: data.priceDate })}</p>
         <div className="table-wrap home-reference-table" tabIndex={0}>
           <table>
             <caption className="sr-only">{t.home.referenceTitle}</caption>
@@ -52,7 +52,7 @@ export function HomeReference() {
       {example && (
         <section className="card prose home-trip-example" aria-labelledby="home-trip-example-title" data-testid="home-trip-example">
           <h2 id="home-trip-example-title">{fmt(t.home.tripExampleTitle, { city: example.cityName[lang] })}</h2>
-          <p>{fmt(t.home.tripExampleLead, { nights: example.nights, days: example.days, adults: example.adults, date: example.refDate })}</p>
+          <p>{fmt(t.home.tripExampleLead, { nights: example.nights, days: example.days, adults: example.adults, date: example.priceDate })}</p>
           <div className="table-wrap">
             <table>
               <caption className="sr-only">{t.home.tripExampleTitle}</caption>

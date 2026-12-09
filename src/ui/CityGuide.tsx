@@ -504,6 +504,103 @@ function AttractionTable({ guide, display, rates }: { guide: ReturnType<typeof c
   );
 }
 
+
+/** 일정 길이(당일치기·1박2일·3박4일)별 스타일 예산을 한 표로 보여 준다. */
+function TripScenarios({ guide }: { guide: ReturnType<typeof cityGuide> }) {
+  const { t, lang } = useI18n();
+  const g = t.cityGuide;
+  const rows = guide.scenarios.filter((x) => x.total);
+  if (rows.length === 0) return null;
+  return (
+    <section id="scenarios" className="card" aria-labelledby="guide-scenarios-title" data-testid="guide-scenarios">
+      <h2 id="guide-scenarios-title">{fmt(g.scenarioTitle, { city: cityName(guide.city, lang) })}</h2>
+      <p className="hint">{g.scenarioLead}</p>
+      <table className="guide-table stack">
+        <thead>
+          <tr>
+            <th scope="col">{g.scenarioColPlan}</th>
+            <th scope="col">{g.scenarioColStyle}</th>
+            <th scope="col">{g.scenarioColTotal}</th>
+            <th scope="col">{g.scenarioColPerDay}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((x) => (
+            <tr key={`${x.nights}-${x.style}`}>
+              <th scope="row">{x.nights === 0 ? g.scenarioOneDay : fmt(g.scenarioNights, { nights: x.nights, days: x.days })}</th>
+              <td data-label={g.scenarioColStyle}>{t.styles[x.style].name}</td>
+              <td data-label={g.scenarioColTotal}>
+                <RangeText range={x.total!} currency={guide.city.currency} />
+              </td>
+              <td data-label={g.scenarioColPerDay}>
+                <RangeText range={{ min: x.total!.min / x.days, max: x.total!.max / x.days }} currency={guide.city.currency} />
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+  );
+}
+
+/** 공식 입장료가 0원인 곳을 모아 보여 준다. */
+function FreeThings({ guide }: { guide: ReturnType<typeof cityGuide> }) {
+  const { t, lang } = useI18n();
+  const g = t.cityGuide;
+  if (guide.freeAttractions.length === 0) return null;
+  return (
+    <section className="card prose" aria-labelledby="guide-free-title" data-testid="guide-free">
+      <h2 id="guide-free-title">{fmt(g.freeTitle, { city: cityName(guide.city, lang) })}</h2>
+      <p className="hint">{g.freeLead}</p>
+      <ul>
+        {guide.freeAttractions.map((o) => (
+          <li key={o.id}>{localName(lang, o.adult.sample.nameKo, o.adult.sample.nameEn, o.adult.sample.nameJa)}</li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+
+/** 계산값으로 답하는 도시별 FAQ. 정적 HTML의 FAQPage 구조화 데이터와 같은 문장을 쓴다. */
+function GuideFaq({ guide }: { guide: ReturnType<typeof cityGuide> }) {
+  const { t, lang, locale } = useI18n();
+  const g = t.cityGuide;
+  const name = cityName(guide.city, lang);
+  const cur = guide.city.currency;
+  const money = (n: number) => <strong>{formatMoney(n, cur, locale)}</strong>;
+  const range = (r: { min: number; max: number }) =>
+    Math.round(r.min) === Math.round(r.max) ? money(r.min) : <>{money(r.min)} ~ {money(r.max)}</>;
+  const render = (template: string, values: { amount?: JSX.Element; perDay?: JSX.Element }) =>
+    template.split(/(\{amount\}|\{perDay\})/g).map((part, i) => {
+      if (part === '{amount}') return <span key={i}>{values.amount}</span>;
+      if (part === '{perDay}') return <span key={i}>{values.perDay}</span>;
+      return part;
+    });
+  const meal = guide.prices.find((p) => p.basket === 'meal');
+  const ride = guide.prices.find((p) => p.basket === 'ride');
+  const std = guide.styles.find((x) => x.style === 'standard');
+  const items: Array<[string, JSX.Element]> = [];
+  if (std?.perDay) items.push([fmt(g.faqQ1, { city: name }), <>{render(g.faqA1, { amount: range(std.perDay) })}</>]);
+  if (std?.total && std.perDay) items.push([fmt(g.faqQ2, { city: name }), <>{render(g.faqA2, { amount: range(std.total), perDay: range(std.perDay) })}</>]);
+  if (meal) items.push([fmt(g.faqQ3, { city: name }), <>{render(g.faqA3, { amount: money(meal.median) })}</>]);
+  if (ride) items.push([fmt(g.faqQ4, { city: name }), <>{render(g.faqA4, { amount: money(ride.median) })}</>]);
+  if (items.length === 0) return null;
+  return (
+    <section className="card prose" aria-labelledby="guide-faq-title" data-testid="guide-faq">
+      <h2 id="guide-faq-title">{fmt(g.faqTitle, { city: name })}</h2>
+      <dl>
+        {items.map(([q, a]) => (
+          <div key={q}>
+            <dt>{q}</dt>
+            <dd>{a}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  );
+}
+
 /** 도시 가이드(/guide/:city) — 소개·계산 시작 → 현지 물가·입장료 → 방문 계획·교통·먹거리·팁 순서 */
 export function CityGuidePage({ city, go }: { city: City; go: Go }) {
   const { t, lang } = useI18n();
@@ -586,9 +683,11 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
       </section>
 
       <DailyBudget guide={guide} display={display} rates={rates} />
+      <TripScenarios guide={guide} />
       <LocalPriceExamples guide={guide} />
       <div id="costs">
         <AttractionTable guide={guide} display={display} rates={rates} />
+        <FreeThings guide={guide} />
         {guide.attractions.length > 0 && <PartnerLink kind="tours" cityId={city.id} />}
         <CityMemos city={city} memos={memos} />
       </div>
@@ -606,6 +705,7 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
         <FoodSection city={city} foods={foods} />
       </div>
       <TipsAndCautions city={city} />
+      <GuideFaq guide={guide} />
       <LocalPaymentRules city={city} memos={memos} date={guideRefDate} />
       <p className="guide-cta">
         <InternalLink className="button" to={calc} go={go}>

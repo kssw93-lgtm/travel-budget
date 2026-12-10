@@ -134,7 +134,7 @@
     "subtype": "저가 한끼",
     "nameKo": "스키야 규동 M",
     "nameEn": "Sukiya Gyudon M",
-    "nameJa": "牛丼 並盛",
+    "nameJa": "すき家 牛丼 並盛",
     "min": 480,
     "max": 480,
     "currency": "JPY",
@@ -159,7 +159,7 @@
     "subtype": "관광지 식당",
     "nameKo": "모둠 튀김과 밥",
     "nameEn": "Assorted Tempura and Rice",
-    "nameJa": "れすとらん北齋 天麩羅膳",
+    "nameJa": "れすとらん北齋 天ぷら膳",
     "min": 2800,
     "max": 2800,
     "currency": "JPY",
@@ -418,7 +418,7 @@
     "subtype": "중가 한끼",
     "nameKo": "오사카 텐푸라 정식",
     "nameEn": "Osaka Tempura Set",
-    "nameJa": "大阪天定食",
+    "nameJa": "大阪天ぷら定食",
     "min": 1980,
     "max": 1980,
     "currency": "JPY",
@@ -638,7 +638,7 @@
     "sourceName": "Bully's Bangkok",
     "sourceUrl": "https://bullys-bangkok.com/menu/thaidishes/",
     "note": "돼지/닭 169, 소 229",
-    "nameJa": "ラブ"
+    "nameJa": "ラープ"
   },
   {
     "id": "BKK-FD-003",
@@ -663,7 +663,7 @@
     "sourceName": "ChomSindh at Amari Bangkok",
     "sourceUrl": "https://www.amari.com/bangkok/dine/chomsindh",
     "note": "450++: 세금·서비스료 별도",
-    "nameJa": "カンエビパッタイ"
+    "nameJa": "川エビのパッタイ"
   },
   {
     "id": "BKK-SV-001",
@@ -1144,7 +1144,7 @@
     "sourceName": "Din Tai Fung Taiwan",
     "sourceUrl": "https://www.dintaifung.com.tw/food.php",
     "note": "v0.4 보류: 기존 180–180 TWD는 공식 가격으로 확인되지 않아 계산에서 제외. 공식 메뉴는 상품 설명만 제공하고 우육면 가격을 공개하지 않음.",
-    "nameJa": "肉のない牛肉麺スープ綿"
+    "nameJa": "肉なし牛肉麺のスープ"
   },
   {
     "id": "TPE-SV-001",
@@ -1356,7 +1356,7 @@
     "sourceName": "Toast Box",
     "sourceUrl": "https://www.toastbox.com.sg/signatures/",
     "note": "v0.4 보류: 기존 10.3–10.3 SGD는 공식 가격으로 확인되지 않아 계산에서 제외. 공식 메뉴에 단품 가격이 없음. 공식 세트 바우처는 별도 상품이라 단품 가격으로 쓰지 않음.",
-    "nameJa": "カリチキンライス"
+    "nameJa": "カレーチキンライス"
   },
   {
     "id": "SIN-FD-004",
@@ -1583,7 +1583,7 @@
     "sourceName": "Bouillon Chartier",
     "sourceUrl": "https://www.bouillon-chartier.com/chartier_medias/2025/10/Anglais.pdf",
     "note": "v0.4 재확인: 공식 메뉴의 메인 코스 범위 €7.00–€13.80. 메뉴는 매일 바뀔 수 있음.",
-    "nameJa": "ブヨン・シャルティエのメインスタート"
+    "nameJa": "ブイヨン・シャルティエ メインコース（開始価格）"
   },
   {
     "id": "PAR-FD-002",
@@ -1608,7 +1608,7 @@
     "sourceName": "Bouillon Chartier",
     "sourceUrl": "https://www.bouillon-chartier.com/en/the-concept/",
     "note": "v0.4 재확인: 공식 홈페이지는 한 끼가 €20 미만이라고 안내. 정확한 메뉴 선택에 따라 달라짐.",
-    "nameJa": "ブヨン・シャルティエの食事予算上限"
+    "nameJa": "ブイヨン・シャルティエ 食事予算上限"
   },
   {
     "id": "PAR-SV-001",
@@ -1864,7 +1864,7 @@
     "sourceName": "Dishoom Canary Wharf",
     "sourceUrl": "https://www.dishoom.com/menu/canary-wharf-all-day/",
     "note": "지점 메뉴 표본",
-    "nameJa": "チリバターコンリップ"
+    "nameJa": "チリバター コーンリブ"
   },
   {
     "id": "LON-FD-002",
@@ -1889,7 +1889,7 @@
     "sourceName": "Dishoom Canary Wharf",
     "sourceUrl": "https://www.dishoom.com/menu/canary-wharf-all-day/",
     "note": "한 끼 전체가 아닌 구성품 표본",
-    "nameJa": "プレーンナン"
+    "nameJa": "プレーンナーン"
   },
   {
     "id": "LON-FD-003",
@@ -2564,7 +2564,7 @@
     "sourceName": "Pin Chuan Lan",
     "sourceUrl": "https://www.pinchuanlan.com.tw/Menus?lg=en",
     "note": "공식 메뉴 가격",
-    "nameJa": "ピンチョン鞘ステーキ牛乳綿"
+    "nameJa": "品川蘭 カットステーキ牛肉麺"
   },
   {
     "id": "TPE-SV-003",
@@ -2764,7 +2764,7 @@
     "sourceName": "Old Chang Kee",
     "sourceUrl": "https://www.oldchangkee.com/images/Coffee-House-Menu.pdf",
     "note": "v0.4 보류: 기존 8.9–8.9 SGD는 공식 가격으로 확인되지 않아 계산에서 제외. 공식 PDF 파일명이 2022-06 메뉴로, 현재 가격인지 확인할 수 없음. 2026 가격 검증 전 계산 제외.",
-    "nameJa": "オールドチャンキーシグネチャーカリチキンライス"
+    "nameJa": "オールド・チャン・キー 特製カレーチキンライス"
   },
   {
     "id": "SIN-SV-002",
@@ -2920,7 +2920,7 @@
     "sourceName": "Bouillon Service",
     "sourceUrl": "https://bouillonlesite.com/",
     "note": "v0.4 재확인: Bouillon Service 공식 홈페이지의 전채·메인·디저트 포장 세트 €10.",
-    "nameJa": "ブイヨンサービス3コースセット"
+    "nameJa": "ブイヨン・シャルティエ 3コースセット"
   },
   {
     "id": "PAR-FD-004",
@@ -2945,7 +2945,7 @@
     "sourceName": "Bateaux Parisiens Bistro Parisien",
     "sourceUrl": "https://www.bateauxparisiens.com/upload/pdf/1498/EN%20Bistro%20Menu%20PE26%20Particuliers.pdf",
     "note": "2026 공식 메뉴 PDF",
-    "nameJa": "ビストロパリジアンシーザーサラダ"
+    "nameJa": "ビストロ・パリジャン シーザーサラダ"
   },
   {
     "id": "LON-TR-002",
@@ -3046,7 +3046,7 @@
     "sourceName": "Dishoom",
     "sourceUrl": "https://www.dishoom.com/menu/all-day-main/",
     "note": "공식 올데이 메뉴",
-    "nameJa": "ジシウムキャンドルフリハルワ"
+    "nameJa": "ディシューム チョレ・プリ・ハルワ"
   },
   {
     "id": "LON-FD-006",
@@ -3071,7 +3071,7 @@
     "sourceName": "Dishoom",
     "sourceUrl": "https://www.dishoom.com/menu/all-day-main/",
     "note": "공식 올데이 메뉴",
-    "nameJa": "ジシウムチキンルビー"
+    "nameJa": "ディシュームチキンルビー"
   },
   {
     "id": "LON-FD-007",
@@ -3096,7 +3096,7 @@
     "sourceName": "Dishoom",
     "sourceUrl": "https://www.dishoom.com/menu/all-day-main/",
     "note": "공식 올데이 메뉴",
-    "nameJa": "ジシウムラムビリヤニ"
+    "nameJa": "ディシュームラムビリヤニ"
   },
   {
     "id": "LON-SV-002",
@@ -3547,7 +3547,7 @@
     "sourceName": "Yukichi Ramen Taipei",
     "sourceUrl": "https://yukichiramen.com/taiwan/%E8%8F%9C%E5%96%AE/",
     "note": "타이베이점 공식 메뉴 NT$230",
-    "nameJa": "雪吉ラーメンオリジナル博多ドンコツラーメン"
+    "nameJa": "雪吉ラーメン オリジナル博多とんこつラーメン"
   },
   {
     "id": "TPE-FD-005",
@@ -3572,7 +3572,7 @@
     "sourceName": "Duan Chun Zhen",
     "sourceUrl": "https://www.duanchunzhen.com/menu/",
     "note": "클래식 맛 소고기 사태 국수 공식 메뉴 NT$290",
-    "nameJa": "甘春ジンクラシック牛肉事態麺"
+    "nameJa": "段純貞 クラシック牛すね肉麺"
   },
   {
     "id": "SIN-FD-006",
@@ -3583,7 +3583,7 @@
     "subtype": "저가 한끼",
     "nameKo": "양스 하이난 치킨라이스 미디엄 팩",
     "nameEn": "Yang’s Hainanese Chicken Rice Medium Pack",
-    "nameJa": "ヤンの海南チキンライス ミディアム",
+    "nameJa": "ヤンズ 海南チキンライス ミディアムパック",
     "min": 6,
     "max": 6,
     "currency": "SGD",
@@ -3647,7 +3647,7 @@
     "sourceName": "Tiong Bahru Hainanese Chicken Rice",
     "sourceUrl": "https://www.tiongbahruchickenrice.sg/menu/",
     "note": "공식 메뉴 S$14.00; 세금 및 서비스료 별도",
-    "nameJa": "チオンバル海南チキンライス"
+    "nameJa": "ティオンバル 海南チキンライス"
   },
   {
     "id": "SIN-SV-004",
@@ -4053,7 +4053,7 @@
     "sourceName": "한솥",
     "sourceUrl": "https://www.hsd.co.kr/menu/menu_view/6",
     "note": "공식 메뉴에 프리미엄 진달래 8,800원. 구성은 매장 및 재료 수급에 따라 달라질 수 있음.",
-    "nameJa": "ハン釜プレミアムシャクナゲ"
+    "nameJa": "ハンソット プレミアム チンダレ弁当"
   },
   {
     "id": "SEL-FD-013",
@@ -4078,7 +4078,7 @@
     "sourceName": "한국 도미노피자",
     "sourceUrl": "https://web.dominos.co.kr/goods/list?dsp_ctgr=C0101",
     "note": "공식 메뉴에 포테이토 Subzza S 7,900원. 일부 리조트·특수매장은 가격 차이 가능.",
-    "nameJa": "ドミノピザポテトの芽"
+    "nameJa": "ドミノ・ピザ ポテトサブザ S"
   },
   {
     "id": "SEL-FD-014",
@@ -4103,7 +4103,7 @@
     "sourceName": "파파존스",
     "sourceUrl": "https://www.pji.co.kr/",
     "note": "공식 홈페이지 인기 메뉴에 수퍼 파파스 L 28,500원, F 33,900원으로 표시. L 사이즈 가격을 기록. · 모델 제외: 파파존스 L 사이즈 피자는 여러 명이 나눠 먹는 메뉴라 1인 한 끼 가격이 아님",
-    "nameJa": "パパゾンス スーパーパパスL"
+    "nameJa": "パパ・ジョンズ スーパーパパス L"
   },
   {
     "id": "SEL-FD-015",
@@ -4128,7 +4128,7 @@
     "sourceName": "교촌치킨",
     "sourceUrl": "https://www.kyochon.com/menu/chicken.asp",
     "note": "공식 메뉴 권장소비자가 21,000원. 10호 닭(951~1,050g), 겉보리소금 포함. · 모델 제외: 교촌 후라이드 한 마리는 2~3인 메뉴라 1인 한 끼 가격이 아님",
-    "nameJa": "教村チキンフライド一匹"
+    "nameJa": "キョチョンチキン フライドチキン1羽"
   },
   {
     "id": "SEL-FD-016",
@@ -4155,7 +4155,7 @@
     "sourceName": "파파이스",
     "sourceUrl": "https://popeyes.co.kr/event/62",
     "note": "공식 행사 가격 14,900원. 매장/포장 전용, 전 매장 대상이며 재고 소진 시 조기 종료 가능. 치킨 2종 4+4조각과 음료 2잔 구성. · 모델 제외: 파파이스 8조각+음료 2잔 세트는 여러 명용 세트라 1인 한 끼 가격이 아님",
-    "nameJa": "パファイスチキン8個＋ドリンク2杯セット"
+    "nameJa": "ポパイズ チキン8ピース＋ドリンク2杯セット"
   },
   {
     "id": "SEL-SV-004",
@@ -13150,7 +13150,7 @@
     "sourceName": "네이버 플레이스 · 해목 해운대점",
     "sourceUrl": "https://map.naver.com/p/search/%ED%95%B4%EB%AA%A9%20%ED%95%B4%EC%9A%B4%EB%8C%80%EC%A0%90",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 지도 플랫폼 업주 등록 메뉴 · 원문: 히츠마부시 39,000원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "海木ひつまぶし"
+    "nameJa": "ヘモク ひつまぶし"
   },
   {
     "id": "PUS-FD-761",
@@ -13175,7 +13175,7 @@
     "sourceName": "네이버 플레이스 · 해목 해운대점",
     "sourceUrl": "https://map.naver.com/p/search/%ED%95%B4%EB%AA%A9%20%ED%95%B4%EC%9A%B4%EB%8C%80%EC%A0%90",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 지도 플랫폼 업주 등록 메뉴 · 원문: 카이센동 37,000원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "海木海仙洞"
+    "nameJa": "ヘモク 海鮮丼"
   },
   {
     "id": "PUS-FD-762",
@@ -13200,7 +13200,7 @@
     "sourceName": "네이버 플레이스 · 해목 해운대점",
     "sourceUrl": "https://map.naver.com/p/search/%ED%95%B4%EB%AA%A9%20%ED%95%B4%EC%9A%B4%EB%8C%80%EC%A0%90",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 지도 플랫폼 업주 등록 메뉴 · 원문: 참치+네기도로 23,000원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "海木マグロ+ネギドロ丼"
+    "nameJa": "ヘモク マグロ＋ネギトロ丼"
   },
   {
     "id": "PUS-FD-763",
@@ -13225,7 +13225,7 @@
     "sourceName": "네이버 플레이스 · 해목 해운대점",
     "sourceUrl": "https://map.naver.com/p/search/%ED%95%B4%EB%AA%A9%20%ED%95%B4%EC%9A%B4%EB%8C%80%EC%A0%90",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 아동 메뉴 · 지도 플랫폼 업주 등록 메뉴 · 원문: 어린이 장어 덮밥 11,000원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "海木子どもうなぎ丼"
+    "nameJa": "ヘモク キッズうなぎ丼"
   },
   {
     "id": "PUS-FD-764",
@@ -13250,7 +13250,7 @@
     "sourceName": "네이버 플레이스 · 수변최고돼지국밥 민락",
     "sourceUrl": "https://map.naver.com/p/search/%EC%88%98%EB%B3%80%EC%B5%9C%EA%B3%A0%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5%20%EB%AF%BC%EB%9D%BD",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 대표 음식: 돼지국밥 · 상호 일부가 화면에서 잘림 · 지도 플랫폼 업주 등록 메뉴 · 원문: 고기국밥 11,000원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "水辺最高の豚クッパ肉クッパ"
+    "nameJa": "スビョン・チェゴ 豚クッパプ（肉）"
   },
   {
     "id": "PUS-FD-765",
@@ -13275,7 +13275,7 @@
     "sourceName": "네이버 플레이스 · 수변최고돼지국밥 민락",
     "sourceUrl": "https://map.naver.com/p/search/%EC%88%98%EB%B3%80%EC%B5%9C%EA%B3%A0%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5%20%EB%AF%BC%EB%9D%BD",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 대표 음식: 돼지국밥 · 지도 플랫폼 업주 등록 메뉴 · 원문: 항정국밥 13,000원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "水辺最高の豚クッパナッツクッパ"
+    "nameJa": "スビョン・チェゴ 豚クッパプ（ハンジョン＝豚ほほ肉）"
   },
   {
     "id": "PUS-FD-766",
@@ -13300,7 +13300,7 @@
     "sourceName": "네이버 플레이스 · 신발원",
     "sourceUrl": "https://map.naver.com/p/search/%EC%8B%A0%EB%B0%9C%EC%9B%90%20%EB%B6%80%EC%82%B0",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 지도 플랫폼 업주 등록 메뉴 · 원문: 쿵푸면 5,900원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "靴元カンフー面"
+    "nameJa": "シンバルウォン カンフー麺"
   },
   {
     "id": "PUS-SN-767",
@@ -13325,7 +13325,7 @@
     "sourceName": "네이버 플레이스 · 신발원",
     "sourceUrl": "https://map.naver.com/p/search/%EC%8B%A0%EB%B0%9C%EC%9B%90%20%EB%B6%80%EC%82%B0",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 지도 플랫폼 업주 등록 메뉴 · 원문: 고기만두(1인분 4개) 4,800원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "靴園肉餃子（1人前4個）"
+    "nameJa": "シンバルウォン 肉まん（1人前4個）"
   },
   {
     "id": "PUS-SN-768",
@@ -13350,7 +13350,7 @@
     "sourceName": "네이버 플레이스 · 신발원",
     "sourceUrl": "https://map.naver.com/p/search/%EC%8B%A0%EB%B0%9C%EC%9B%90%20%EB%B6%80%EC%82%B0",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 지도 플랫폼 업주 등록 메뉴 · 원문: 수제찐빵 3,800원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "靴園自家製蒸しパン"
+    "nameJa": "シンバルウォン 手作り蒸しパン"
   },
   {
     "id": "PUS-SN-776",
@@ -13375,7 +13375,7 @@
     "sourceName": "네이버 플레이스 · 해운대명품호떡",
     "sourceUrl": "https://map.naver.com/p/search/%ED%95%B4%EC%9A%B4%EB%8C%80%EB%AA%85%ED%92%88%ED%98%B8%EB%96%A1",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 대표 음식: 씨앗호떡 · 메뉴 최근 업데이트 26.09.11 · 지도 플랫폼 업주 등록 메뉴 · 원문: 씨앗 호떡 2,500원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "海雲台名品ホトク種子ホトック"
+    "nameJa": "海雲台名品ホットク 種入りホットク"
   },
   {
     "id": "PUS-SN-777",
@@ -13400,7 +13400,7 @@
     "sourceName": "네이버 플레이스 · 해운대명품호떡",
     "sourceUrl": "https://map.naver.com/p/search/%ED%95%B4%EC%9A%B4%EB%8C%80%EB%AA%85%ED%92%88%ED%98%B8%EB%96%A1",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 메뉴 최근 업데이트 26.09.11 · 지도 플랫폼 업주 등록 메뉴 · 원문: 꿀 호떡 2,000원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "海雲台名品ホトックハニーホトック"
+    "nameJa": "海雲台名品ホットク ハチミツホットク"
   },
   {
     "id": "PUS-SN-778",
@@ -13425,7 +13425,7 @@
     "sourceName": "네이버 플레이스 · 부곡분식",
     "sourceUrl": "https://map.naver.com/p/search/%EB%B6%80%EA%B3%A1%EB%B6%84%EC%8B%9D",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 지도 플랫폼 업주 등록 메뉴 · 원문: 쌀떡볶이 3,000원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "ブゴク食の米餅炒め",
+    "nameJa": "プゴク粉食 米トッポッキ",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -13456,7 +13456,7 @@
     "sourceName": "네이버 플레이스 · 부곡분식",
     "sourceUrl": "https://map.naver.com/p/search/%EB%B6%80%EA%B3%A1%EB%B6%84%EC%8B%9D",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 대표 음식: 부산 어묵 · 정가 4,000원, 할인가 2,000원(할인 기간 미표기) · 지도 플랫폼 업주 등록 메뉴 · 원문: 오뎅(4개) 50% 2,000원 4,000원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "小麦粉式おでん（4個）",
+    "nameJa": "プゴク粉食 おでん（4個）",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -13487,7 +13487,7 @@
     "sourceName": "네이버 플레이스 · 스탠다드번 해운대",
     "sourceUrl": "https://map.naver.com/p/search/%EC%8A%A4%ED%83%A0%EB%8B%A4%EB%93%9C%EB%B2%88%20%ED%95%B4%EC%9A%B4%EB%8C%80",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 카페 커피 · 상호 일부가 화면에서 잘림(해운대 해리…) · 지도 플랫폼 업주 등록 메뉴 · 원문: 아메리카노 (H / I) 5,500원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "スタンダードバーンアメリカーノ"
+    "nameJa": "スタンダードバン アメリカーノ"
   },
   {
     "id": "PUS-SN-781",
@@ -13512,7 +13512,7 @@
     "sourceName": "네이버 플레이스 · 스탠다드번 해운대",
     "sourceUrl": "https://map.naver.com/p/search/%EC%8A%A4%ED%83%A0%EB%8B%A4%EB%93%9C%EB%B2%88%20%ED%95%B4%EC%9A%B4%EB%8C%80",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 디저트 · 상호 일부가 화면에서 잘림(해운대 해리…) · 지도 플랫폼 업주 등록 메뉴 · 원문: 상하이 버터떡 6,000원 · 수집: prices-busan-naver-2026-10-04.csv",
-    "nameJa": "スタンダードバーン上海バター餅"
+    "nameJa": "スタンダードバン 上海バター餅"
   },
   {
     "id": "PUS-TR-001",
@@ -13666,7 +13666,7 @@
     "sourceName": "네이버 플레이스 본전돼지국밥 매장 공식 메뉴",
     "sourceUrl": "https://pcmap.place.naver.com/restaurant/13485911/menu/list",
     "note": "부산역 인근 대표 식당 메뉴판 정가 · 지도 플랫폼 업주 등록 메뉴 · 원문: 돼지국밥 10,000원 · 수집: prices-busan.csv · 가격 정정(2026-10-11): 본전돼지국밥 업주 등록 메뉴 \"돼지국밥 11,000원\"(기존 출처 ID는 다른 업소로 연결) · GPT 네이버 재확인",
-    "nameJa": "本殿豚クッパ豚クッパ"
+    "nameJa": "ポンジョン豚クッパプ"
   },
   {
     "id": "PUS-FD-002",
@@ -13691,7 +13691,7 @@
     "sourceName": "네이버 플레이스 초량밀면 매장 공식 메뉴",
     "sourceUrl": "https://map.naver.com/p/entry/place/11603507",
     "note": "부산 전통 밀면 전문점 메뉴판 정가 · 지도 플랫폼 업주 등록 메뉴 · 원문: 물밀면 (소) 7,000원 · 수집: prices-busan.csv",
-    "nameJa": "超量密面水密面（小）"
+    "nameJa": "草梁ミルミョン 水ミルミョン（小）"
   },
   {
     "id": "PUS-FD-003",
@@ -13716,7 +13716,7 @@
     "sourceName": "개미집 공식 매장 메뉴판",
     "sourceUrl": "https://map.naver.com/p/entry/place/11628169",
     "note": "낙지·곱창·새우 볶음(공깃밥 포함 기준) · 지도 플랫폼 업주 등록 메뉴 · 원문: 낙곱새 14,000원 · 수집: prices-busan.csv · 모델 제외: 출처 네이버 플레이스 페이지가 사라졌고 지점이 여러 곳이라 가격을 특정할 수 없음(2026-10-11 GPT 재확인)",
-    "nameJa": "アリハウスナクビョン炒め（1人前）"
+    "nameJa": "ケミジプ ナクコプセ炒め（1人前）"
   },
   {
     "id": "PUS-FD-004",
@@ -13741,7 +13741,7 @@
     "sourceName": "고래사어묵 해운대점 매장 메뉴",
     "sourceUrl": "https://pcmap.place.naver.com/restaurant/1814388146/menu/list",
     "note": "어묵면으로 제조한 우동 식사 메뉴판 정가 · 지도 플랫폼 업주 등록 메뉴 · 원문: 어우동 8,000원 · 수집: prices-busan.csv · 가격 정정(2026-10-11): 고래사어묵 부전본점 업주 등록 메뉴 \"어우동 6,000원\" · GPT 네이버 재확인",
-    "nameJa": "ジンベイザクムクオウドン"
+    "nameJa": "コレサかまぼこ ウドン"
   },
   {
     "id": "PUS-FD-005",
@@ -13766,7 +13766,7 @@
     "sourceName": "수변최고돼지국밥 매장 공식 메뉴",
     "sourceUrl": "https://pcmap.place.naver.com/restaurant/37535404/menu/list",
     "note": "민락본점 메뉴판 정가 · 지도 플랫폼 업주 등록 메뉴 · 원문: 고기국밥 10,000원 · 수집: prices-busan.csv · 가격 정정(2026-10-11): 수변최고돼지국밥 민락점 업주 등록 메뉴 \"고기국밥 11,000원\" · GPT 네이버 재확인",
-    "nameJa": "水辺最高の豚クッパ肉クッパ"
+    "nameJa": "スビョン・チェゴ 豚クッパプ（肉）"
   },
   {
     "id": "PUS-FD-006",
@@ -13791,7 +13791,7 @@
     "sourceName": "컴포즈커피 공식홈페이지",
     "sourceUrl": "https://composecoffee.com/menu_coffee",
     "note": "부산 태생 테이크아웃 커피 브랜드 매장 정가 · 원문: 아메리카노 1,500원 · 수집: prices-busan.csv · 모델 제외: 출처 페이지(composecoffee.com/menu_coffee)가 404로 사라져 공식 가격을 확인할 수 없음(2026-10-11)",
-    "nameJa": "コンポーズコーヒーアメリカーノ（HOT / ICE）"
+    "nameJa": "コンポーズコーヒー アメリカーノ（ホット／アイス）"
   },
   {
     "id": "PUS-FD-007",
@@ -13816,7 +13816,7 @@
     "sourceName": "모모스커피 온천장 본점 메뉴",
     "sourceUrl": "https://pcmap.place.naver.com/restaurant/37160995/menu/list",
     "note": "부산 대표 스페셜티 브랜드 핸드드립 메뉴 · 지도 플랫폼 업주 등록 메뉴 · 원문: 오늘의 드립커피 6,000원 · 수집: prices-busan.csv · 가격 정정(2026-10-11): 모모스커피 본점 업주 등록 메뉴 \"오늘의 핸드드립 6,800원\" · GPT 네이버 재확인",
-    "nameJa": "モモスコーヒー今日のドリップコーヒー"
+    "nameJa": "モモスコーヒー 本日のドリップコーヒー"
   },
   {
     "id": "PUS-FD-008",
@@ -13841,7 +13841,7 @@
     "sourceName": "남포동 BIFF거리 노점 공통 가격게시",
     "sourceUrl": "https://map.naver.com/p/entry/place/12134547",
     "note": "남포동 BIFF거리 판매 표준 단품 가격 · 지도 플랫폼 업주 등록 메뉴 · 원문: 씨앗호떡 2,000원 · 수집: prices-busan.csv · 모델 제외: 출처 네이버 플레이스 페이지가 사라졌고 같은 판매자를 찾지 못함(2026-10-11 GPT 재확인)",
-    "nameJa": "BIFFストリートシードホトック"
+    "nameJa": "BIFF広場 種入りホットク"
   },
   {
     "id": "PUS-FD-009",
@@ -13866,7 +13866,7 @@
     "sourceName": "CU 공식홈페이지(포켓CU)",
     "sourceUrl": "https://cu.bgfretail.com/product/product.do?category=04",
     "note": "부산 대표 지역 소주 편의점 판매가 기준 · 원문: 대선360ml 1,950원 · 수집: prices-busan.csv",
-    "nameJa": "大統領府鋳造大統領焼酎",
+    "nameJa": "大鮮酒造 大鮮焼酎",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -13897,7 +13897,7 @@
     "sourceName": "CU 공식홈페이지(포켓CU)",
     "sourceUrl": "https://cu.bgfretail.com/product/product.do?category=04",
     "note": "편의점 일반 소비자 정가 (행사 미적용) · 원문: 켈리캔500ml 2,800원 · 수집: prices-busan.csv",
-    "nameJa": "CUコンビニエンスストアケリーキャンビール",
+    "nameJa": "CUコンビニ ケリー缶ビール",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -13928,7 +13928,7 @@
     "sourceName": "본전돼지국밥 매장 공식 주류 메뉴",
     "sourceUrl": "https://map.naver.com/p/entry/place/11568285",
     "note": "일반 국밥집/식당 매장 메뉴판 주류 정가 · 지도 플랫폼 업주 등록 메뉴 · 원문: 소주 5,000원 맥주 5,000원 · 수집: prices-busan.csv",
-    "nameJa": "レストラン一般焼酎/ビール"
+    "nameJa": "食堂の一般焼酎／ビール"
   },
   {
     "id": "PUS-SV-001",
@@ -14640,7 +14640,7 @@
     "sourceName": "Casa Verde",
     "sourceUrl": "https://www.casaverde.ph/menu",
     "note": "식당 판매가. 병·캔 구분과 용량 메뉴에 없음. VAT 포함. Claude(Chrome) 수집. 더블체크 완료 · 원문: San Miguel Pale Pilsen ₱90 · 수집: prices-cebu.csv",
-    "nameJa": "カーサベルデサンミゲルフェイルフィルゼン"
+    "nameJa": "カーサベルデサンミゲルペール・ピルゼン"
   },
   {
     "id": "CEB-AL-302",
@@ -15965,7 +15965,7 @@
     "sourceName": "A Padaria Portuguesa",
     "sourceUrl": "https://www.apadariaportuguesa.pt/",
     "note": "월요일 오늘의 요리. 더블체크 완료 · 원문: Arroz de pato com salada 2ª Feira 9,75 € · 수집: prices-chrome-2026-10-12-4.csv",
-    "nameJa": "アパダリアポルトゲサオリバブとサラダ"
+    "nameJa": "アパダリアポルトゲサアロス・デ・パトとサラダ"
   },
   {
     "id": "LIS-FD-107",
@@ -16115,7 +16115,7 @@
     "sourceName": "Galaxy Macau – The Noodle Kitchen (A La Carte Menu PDF)",
     "sourceUrl": "https://img.galaxymacau.com/2026-10/TNK_DM_20261001.pdf",
     "note": "PDF 13쪽 위쪽. 봉사료 10% 별도. 이 메뉴에서 본 면 요리 중 가장 싼 값. 더블체크 완료(전체 화면 + 확대) · 원문: Knife-shaved Noodles, Stewed Tomato and Egg, Pork Bone Broth MOP 90 … All prices are in MOP and subject to a 10% service charge. · 수집: prices-chrome-2026-10-12-5.csv",
-    "nameJa": "もっとヌードルキッチントマトエッグドリル"
+    "nameJa": "ザ・ヌードル・キッチン トマトと卵の刀削麺（豚骨スープ）"
   },
   {
     "id": "MFM-FD-108",
@@ -16140,7 +16140,7 @@
     "sourceName": "Galaxy Macau – The Noodle Kitchen (A La Carte Menu PDF)",
     "sourceUrl": "https://img.galaxymacau.com/2026-10/TNK_DM_20261001.pdf",
     "note": "PDF 12쪽 아래쪽. 봉사료 10% 별도. 1회 확인(확대 화면) · 원문: Beef Lamian Soup MOP 108 · 수집: prices-chrome-2026-10-12-5.csv",
-    "nameJa": "もっとヌードルキッチン牛肉スーターラーメン"
+    "nameJa": "ザ・ヌードル・キッチン 牛肉の手打ち麺スープ"
   },
   {
     "id": "MFM-FD-109",
@@ -16165,7 +16165,7 @@
     "sourceName": "Galaxy Macau – The Noodle Kitchen (A La Carte Menu PDF)",
     "sourceUrl": "https://img.galaxymacau.com/2026-10/TNK_DM_20261001.pdf",
     "note": "PDF 13쪽 아래쪽. 봉사료 10% 별도. 더블체크 완료(전체 화면 + 확대) · 원문: Stir-fried Chicken Noodles with Green and Red Chilies MOP 108 · 수집: prices-chrome-2026-10-12-5.csv",
-    "nameJa": "もっとヌードルキッチン唐辛子チキン炒めたら"
+    "nameJa": "ザ・ヌードル・キッチン 青唐辛子と赤唐辛子の鶏炒め麺"
   },
   {
     "id": "GUM-FD-104",
@@ -16846,7 +16846,7 @@
     "sourceName": "Chaikhana NAVAT 공식 메뉴(Almaty-menu-rus.pdf)",
     "sourceUrl": "https://drive.google.com/file/d/18B6qcNRECTktVYUjDFpuABrnnRPTUvOk/view",
     "note": "공식 사이트(https://www.navat.kz/almatymenu)의 '메뉴 차이하니' 버튼이 연결하는 구글 드라이브 PDF 43~44쪽. 작은 사이즈(325g) 사용. 메뉴에 'Обслуживание 10%'(봉사료 10%) 표기. 더블체크 완료 · Claude 크롬 수집 · 원문: ПЛОВ ТОЙ АШИ 325 г 3050 т 450 г 3250 т · 수집: prices-chrome-P_신규나라_2026-10-14.csv",
-    "nameJa": "チャイナナバットフローブ（トイアッシュ）325g"
+    "nameJa": "チャイハナ・ナバット プロフ（トイ・アシ）325g"
   },
   {
     "id": "ALA-SN-101",
@@ -16871,7 +16871,7 @@
     "sourceName": "Chaikhana NAVAT 공식 메뉴(Almaty-menu-rus.pdf)",
     "sourceUrl": "https://drive.google.com/file/d/18B6qcNRECTktVYUjDFpuABrnnRPTUvOk/view",
     "note": "PDF 96쪽. 1잔(кесе) 단위. 봉사료 10% 별도. 1회 확인 · Claude 크롬 수집 · 원문: Наследие кочевников АТКАН ЧАЙ 1 кесе 1900 т · 수집: prices-chrome-P_신규나라_2026-10-14.csv",
-    "nameJa": "チャイナナバットアートカンティー（1杯）"
+    "nameJa": "チャイハナ・ナバット アトカン茶（1杯）"
   },
   {
     "id": "ALA-TR-101",
@@ -19071,7 +19071,7 @@
     "sourceName": "Hamborgarabúllan Tómasar (Tommi's Burger Joint)",
     "sourceUrl": "https://bullan.is/matsedill/",
     "note": "할인 세트 제외. 1회 확인 · Claude 크롬 수집 · 원문: Búlluborgari (120g) 2.340 kr. · 수집: prices-chrome-Q_신규나라_2026-10-15.csv",
-    "nameJa": "ハンボルガラヴィンランヴィルバーガー（120g）"
+    "nameJa": "ハンボルガラブッラン ブッルボルガリ（120g）"
   },
   {
     "id": "REK-FD-102",
@@ -19396,7 +19396,7 @@
     "sourceName": "La Roue d'Or",
     "sourceUrl": "https://restaurantlarouedor.com/carte",
     "note": "1회 확인 · Claude 크롬 수집 · 원문: Desserts … Gaufre de Bruxelles, chantilly 10,00 € · 수집: prices-chrome-Q_신규나라_2026-10-15.csv",
-    "nameJa": "ラ・ルドール・ブリュッセルワッフル（サンクリーム）"
+    "nameJa": "ラ・ルドール・ブリュッセルワッフル（生クリーム）"
   },
   {
     "id": "BRU-AL-102",
@@ -22046,7 +22046,7 @@
     "sourceName": "Los Tacos No. 1",
     "sourceUrl": "https://www.lostacos1.com/menus/",
     "note": "뉴욕 타코 체인 공식 메뉴. 세금 포함 여부 표기 없음(클로드 크롬, 2026-10-09) · 원문: SIDES CHIPS Y SALSA $4.75 CHIPS Y GUACAMOLE $5.95 · 수집: prices-chrome-firecrawl-2026-10-09.csv",
-    "nameJa": "ロスタコスNo.1チップスイサルサ"
+    "nameJa": "ロス・タコス No.1 チップス・イ・サルサ"
   },
   {
     "id": "KYO-FD-201",
@@ -22071,7 +22071,7 @@
     "sourceName": "総本家にしんそば 松葉 공식 메뉴",
     "sourceUrl": "https://www.sobamatsuba.co.jp/menu/",
     "note": "표가 두 칸이며 뒤 칸 머리글이 '(税込価格)'. 앞 금액 1,700엔은 세금 제외로 읽음. 더블체크 완료 · 원문: 松葉のメニュー (税込価格) にしんそば 1,700円 1,870円 · 수집: prices-chrome-meals-2026-10-11.csv",
-    "nameJa": "松葉西新そば（ニシンそば）"
+    "nameJa": "松葉 にしんそば"
   },
   {
     "id": "KYO-FD-202",
@@ -22096,7 +22096,7 @@
     "sourceName": "総本家にしんそば 松葉 공식 메뉴",
     "sourceUrl": "https://www.sobamatsuba.co.jp/menu/",
     "note": "세금 포함가(뒤 칸). 1회 확인 · 원문: 天ぷらそば 1,800円 1,980円 · 수집: prices-chrome-meals-2026-10-11.csv",
-    "nameJa": "松葉天ぷらそば"
+    "nameJa": "松葉 天ぷらそば"
   },
   {
     "id": "KYO-FD-203",
@@ -22121,7 +22121,7 @@
     "sourceName": "総本家にしんそば 松葉 공식 메뉴",
     "sourceUrl": "https://www.sobamatsuba.co.jp/menu/",
     "note": "세금 포함가(뒤 칸). 1회 확인 · 원문: おそば屋さんのかつ丼 1,750円 1,925円 · 수집: prices-chrome-meals-2026-10-11.csv",
-    "nameJa": "松葉そば屋勝東"
+    "nameJa": "松葉 かつ丼"
   },
   {
     "id": "NGO-FD-201",
@@ -22621,7 +22621,7 @@
     "sourceName": "Cactus Club Cafe Coal Harbour",
     "sourceUrl": "https://www.cactusclubcafe.com/locations/coal-harbour/menu/food/",
     "note": "메뉴 표기 28¼ = 28.25. 더블체크 완료 · 원문: THE FEENIE BURGER smashed certified angus beef®, sautéed mushrooms, aged cheddar, smoked bacon, red relish, mayonnaise, ketchup, mustard 28¼ · 수집: prices-chrome-newcountries-2026-10-12.csv",
-    "nameJa": "キャプターズクラブザフィニーバーガー（フライドポテト含む）"
+    "nameJa": "カクタス・クラブザフィニーバーガー（フライドポテト含む）"
   },
   {
     "id": "YVR-FD-103",
@@ -22646,7 +22646,7 @@
     "sourceName": "Cactus Club Cafe Coal Harbour",
     "sourceUrl": "https://www.cactusclubcafe.com/locations/coal-harbour/menu/food/",
     "note": "메뉴 표기 21½ = 21.5. 1회 확인 · 원문: CHIPOTLE CHICKEN TACOS achiote chicken, pineapple, cilantro, avocado crema 21½ · 수집: prices-chrome-newcountries-2026-10-12.csv",
-    "nameJa": "キャプターズクラブチポレチキンタコス"
+    "nameJa": "カクタス・クラブチポレチキンタコス"
   },
   {
     "id": "YVR-FD-104",
@@ -22771,7 +22771,7 @@
     "sourceName": "Cactus Club Cafe Coal Harbour",
     "sourceUrl": "https://www.cactusclubcafe.com/locations/coal-harbour/menu/food/",
     "note": "메뉴 표기 14¾ = 14.75. 1회 확인 · 원문: Crispy Yam Fries garlic aioli 14¾ · 수집: prices-chrome-newcountries-2026-10-12.csv",
-    "nameJa": "カプターズクラブヤムフライ"
+    "nameJa": "カクタス・クラブヤムフライ"
   },
   {
     "id": "YVR-AL-101",
@@ -22796,7 +22796,7 @@
     "sourceName": "Cactus Club Cafe Coal Harbour",
     "sourceUrl": "https://www.cactusclubcafe.com/locations/coal-harbour/menu/drink/",
     "note": "14oz. 1회 확인 · 원문: Beer ON TAP 14oz … Lager & Pilsner 8½ Longboard By Granville Island Brewing, Vancouver, BC (5%) · 수집: prices-chrome-newcountries-2026-10-12.csv",
-    "nameJa": "キャプターズクラブ生ビールロングボードラガー14oz"
+    "nameJa": "カクタス・クラブ生ビールロングボードラガー14oz"
   },
   {
     "id": "YVR-AL-102",
@@ -22821,7 +22821,7 @@
     "sourceName": "Cactus Club Cafe Coal Harbour",
     "sourceUrl": "https://www.cactusclubcafe.com/locations/coal-harbour/menu/drink/",
     "note": "14oz. 1회 확인 · 원문: 9¾ HEINEKEN Netherlands (5%) · 수집: prices-chrome-newcountries-2026-10-12.csv",
-    "nameJa": "キャプターズクラブ生ビールハイネケン14oz"
+    "nameJa": "カクタス・クラブ生ビールハイネケン14oz"
   },
   {
     "id": "YVR-AL-103",
@@ -22846,7 +22846,7 @@
     "sourceName": "Cactus Club Cafe Coal Harbour",
     "sourceUrl": "https://www.cactusclubcafe.com/locations/coal-harbour/menu/drink/",
     "note": "6oz 잔 가격(병 50.5, 9oz 17.25). 1회 확인 · 원문: Bottle 9oz 6oz Pinot Gris/grigio 50½ 17¼ 11½ Daily Specials Monvin puglia, italy · 수집: prices-chrome-newcountries-2026-10-12.csv",
-    "nameJa": "キャプターズクラブハウスワインピノグリジオ6oz"
+    "nameJa": "カクタス・クラブハウスワインピノグリジオ6oz"
   },
   {
     "id": "YVR-AT-101",
@@ -23096,7 +23096,7 @@
     "sourceName": "Federal Delicatessen (런치 메뉴 PDF)",
     "sourceUrl": "https://thefed.co.nz/assets/documents/lunch-menu-1788395480.pdf",
     "note": "PDF 텍스트 추출로 읽어 단 배열이 섞여 있었음(이름 뒤 점선 다음 숫자를 가격으로 판단). 1회 확인 · 원문: TOASTED REUBEN ..................................................... 26.5 / pastrami on rye w/ Swiss, sauerkraut, mustard & Russian dressing · 수집: prices-chrome-newcountries-2026-10-12.csv",
-    "nameJa": "フェデラルデリカットソントスティッドルーベン"
+    "nameJa": "フェデラル・デリカテッセントスティッドルーベン"
   },
   {
     "id": "AKL-FD-104",
@@ -23121,7 +23121,7 @@
     "sourceName": "Federal Delicatessen (런치 메뉴 PDF)",
     "sourceUrl": "https://thefed.co.nz/assets/documents/lunch-menu-1788395480.pdf",
     "note": "AKL-FD-103과 같은 방식으로 읽음. 1회 확인 · 원문: VEGE FALAFEL BAGEL .............................................. 16 · 수집: prices-chrome-newcountries-2026-10-12.csv",
-    "nameJa": "フェデラル・デリカットソン・ベジー・パラフェルベーグル"
+    "nameJa": "フェデラル・デリカテッセン・ベジー・パラフェルベーグル"
   },
   {
     "id": "AKL-SN-101",
@@ -23221,7 +23221,7 @@
     "sourceName": "Federal Delicatessen (드링크 메뉴 PDF)",
     "sourceUrl": "https://thefed.co.nz/assets/documents/drinks-menu-1788395493.pdf",
     "note": "330ml 14, 저그 41.5로 읽음(단 배열이 섞여 있어 열 머리글과의 대응은 판단). 1회 확인 · 원문: ON TAP / 330ML / JUG … Hallertau, ‘09’ Lager, Riverhead, 4.8% alc .......... 14/ 41.5 · 수집: prices-chrome-newcountries-2026-10-12.csv",
-    "nameJa": "フェデラルデリカットソン生ビールハラタウ「09」ラガー330ml"
+    "nameJa": "フェデラル・デリカテッセン生ビールハラタウ「09」ラガー330ml"
   },
   {
     "id": "AKL-AL-102",
@@ -23246,7 +23246,7 @@
     "sourceName": "Federal Delicatessen (드링크 메뉴 PDF)",
     "sourceUrl": "https://thefed.co.nz/assets/documents/drinks-menu-1788395493.pdf",
     "note": "1회 확인 · 원문: Parrotdog, APA Raptor, Wellington, 5.7% alc, 330ml ................ 12.5 · 수집: prices-chrome-newcountries-2026-10-12.csv",
-    "nameJa": "フェデラルデリカットソンファロットドッグAPA 330ml"
+    "nameJa": "フェデラル・デリカテッセンファロットドッグAPA 330ml"
   },
   {
     "id": "AKL-AL-103",
@@ -23421,7 +23421,7 @@
     "sourceName": "Amok Restaurant by Chef Kimsan (공식 메뉴 PDF)",
     "sourceUrl": "https://amokrestaurant.com/wp-content/uploads/2026/04/Menu-Update-2026.pdf",
     "note": "봉사료 7% 별도. 해산물은 $9.75. 식당 홈페이지에 걸린 메뉴. 1회 확인 · 원문: F12 SIEM REAP FRIED RICE Wok-fried with Siem Reap Jasmine rice, carrots, long beans, kale, served on a lotus leaf / Seafood Chicken / 40,000 R $ 9.75 27,700 R $ 6.75 … All prices are subjected to 7% service charge · 수집: prices-chrome-newcountries-2026-10-12.csv",
-    "nameJa": "アモックレストランシェムレアフチャーハン（チキン）"
+    "nameJa": "アモックレストランシェムリアップチャーハン（チキン）"
   },
   {
     "id": "REP-FD-102",
@@ -24196,7 +24196,7 @@
     "sourceName": "리옹 오 프티 부숑 슈주 공식 카르트",
     "sourceUrl": "https://www.aupetit-bouchon-chez-georges.fr/carte/",
     "note": "가격은 세금 포함(nets). · 원문: Rognon de veau rôti entier, sauce moutarde | 16 € · 수집: prices-city-specific-batch1-2026-12-09.csv",
-    "nameJa": "ふくらはぎのコンピルニョンマスタードソース"
+    "nameJa": "仔牛のロニョンコンフィ マスタードソース"
   },
   {
     "id": "MRS-FD-401",
@@ -26321,7 +26321,7 @@
     "sourceName": "디슘 글래스고 공식 런치 세트 메뉴",
     "sourceUrl": "https://www.dishoom.com/menu/lunch-set-menu-glasgow/",
     "note": "도시별 고유 물가 조사(2026-12-09 웹 확인). 같은 나라 표본을 빌려 쓰지 않도록 도시 자체 공식 가격만 넣음. · 원문: Our Swift Vitality lunch serves two and is £15 per person · 수집: prices-city-specific-batch2-2026-12-09.csv",
-    "nameJa": "ジシウムグラスゴースウィフトバイタリティランチ"
+    "nameJa": "ディシュームグラスゴースウィフトバイタリティランチ"
   },
   {
     "id": "GLA-FD-503",
@@ -27096,7 +27096,7 @@
     "sourceName": "디슘 맨체스터 공식 런치 세트 메뉴",
     "sourceUrl": "https://www.dishoom.com/menu/lunch-set-menu-manchester/",
     "note": "2인용 세트를 1인 기준으로 표기. 부가세 포함. 도시별 고유 물가 조사(2026-12-09 웹 확인). 같은 나라 표본을 빌려 쓰지 않도록 도시 자체 공식 가격만 넣음. · 원문: Our Swift Vitality lunch serves two and is £15 per person · 수집: prices-city-specific-batch2-2026-12-09.csv",
-    "nameJa": "ジシウムスウィフトバイタリティランチ"
+    "nameJa": "ディシュームスウィフトバイタリティランチ"
   },
   {
     "id": "MAN-FD-502",
@@ -36196,7 +36196,7 @@
     "sourceName": "스타벅스 커피 재팬",
     "sourceUrl": "https://menu.starbucks.co.jp/4524785000315",
     "note": "체인 카페. 시작가(일부 점포 가격 상이). 매장 내 취식 세금 포함가. 전국 공통 표준가. ml 페이지 미표기. Short ¥451〜도 있음. Claude(Chrome) 수집. 더블체크 완료 · 원문: カフェ アメリカーノ Tall ¥490〜 ・価格は税込価格です。 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "スターバックスカフェ アメリカーノ Tall"
+    "nameJa": "スターバックス カフェアメリカーノ Tall"
   },
   {
     "id": "TYO-SN-831",
@@ -36246,7 +36246,7 @@
     "sourceName": "털리스 커피 재팬",
     "sourceUrl": "https://www.tullys.co.jp/menu/drink/coffee/es_americano.html",
     "note": "체인 카페. 세금 포함, 매장·테이크아웃 동일가. 전국 공통 표준가(일부 점포 상이). ml 페이지 미표기. Claude(Chrome) 수집. 더블체크 완료 · 원문: カフェ アメリカーノ Tall ￥450（税込） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "タリス カフェ アメリカーノ Tall"
+    "nameJa": "タリーズ カフェアメリカーノ Tall"
   },
   {
     "id": "TYO-SN-833",
@@ -36271,7 +36271,7 @@
     "sourceName": "털리스 커피 재팬",
     "sourceUrl": "https://www.tullys.co.jp/menu/drink/coffee/cafe_latte.html",
     "note": "체인 카페. 세금 포함, 매장·테이크아웃 동일가. 전국 공통 표준가(일부 점포 상이). ml 페이지 미표기. Claude(Chrome) 수집. 더블체크 완료 · 원문: カフェラテ Tall ￥510（税込） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "タリス カフェラテ Tall"
+    "nameJa": "タリーズ カフェラテ Tall"
   },
   {
     "id": "TYO-SN-834",
@@ -36296,7 +36296,7 @@
     "sourceName": "도토루 커피숍",
     "sourceUrl": "https://www.doutor.co.jp/dcs/menu/detail/20110907153810.html",
     "note": "체인 카페. 세금 포함. 전국 공통 표준가(도쿄 전용 표기 없음, 일부 점포 상이). ml 페이지 미표기. 일본어 원본 HTML로 재확인(2026-10-06). 개정 근거: 공식 보도자료(2026.07.01) https://www.doutor.co.jp/news/newsrelease/detail/20260701110453.html 「ブレンドコーヒー（S） ２８０円 ３００円」. Claude(Chrome) 수집. 더블체크 완료 · 원문: ブレンドコーヒー Blend coffee S ¥ 300 ※表示価格は全て税込で店内飲食・テイクアウト同一価格です。 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ドトルブレンドコーヒーS"
+    "nameJa": "ドトール ブレンドコーヒー S"
   },
   {
     "id": "TYO-SN-835",
@@ -36321,7 +36321,7 @@
     "sourceName": "도토루 커피숍",
     "sourceUrl": "https://www.doutor.co.jp/dcs/menu/detail/20110907154342.html",
     "note": "체인 카페. 세금 포함. 전국 공통 표준가(도쿄 전용 표기 없음, 일부 점포 상이). ml 페이지 미표기. 일본어 원본 HTML로 재확인(2026-10-06). 개정 근거: 공식 보도자료(2026.07.01) https://www.doutor.co.jp/news/newsrelease/detail/20260701110453.html 「カフェ・ラテ（S） ３８０円 ４００円」. Claude(Chrome) 수집. 더블체크 완료 · 원문: カフェ・ラテ Caffè latte S ¥ 400 ※表示価格は全て税込で店内飲食・テイクアウト同一価格です。 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ドトルカフェラテS"
+    "nameJa": "ドトール カフェラテ S"
   },
   {
     "id": "TYO-SN-836",
@@ -36346,7 +36346,7 @@
     "sourceName": "패밀리마트",
     "sourceUrl": "https://www.family.co.jp/goods/cafe.html",
     "note": "편의점 커피. 세금 포함가(경감세율 8%). 판매 지역 関東 포함. Claude(Chrome) 수집. 더블체크 완료 · 원문: ブレンドS 147円 （税込158円） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ファミリーマートブレンドコーヒーS"
+    "nameJa": "ファミリーマート ブレンドコーヒー S"
   },
   {
     "id": "TYO-SN-837",
@@ -36371,7 +36371,7 @@
     "sourceName": "패밀리마트",
     "sourceUrl": "https://www.family.co.jp/goods/cafe.html",
     "note": "편의점 커피. 세금 포함가(경감세율 8%). 판매 지역 関東 포함. M이 가장 작은 사이즈. Claude(Chrome) 수집. 더블체크 완료 · 원문: カフェラテM 237円 （税込255円） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ファミリーマートカフェラテM"
+    "nameJa": "ファミリーマート カフェラテ M"
   },
   {
     "id": "TYO-SN-838",
@@ -36396,7 +36396,7 @@
     "sourceName": "로손",
     "sourceUrl": "https://www.lawson.co.jp/recommend/original/coffee/",
     "note": "편의점 커피. 세금 포함. 전국 표준가(2025-07 개정가와 일치). Claude(Chrome) 수집. 더블체크 완료 · 원문: コーヒー(S) 160円(税込) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ローソンコーヒーS"
+    "nameJa": "ローソン コーヒー S"
   },
   {
     "id": "TYO-SN-839",
@@ -36421,7 +36421,7 @@
     "sourceName": "로손",
     "sourceUrl": "https://www.lawson.co.jp/recommend/original/coffee/",
     "note": "편의점 커피. 세금 포함. 전국 표준가. M이 가장 작은 사이즈. Claude(Chrome) 수집. 더블체크 완료 · 원문: カフェラテ(M) 230円(税込) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ローソンカフェラテM"
+    "nameJa": "ローソン カフェラテ M"
   },
   {
     "id": "TYO-SN-840",
@@ -36446,7 +36446,7 @@
     "sourceName": "패밀리마트",
     "sourceUrl": "https://www.family.co.jp/goods/drink/4251934.html",
     "note": "편의점 PB 생수 600ml. 세금 포함가(경감세율 8%). 판매 지역 関東 포함. Claude(Chrome) 수집. 더블체크 완료 · 원문: 新潟県津南の天然水 600ml ファミリーマート通常価格 110円（税込118円） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ファミリーマートミネラルウォーター600ml"
+    "nameJa": "ファミリーマート 天然水 600ml"
   },
   {
     "id": "OSA-SN-841",
@@ -36471,7 +36471,7 @@
     "sourceName": "스타벅스 커피 재팬",
     "sourceUrl": "https://menu.starbucks.co.jp/4524785000315",
     "note": "체인 카페. 시작가(일부 점포 가격 상이). 매장 내 취식 세금 포함가. 전국 공통 표준가(오사카 전용 표기 없음). ml 페이지 미표기. Short ¥451〜도 있음. Claude(Chrome) 수집. 더블체크 완료 · 원문: カフェ アメリカーノ Tall ¥490〜 ・価格は税込価格です。 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "スターバックスカフェ アメリカーノ Tall"
+    "nameJa": "スターバックス カフェアメリカーノ Tall"
   },
   {
     "id": "OSA-SN-842",
@@ -36521,7 +36521,7 @@
     "sourceName": "털리스 커피 재팬",
     "sourceUrl": "https://www.tullys.co.jp/menu/drink/coffee/es_americano.html",
     "note": "체인 카페. 세금 포함, 매장·테이크아웃 동일가. 전국 공통 표준가(오사카 전용 표기 없음)(일부 점포 상이). ml 페이지 미표기. Claude(Chrome) 수집. 더블체크 완료 · 원문: カフェ アメリカーノ Tall ￥450（税込） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "タリス カフェ アメリカーノ Tall"
+    "nameJa": "タリーズ カフェアメリカーノ Tall"
   },
   {
     "id": "OSA-SN-844",
@@ -36546,7 +36546,7 @@
     "sourceName": "털리스 커피 재팬",
     "sourceUrl": "https://www.tullys.co.jp/menu/drink/coffee/cafe_latte.html",
     "note": "체인 카페. 세금 포함, 매장·테이크아웃 동일가. 전국 공통 표준가(오사카 전용 표기 없음)(일부 점포 상이). ml 페이지 미표기. Claude(Chrome) 수집. 더블체크 완료 · 원문: カフェラテ Tall ￥510（税込） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "タリス カフェラテ Tall"
+    "nameJa": "タリーズ カフェラテ Tall"
   },
   {
     "id": "OSA-SN-845",
@@ -36571,7 +36571,7 @@
     "sourceName": "도토루 커피숍",
     "sourceUrl": "https://www.doutor.co.jp/dcs/menu/detail/20110907153810.html",
     "note": "체인 카페. 세금 포함. 전국 공통 표준가(오사카 전용 표기 없음, 일부 점포 상이). ml 페이지 미표기. 일본어 원본 HTML로 재확인(2026-10-06). 개정 근거: 공식 보도자료(2026.07.01) https://www.doutor.co.jp/news/newsrelease/detail/20260701110453.html 「ブレンドコーヒー（S） ２８０円 ３００円」. Claude(Chrome) 수집. 더블체크 완료 · 원문: ブレンドコーヒー Blend coffee S ¥ 300 ※表示価格は全て税込で店内飲食・テイクアウト同一価格です。 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ドトルブレンドコーヒーS"
+    "nameJa": "ドトール ブレンドコーヒー S"
   },
   {
     "id": "OSA-SN-846",
@@ -36596,7 +36596,7 @@
     "sourceName": "도토루 커피숍",
     "sourceUrl": "https://www.doutor.co.jp/dcs/menu/detail/20110907154342.html",
     "note": "체인 카페. 세금 포함. 전국 공통 표준가(오사카 전용 표기 없음, 일부 점포 상이). ml 페이지 미표기. 일본어 원본 HTML로 재확인(2026-10-06). 개정 근거: 공식 보도자료(2026.07.01) https://www.doutor.co.jp/news/newsrelease/detail/20260701110453.html 「カフェ・ラテ（S） ３８０円 ４００円」. Claude(Chrome) 수집. 더블체크 완료 · 원문: カフェ・ラテ Caffè latte S ¥ 400 ※表示価格は全て税込で店内飲食・テイクアウト同一価格です。 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ドトルカフェラテS"
+    "nameJa": "ドトール カフェラテ S"
   },
   {
     "id": "OSA-SN-847",
@@ -36621,7 +36621,7 @@
     "sourceName": "패밀리마트",
     "sourceUrl": "https://www.family.co.jp/goods/cafe.html",
     "note": "편의점 커피. 세금 포함가(경감세율 8%). 판매 지역 関西 포함. Claude(Chrome) 수집. 더블체크 완료 · 원문: ブレンドS 147円 （税込158円） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ファミリーマートブレンドコーヒーS"
+    "nameJa": "ファミリーマート ブレンドコーヒー S"
   },
   {
     "id": "OSA-SN-848",
@@ -36646,7 +36646,7 @@
     "sourceName": "패밀리마트",
     "sourceUrl": "https://www.family.co.jp/goods/cafe.html",
     "note": "편의점 커피. 세금 포함가(경감세율 8%). 판매 지역 関西 포함. M이 가장 작은 사이즈. Claude(Chrome) 수집. 더블체크 완료 · 원문: カフェラテM 237円 （税込255円） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ファミリーマートカフェラテM"
+    "nameJa": "ファミリーマート カフェラテ M"
   },
   {
     "id": "OSA-SN-849",
@@ -36671,7 +36671,7 @@
     "sourceName": "로손",
     "sourceUrl": "https://www.lawson.co.jp/recommend/original/coffee/",
     "note": "편의점 커피. 세금 포함. 전국 표준가(오사카 전용 표기 없음)(2025-07 개정가와 일치). Claude(Chrome) 수집. 더블체크 완료 · 원문: コーヒー(S) 160円(税込) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ローソンコーヒーS"
+    "nameJa": "ローソン コーヒー S"
   },
   {
     "id": "OSA-SN-850",
@@ -36696,7 +36696,7 @@
     "sourceName": "로손",
     "sourceUrl": "https://www.lawson.co.jp/recommend/original/coffee/",
     "note": "편의점 커피. 세금 포함. 전국 표준가(오사카 전용 표기 없음). M이 가장 작은 사이즈. Claude(Chrome) 수집. 더블체크 완료 · 원문: カフェラテ(M) 230円(税込) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ローソンカフェラテM"
+    "nameJa": "ローソン カフェラテ M"
   },
   {
     "id": "OSA-SN-851",
@@ -36721,7 +36721,7 @@
     "sourceName": "패밀리마트",
     "sourceUrl": "https://www.family.co.jp/goods/drink/4251934.html",
     "note": "편의점 PB 생수 600ml. 세금 포함가(경감세율 8%). 판매 지역 関西 포함. Claude(Chrome) 수집. 더블체크 완료 · 원문: 新潟県津南の天然水 600ml ファミリーマート通常価格 110円（税込118円） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ファミリーマートミネラルウォーター600ml"
+    "nameJa": "ファミリーマート 天然水 600ml"
   },
   {
     "id": "SEL-FD-852",
@@ -36746,7 +36746,7 @@
     "sourceName": "한솥도시락",
     "sourceUrl": "https://www.hsd.co.kr/menu/menu_list",
     "note": "도시락 체인. 페이지에 '메뉴에 표기된 가격은 권장가격입니다' 표기. 공식 페이지에 지역 구분 없음. Claude(Chrome) 수집. 더블체크 완료 · 원문: 치킨마요 가격: 3,900원 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ハン釜チキンマヨ"
+    "nameJa": "ハンソット チキンマヨ丼"
   },
   {
     "id": "SEL-FD-853",
@@ -36771,7 +36771,7 @@
     "sourceName": "한솥도시락",
     "sourceUrl": "https://www.hsd.co.kr/menu/menu_list",
     "note": "도시락 체인. 페이지에 '메뉴에 표기된 가격은 권장가격입니다' 표기. 공식 페이지에 지역 구분 없음. 같은 이름의 반찬 단품(4,200원)은 제외. Claude(Chrome) 수집. 더블체크 완료 · 원문: 돈까스도련님 가격: 5,200원 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "漢鍋とんかつ"
+    "nameJa": "ハンソット とんかつ弁当"
   },
   {
     "id": "SEL-FD-854",
@@ -36796,7 +36796,7 @@
     "sourceName": "한솥도시락",
     "sourceUrl": "https://www.hsd.co.kr/menu/menu_list",
     "note": "도시락 체인. 페이지에 '메뉴에 표기된 가격은 권장가격입니다' 표기. 공식 페이지에 지역 구분 없음. 보울도시락 '찌개' 분류. 단품 찌개(4,700원) 제외. Claude(Chrome) 수집. 더블체크 완료 · 원문: 묵은지 김치찌개 가격: 6,000원 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ハン鍋泊まったキムチチゲ"
+    "nameJa": "ハンソット 熟成キムチチゲ"
   },
   {
     "id": "PUS-FD-855",
@@ -36821,7 +36821,7 @@
     "sourceName": "한솥도시락",
     "sourceUrl": "https://www.hsd.co.kr/menu/menu_list",
     "note": "도시락 체인. 페이지에 '메뉴에 표기된 가격은 권장가격입니다' 표기. 공식 페이지에 지역 구분 없음(부산 전용 표기·'전국 동일' 문구 없음). Claude(Chrome) 수집. 더블체크 완료 · 원문: 치킨마요 가격: 3,900원 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ハン釜チキンマヨ"
+    "nameJa": "ハンソット チキンマヨ丼"
   },
   {
     "id": "PUS-FD-856",
@@ -36846,7 +36846,7 @@
     "sourceName": "한솥도시락",
     "sourceUrl": "https://www.hsd.co.kr/menu/menu_list",
     "note": "도시락 체인. 페이지에 '메뉴에 표기된 가격은 권장가격입니다' 표기. 공식 페이지에 지역 구분 없음(부산 전용 표기·'전국 동일' 문구 없음). 같은 이름의 반찬 단품(4,200원)은 제외. Claude(Chrome) 수집. 더블체크 완료 · 원문: 돈까스도련님 가격: 5,200원 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "漢鍋とんかつ"
+    "nameJa": "ハンソット とんかつ弁当"
   },
   {
     "id": "PUS-FD-857",
@@ -36871,7 +36871,7 @@
     "sourceName": "한솥도시락",
     "sourceUrl": "https://www.hsd.co.kr/menu/menu_list",
     "note": "도시락 체인. 페이지에 '메뉴에 표기된 가격은 권장가격입니다' 표기. 공식 페이지에 지역 구분 없음(부산 전용 표기·'전국 동일' 문구 없음). 보울도시락 '찌개' 분류. 단품 찌개(4,700원) 제외. Claude(Chrome) 수집. 더블체크 완료 · 원문: 묵은지 김치찌개 가격: 6,000원 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ハン鍋泊まったキムチチゲ"
+    "nameJa": "ハンソット 熟成キムチチゲ"
   },
   {
     "id": "CJU-FD-858",
@@ -36896,7 +36896,7 @@
     "sourceName": "한솥도시락",
     "sourceUrl": "https://www.hsd.co.kr/menu/menu_list",
     "note": "도시락 체인. 페이지에 '메뉴에 표기된 가격은 권장가격입니다' 표기. 공식 페이지에 지역 구분 없음(제주 전용 표기·'전국 동일' 문구 없음). 제주는 섬 지역 가맹점 가격이 다를 수 있어 조건부. Claude(Chrome) 수집. 더블체크 완료 · 원문: 치킨마요 가격: 3,900원 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ハン釜チキンマヨ"
+    "nameJa": "ハンソット チキンマヨ丼"
   },
   {
     "id": "CJU-FD-859",
@@ -36921,7 +36921,7 @@
     "sourceName": "한솥도시락",
     "sourceUrl": "https://www.hsd.co.kr/menu/menu_list",
     "note": "도시락 체인. 페이지에 '메뉴에 표기된 가격은 권장가격입니다' 표기. 공식 페이지에 지역 구분 없음(제주 전용 표기·'전국 동일' 문구 없음). 같은 이름의 반찬 단품(4,200원)은 제외. 제주는 섬 지역 가맹점 가격이 다를 수 있어 조건부. Claude(Chrome) 수집. 더블체크 완료 · 원문: 돈까스도련님 가격: 5,200원 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "漢鍋とんかつ"
+    "nameJa": "ハンソット とんかつ弁当"
   },
   {
     "id": "CJU-FD-860",
@@ -36946,7 +36946,7 @@
     "sourceName": "한솥도시락",
     "sourceUrl": "https://www.hsd.co.kr/menu/menu_list",
     "note": "도시락 체인. 페이지에 '메뉴에 표기된 가격은 권장가격입니다' 표기. 공식 페이지에 지역 구분 없음(제주 전용 표기·'전국 동일' 문구 없음). 보울도시락 '찌개' 분류. 단품 찌개(4,700원) 제외. 제주는 섬 지역 가맹점 가격이 다를 수 있어 조건부. Claude(Chrome) 수집. 더블체크 완료 · 원문: 묵은지 김치찌개 가격: 6,000원 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ハン鍋泊まったキムチチゲ"
+    "nameJa": "ハンソット 熟成キムチチゲ"
   },
   {
     "id": "TYO-AL-861",
@@ -36971,7 +36971,7 @@
     "sourceName": "串カツ田中 공식 드링크 메뉴",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "이자카야 체인. 세금 포함가 기재. 전국 공통 표준가(도쿄 전용 표기 없음, 점포에 따라 다를 수 있음). 메뉴 이미지 판독. Claude(Chrome) 수집. 더블체크 완료 · 원문: ジムビームハイボール 290円(税込319円) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ジンビームハイボール（居酒屋草勝田中価格）"
+    "nameJa": "ジムビーム ハイボール（居酒屋 串カツ田中）"
   },
   {
     "id": "TYO-AL-862",
@@ -36996,7 +36996,7 @@
     "sourceName": "串カツ田中 공식 드링크 메뉴",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "이자카야 체인. サワー・酎ハイ 묶음의 '各' 가격. 세금 포함가 기재. 전국 공통 표준가(도쿄 전용 표기 없음). 메뉴 이미지 판독. Claude(Chrome) 수집. 더블체크 완료 · 원문: こだわり酒場のレモンサワー 各290円(税込319円) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "レモンサワー（居酒屋草勝田中価格）"
+    "nameJa": "レモンサワー（居酒屋 串カツ田中）"
   },
   {
     "id": "TYO-AL-863",
@@ -37021,7 +37021,7 @@
     "sourceName": "串カツ田中 공식 드링크 메뉴",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "이자카야 체인. 'こだわりの生ビール' 표기, 잔 크기 미표기. 세금 포함가 기재. 전국 공통 표준가(도쿄 전용 표기 없음). 메뉴 이미지 판독. Claude(Chrome) 수집. 더블체크 완료 · 원문: ザ・プレミアム・モルツ 香るエール 550円(税込605円) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "生ビール（プレミアムモルツカヲルエール）"
+    "nameJa": "生ビール（プレミアムモルツ 香るエール）（居酒屋 串カツ田中）"
   },
   {
     "id": "TYO-AL-864",
@@ -37046,7 +37046,7 @@
     "sourceName": "串カツ田中 공식 드링크 메뉴",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "이자카야 체인. 1합(180ml) 상당. 세금 포함가 기재. 전국 공통 표준가(도쿄 전용 표기 없음). 메뉴 이미지 판독. Claude(Chrome) 수집. 더블체크 완료 · 원문: 日本酒 各500円(税込550円) 上撰 黒松白鹿 超辛 本醸造 180ml · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "日本酒180ml"
+    "nameJa": "日本酒 180ml（居酒屋 串カツ田中）"
   },
   {
     "id": "TYO-AL-865",
@@ -37071,7 +37071,7 @@
     "sourceName": "串カツ田中 공식 드링크 메뉴",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "이자카야 체인. 록·미즈와리·오유와리·소다와리 선택. 세금 포함가 기재. 전국 공통 표준가(도쿄 전용 표기 없음). 메뉴 이미지 판독. Claude(Chrome) 수집. 더블체크 완료 · 원문: 本格焼酎 各500円(税込550円) 富乃宝山 佐藤黒 中々 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "本格焼酎（居酒屋草勝田中価格）"
+    "nameJa": "本格焼酎（居酒屋 串カツ田中）"
   },
   {
     "id": "TYO-AL-866",
@@ -37096,7 +37096,7 @@
     "sourceName": "串カツ田中 공식 드링크 메뉴",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "이자카야 체인. 세금 포함가 기재. 전국 공통 표준가(도쿄 전용 표기 없음). 메뉴 이미지 판독. Claude(Chrome) 수집. 더블체크 완료 · 원문: 梅酒 450円(税込495円) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "梅津（居酒屋釧勝田中価格）"
+    "nameJa": "梅酒（居酒屋 串カツ田中）"
   },
   {
     "id": "OSA-AL-867",
@@ -37121,7 +37121,7 @@
     "sourceName": "串カツ田中 공식 드링크 메뉴",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "이자카야 체인. 세금 포함가 기재. 전국 공통 표준가(오사카 전용 표기 없음, 점포에 따라 다를 수 있음). 메뉴 이미지 판독. Claude(Chrome) 수집. 더블체크 완료 · 원문: ジムビームハイボール 290円(税込319円) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ジンビームハイボール（居酒屋草勝田中価格）"
+    "nameJa": "ジムビーム ハイボール（居酒屋 串カツ田中）"
   },
   {
     "id": "OSA-AL-868",
@@ -37146,7 +37146,7 @@
     "sourceName": "串カツ田中 공식 드링크 메뉴",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "이자카야 체인. サワー・酎ハイ 묶음의 '各' 가격. 세금 포함가 기재. 전국 공통 표준가(오사카 전용 표기 없음). 메뉴 이미지 판독. Claude(Chrome) 수집. 더블체크 완료 · 원문: こだわり酒場のレモンサワー 各290円(税込319円) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "レモンサワー（居酒屋草勝田中価格）"
+    "nameJa": "レモンサワー（居酒屋 串カツ田中）"
   },
   {
     "id": "OSA-AL-869",
@@ -37171,7 +37171,7 @@
     "sourceName": "串カツ田中 공식 드링크 메뉴",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "이자카야 체인. 잔 크기 미표기. 세금 포함가 기재. 전국 공통 표준가(오사카 전용 표기 없음). 메뉴 이미지 판독. Claude(Chrome) 수집. 더블체크 완료 · 원문: ザ・プレミアム・モルツ 香るエール 550円(税込605円) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "生ビール（プレミアムモルツカヲルエール）"
+    "nameJa": "生ビール（プレミアムモルツ 香るエール）（居酒屋 串カツ田中）"
   },
   {
     "id": "OSA-AL-870",
@@ -37196,7 +37196,7 @@
     "sourceName": "串カツ田中 공식 드링크 메뉴",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "이자카야 체인. 1합(180ml) 상당. 세금 포함가 기재. 전국 공통 표준가(오사카 전용 표기 없음). 메뉴 이미지 판독. Claude(Chrome) 수집. 더블체크 완료 · 원문: 日本酒 各500円(税込550円) 上撰 黒松白鹿 超辛 本醸造 180ml · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "日本酒180ml"
+    "nameJa": "日本酒 180ml（居酒屋 串カツ田中）"
   },
   {
     "id": "OSA-AL-871",
@@ -37221,7 +37221,7 @@
     "sourceName": "串カツ田中 공식 드링크 메뉴",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "이자카야 체인. 세금 포함가 기재. 전국 공통 표준가(오사카 전용 표기 없음). 메뉴 이미지 판독. Claude(Chrome) 수집. 더블체크 완료 · 원문: 本格焼酎 各500円(税込550円) 富乃宝山 佐藤黒 中々 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "本格焼酎（居酒屋草勝田中価格）"
+    "nameJa": "本格焼酎（居酒屋 串カツ田中）"
   },
   {
     "id": "OSA-AL-872",
@@ -37246,7 +37246,7 @@
     "sourceName": "串カツ田中 공식 드링크 메뉴",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "이자카야 체인. 세금 포함가 기재. 전국 공통 표준가(오사카 전용 표기 없음). 메뉴 이미지 판독. Claude(Chrome) 수집. 더블체크 완료 · 원문: 梅酒 450円(税込495円) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "梅津（居酒屋釧勝田中価格）"
+    "nameJa": "梅酒（居酒屋 串カツ田中）"
   },
   {
     "id": "TYO-AL-873",
@@ -37271,7 +37271,7 @@
     "sourceName": "로손",
     "sourceUrl": "https://www.lawson.co.jp/recommend/original/liquor/",
     "note": "편의점 PB 상품. 주세 분류(맥주/발포주) 페이지 미표기. 세금 포함. 전국 표준가(도쿄 전용 표기 없음). Claude(Chrome) 수집. 더블체크 완료 · 원문: ゴールドマスター生 350ml 1缶(350ml)当たり165kcal 171円(税込) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ローソンPBビール缶350ml"
+    "nameJa": "ローソン PB 缶ビール 350ml"
   },
   {
     "id": "OSA-AL-874",
@@ -37296,7 +37296,7 @@
     "sourceName": "로손",
     "sourceUrl": "https://www.lawson.co.jp/recommend/original/liquor/",
     "note": "편의점 PB 상품. 주세 분류 페이지 미표기. 세금 포함. 전국 표준가(오사카 전용 표기 없음). Claude(Chrome) 수집. 더블체크 완료 · 원문: ゴールドマスター生 350ml 1缶(350ml)当たり165kcal 171円(税込) · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ローソンPBビール缶350ml"
+    "nameJa": "ローソン PB 缶ビール 350ml"
   },
   {
     "id": "TYO-SN-875",
@@ -37321,7 +37321,7 @@
     "sourceName": "餃子の王将",
     "sourceUrl": "https://www.ohsho.co.jp/menu/east/",
     "note": "중식 체인. 매장 세금 포함가. 공식 메뉴 '北海道・東北・関東・甲信越' 지역판. Claude(Chrome) 수집. 더블체크 완료 · 원문: 餃子330円（税込363円）お持ち帰り（税込356円） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "餃子のお翔"
+    "nameJa": "餃子の王将 餃子"
   },
   {
     "id": "TYO-FD-876",
@@ -37346,7 +37346,7 @@
     "sourceName": "餃子の王将",
     "sourceUrl": "https://www.ohsho.co.jp/menu/east/",
     "note": "중식 체인. 매장 세금 포함가. 공식 메뉴 '北海道・東北・関東・甲信越' 지역판. Claude(Chrome) 수집. 더블체크 완료 · 원문: 極王(ゴクオウ)餃子の王将ラーメン891円（税込980円）お持ち帰り（税込962円） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "餃子のおショーラーメン（極王）"
+    "nameJa": "餃子の王将 ラーメン（極王）"
   },
   {
     "id": "OSA-SN-877",
@@ -37371,7 +37371,7 @@
     "sourceName": "餃子の王将",
     "sourceUrl": "https://www.ohsho.co.jp/menu/west/",
     "note": "중식 체인. 매장 세금 포함가. 공식 메뉴 '北陸・東海・関西・四国・中国（岡山・鳥取）' 지역판(동일본판은 363엔). Claude(Chrome) 수집. 더블체크 완료 · 원문: 餃子310円（税込341円）お持ち帰り（税込334円） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "餃子のお翔"
+    "nameJa": "餃子の王将 餃子"
   },
   {
     "id": "OSA-FD-878",
@@ -37396,7 +37396,7 @@
     "sourceName": "餃子の王将",
     "sourceUrl": "https://www.ohsho.co.jp/menu/west/",
     "note": "중식 체인. 매장 세금 포함가. 공식 메뉴 '北陸・東海・関西・四国・中国（岡山・鳥取）' 지역판. Claude(Chrome) 수집. 더블체크 완료 · 원문: 極王(ゴクオウ)餃子の王将ラーメン891円（税込980円）お持ち帰り（税込962円） · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "餃子のおショーラーメン（極王）"
+    "nameJa": "餃子の王将 ラーメン（極王）"
   },
   {
     "id": "TYO-TR-879",
@@ -37521,7 +37521,7 @@
     "sourceName": "Dishoom",
     "sourceUrl": "https://www.dishoom.com/menu/all-day-main/",
     "note": "인도 레스토랑 체인. 커리 단품(밥·난 별도). 메뉴판에 통화 기호 없이 숫자만 표기. 'All Cafés' 공통 메뉴(런던 전용 표기 없음). 선택적 봉사료 12.5% 별도. 원본 HTML로 영문 원문 확인. Claude(Chrome) 수집. 더블체크 완료 · 원문: Chicken Ruby 18.90 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ジシウムチキンルビー（カリー）"
+    "nameJa": "ディシューム チキン・ルビー（カレー）"
   },
   {
     "id": "LON-FD-894",
@@ -37546,7 +37546,7 @@
     "sourceName": "Dishoom",
     "sourceUrl": "https://www.dishoom.com/menu/all-day-main/",
     "note": "인도 레스토랑 체인. 메뉴판에 통화 기호 없이 숫자만 표기. 'All Cafés' 공통 메뉴(런던 전용 표기 없음). 선택적 봉사료 12.5% 별도. Claude(Chrome) 수집. 더블체크 완료 · 원문: Pau Bhaji 8.70 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ジシウムパウパン"
+    "nameJa": "ディシューム パウ・バジ"
   },
   {
     "id": "LON-FD-895",
@@ -37571,7 +37571,7 @@
     "sourceName": "Dishoom",
     "sourceUrl": "https://www.dishoom.com/menu/all-day-main/",
     "note": "인도 레스토랑 체인. 달(콩 커리) 단품, 밥·난 별도. 메뉴판에 통화 기호 없이 숫자만 표기. 'All Cafés' 공통 메뉴(런던 전용 표기 없음). 선택적 봉사료 12.5% 별도. Claude(Chrome) 수집. 더블체크 완료 · 원문: House Black Daal 11.50 · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "ジシウムハウスブラックムーン"
+    "nameJa": "ディシューム ハウス・ブラック・ダール"
   },
   {
     "id": "SEL-TR-896",
@@ -37696,7 +37696,7 @@
     "sourceName": "Sainsbury's",
     "sourceUrl": "https://www.sainsburys.co.uk/gol-ui/product/evian-natural-bottled-mineral-still-water-500ml",
     "note": "슈퍼 공식 온라인몰 가격. 도시 지정 없음(전국 공통 온라인가). 단품 정가(Meal Deal 표시는 있으나 단품가 기재). Claude(Chrome) 수집. 더블체크 완료 · 원문: Evian Natural Bottled Mineral Still Water 500ml … £1.55 £3.10 / ltr · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "セインズベリーエビアンミネラルウォーター500ml"
+    "nameJa": "セインズベリー エビアン 500ml"
   },
   {
     "id": "LON-SN-901",
@@ -37721,7 +37721,7 @@
     "sourceName": "Sainsbury's",
     "sourceUrl": "https://www.sainsburys.co.uk/gol-ui/product/coca-cola-original-taste-500ml",
     "note": "슈퍼 공식 온라인몰 가격. 도시 지정 없음(전국 공통 온라인가). 단품 페트병. Claude(Chrome) 수집. 더블체크 완료 · 원문: Coca-Cola Original Taste 500ml … £2.15 £4.30 / ltr · 수집: prices-claude-chrome-2026-10-05.csv",
-    "nameJa": "セインズベリーコカコーラ500ml"
+    "nameJa": "セインズベリー コカ・コーラ 500ml"
   },
   {
     "id": "IST-SN-902",
@@ -45948,7 +45948,7 @@
     "sourceName": "Carrefour",
     "sourceUrl": "https://www.carrefour.fr/p/eau-minerale-naturelle-plate-evian-3068320124377",
     "note": "온라인몰 표시가. 매장·수령 방식에 따라 다를 수 있다는 안내가 있음 · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: Eau Minerale Naturelle Plate EVIAN 50cL 1,39 € 2.78 € / L · 수집: prices-firecrawl-2026-10-09.csv",
-    "nameJa": "エビアンミネラルウォーター50cL（カルフー）",
+    "nameJa": "エビアン 500ml（カルフール）",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -45979,7 +45979,7 @@
     "sourceName": "Carrefour",
     "sourceUrl": "https://www.carrefour.fr/p/soda-au-cola-gout-original-coca-cola-3174780000363",
     "note": "온라인몰 표시가. 매장·수령 방식에 따라 다를 수 있다는 안내가 있음 · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: Soda au Cola Goût Original COCA-COLA 50cL 1,45 € 2.90 € / L. Le prix de ce produit dépend de votre mode de retrait (Drive ou Livraison) et de votre magasin. · 수집: prices-firecrawl-2026-10-09.csv",
-    "nameJa": "コカコーラ50cLペット（カルフー）"
+    "nameJa": "コカ・コーラ 500ml ペット（カルフール）"
   },
   {
     "id": "PAR-SN-903",
@@ -46004,7 +46004,7 @@
     "sourceName": "Carrefour",
     "sourceUrl": "https://www.carrefour.fr/p/barres-chocolatees-biscuits-enrobes-de-chocolat-et-caramel-twix-5900951313592",
     "note": "온라인몰 표시가. 매장·수령 방식에 따라 다를 수 있다는 안내가 있음 · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: TWIX la barre de 50g 1,09 € 21.80 € / KG. Le prix de ce produit dépend de votre mode de retrait (Drive ou Livraison) et de votre magasin. · 수집: prices-firecrawl-2026-10-09.csv",
-    "nameJa": "ツウィックスチョコバ50g(カルフー)"
+    "nameJa": "トゥウィックス チョコバー 50g（カルフール）"
   },
   {
     "id": "BKK-SN-901",
@@ -46029,7 +46029,7 @@
     "sourceName": "Big C Online",
     "sourceUrl": "https://www.bigc.co.th/en/product/fanta-orange-flavored-soft-drink-can-325-ml-8851959132166.13206",
     "note": "빅C 공식 온라인몰 단품가 · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: FANTA Orange Flavored Soft Drink (Can) 325 ml. ฿16/ Can · 수집: prices-firecrawl-2026-10-09.csv",
-    "nameJa": "ファンタオレンジ缶325ml(ビッグC)"
+    "nameJa": "ファンタ オレンジ 缶 325ml（Big C）"
   },
   {
     "id": "BKK-SN-902",
@@ -46054,7 +46054,7 @@
     "sourceName": "Big C Online",
     "sourceUrl": "https://www.bigc.co.th/en/product/pepsi-soft-drink-original-flavor-can-325-ml.1181643",
     "note": "빅C 공식 온라인몰 단품가(조회 시 '곧 입고' 표시) · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: PEPSI Soft Drink Original Flavor (Can) 325 ml. Available soon ฿16/ Piece · 수집: prices-firecrawl-2026-10-09.csv",
-    "nameJa": "ペプシ缶325ml（ビッグC）"
+    "nameJa": "ペプシ 缶 325ml（Big C）"
   },
   {
     "id": "NYC-AL-901",
@@ -46079,7 +46079,7 @@
     "sourceName": "Houston Hall",
     "sourceUrl": "https://www.houstonhallny.com/menus/",
     "note": "판매세 별도. 해피아워(화~금 16~20시, 일 12~20시) 스몰 $6.95는 반영하지 않음 · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: Pilsner Small $10 Medium $15 Huge $26 · 수집: prices-firecrawl-2026-10-09.csv",
-    "nameJa": "ヒューストンホールフィルスナースモール"
+    "nameJa": "ヒューストン・ホール ピルスナー スモール"
   },
   {
     "id": "BCN-AL-901",
@@ -46279,7 +46279,7 @@
     "sourceName": "釜揚げ牧のうどん",
     "sourceUrl": "https://www.makinoudon.jp/cont1/main.html",
     "note": "후쿠오카 지역 우동 체인. 하카타 버스터미널점만 가격이 다름 · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: ごぼう天うどん・そば ４９０円 … 上記は、店内飲食価格です。 · 수집: prices-fukuoka.csv",
-    "nameJa": "牧野うどん ごぼてうどん"
+    "nameJa": "牧野うどん ごぼう天うどん"
   },
   {
     "id": "FUK-FD-002",
@@ -46304,7 +46304,7 @@
     "sourceName": "元祖もつ鍋 楽天地",
     "sourceUrl": "https://rakutenti.com/menu/",
     "note": "곱창 전골 전문점. 세금 포함가 · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: もつ鍋 一人前1,610円 税込／1,771円 · 수집: prices-fukuoka.csv",
-    "nameJa": "楽天一本鍋一人前"
+    "nameJa": "楽天地 もつ鍋 1人前"
   },
   {
     "id": "FUK-FD-003",
@@ -46329,7 +46329,7 @@
     "sourceName": "博多もつ鍋 前田屋",
     "sourceUrl": "https://motsunabe-maedaya.com/menu/",
     "note": "공식 메뉴의 모쓰나베 1인분 세금 포함가. 공식 페이지에도 2,068엔 가격 변경 공지 · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: 1,880(税込2,068)円 · 수집: prices-fukuoka.csv",
-    "nameJa": "前田屋もつ鍋一人前"
+    "nameJa": "前田屋 もつ鍋 1人前"
   },
   {
     "id": "FUK-SN-001",
@@ -46354,7 +46354,7 @@
     "sourceName": "ファミリーマート",
     "sourceUrl": "https://www.family.co.jp/goods/cafe.html",
     "note": "전국 공통 편의점가(규슈 판매) · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: ブレンドS 147円（税込158円）発売地域：…九州 · 수집: prices-fukuoka.csv",
-    "nameJa": "ファミリーマートブレンドコーヒーS"
+    "nameJa": "ファミリーマート ブレンドコーヒー S"
   },
   {
     "id": "FUK-SN-002",
@@ -46379,7 +46379,7 @@
     "sourceName": "ファミリーマート",
     "sourceUrl": "https://www.family.co.jp/goods/cafe.html",
     "note": "Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: カフェラテM 237円（税込255円）発売地域：…九州 · 수집: prices-fukuoka.csv",
-    "nameJa": "ファミリーマートカフェラテM"
+    "nameJa": "ファミリーマート カフェラテ M"
   },
   {
     "id": "FUK-SN-003",
@@ -46404,7 +46404,7 @@
     "sourceName": "ファミリーマート",
     "sourceUrl": "https://www.family.co.jp/goods/cafe.html",
     "note": "Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: アイスコーヒーS 147円（税込158円）発売地域：…九州 · 수집: prices-fukuoka.csv",
-    "nameJa": "ファミリーマートアイスコーヒーS"
+    "nameJa": "ファミリーマート アイスコーヒー S"
   },
   {
     "id": "FUK-AL-001",
@@ -46429,7 +46429,7 @@
     "sourceName": "博多もつ鍋 前田屋",
     "sourceUrl": "https://motsunabe-maedaya.com/menu/",
     "note": "Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: 生ビール（サッポロ黒ラベル） 630(税込693)円 · 수집: prices-fukuoka.csv",
-    "nameJa": "前田屋生ビール（札幌クロラベル）"
+    "nameJa": "前田屋 生ビール（サッポロ 黒ラベル）"
   },
   {
     "id": "FUK-AL-002",
@@ -46454,7 +46454,7 @@
     "sourceName": "博多もつ鍋 前田屋",
     "sourceUrl": "https://motsunabe-maedaya.com/menu/",
     "note": "Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: 角ハイボール 540(税込594)円 · 수집: prices-fukuoka.csv",
-    "nameJa": "前田家学ハイボール"
+    "nameJa": "前田屋 角ハイボール"
   },
   {
     "id": "FUK-AL-003",
@@ -46479,7 +46479,7 @@
     "sourceName": "博多もつ鍋 前田屋",
     "sourceUrl": "https://motsunabe-maedaya.com/menu/",
     "note": "Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: 黒霧島 480(税込528)円 · 수집: prices-fukuoka.csv",
-    "nameJa": "前田屋焼酎黒霧島"
+    "nameJa": "前田屋 焼酎 黒霧島"
   },
   {
     "id": "FUK-AT-001",
@@ -61895,7 +61895,7 @@
     "sourceName": "博多もつ鍋 菊武",
     "sourceUrl": "https://kikutake.store/menu",
     "note": "공식 메뉴 URL을 두 차례 열어 가격·1인분·세금 포함 표기를 확인. 공식 홈페이지에 福岡・春吉 소재로 안내. · 원문: 〖元祖〗明太とろろ ￥2,980／※ 表示価格は1人前の価格ですべて税込です · 수집: prices-gpt-fukuoka-2026-10-12.csv · 모델 제외: 같은 가게의 같은 요리(모츠나베) 변형이 여러 개라 한 가게 한 요리가 식비 분포를 끌어올림 → 가게마다 대표 1건(菊武 된장 2,180엔·오오야마 정식 2,068엔)만 계산에 남김. 가격 자체는 공식 확인",
-    "nameJa": "菊武明太郎とろろもつ鍋（1人前）"
+    "nameJa": "菊武 明太とろろもつ鍋（1人前）"
   },
   {
     "id": "FUK-FD-502",
@@ -61920,7 +61920,7 @@
     "sourceName": "博多もつ鍋 菊武",
     "sourceUrl": "https://kikutake.store/menu",
     "note": "공식 메뉴 URL을 두 차례 열어 가격·1인분·세금 포함 표기를 확인. 공식 홈페이지에 福岡・春吉 소재로 안내. · 원문: 辛もつ ￥2,580／※ 表示価格は1人前の価格ですべて税込です · 수집: prices-gpt-fukuoka-2026-10-12.csv · 모델 제외: 같은 가게의 같은 요리(모츠나베) 변형이 여러 개라 한 가게 한 요리가 식비 분포를 끌어올림 → 가게마다 대표 1건(菊武 된장 2,180엔·오오야마 정식 2,068엔)만 계산에 남김. 가격 자체는 공식 확인",
-    "nameJa": "菊武辛いモツ鍋（1人前）"
+    "nameJa": "菊武 辛もつ鍋（1人前）"
   },
   {
     "id": "FUK-FD-503",
@@ -61945,7 +61945,7 @@
     "sourceName": "博多もつ鍋 菊武",
     "sourceUrl": "https://kikutake.store/menu",
     "note": "공식 메뉴 URL을 두 차례 열어 가격·1인분·세금 포함 표기를 확인. 공식 홈페이지에 福岡・春吉 소재로 안내. · 원문: みそ ￥2,180／※ 表示価格は1人前の価格ですべて税込です · 수집: prices-gpt-fukuoka-2026-10-12.csv",
-    "nameJa": "菊武味噌モツ鍋（1人前）"
+    "nameJa": "菊武 味噌もつ鍋（1人前）"
   },
   {
     "id": "FUK-FD-504",
@@ -61970,7 +61970,7 @@
     "sourceName": "博多もつ鍋 おおやま博多1番街",
     "sourceUrl": "https://www.motu-ooyama.com/shop/hakataichibangai/",
     "note": "공식 점포 메뉴 페이지를 두 차례 열어 세금 포함 금액을 확인. 점포 주소는 후쿠오카시 하카타역 지하 1층. · 원문: もつ鍋定食 ・もつ鍋 ・博多明太子 ・浅漬け ・ご飯 or ちゃんぽん麺 1,880円（税別） 2,068円（税込） · 수집: prices-gpt-fukuoka-2026-10-12.csv",
-    "nameJa": "大山もつ鍋定食"
+    "nameJa": "大山 もつ鍋定食"
   },
   {
     "id": "FUK-FD-505",
@@ -61995,7 +61995,7 @@
     "sourceName": "博多もつ鍋 おおやま博多1番街",
     "sourceUrl": "https://www.motu-ooyama.com/shop/hakataichibangai/",
     "note": "공식 점포 메뉴 페이지를 두 차례 열어 세금 포함 금액을 확인. 점포 주소는 후쿠오카시 하카타역 지하 1층. · 원문: もつ鍋御膳 ・もつ鍋・明太子・浅漬け・ご飯orちゃんぽん・牛すもつor馬タタキ 2,180円（税別） 2,398円（税込） · 수집: prices-gpt-fukuoka-2026-10-12.csv · 모델 제외: 같은 가게의 같은 요리(모츠나베) 변형이 여러 개라 한 가게 한 요리가 식비 분포를 끌어올림 → 가게마다 대표 1건(菊武 된장 2,180엔·오오야마 정식 2,068엔)만 계산에 남김. 가격 자체는 공식 확인",
-    "nameJa": "大山もつ鍋御前"
+    "nameJa": "大山 もつ鍋御膳"
   },
   {
     "id": "FUK-FD-506",
@@ -62020,7 +62020,7 @@
     "sourceName": "博多もつ鍋 おおやま博多1番街",
     "sourceUrl": "https://www.motu-ooyama.com/shop/hakataichibangai/",
     "note": "공식 점포 메뉴 페이지를 두 차례 열어 세금 포함 금액을 확인. 점포 주소는 후쿠오카시 하카타역 지하 1층. · 원문: おおやま御膳 ・もつ鍋・明太子・浅漬け・ご飯orちゃんぽん・牛すもつ・馬タタキ 2,480円（税別） 2,728円（税込） · 수집: prices-gpt-fukuoka-2026-10-12.csv · 모델 제외: 같은 가게의 같은 요리(모츠나베) 변형이 여러 개라 한 가게 한 요리가 식비 분포를 끌어올림 → 가게마다 대표 1건(菊武 된장 2,180엔·오오야마 정식 2,068엔)만 계산에 남김. 가격 자체는 공식 확인",
-    "nameJa": "大山御前"
+    "nameJa": "大山 御膳"
   },
   {
     "id": "FUK-FD-511",
@@ -62070,7 +62070,7 @@
     "sourceName": "博多めん処 峰松本家",
     "sourceUrl": "https://mineya.co.jp/menu/standard-menus/",
     "note": "후쿠오카시 하카타구 소재 매장의 공식 메뉴. · 원문: ざる（うどん・そば）720円(税込) · 수집: prices-gpt-fukuoka-low-2026-10-12.csv",
-    "nameJa": "袋うどん/そば"
+    "nameJa": "ざるうどん／そば"
   },
   {
     "id": "FUK-FD-513",
@@ -63070,7 +63070,7 @@
     "sourceName": "명동교자 본점 네이버 플레이스 업주 등록 메뉴",
     "sourceUrl": "https://m.place.naver.com/restaurant/11592650/menu/list",
     "note": "개별 그릇 메뉴. 같은 메뉴 페이지를 다시 열어 가격을 대조함. · 지도 플랫폼 업주 등록 메뉴 · 원문: 칼국수 12,000원 · 수집: prices-gpt-korea-mid-2026-10-12.csv",
-    "nameJa": "明洞餃子本店カルグクス"
+    "nameJa": "明洞餃子 本店 カルグクス"
   },
   {
     "id": "SEL-FD-901",
@@ -63095,7 +63095,7 @@
     "sourceName": "황생가칼국수 네이버 플레이스 업주 등록 메뉴",
     "sourceUrl": "https://m.place.naver.com/restaurant/11679429/menu/list",
     "note": "개별 그릇 메뉴. 같은 메뉴 페이지를 다시 열어 가격을 대조함. · 지도 플랫폼 업주 등록 메뉴 · 원문: 대표 사골칼국수 13,000원 · 수집: prices-gpt-korea-mid-2026-10-12.csv",
-    "nameJa": "黄生家刀麺"
+    "nameJa": "黄生家カルグクス 牛骨カルグクス"
   },
   {
     "id": "SEL-FD-902",
@@ -63120,7 +63120,7 @@
     "sourceName": "이문설농탕 네이버 플레이스 업주 등록 메뉴",
     "sourceUrl": "https://m.place.naver.com/restaurant/11711983/menu/list",
     "note": "개별 그릇 메뉴. 같은 메뉴 페이지를 다시 열어 가격을 대조함. · 지도 플랫폼 업주 등록 메뉴 · 원문: 대표 설농탕 15,000원 · 수집: prices-gpt-korea-mid-2026-10-12.csv",
-    "nameJa": "イムンソルノンタンソルノンタン"
+    "nameJa": "イムンソルロンタン ソルロンタン"
   },
   {
     "id": "SEL-FD-903",
@@ -63170,7 +63170,7 @@
     "sourceName": "광화문미진 네이버 플레이스 업주 등록 메뉴",
     "sourceUrl": "https://m.place.naver.com/restaurant/11680222/menu/list",
     "note": "개별 메뉴. 같은 메뉴 페이지를 다시 열어 가격을 대조함. · 지도 플랫폼 업주 등록 메뉴 · 원문: 냉메밀 12,000원 · 수집: prices-gpt-korea-mid-2026-10-12.csv",
-    "nameJa": "光化門ミジン冷そば"
+    "nameJa": "光化門ミジン 冷たいそば"
   },
   {
     "id": "PUS-FD-900",
@@ -63195,7 +63195,7 @@
     "sourceName": "진돼지곰탕 네이버 플레이스 업주 등록 메뉴",
     "sourceUrl": "https://m.place.naver.com/restaurant/1417059494/menu/list",
     "note": "개별 그릇 메뉴. 같은 메뉴 페이지를 다시 열어 가격을 대조함. · 지도 플랫폼 업주 등록 메뉴 · 원문: 대표 돼지곰탕 13,000원 · 수집: prices-gpt-korea-mid-2026-10-12.csv",
-    "nameJa": "ジン豚クマタン豚クマタン"
+    "nameJa": "ジンドェジコムタン 豚コムタン"
   },
   {
     "id": "PUS-FD-901",
@@ -63220,7 +63220,7 @@
     "sourceName": "나막집 용호동본점 네이버 플레이스 업주 등록 메뉴",
     "sourceUrl": "https://m.place.naver.com/restaurant/1964006114/menu/list",
     "note": "개별 그릇 메뉴. 같은 메뉴 페이지를 다시 열어 가격을 대조함. · 지도 플랫폼 업주 등록 메뉴 · 원문: 돼지곰탕 12,000원 · 수집: prices-gpt-korea-mid-2026-10-12.csv",
-    "nameJa": "ドラゴンハウスヨンホ東本店豚クマタン"
+    "nameJa": "ナマクチプ 龍湖洞本店 豚コムタン"
   },
   {
     "id": "PUS-FD-902",
@@ -63245,7 +63245,7 @@
     "sourceName": "금수복국 해운대본점 네이버 플레이스 업주 등록 메뉴",
     "sourceUrl": "https://m.place.naver.com/restaurant/11672174/menu/list",
     "note": "표시된 기본 메뉴 가격. 지리·탕 외 선택 및 추가 옵션은 별도 표기됨. 같은 메뉴 페이지 재확인. · 지도 플랫폼 업주 등록 메뉴 · 원문: 은복국 [지리, 탕] 15,000원 · 수집: prices-gpt-korea-mid-2026-10-12.csv",
-    "nameJa": "錦水福国海雲台本店銀福国[地理、湯]"
+    "nameJa": "錦水フクグク 海雲台本店 銀フクグク（チリ・タン）"
   },
   {
     "id": "PUS-FD-903",
@@ -63270,7 +63270,7 @@
     "sourceName": "뉴러우멘관즈 네이버 플레이스 업주 등록 메뉴",
     "sourceUrl": "https://m.place.naver.com/restaurant/1394729619/menu/list",
     "note": "개별 그릇 메뉴. 같은 메뉴 페이지를 다시 열어 가격을 대조함. · 지도 플랫폼 업주 등록 메뉴 · 원문: 대표 홍샤오 뉴러우멘(소) 13,000원 · 수집: prices-gpt-korea-mid-2026-10-12.csv",
-    "nameJa": "ニューロウメングァンズホンシャオニューロウメン（小）"
+    "nameJa": "ニューロウメン・グアンズ 紅焼牛肉麺（小）"
   },
   {
     "id": "PUS-FD-904",
@@ -63295,7 +63295,7 @@
     "sourceName": "합천국밥집 네이버 플레이스 업주 등록 메뉴",
     "sourceUrl": "https://m.place.naver.com/restaurant/11872316/menu/list",
     "note": "개별 그릇 메뉴. 같은 메뉴 페이지를 다시 열어 가격을 대조함. · 지도 플랫폼 업주 등록 메뉴 · 원문: 따로국밥 13,000원 · 수집: prices-gpt-korea-mid-2026-10-12.csv",
-    "nameJa": "ハプチョンクッパハウス別にクッパ"
+    "nameJa": "ハプチョンクッパプ店 タロクッパプ"
   },
   {
     "id": "CJU-FD-900",
@@ -64224,7 +64224,7 @@
     "sourceName": "Big C Online",
     "sourceUrl": "https://www.bigc.co.th/product/big-c-sandwich-sliced-bread-480-g.35819",
     "note": "Big C Online 공식 상품 페이지의 480g 샌드위치 식빵 1봉 가격. 제품명·중량·가격·구매 가능 버튼을 같은 페이지에서 두 번 확인. · 1회 간식이 아닌 식빵·번 묶음이라 간식 계산에서 제외(Claude 검수). · 원문: วีอาร์เฟรช ขนมปังแซนด์วิซ 20 แผ่น 480 ก.; ฿40/ ถุง · 수집: prices-gpt-supplement-2026-10-08.csv",
-    "nameJa": "วีอาร์เฟรช サンドイッチ食パン 20枚 480g"
+    "nameJa": "VR Fresh サンドイッチ用食パン 20枚 480g"
   },
   {
     "id": "BKK-SN-803",
@@ -64249,7 +64249,7 @@
     "sourceName": "Big C Online",
     "sourceUrl": "https://www.bigc.co.th/product/we-are-fresh-hot-dog-bun-210-g.3860739",
     "note": "Big C Online 공식 상품 페이지의 210g 핫도그 번 1봉 가격. 첫 상품과 다른 상품이며, 페이지에서 용량·판매 단위·가격·구매 가능 버튼을 두 번 확인. · 1회 간식이 아닌 식빵·번 묶음이라 간식 계산에서 제외(Claude 검수). · 원문: วี อาร์ เฟร็ช ขนมปังฮอทดอกบัน 210 ก.; ฿31/ ถุง · 수집: prices-gpt-supplement-2026-10-08.csv",
-    "nameJa": "วี อาร์ เฟร็ช ホットドッグバーン 210g"
+    "nameJa": "VR Fresh ホットドッグバンズ 210g"
   },
   {
     "id": "ROM-TR-801",
@@ -64299,7 +64299,7 @@
     "sourceName": "NTUC FairPrice",
     "sourceUrl": "https://www.fairprice.com.sg/product/fairprice-potato-chips-original-60g-13207660",
     "note": "싱가포르 공식 NTUC FairPrice 상품 페이지의 가격. 같은 URL을 두 차례 열어 상품·용량·가격을 재확인했습니다. · 원문: $1.20 FairPrice Potato Chips - Original · 수집: prices-gpt-supplement-2026-10-08.csv",
-    "nameJa": "FairPriceオリジナルポテトチップス60g"
+    "nameJa": "FairPrice オリジナル ポテトチップス 60g"
   },
   {
     "id": "SIN-SN-802",
@@ -64324,7 +64324,7 @@
     "sourceName": "NTUC FairPrice",
     "sourceUrl": "https://www.fairprice.com.sg/product/491837",
     "note": "싱가포르 공식 NTUC FairPrice 상품 페이지의 가격. 같은 URL을 두 차례 열어 상품·용량·가격을 재확인했습니다. · 원문: $1.90 Mitsuya Tasty Biscuit Stick · 수집: prices-gpt-supplement-2026-10-08.csv",
-    "nameJa": "三谷味ビスケットスティック40g"
+    "nameJa": "ミツヤ 味ビスケットスティック 40g"
   },
   {
     "id": "TLL-AT-501",
@@ -67809,7 +67809,7 @@
     "sourceName": "Fairwood 大快活 공식",
     "sourceUrl": "https://www.fairwood.com.hk/en/food_menus",
     "note": "Roasted Meat Dishes 항목. 더블체크 완료 · Claude 크롬 조사(2026-10-09) 반영 · 원문: One Choice of Roasted Meat with Rice + Hot Drink $53 · 수집: prices-hong-kong-2.csv",
-    "nameJa": "フェアウッド焼き丼（1種）+温かい飲み物"
+    "nameJa": "フェアウッド 焼き肉丼（1種）＋温かい飲み物"
   },
   {
     "id": "HKG-FD-102",
@@ -67859,7 +67859,7 @@
     "sourceName": "FRITES Belgium on Tap 공식 메뉴 PDF",
     "sourceUrl": "https://frites.com/wp-content/uploads/2026/03/FHK_ALC_2026.pdf",
     "note": "봉사료 10% 별도(10% Service charge applies). 더블체크 완료 · Claude 크롬 조사(2026-10-09) 반영 · 원문: RICH MAN'S BURGER ... 195 / Wagyu beef, bacon, onion, egg, lettuce, gherkin, cheese, signature frites · 수집: prices-hong-kong-2.csv",
-    "nameJa": "フリッツリッチマンスバーガー（フライドポテト含む）"
+    "nameJa": "フリッツ リッチマンズバーガー（フライドポテト付き）"
   },
   {
     "id": "HKG-FD-104",
@@ -67884,7 +67884,7 @@
     "sourceName": "FRITES Belgium on Tap 공식 메뉴 PDF",
     "sourceUrl": "https://frites.com/wp-content/uploads/2026/03/FHK_ALC_2026.pdf",
     "note": "봉사료 10% 별도(10% Service charge applies). 더블체크 완료 · Claude 크롬 조사(2026-10-09) 반영 · 원문: FISH BURGER ... 175 / Wild-caught NZ snapper, coleslaw, kimchi mayo, signature frites · 수집: prices-hong-kong-2.csv",
-    "nameJa": "フリッツフィッシュバーガー（フライドポテト含む）"
+    "nameJa": "フリッツ フィッシュバーガー（フライドポテト付き）"
   },
   {
     "id": "HKG-FD-105",
@@ -67909,7 +67909,7 @@
     "sourceName": "The Globe 공식 (A La Carte 메뉴 이미지)",
     "sourceUrl": "https://www.theglobe.com.hk/a-la-carte",
     "note": "봉사료 없음(WE DON'T BELIEVE IN SERVICE CHARGE). 더블체크 완료 · Claude 크롬 조사(2026-10-09) 반영 · 원문: British Beef Burger · Smoked Bacon · Mature Cheddar · Tomato Relish · Garlic Aioli · Chips · House Pickles · $195 · 수집: prices-hong-kong-2.csv",
-    "nameJa": "ザグローブブリティッシュビーフバーガー（チップス付き）"
+    "nameJa": "ザ・グローブ ブリティッシュビーフバーガー（チップス付き）"
   },
   {
     "id": "HKG-FD-106",
@@ -67934,7 +67934,7 @@
     "sourceName": "The Globe 공식 (A La Carte 메뉴 이미지)",
     "sourceUrl": "https://www.theglobe.com.hk/a-la-carte",
     "note": "봉사료 없음(WE DON'T BELIEVE IN SERVICE CHARGE). 더블체크 완료 · Claude 크롬 조사(2026-10-09) 반영 · 원문: Beer Battered Atlantic Haddock · Crushed Minted Peas · Curry Sauce · Chips · $195 · 수집: prices-hong-kong-2.csv",
-    "nameJa": "ザグローブフィッシュアンドチップス（海徳）"
+    "nameJa": "ザ・グローブ フィッシュ＆チップス（ハドック）"
   },
   {
     "id": "HKG-TR-101",
@@ -68084,7 +68084,7 @@
     "sourceName": "Wellcome 惠康 공식 온라인몰",
     "sourceUrl": "https://www.wellcome.com.hk/en/p/Tsing%20Tao%20Large%20Bottle%20Draft%20Beer%20640ML/i/101324246.html",
     "note": "슈퍼 판매가(식당 가격 아님). 'Buy 2 for $14' 묶음 할인은 제외. 더블체크 완료 · Claude 크롬 조사(2026-10-09) 반영 · 원문: Tsing Tao Large Bottle Draft Beer 640ML $9.90 · 수집: prices-hong-kong-2.csv",
-    "nameJa": "ウェルカム青島生ビールボトル640ml"
+    "nameJa": "ウェルカム 青島生ビール 瓶 640ml"
   },
   {
     "id": "HKG-TR-001",
@@ -68259,7 +68259,7 @@
     "sourceName": "Wellcome",
     "sourceUrl": "https://www.wellcome.com.hk/en/p/Bonaqua%20Mineralized%20Water%20500ML/i/101325449.html",
     "note": "Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: Bonaqua Mineralized Water 500ML $6.00 · 수집: prices-hong-kong.csv",
-    "nameJa": "ボナクアミネラルウォーター500ml（ウェルカム）"
+    "nameJa": "ボナクア 500ml（ウェルカム）"
   },
   {
     "id": "HKG-SN-003",
@@ -69052,7 +69052,7 @@
     "sourceName": "요시노야",
     "sourceUrl": "https://www.yoshinoya.com/menu/gyudon/",
     "note": "전국 체인 공식 가격(세금 포함) · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-11) · 원문: 牛丼 並盛 453円 （税込498円） · 수집: prices-japan-meals-2026-10-11.csv",
-    "nameJa": "吉野屋規範普通"
+    "nameJa": "吉野家 牛丼 並盛"
   },
   {
     "id": "KYO-FD-103",
@@ -69077,7 +69077,7 @@
     "sourceName": "すき家",
     "sourceUrl": "https://www.sukiya.jp/menu/in/gyudon/100100/",
     "note": "전국 체인. 점포에 따라 가격이 다를 수 있다는 안내 있음 · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: ※当店の価格は全て税込価格となっています。 … 並盛 480円 · 수집: prices-japan-meals-2026-10-11.csv",
-    "nameJa": "すきや牛丼普通"
+    "nameJa": "すき家 牛丼 並盛"
   },
   {
     "id": "NGO-FD-101",
@@ -69102,7 +69102,7 @@
     "sourceName": "요시노야",
     "sourceUrl": "https://www.yoshinoya.com/menu/gyudon/",
     "note": "전국 체인 공식 가격(세금 포함) · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-11) · 원문: 牛丼 並盛 453円 （税込498円） · 수집: prices-japan-meals-2026-10-11.csv",
-    "nameJa": "吉野屋規範普通"
+    "nameJa": "吉野家 牛丼 並盛"
   },
   {
     "id": "NGO-FD-102",
@@ -69127,7 +69127,7 @@
     "sourceName": "すき家",
     "sourceUrl": "https://www.sukiya.jp/menu/in/gyudon/100100/",
     "note": "전국 체인. 점포에 따라 가격이 다를 수 있다는 안내 있음 · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: ※当店の価格は全て税込価格となっています。 … 並盛 480円 · 수집: prices-japan-meals-2026-10-11.csv",
-    "nameJa": "すきや牛丼普通"
+    "nameJa": "すき家 牛丼 並盛"
   },
   {
     "id": "NGO-FD-103",
@@ -69802,7 +69802,7 @@
     "sourceName": "네이버 플레이스 · 청돈옥 홍대본점",
     "sourceUrl": "https://map.naver.com/p/search/%EC%B2%AD%EB%8F%88%EC%98%A5%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 지도 플랫폼 업주 등록 메뉴 · 원문: 묵은지김치찌개 8,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "チョンドンジェク"
+    "nameJa": "チョンドンオク 熟成キムチチゲ"
   },
   {
     "id": "SEL-FD-761",
@@ -69827,7 +69827,7 @@
     "sourceName": "네이버 플레이스 · 청돈옥 홍대본점",
     "sourceUrl": "https://map.naver.com/p/search/%EC%B2%AD%EB%8F%88%EC%98%A5%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 지도 플랫폼 업주 등록 메뉴 · 원문: 수육비빔면 8,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "チョンドン玉水育ビビン綿"
+    "nameJa": "チョンドンオク スユクビビン麺"
   },
   {
     "id": "SEL-AL-762",
@@ -69852,7 +69852,7 @@
     "sourceName": "네이버 플레이스 · 청돈옥 홍대본점",
     "sourceUrl": "https://map.naver.com/p/search/%EC%B2%AD%EB%8F%88%EC%98%A5%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 식당 하이볼 1잔 · 지도 플랫폼 업주 등록 메뉴 · 원문: 하이볼(얼그레이,히비스커스,복숭아) 8,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "チョンドン玉ハイボール"
+    "nameJa": "チョンドンオク ハイボール"
   },
   {
     "id": "SEL-FD-763",
@@ -69902,7 +69902,7 @@
     "sourceName": "네이버 플레이스 · 송탄진대광부대찌개",
     "sourceUrl": "https://map.naver.com/p/search/%EC%86%A1%ED%83%84%EC%A7%84%EB%8C%80%EA%B4%91%EB%B6%80%EB%8C%80%EC%B0%8C%EA%B0%9C",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 식당 소주 · 나눠 마시는 병 · 지점명 일부가 화면에서 잘림(성…) · 지도 플랫폼 업주 등록 메뉴 · 원문: 소주 4,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "ソンタンジン大光部隊チゲ焼酎1本",
+    "nameJa": "ソンタン・チンデグァン プデチゲ 焼酎1本",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -69933,7 +69933,7 @@
     "sourceName": "네이버 플레이스 · 송탄진대광부대찌개",
     "sourceUrl": "https://map.naver.com/p/search/%EC%86%A1%ED%83%84%EC%A7%84%EB%8C%80%EA%B4%91%EB%B6%80%EB%8C%80%EC%B0%8C%EA%B0%9C",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 식당 병맥주(카스) · 지점명 일부가 화면에서 잘림(성…) · 지도 플랫폼 업주 등록 메뉴 · 원문: 맥주 5,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "ソンタンジン大光部隊チゲビール1本",
+    "nameJa": "ソンタン・チンデグァン プデチゲ ビール1本",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -69964,7 +69964,7 @@
     "sourceName": "네이버 플레이스 · 송탄진대광부대찌개",
     "sourceUrl": "https://map.naver.com/p/search/%EC%86%A1%ED%83%84%EC%A7%84%EB%8C%80%EA%B4%91%EB%B6%80%EB%8C%80%EC%B0%8C%EA%B0%9C",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 식당 탄산음료 · 지점명 일부가 화면에서 잘림(성…) · 지도 플랫폼 업주 등록 메뉴 · 원문: 음료 2,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "ソンタンジン大光部隊チゲ炭酸飲料1缶",
+    "nameJa": "ソンタン・チンデグァン プデチゲ 炭酸飲料1缶",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -70188,7 +70188,7 @@
     "sourceName": "네이버 플레이스 · 아쿠아산타 성수카페",
     "sourceUrl": "https://map.naver.com/p/search/%EC%95%84%EC%BF%A0%EC%95%84%EC%82%B0%ED%83%80%20%EC%84%B1%EC%88%98%EC%B9%B4%ED%8E%98",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 디저트 · 성수 · 지도 플랫폼 업주 등록 메뉴 · 원문: 1인용 프레지에*시그니처* 12,900원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "アクアサンタ一人用イチゴプレジエ"
+    "nameJa": "アクアサンタ 1人用 いちごフレジェ"
   },
   {
     "id": "SEL-SN-784",
@@ -70244,7 +70244,7 @@
     "sourceName": "네이버 플레이스 · 성수다락",
     "sourceUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%88%98%EB%8B%A4%EB%9D%BD",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 성수 · 지도 플랫폼 업주 등록 메뉴 · 원문: 다락 오므라이스 17,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "聖水の屋根裏地オムライス"
+    "nameJa": "ソンスダラク ダラク オムライス"
   },
   {
     "id": "SEL-FD-786",
@@ -70269,7 +70269,7 @@
     "sourceName": "네이버 플레이스 · 성수다락",
     "sourceUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%88%98%EB%8B%A4%EB%9D%BD",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 성수 · 지도 플랫폼 업주 등록 메뉴 · 원문: 다락 로제 파스타 19,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "聖水のロフトのロフトロゼパスタ"
+    "nameJa": "ソンスダラク ダラク ロゼパスタ"
   },
   {
     "id": "SEL-FD-787",
@@ -70319,7 +70319,7 @@
     "sourceName": "네이버 플레이스 · 이태원사랑채",
     "sourceUrl": "https://map.naver.com/p/search/%EC%9D%B4%ED%83%9C%EC%9B%90%EC%82%AC%EB%9E%91%EC%B1%84",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 이태원 · 메뉴 최근 업데이트 26.09.17 · 지도 플랫폼 업주 등록 메뉴 · 원문: 충무김밥 13,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "イ・テウォン"
+    "nameJa": "イテウォンサランチェ 忠武キンパプ"
   },
   {
     "id": "SEL-AL-789",
@@ -70344,7 +70344,7 @@
     "sourceName": "네이버 플레이스 · 이태원사랑채",
     "sourceUrl": "https://map.naver.com/p/search/%EC%9D%B4%ED%83%9C%EC%9B%90%EC%82%AC%EB%9E%91%EC%B1%84",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 식당 막걸리 · 나눠 마시는 병 · 이태원 · 지도 플랫폼 업주 등록 메뉴 · 원문: 장수막걸리 6,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "梨泰院愛の長寿マッコリ1本"
+    "nameJa": "イテウォンサランチェ 長寿マッコリ 1本"
   },
   {
     "id": "SEL-AL-790",
@@ -70369,7 +70369,7 @@
     "sourceName": "네이버 플레이스 · 이태원사랑채",
     "sourceUrl": "https://map.naver.com/p/search/%EC%9D%B4%ED%83%9C%EC%9B%90%EC%82%AC%EB%9E%91%EC%B1%84",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 식당 소주 · 나눠 마시는 병 · 이태원 · 지도 플랫폼 업주 등록 메뉴 · 원문: 소주 6,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "梨泰院愛菜焼酎1本"
+    "nameJa": "イテウォンサランチェ 焼酎1本"
   },
   {
     "id": "SEL-AL-791",
@@ -70394,7 +70394,7 @@
     "sourceName": "네이버 플레이스 · 이태원사랑채",
     "sourceUrl": "https://map.naver.com/p/search/%EC%9D%B4%ED%83%9C%EC%9B%90%EC%82%AC%EB%9E%91%EC%B1%84",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 식당 병맥주 · 이태원 · 지도 플랫폼 업주 등록 메뉴 · 원문: 맥주 6,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "梨泰院愛菜ビール1本"
+    "nameJa": "イテウォンサランチェ ビール1本"
   },
   {
     "id": "SEL-SN-792",
@@ -70419,7 +70419,7 @@
     "sourceName": "네이버 플레이스 · 이태원사랑채",
     "sourceUrl": "https://map.naver.com/p/search/%EC%9D%B4%ED%83%9C%EC%9B%90%EC%82%AC%EB%9E%91%EC%B1%84",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 식당 탄산음료 · 이태원 · 지도 플랫폼 업주 등록 메뉴 · 원문: 콜라 사이다 제로콜라 3,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "梨泰院愛情コーラ・サイダ"
+    "nameJa": "イテウォンサランチェ コーラ・サイダー"
   },
   {
     "id": "SEL-FD-793",
@@ -70444,7 +70444,7 @@
     "sourceName": "네이버 플레이스 · 올바른스시 홍대역 직영점",
     "sourceUrl": "https://map.naver.com/p/search/%EC%98%AC%EB%B0%94%EB%A5%B8%EC%8A%A4%EC%8B%9C%20%ED%99%8D%EB%8C%80%EC%97%AD%20%EC%A7%81%EC%98%81%EC%A0%90",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 포장 탭 가격(매장 가격과 다를 수 있음) · 홍대 · 지도 플랫폼 업주 등록 메뉴 · 원문: 올바른초밥(10ps) 15,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "正しい寿司正しい寿司（10ピース）"
+    "nameJa": "オルバルン寿司 オルバルン寿司（10貫）"
   },
   {
     "id": "SEL-FD-794",
@@ -70469,7 +70469,7 @@
     "sourceName": "네이버 플레이스 · 올바른스시 홍대역 직영점",
     "sourceUrl": "https://map.naver.com/p/search/%EC%98%AC%EB%B0%94%EB%A5%B8%EC%8A%A4%EC%8B%9C%20%ED%99%8D%EB%8C%80%EC%97%AD%20%EC%A7%81%EC%98%81%EC%A0%90",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 포장 탭 가격(매장 가격과 다를 수 있음) · 홍대 · 아동 메뉴 · 지도 플랫폼 업주 등록 메뉴 · 원문: 어린이초밥(10ps) 14,500원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv · 가격 정정(2026-10-11): 올바른스시 업주 등록 메뉴 매장 15,000원(포장 14,500원) · GPT 네이버 재확인",
-    "nameJa": "正しい寿司こども寿司（10ピース）"
+    "nameJa": "オルバルン寿司 子ども寿司（10貫）"
   },
   {
     "id": "SEL-AL-795",
@@ -70494,7 +70494,7 @@
     "sourceName": "네이버 플레이스 · 올바른스시 홍대역 직영점",
     "sourceUrl": "https://map.naver.com/p/search/%EC%98%AC%EB%B0%94%EB%A5%B8%EC%8A%A4%EC%8B%9C%20%ED%99%8D%EB%8C%80%EC%97%AD%20%EC%A7%81%EC%98%81%EC%A0%90",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 포장 탭 가격(매장 가격과 다를 수 있음) · 식당 소주 · 나눠 마시는 병 · 홍대 · 지도 플랫폼 업주 등록 메뉴 · 원문: 참이슬클래식 5,500원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "正しい寿司チャミスル1本",
+    "nameJa": "オルバルン寿司 チャミスル 1本",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -70525,7 +70525,7 @@
     "sourceName": "네이버 플레이스 · 올바른스시 홍대역 직영점",
     "sourceUrl": "https://map.naver.com/p/search/%EC%98%AC%EB%B0%94%EB%A5%B8%EC%8A%A4%EC%8B%9C%20%ED%99%8D%EB%8C%80%EC%97%AD%20%EC%A7%81%EC%98%81%EC%A0%90",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 포장 탭 가격(매장 가격과 다를 수 있음) · 식당 병맥주 · 홍대 · 지도 플랫폼 업주 등록 메뉴 · 원문: 카스(병) 5,500원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "正しい寿司カス1本",
+    "nameJa": "オルバルン寿司 CAS 1本",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -70556,7 +70556,7 @@
     "sourceName": "네이버 플레이스 · 올바른스시 홍대역 직영점",
     "sourceUrl": "https://map.naver.com/p/search/%EC%98%AC%EB%B0%94%EB%A5%B8%EC%8A%A4%EC%8B%9C%20%ED%99%8D%EB%8C%80%EC%97%AD%20%EC%A7%81%EC%98%81%EC%A0%90",
     "note": "운영자 제공 네이버 플레이스 메뉴 탭 캡처(2026-10-04) · 포장 탭 가격(매장 가격과 다를 수 있음) · 식당 매실주 · 나눠 마시는 병 · 홍대 · 지도 플랫폼 업주 등록 메뉴 · 원문: 매화수 6,000원 · 수집: prices-jeju-seoul-naver-2026-10-04.csv",
-    "nameJa": "正しい寿司梅水1本",
+    "nameJa": "オルバルン寿司 梅花水 1本",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -72200,7 +72200,7 @@
     "sourceName": "이치란 공식 매장 안내(교토 가와라마치점)",
     "sourceUrl": "https://ichiran.com/shop/kinki/kyoto-kawaramachi/",
     "note": "매장별 가격(오사카 신사이바시점은 1180엔). 더블체크 완료 · Claude 크롬 조사(2026-10-11) 반영 · 원문: 取扱いメニュー ・天然とんこつラーメン（創業以来）（1080円） · 수집: prices-kyoto-2026-10-11.csv",
-    "nameJa": "いちらん京都河原町店 どんこつラーメン"
+    "nameJa": "一蘭 京都河原町店 とんこつラーメン"
   },
   {
     "id": "KYO-SN-101",
@@ -72225,7 +72225,7 @@
     "sourceName": "이치란 공식 매장 안내(교토 가와라마치점)",
     "sourceUrl": "https://ichiran.com/shop/kinki/kyoto-kawaramachi/",
     "note": "용량 표기 없음. 1회 확인 · Claude 크롬 조사(2026-10-11) 반영 · 원문: コーラ（200円） · 수집: prices-kyoto-2026-10-11.csv",
-    "nameJa": "いちらん京都河原町店コーラ"
+    "nameJa": "一蘭 京都河原町店 コーラ"
   },
   {
     "id": "KYO-SN-102",
@@ -72250,7 +72250,7 @@
     "sourceName": "이치란 공식 매장 안내(교토 가와라마치점)",
     "sourceUrl": "https://ichiran.com/shop/kinki/kyoto-kawaramachi/",
     "note": "1회 확인 · Claude 크롬 조사(2026-10-11) 반영 · 원문: 抹茶杏仁豆腐（450円） · 수집: prices-kyoto-2026-10-11.csv",
-    "nameJa": "イチラン京都河原町店抹茶 安仁豆腐"
+    "nameJa": "一蘭 京都河原町店 抹茶あんにん豆腐"
   },
   {
     "id": "KYO-AL-101",
@@ -72275,7 +72275,7 @@
     "sourceName": "이치란 공식 매장 안내(교토 가와라마치점)",
     "sourceUrl": "https://ichiran.com/shop/kinki/kyoto-kawaramachi/",
     "note": "더블체크 완료 · Claude 크롬 조사(2026-10-11) 반영 · 원문: 生ビール(中)（650円） · 수집: prices-kyoto-2026-10-11.csv",
-    "nameJa": "一蘭京都河原町店生ビール（中）"
+    "nameJa": "一蘭 京都河原町店 生ビール（中）"
   },
   {
     "id": "KYO-AL-102",
@@ -72300,7 +72300,7 @@
     "sourceName": "쿠시카츠 다나카 공식 드링크 메뉴 이미지",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "전국 공통 메뉴판(교토 전용 표기 없음)이라 조건부. 더블체크 완료 · Claude 크롬 조사(2026-10-11) 반영 · 원문: ジムビームハイボール 290円(税込319円) · 수집: prices-kyoto-2026-10-11.csv",
-    "nameJa": "ジンビームハイボール（居酒屋草勝田中価格）"
+    "nameJa": "ジムビーム ハイボール（居酒屋 串カツ田中）"
   },
   {
     "id": "KYO-AL-103",
@@ -72325,7 +72325,7 @@
     "sourceName": "쿠시카츠 다나카 공식 드링크 메뉴 이미지",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "전국 공통 메뉴판이라 조건부. 1회 확인 · Claude 크롬 조사(2026-10-11) 반영 · 원문: ザ・プレミアム・モルツ 香るエール 550円(税込605円) · 수집: prices-kyoto-2026-10-11.csv",
-    "nameJa": "生ビール（プレミアムモルツカヲルエール）"
+    "nameJa": "生ビール（プレミアムモルツ 香るエール）（居酒屋 串カツ田中）"
   },
   {
     "id": "KYO-AL-104",
@@ -72350,7 +72350,7 @@
     "sourceName": "쿠시카츠 다나카 공식 드링크 메뉴 이미지",
     "sourceUrl": "https://kushi-tanaka.com/img/files/up/20260910_drink.png",
     "note": "전국 공통 메뉴판이라 조건부. 더블체크 완료 · Claude 크롬 조사(2026-10-11) 반영 · 원문: 日本酒 冷酒 燗酒 各500円(税込550円) / 上撰 黒松白鹿 超辛 本醸造 180ml · 수집: prices-kyoto-2026-10-11.csv",
-    "nameJa": "日本酒180ml"
+    "nameJa": "日本酒 180ml（居酒屋 串カツ田中）"
   },
   {
     "id": "KYO-TR-101",
@@ -72827,7 +72827,7 @@
     "sourceName": "Shake Shack",
     "sourceUrl": "https://shakeshack.com/location/theater-district-ny",
     "note": "Perplexity 수집. 판매세 별도 · 원문: ShackBurger $7.69 · 수집: prices-newyork.csv",
-    "nameJa": "シェイクシャンシャンバーガー",
+    "nameJa": "シェイクシャック シャックバーガー",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -72858,7 +72858,7 @@
     "sourceName": "Junior's Cheesecake",
     "sourceUrl": "https://cdn.shopify.com/s/files/1/0694/7517/2609/files/45th_Main_Menu_3.1.26.pdf",
     "note": "Perplexity 수집(한 끼로 왔으나 디저트라 간식으로 분류). 판매세 별도 · 교차 검수 반영(2026-10-08): 45th St 매장 메뉴 PDF(2026-03-01판) 과일 치즈케이크 $9.75 · 원문: Cherry Cheesecake slice $9.95 · 수집: prices-newyork.csv",
-    "nameJa": "ジュニアチェリーチーズケーキ1個"
+    "nameJa": "ジュニアーズ チェリーチーズケーキ 1切れ"
   },
   {
     "id": "NYC-FD-103",
@@ -73158,7 +73158,7 @@
     "sourceName": "Katz's Delicatessen",
     "sourceUrl": "https://katzsdelicatessen.com/",
     "note": "Perplexity 수집. 공식 홈페이지 배송 메뉴·판매세 별도 · 원문: KATZ'S PASTRAMI SANDWICH $28.95 · 수집: prices-newyork.csv",
-    "nameJa": "カッツデリーパストラミサンドイッチ"
+    "nameJa": "カッツ・デリ パストラミサンドイッチ"
   },
   {
     "id": "NYC-SV-121",
@@ -73658,7 +73658,7 @@
     "sourceName": "A&W 오키나와 공식 메뉴(햄버거)",
     "sourceUrl": "https://www.awok.co.jp/menu-list/humberger/",
     "note": "단품 가격. 1회 확인 · Claude 크롬 조사(2026-10-11) 반영 · 원문: Mozza Burger モッツァバーガー ¥650 · 수집: prices-okinawa-2026-10-11.csv",
-    "nameJa": "A&W 沖縄模造バーガー（単品）"
+    "nameJa": "A&W 沖縄 モッツァバーガー（単品）"
   },
   {
     "id": "OKA-FD-103",
@@ -73683,7 +73683,7 @@
     "sourceName": "이치란 공식 매장 안내(나하 국제거리점)",
     "sourceUrl": "https://ichiran.com/shop/kyushu/naha-kokusaidori/",
     "note": "1회 확인 · Claude 크롬 조사(2026-10-11) 반영 · 원문: 取扱いメニュー ・天然とんこつラーメン（創業以来）（1080円） · 수집: prices-okinawa-2026-10-11.csv",
-    "nameJa": "市藩那覇国際通り店 とんこつラーメン"
+    "nameJa": "一蘭 那覇国際通り店 とんこつラーメン"
   },
   {
     "id": "OKA-SN-101",
@@ -73758,7 +73758,7 @@
     "sourceName": "A&W 오키나와 공식 메뉴(사이드)",
     "sourceUrl": "https://www.awok.co.jp/menu-list/side-menu/",
     "note": "'〜' 표기 최저가. 1회 확인 · Claude 크롬 조사(2026-10-11) 반영 · 원문: Curly Fries カーリーフライ ¥350〜 · 수집: prices-okinawa-2026-10-11.csv",
-    "nameJa": "A&W沖縄カリーフライ"
+    "nameJa": "A&W 沖縄 カレーフライ"
   },
   {
     "id": "OKA-SN-104",
@@ -73783,7 +73783,7 @@
     "sourceName": "이치란 공식 매장 안내(나하 국제거리점)",
     "sourceUrl": "https://ichiran.com/shop/kyushu/naha-kokusaidori/",
     "note": "1회 확인 · Claude 크롬 조사(2026-10-11) 반영 · 원문: コーラ（200円） · 수집: prices-okinawa-2026-10-11.csv",
-    "nameJa": "市藩那覇国際通り店コーラ"
+    "nameJa": "一蘭 那覇国際通り店 コーラ"
   },
   {
     "id": "OKA-AL-101",
@@ -73808,7 +73808,7 @@
     "sourceName": "이치란 공식 매장 안내(나하 국제거리점)",
     "sourceUrl": "https://ichiran.com/shop/kyushu/naha-kokusaidori/",
     "note": "1회 확인 · Claude 크롬 조사(2026-10-11) 반영 · 원문: 生ビール(中)（650円） · 수집: prices-okinawa-2026-10-11.csv",
-    "nameJa": "市藩那覇国際通り店生ビール（中）"
+    "nameJa": "一蘭 那覇国際通り店 生ビール（中）"
   },
   {
     "id": "OKA-AT-101",
@@ -73983,7 +73983,7 @@
     "sourceName": "一蘭 心斎橋店",
     "sourceUrl": "https://ichiran.com/shop/kinki/shinsaibashi/",
     "note": "Perplexity 수집. 일반 메뉴판 정가 · 원문: 天然とんこつラーメン（創業以来）（1180 円） · 수집: prices-perplexity-2026-10-03.csv",
-    "nameJa": "いちらんどんこつラーメン"
+    "nameJa": "一蘭 とんこつラーメン"
   },
   {
     "id": "OSA-FD-902",
@@ -74139,7 +74139,7 @@
     "sourceName": "一蘭 ICHIRAN Singapore",
     "sourceUrl": "https://en.ichiran.com/np/shop/singapore/",
     "note": "Perplexity 수집. 출처 목록에 이 주소가 없어 지점 존재 확인 필요 · 원문: Classic Tonkotsu Ramen SGD 11.80 · 수집: prices-perplexity-2026-10-03.csv · 모델 제외: ICHIRAN 공식 해외 지점 목록에 싱가포르 매장이 없고 기존 싱가포르 가격 페이지도 현재 운영되지 않아 상품·가격을 확인할 수 없음(2026-11-17). 공식 지점: https://en.ichiran.com/shop/area-oversea.html",
-    "nameJa": "イチランドンコツラーメン（シンガポール）"
+    "nameJa": "一蘭 とんこつラーメン（シンガポール）"
   },
   {
     "id": "SIN-FD-903",
@@ -74164,7 +74164,7 @@
     "sourceName": "Old Chang Kee",
     "sourceUrl": "https://www.oldchangkee.com/dipngo.com.sg/menu.html",
     "note": "Perplexity 수집(중가 한끼로 왔으나 커리퍼프 1개는 간식으로 분류) · 원문: Curry'O S$ 2.20 · 수집: prices-perplexity-2026-10-03.csv · 모델 제외: Old Chang Kee 공식 메뉴 페이지는 메뉴 이미지 링크만 제공하고 커리퍼프 현재 단품 가격을 게시하지 않아 SGD 2.20을 확인할 수 없음(2026-11-17). https://www.oldchangkee.com/dipngo.com.sg/menu.html",
-    "nameJa": "オールドチャンキーキャリパフ"
+    "nameJa": "オールド・チャン・キー カレーパフ"
   },
   {
     "id": "SIN-SV-901",
@@ -74264,7 +74264,7 @@
     "sourceName": "Tokyo Ramen Yokocho Ramen Butayama",
     "sourceUrl": "https://tokyo-ramenyokocho.com/assets/img/top/store/ramenbutayama/en/menu.pdf?20260601",
     "note": "대표 음식: 라멘 · 곱빼기(큰 사이즈) · Perplexity 수집 · 원문: Large Size Ramen ... 1050円 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "ラーメン乗算"
+    "nameJa": "ラーメン 大盛り"
   },
   {
     "id": "OSA-FD-703",
@@ -74314,7 +74314,7 @@
     "sourceName": "ICHIRAN Asakusa",
     "sourceUrl": "https://en.ichiran.com/shop/tokyo/asakusa/",
     "note": "대표 음식: 라멘 · Perplexity 수집 · 원문: Classic Tonkotsu Ramen -Since 1960-(1180 yen) · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "いちらんクラシックドンコツラーメン"
+    "nameJa": "一蘭 クラシックとんこつラーメン"
   },
   {
     "id": "TYO-AL-712",
@@ -74339,7 +74339,7 @@
     "sourceName": "ICHIRAN Asakusa",
     "sourceUrl": "https://en.ichiran.com/shop/tokyo/asakusa/",
     "note": "식당 맥주 · Perplexity 수집 · 원문: Draft beer (medium)(650 yen) · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "イチラン生ビール（中）"
+    "nameJa": "一蘭 生ビール（中）"
   },
   {
     "id": "BKK-FD-714",
@@ -74364,7 +74364,7 @@
     "sourceName": "MK Restaurants",
     "sourceUrl": "https://www.mkrestaurant.com/en/mk-menu/single-dish",
     "note": "새우 똠얌꿍이 아니라 채식 완탕 똠얌 수프(대표 음식 연결 안 함) · Perplexity 수집 · 원문: VEGETARIAN WONTON TOM YUM SOUP (SIMILAR TO VEGETARIAN WONTON SOUP; BUT WITH TOM YUM SOUP) **฿89** · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "MKベジタリアンワンタンイヤムスープ"
+    "nameJa": "MK ベジタリアン ワンタン・トムヤムスープ"
   },
   {
     "id": "TPE-SN-715",
@@ -74389,7 +74389,7 @@
     "sourceName": "85度C",
     "sourceUrl": "https://www.85cafe.com/Product.php?datatid=9",
     "note": "커피 1잔 큰 사이즈 · Perplexity 수집 · 원문: 美式咖啡 冰/熱 $45/小 $65/中 $75/大 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "85度氏 アメリカーノ（大）"
+    "nameJa": "85°C アメリカーノ（大）"
   },
   {
     "id": "TPE-SN-716",
@@ -74414,7 +74414,7 @@
     "sourceName": "85度C",
     "sourceUrl": "https://www.85cafe.com/Product.php?datatid=9",
     "note": "桑椹 = 오디(뽕나무 열매) · 같은 가게라 독립성 약함 · Perplexity 수집 · 원문: 桑椹冰美式 冰 $65/中 $75/大 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "85度シー・オーディアイスアメリカーノ（中）"
+    "nameJa": "85°C 桑の実アイスアメリカーノ（中）"
   },
   {
     "id": "PUS-FD-720",
@@ -74439,7 +74439,7 @@
     "sourceName": "본죽&비빔밥",
     "sourceUrl": "https://m.bonif.co.kr/brand/menu?brdCd=BF102",
     "note": "전국 공통 체인 메뉴(부산 매장 가격은 매장별 확인 필요) · Perplexity 수집 · 원문: 본죽팥칼국수. 깊고 진한 팥물과 생면이 어우러진 전통 별미. 10,000원 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "本竹餅麺"
+    "nameJa": "本粥 小豆カルグクス"
   },
   {
     "id": "PAR-FD-721",
@@ -74464,7 +74464,7 @@
     "sourceName": "Chez Paul",
     "sourceUrl": "https://chezpaul.com/tarifs-chez-paul/",
     "note": "대표 음식: 양파수프 · 세금·서비스료 포함 · Perplexity 수집 · 원문: Soupe à l'oignon gratinée au morbier 13,50 € · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "シェポール玉ねぎ"
+    "nameJa": "シェ・ポール オニオンスープ"
   },
   {
     "id": "PAR-FD-722",
@@ -74539,7 +74539,7 @@
     "sourceName": "Tesco Groceries",
     "sourceUrl": "https://www.tesco.com/shop/en-GB/products/252168830",
     "note": "마트 판매가 · Perplexity 수집 · 원문: Evian Natural Bottled Mineral Still Water 500ml £1.50 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "エビアンミネラルウォーター 500ml(テスコ)"
+    "nameJa": "エビアン 500ml（テスコ）"
   },
   {
     "id": "BCN-FD-740",
@@ -74589,7 +74589,7 @@
     "sourceName": "Joe's New York Pizzeria",
     "sourceUrl": "https://joesnewyorkpizzeria.com/wp-content/uploads/2025/12/JNYP_11.pdf",
     "note": "대표 음식: 뉴욕 스타일 피자 한 조각 · 한 조각은 한 끼가 아니라 간식으로 분류 · 세금 별도 · Perplexity 수집(원래 ID NYC-FD-741) · 교차 검수 반영(2026-10-08): 공식 현행 가격 $4.25 · 원문: Individual Slice $3.95 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "ジョス・ピザのワンピース"
+    "nameJa": "ジョーズ・ピザ 1切れ"
   },
   {
     "id": "IST-FD-742",
@@ -74639,7 +74639,7 @@
     "sourceName": "이마트몰",
     "sourceUrl": "https://emart.ssg.com/search.ssg?query=%EB%AC%BC500ml",
     "note": "더블체크 완료 · 마트 판매가 · Perplexity 수집(2차·더블체크) · 원문: 삼다수 500ml / 판매가격480원 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "サムダスミネラルウォーター500ml（イマートモール）",
+    "nameJa": "三多水 500ml（Eマートモール）",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -74670,7 +74670,7 @@
     "sourceName": "이마트몰",
     "sourceUrl": "https://emart.ssg.com/search.ssg?query=%EB%AC%BC500ml",
     "note": "더블체크 완료 · 최소=현재 판매가, 최대=최고판매가 · 마트 판매가 · Perplexity 수집(2차·더블체크) · 원문: 롯데칠성 [롯데] 아이시스8.0 500ml / 최고판매가 470원 / 판매가격380원 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "アイシス8.0ミネラルウォーター500ml（イマートモール）",
+    "nameJa": "アイシス8.0 500ml（Eマートモール）",
     "review": {
       "flag": "원문 확인 불가",
       "flagEn": "source could not be verified",
@@ -74701,7 +74701,7 @@
     "sourceName": "이마트 에브리데이",
     "sourceUrl": "https://emile.emarteveryday.co.kr/product/ProductList?lCode=025&mCode=22000139",
     "note": "더블체크 완료 · 마트 판매가(식당 가격 아님) · 나눠 마시는 병 · Perplexity 수집(2차·더블체크) · 원문: (신)참이슬후레쉬360ml / 가격 1,410원 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "チャミスルフレッシュ焼酎360ml（イマートエブリデイ）"
+    "nameJa": "チャミスル フレッシュ 360ml（Eマートエブリデイ）"
   },
   {
     "id": "BKK-SN-802",
@@ -74726,7 +74726,7 @@
     "sourceName": "Lotus's Shop Online",
     "sourceUrl": "https://www.lotuss.com/th/category/milk-and-beverages-1/milk-and-beverages-water",
     "note": "더블체크 완료 · 수입 생수라 현지 생수보다 비쌈 · Perplexity 수집(2차·더블체크) · 원문: ACQUA PANNA MINERAL WATER 500 ML / ฿59.00 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "アクアパナミネラルウォーター500ml（ロータス）"
+    "nameJa": "アクアパンナ 500ml（ロータス）"
   },
   {
     "id": "TPE-SN-803",
@@ -74751,7 +74751,7 @@
     "sourceName": "全聯 PX Mart 온라인",
     "sourceUrl": "https://pxbox.es.pxmart.com.tw/category/500/501/502",
     "note": "더블체크 완료 · 마트 판매가 · Perplexity 수집(2차·더블체크) · 원문: 【LOTTE 樂天】礦泉水(500ml) / $23 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "ロッテ鉱泉水 500ml(電連)"
+    "nameJa": "ロッテ 鉱泉水 500ml（チョンリョン）"
   },
   {
     "id": "TYO-AL-804",
@@ -74776,7 +74776,7 @@
     "sourceName": "세븐일레븐 재팬",
     "sourceUrl": "https://www.sej.co.jp/products/a/7premium/alcohol/",
     "note": "더블체크 완료 · 세금 포함 가격(세금 별도 157엔) · 편의점 발포주 · Perplexity 수집(2차·더블체크) · 원문: ７プレミアム ザ・ブリュー ３５０ｍｌ / 157円（税込172.70円） · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "セブンプレミアムザブルー350ml（セブンイレブン）"
+    "nameJa": "セブンプレミアム ザ・ブルー 350ml（セブン-イレブン）"
   },
   {
     "id": "IST-SN-805",
@@ -74832,7 +74832,7 @@
     "sourceName": "요시노야",
     "sourceUrl": "https://www.yoshinoya.com/menu/gyudon/",
     "note": "더블체크 완료 · 세금 포함(세금 별도 453엔) · 대표 음식: 규동 · Perplexity 수집(2차·더블체크) · 원문: 牛丼 並盛 453円 （税込498円） · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "吉野屋規範普通"
+    "nameJa": "吉野家 牛丼 並盛"
   },
   {
     "id": "TYO-FD-812",
@@ -74857,7 +74857,7 @@
     "sourceName": "마쓰야",
     "sourceUrl": "https://www.matsuyafoods.co.jp/matsuya/menu/gyumeshi/gyumeshi_hp_250422.html",
     "note": "더블체크 완료 · 교차 일치(가격 개정 안내) · 세금 포함 · 대표 음식: 규동 · Perplexity 수집(2차·더블체크) · 원문: 牛めし 並盛 460円(税込) · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "松屋九メ市普通"
+    "nameJa": "松屋 牛めし 並盛"
   },
   {
     "id": "TYO-SN-813",
@@ -74882,7 +74882,7 @@
     "sourceName": "도토루 커피숍",
     "sourceUrl": "https://www.doutor.co.jp/dcs/menu/detail/20110912122047.html",
     "note": "더블체크 완료 · 세금 포함 · 매장·포장 같은 가격 · Perplexity 수집(2차·더블체크) · 원문: アイスコーヒー Iced coffee ; M · ¥ 350 ※表示価格は全て税込 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "ドトルアイスコーヒーM"
+    "nameJa": "ドトール アイスコーヒー M"
   },
   {
     "id": "TYO-FD-820",
@@ -74907,7 +74907,7 @@
     "sourceName": "사이제리야",
     "sourceUrl": "https://www.saizeriya.co.jp/menu-popular/2101/",
     "note": "더블체크 완료 · 교차 일치 · 세금 포함(세금 별도 273엔) · Perplexity 수집(2차·더블체크) · 원문: ミラノ風ドリア / 273円（税込 300円） · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "サイジェリヤ・ミラノ風ドリア"
+    "nameJa": "サイゼリヤ ミラノ風ドリア"
   },
   {
     "id": "SEL-FD-821",
@@ -74932,7 +74932,7 @@
     "sourceName": "한솥도시락",
     "sourceUrl": "https://www.hsd.co.kr/menu/menu_view/250?cate1=4&cate2=12",
     "note": "더블체크 완료 · 권장가격(옵션 미포함) · Perplexity 수집(2차·더블체크) · 원문: 마요 메가치킨마요 / 상품+옵션 6,600원 · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "ハン釜メガチキンマヨ弁当"
+    "nameJa": "ハンソット メガチキンマヨ弁当"
   },
   {
     "id": "TYO-SN-822",
@@ -74957,7 +74957,7 @@
     "sourceName": "엑셀시오르 카페(도토루 니치레스)",
     "sourceUrl": "https://www.doutor.co.jp/news/2026priceEXC.pdf",
     "note": "더블체크 완료 · 세금 포함 · 2026-07-23 적용 신가격 · Perplexity 수집(2차·더블체크) · 원문: ブレンドコーヒー / 390 / ７/23～ 新価格 （円/税込） · 수집: prices-perplexity-2026-10-04.csv",
-    "nameJa": "エクセルシオールカフェブレンドコーヒー"
+    "nameJa": "エクセルシオール カフェ ブレンドコーヒー"
   },
   {
     "id": "ULN-TR-201",
@@ -75107,7 +75107,7 @@
     "sourceName": "Hotel Metropolitan Edmont Tokyo Beltempo",
     "sourceUrl": "https://edmont-tokyo.hotel-metropolitan.com/restaurant/list/beltempo/index.html",
     "note": "Perplexity 수집. 용량 표기 없음 · 원문: Draft Beer Asahi Super-Dry / Kirin Heartland Beer 1,000 JPY / glass · 수집: prices-perplexity-drinks-2026-10-03.csv",
-    "nameJa": "生ビール旭スーパードライ・キリンハートランド（ホテルレストラン）"
+    "nameJa": "生ビール アサヒ スーパードライ・キリン ハートランド（ホテルレストラン）"
   },
   {
     "id": "TYO-FD-952",
@@ -75132,7 +75132,7 @@
     "sourceName": "Wakadori Marunouchi (restaurants-guide.tokyo)",
     "sourceUrl": "https://restaurants-guide.tokyo/restaurants/drink/?id=95",
     "note": "Perplexity 수집. 출처가 식당 공식 사이트가 아닌 안내 사이트라 보조·조건부로 낮춤 · 원문: Draft Beer The Premium Malt's 630 JPY · 수집: prices-perplexity-drinks-2026-10-03.csv · 모델 제외: 출처가 배달·예약·가이드 사이트라 공식 출처가 아니고, 2026-10-11 크롬 재확인에서 매장 공식 메뉴를 찾지 못함",
-    "nameJa": "生ビールプレミアムモルツ（若通丸の内）"
+    "nameJa": "生ビール プレミアムモルツ（わかどり 丸の内）"
   },
   {
     "id": "TYO-FD-953",
@@ -75182,7 +75182,7 @@
     "sourceName": "Shinsaibashi Kagura",
     "sourceUrl": "https://www.kaguraosaka.com/en/menu/tabs/UQRGHn9cYQdfrsVJZDLa/",
     "note": "Perplexity 수집 · 원문: (Small draft beer) 550 yen · 수집: prices-perplexity-drinks-2026-10-03.csv",
-    "nameJa": "プレミアムモルツの香り高いエール生ビール牛"
+    "nameJa": "プレミアムモルツ 香るエール 生ビール（小）"
   },
   {
     "id": "OSA-FD-952",
@@ -75207,7 +75207,7 @@
     "sourceName": "Shinsaibashi Kagura",
     "sourceUrl": "https://www.kaguraosaka.com/en/menu/tabs/UQRGHn9cYQdfrsVJZDLa/",
     "note": "Perplexity 수집 · 원문: ¥850 JPY · 수집: prices-perplexity-drinks-2026-10-03.csv",
-    "nameJa": "プレミアムモルツ重病"
+    "nameJa": "プレミアムモルツ 中瓶"
   },
   {
     "id": "BKK-FD-951",
@@ -75232,7 +75232,7 @@
     "sourceName": "Rooftop Bar Sala Hospitality",
     "sourceUrl": "https://www.salahospitality.com/rattanakosin-bangkok/wp-content/uploads/sites/4/2025/12/Rooftop-Bar-Drink-Menu-DEC.pdf",
     "note": "Perplexity 수집. 공식 PDF 메뉴 · 원문: Chang Classic, TH – 4.8% THB 240 · 수집: prices-perplexity-drinks-2026-10-03.csv",
-    "nameJa": "ウィンドウクラシックビール330ml（ループトップバー）"
+    "nameJa": "チャーン クラシック ビール 330ml（ルーフトップバー）"
   },
   {
     "id": "BKK-FD-952",
@@ -75382,7 +75382,7 @@
     "sourceName": "Courtyard by Marriott Taipei Lobby Lounge",
     "sourceUrl": "https://www.courtyardtaipei.com.tw/uploads/restaurant_menu_pdf/39/5bf94d51756936d36a6a847dcbb71c97.pdf",
     "note": "Perplexity 수집. 10% 서비스료 별도 · 원문: Asahi $250 · 수집: prices-perplexity-drinks-2026-10-03.csv · 모델 제외: 같은 가게(메리어트 로비 라운지) 술 메뉴 여러 개가 그 도시 술값을 혼자 정함 → 대표 1건(TPE-FD-953)만 남기고 다른 가게 공식 메뉴(할 일 N)와 함께 계산. 가격 자체는 공식 확인",
-    "nameJa": "旭ビール（ホテルラウンジ）"
+    "nameJa": "アサヒビール（ホテルラウンジ）"
   },
   {
     "id": "TPE-FD-952",
@@ -75482,7 +75482,7 @@
     "sourceName": "Republic Bar Singapore",
     "sourceUrl": "https://www.republicbar.com.sg/resourcefiles/pdf/republic-vol-4-menu.pdf",
     "note": "Perplexity 수집. 세금·서비스료 별도(++) · 원문: Asahi $18 · 수집: prices-perplexity-drinks-2026-10-03.csv · 모델 제외: 같은 가게(Republic Bar) 술 메뉴 여러 개가 그 도시 술값을 혼자 정함 → 대표 1건(SIN-FD-953)만 남기고 다른 가게 공식 메뉴(할 일 N)와 함께 계산. 가격 자체는 공식 확인",
-    "nameJa": "旭（リパブリックバー）"
+    "nameJa": "アサヒ（リパブリックバー）"
   },
   {
     "id": "SIN-FD-953",
@@ -75607,7 +75607,7 @@
     "sourceName": "Fuller's Pubs London",
     "sourceUrl": "https://www.fullers.co.uk/pubs/pub-finder/london",
     "note": "Perplexity 수집. 개별 펍 메뉴가 아닌 체인 안내 페이지 · 원문: London Pride pint £5.50 · 수집: prices-perplexity-drinks-2026-10-03.csv · 모델 제외: Fuller’s 공식 런던 펍 찾기 페이지는 지점 목록만 제공하며 London Pride 1파인트의 메뉴 가격은 게시하지 않는다. 펍별 공식 메뉴에서도 현재 단가를 특정하지 못해 기존 가격을 계산에서 제외(2026-11-17). https://www.fullers.co.uk/pubs/pub-finder/london",
-    "nameJa": "ロンドンプライド1パイント（プラスパブ）"
+    "nameJa": "ロンドン・プライド 1パイント（フラーズ・パブ）"
   },
   {
     "id": "LON-FD-952",
@@ -75632,7 +75632,7 @@
     "sourceName": "Fuller's Pubs London",
     "sourceUrl": "https://www.fullers.co.uk/pubs/pub-finder/london",
     "note": "Perplexity 수집. 개별 펍 메뉴가 아닌 체인 안내 페이지 · 원문: Guinness pint £6.20 · 수집: prices-perplexity-drinks-2026-10-03.csv · 모델 제외: Fuller’s 공식 런던 펍 찾기 페이지는 지점 목록만 제공하며 Guinness 1파인트의 메뉴 가격은 게시하지 않는다. 펍별 공식 메뉴에서도 현재 단가를 특정하지 못해 기존 가격을 계산에서 제외(2026-11-17). https://www.fullers.co.uk/pubs/pub-finder/london",
-    "nameJa": "ギネス1パイント（フラスパブ）"
+    "nameJa": "ギネス 1パイント（フラーズ・パブ）"
   },
   {
     "id": "LON-FD-953",
@@ -75657,7 +75657,7 @@
     "sourceName": "Fuller's Pubs London",
     "sourceUrl": "https://www.fullers.co.uk/pubs/pub-finder/london",
     "note": "Perplexity 수집. 개별 펍 메뉴가 아닌 체인 안내 페이지 · 원문: Peroni pint £6.00 · 수집: prices-perplexity-drinks-2026-10-03.csv · 모델 제외: Fuller’s 공식 런던 펍 찾기 페이지는 지점 목록만 제공하며 Peroni 1파인트의 메뉴 가격은 게시하지 않는다. 펍별 공식 메뉴에서도 현재 단가를 특정하지 못해 기존 가격을 계산에서 제외(2026-11-17). https://www.fullers.co.uk/pubs/pub-finder/london",
-    "nameJa": "フェロニー1パイント（フラスパブ）"
+    "nameJa": "ペローニ 1パイント（フラーズ・パブ）"
   },
   {
     "id": "DAD-FD-911",
@@ -75707,7 +75707,7 @@
     "sourceName": "광표우육면 (foodpanda)",
     "sourceUrl": "https://www.foodpanda.com.tw/en/restaurant/sjcf/kuang-biao-niu-rou-mian",
     "note": "Perplexity 수집. 배달앱 가격(매장가와 다를 수 있음) — 공식 메뉴로 교체 필요 · 플랫폼 출처(공식 페이지 아님) · 원문: Braised Beef Noodle $169 · 수집: prices-perplexity-meals-2026-10-03.csv · 모델 제외: 출처가 배달·예약·가이드 사이트라 공식 출처가 아니고, 2026-10-11 크롬 재확인에서 매장 공식 메뉴를 찾지 못함",
-    "nameJa": "狂表牛肉面紅牛牛肉面"
+    "nameJa": "広彪牛肉麺 紅焼牛肉麺"
   },
   {
     "id": "TPE-FD-912",
@@ -75732,7 +75732,7 @@
     "sourceName": "문가우육면 (foodpanda)",
     "sourceUrl": "https://www.foodpanda.com.tw/restaurant/r2nr/wen-jia-niu-rou-mian",
     "note": "Perplexity 수집. 배달앱 가격(매장가와 다를 수 있음)·시작가 — 공식 메뉴로 교체 필요 · 플랫폼 출처(공식 페이지 아님) · 원문: 三寶牛肉麵 $210 起 · 수집: prices-perplexity-meals-2026-10-03.csv · 모델 제외: 출처가 배달·예약·가이드 사이트라 공식 출처가 아니고, 2026-10-11 크롬 재확인에서 매장 공식 메뉴를 찾지 못함",
-    "nameJa": "ムンガミョンミョンサンボウユクミョン"
+    "nameJa": "門家牛肉麺 三宝牛肉麺"
   },
   {
     "id": "SIN-FD-911",
@@ -77694,7 +77694,7 @@
     "sourceName": "すき家",
     "sourceUrl": "https://www.sukiya.jp/menu/in/gyudon/100100/",
     "note": "전국 체인. 점포에 따라 가격이 다를 수 있다는 안내 있음 · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: ※当店の価格は全て税込価格となっています。 … 並盛 480円 · 수집: prices-sapporo.csv",
-    "nameJa": "すきや牛丼普通"
+    "nameJa": "すき家 牛丼 並盛"
   },
   {
     "id": "SPK-SN-001",
@@ -77719,7 +77719,7 @@
     "sourceName": "ファミリーマート",
     "sourceUrl": "https://www.family.co.jp/goods/cafe.html",
     "note": "전국 공통 편의점가(홋카이도 판매) · Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: ブレンドS 147円（税込158円）発売地域：北海道… · 수집: prices-sapporo.csv",
-    "nameJa": "ファミリーマートブレンドコーヒーS"
+    "nameJa": "ファミリーマート ブレンドコーヒー S"
   },
   {
     "id": "SPK-SN-002",
@@ -77744,7 +77744,7 @@
     "sourceName": "ファミリーマート",
     "sourceUrl": "https://www.family.co.jp/goods/cafe.html",
     "note": "Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: カフェラテM 237円（税込255円）発売地域：北海道… · 수집: prices-sapporo.csv",
-    "nameJa": "ファミリーマートカフェラテM"
+    "nameJa": "ファミリーマート カフェラテ M"
   },
   {
     "id": "SPK-SN-003",
@@ -77769,7 +77769,7 @@
     "sourceName": "ファミリーマート",
     "sourceUrl": "https://www.family.co.jp/goods/cafe.html",
     "note": "Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: アイスコーヒーS 147円（税込158円）発売地域：北海道… · 수집: prices-sapporo.csv",
-    "nameJa": "ファミリーマートアイスコーヒーS"
+    "nameJa": "ファミリーマート アイスコーヒー S"
   },
   {
     "id": "SPK-AL-001",
@@ -77819,7 +77819,7 @@
     "sourceName": "Soup Curry TREASURE",
     "sourceUrl": "https://s-treasure.jp/menu.php",
     "note": "Firecrawl로 공식 페이지 직접 확인(Claude, 2026-10-09) · 원문: 小樽ビール（ピルスナー） 660円（税込） · 수집: prices-sapporo.csv",
-    "nameJa": "トレジャー小樽ビールフィルスナー"
+    "nameJa": "トレジャー 小樽ビール ピルスナー"
   },
   {
     "id": "SPK-AL-003",
@@ -78219,7 +78219,7 @@
     "sourceName": "HANSOT 한솥",
     "sourceUrl": "https://en.hsd.co.kr/Menu",
     "note": "Perplexity 수집. 공식 홈페이지 메뉴 · 원문: Spicy Pork Bibimbap (Tofu & Soybean Paste) 6,500 KRW · 수집: prices-seoul-official.csv",
-    "nameJa": "ハン釜製育ビビンバ"
+    "nameJa": "ハンソット テジョクビビンバ"
   },
   {
     "id": "SEL-FD-102",
@@ -78244,7 +78244,7 @@
     "sourceName": "HANSOT 한솥",
     "sourceUrl": "https://en.hsd.co.kr/Menu",
     "note": "Perplexity 수집. 공식 홈페이지 메뉴 · 원문: Kimchi Fried Rice 4,400 KRW · 수집: prices-seoul-official.csv",
-    "nameJa": "ハン釜キムチチャーハン"
+    "nameJa": "ハンソット キムチチャーハン"
   },
   {
     "id": "SEL-FD-103",
@@ -78269,7 +78269,7 @@
     "sourceName": "Goldtuna 골드참치",
     "sourceUrl": "https://www.goldtuna.co.kr/en",
     "note": "Perplexity 수집. 참치 전문점 점심 코스(같은 식당의 코스 A 45000·스페셜 60000 은 한 식당이라 넣지 않음) · 원문: Lunch: Course B (35,000 KRW) · 수집: prices-seoul-official.csv",
-    "nameJa": "ゴールドマグロランチコースB"
+    "nameJa": "ゴールドマグロ ランチコース B"
   },
   {
     "id": "SEL-SV-101",

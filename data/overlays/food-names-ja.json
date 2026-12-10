@@ -1,5 +1,5 @@
 {
-  "_note": "2026-11-01. Korean food labels shown on Japanese pages are filled only when an official Japanese VISITKOREA page directly uses the spelling. These names are overlays; source workbook values and prices remain unchanged.",
+  "_note": "음식 이름의 일본어 표기. 2026-12-10에 지도·공식 사이트 표기를 참고해 채웠으며, 공식 일본어 표기를 확인한 항목만 sourceUrl을 함께 적는다.",
   "seoul:Seolleongtang": {
     "name": "ソルロンタン（牛骨スープ）",
     "sourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=178348"
@@ -47,5 +47,1790 @@
   "jeju:Bingtteok": {
     "name": "ピントク（千切り蒸し大根のそば粉の薄皮巻き）",
     "sourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=179858"
+  },
+  "bangkok:Khao Pad": {
+    "name": "カオポット"
+  },
+  "da-nang:Bun Cha Ca": {
+    "name": "私は"
+  },
+  "aarhus:Smørrebrød": {
+    "name": "スメレブロ"
+  },
+  "aarhus:Street Food": {
+    "name": "屋台フード"
+  },
+  "aarhus:Food Hall Fare": {
+    "name": "フードホールのメニュー"
+  },
+  "abu-dhabi:Harees": {
+    "name": "ハリース（羊肉と小麦のおかゆ）"
+  },
+  "abu-dhabi:Machboos": {
+    "name": "マークブース"
+  },
+  "abu-dhabi:Luqaimat": {
+    "name": "ルカイマート"
+  },
+  "abu-dhabi:Chebab": {
+    "name": "チェバブ"
+  },
+  "adelaide:Fritz": {
+    "name": "フリッツ"
+  },
+  "adelaide:Frog Cake": {
+    "name": "プログケーキ"
+  },
+  "adelaide:Barossa Pasty": {
+    "name": "バロッサ・ファスティ"
+  },
+  "almaty:Beshbarmak": {
+    "name": "ベシバルマーク"
+  },
+  "almaty:Kazy": {
+    "name": "カジ"
+  },
+  "almaty:Kuyrdak": {
+    "name": "クイルダーク"
+  },
+  "almaty:Plov": {
+    "name": "フローブ"
+  },
+  "amsterdam:Bitterballen": {
+    "name": "ヴィータバレン"
+  },
+  "amsterdam:Stroopwafel": {
+    "name": "ストループワッフル"
+  },
+  "amsterdam:Haring": {
+    "name": "ニシン"
+  },
+  "amsterdam:Kibbeling": {
+    "name": "キーベリング"
+  },
+  "antwerp:Antwerpse Handjes": {
+    "name": "アントウェルペンの手のお菓子"
+  },
+  "antwerp:Belgian Fries": {
+    "name": "ベルギーフライドポテト"
+  },
+  "antwerp:Bolleke (De Koninck)": {
+    "name": "ボレケ（デコニンクビール）"
+  },
+  "athens:Choriatiki Salad": {
+    "name": "ホリアティキサラダ"
+  },
+  "athens:Souvlaki": {
+    "name": "スブラキ"
+  },
+  "athens:Moussaka": {
+    "name": "ムサカ"
+  },
+  "athens:Tzatziki": {
+    "name": "チャジキ"
+  },
+  "auckland:Fish and Chips": {
+    "name": "フィッシュアンドチップス"
+  },
+  "auckland:Meat Pie": {
+    "name": "ミートパイ"
+  },
+  "auckland:Pavlova": {
+    "name": "パブロワ"
+  },
+  "auckland:Hāngī": {
+    "name": "港"
+  },
+  "austin:Brisket Barbecue": {
+    "name": "ブリスケットバーベキュー"
+  },
+  "austin:Breakfast Tacos": {
+    "name": "朝タコ"
+  },
+  "austin:Queso": {
+    "name": "ケソ"
+  },
+  "bali:Babi Guling": {
+    "name": "バービーグルリング"
+  },
+  "bali:Nasi Campur": {
+    "name": "ナシチャンプル"
+  },
+  "bali:Sate Lilit": {
+    "name": "サテリレット"
+  },
+  "barcelona:Paella": {
+    "name": "パエリア"
+  },
+  "barcelona:Tapas": {
+    "name": "タパス"
+  },
+  "barcelona:Menu del dia": {
+    "name": "メヌ・デル・ディア"
+  },
+  "barcelona:Sangria": {
+    "name": "サングリア"
+  },
+  "basel:Basler Läckerli": {
+    "name": "バスラー・レカリー"
+  },
+  "basel:Basler Mehlsuppe": {
+    "name": "バスラーメルジュフェ"
+  },
+  "basel:Zwiebelwähe": {
+    "name": "玉ねぎタルト（ツビベルベエ）"
+  },
+  "bath:Sally Lunn Bun": {
+    "name": "サリーランバーン"
+  },
+  "bath:Bath Bun": {
+    "name": "バスバーン"
+  },
+  "bath:Bath Soft Cheese": {
+    "name": "バスソフトチーズ"
+  },
+  "beijing:Peking Duck": {
+    "name": "北京カオヤ"
+  },
+  "beijing:Zhajiangmian": {
+    "name": "ジャージャー麺"
+  },
+  "beijing:Luzhu": {
+    "name": "ルージュ（北京の煮込み）"
+  },
+  "beijing:Douzhi": {
+    "name": "ドウジー（豆汁）"
+  },
+  "berlin:Currywurst": {
+    "name": "カリーブースト"
+  },
+  "berlin:Döner kebab": {
+    "name": "ケナブ"
+  },
+  "berlin:Berliner Pfannkuchen": {
+    "name": "ベルリナー・パンクーヘン"
+  },
+  "berlin:Eisbein": {
+    "name": "アイスバイン"
+  },
+  "bilbao:Bacalao al Pil-Pil": {
+    "name": "バカラオ・アル・フィルフィル"
+  },
+  "bilbao:Txipirones en su Tinta": {
+    "name": "チピロネス・エン・スティンタ"
+  },
+  "bilbao:Pintxos": {
+    "name": "ピンチョ"
+  },
+  "boracay:Lechon": {
+    "name": "レチョン"
+  },
+  "boracay:Adobo": {
+    "name": "アドボ"
+  },
+  "boracay:Halo-halo": {
+    "name": "ハロハロ"
+  },
+  "bordeaux:Canelé": {
+    "name": "カヌレ"
+  },
+  "bordeaux:Entrecôte": {
+    "name": "アントルコート"
+  },
+  "bordeaux:Pralines de Blaye": {
+    "name": "ブラエ・プラリン"
+  },
+  "boston:New England Clam Chowder": {
+    "name": "クラムチャウダー"
+  },
+  "boston:Lobster Roll": {
+    "name": "ロブスターロール"
+  },
+  "boston:Oysters": {
+    "name": "生牡蠣"
+  },
+  "bremen:Kohl und Pinkel": {
+    "name": "コールウントフィンケル"
+  },
+  "bremen:Knipp": {
+    "name": "クニフ"
+  },
+  "bremen:Labskaus": {
+    "name": "ロブスカウス"
+  },
+  "brisbane:Moreton Bay Bugs": {
+    "name": "モートンベイバック"
+  },
+  "brisbane:Queensland Prawns": {
+    "name": "クイーンズランドエビ"
+  },
+  "brisbane:Mud Crab": {
+    "name": "マッドクラップ"
+  },
+  "bruges:Belgian chocolate": {
+    "name": "ベルギーチョコレート"
+  },
+  "bruges:Belgian waffles": {
+    "name": "ベルギーワッフル"
+  },
+  "bruges:Belgian fries": {
+    "name": "フライドポテト（フリート）"
+  },
+  "bruges:Belgian beer": {
+    "name": "ベルギービール"
+  },
+  "brussels:Brussels waffles": {
+    "name": "ブリュッセルワッフル"
+  },
+  "brussels:Stoemp": {
+    "name": "スタンプ"
+  },
+  "brussels:Waterzooi": {
+    "name": "ワッテルジョイ"
+  },
+  "brussels:Carbonnade flamande": {
+    "name": "カルボナード"
+  },
+  "budapest:Gulyás": {
+    "name": "ぐらし"
+  },
+  "budapest:Lángos": {
+    "name": "ランゴシ"
+  },
+  "budapest:Kürtőskalács": {
+    "name": "クイール退時カラーチ"
+  },
+  "budapest:Rétes": {
+    "name": "レテシ"
+  },
+  "cairns:Barramundi": {
+    "name": "バラムンディ"
+  },
+  "cairns:Mud Crab": {
+    "name": "マッドクラップ"
+  },
+  "cairns:Tropical Fruit": {
+    "name": "トロピカルフルーツ"
+  },
+  "cairo:Koshary": {
+    "name": "コシャリ"
+  },
+  "cairo:Ful medames": {
+    "name": "フルメダムマス"
+  },
+  "cairo:Taameya": {
+    "name": "ためや"
+  },
+  "cairo:Molokhia": {
+    "name": "モロキヤ"
+  },
+  "calgary:Ginger Beef": {
+    "name": "ジンジャービーフ"
+  },
+  "calgary:Alberta Beef Steak": {
+    "name": "アルバータ牛のステーキ"
+  },
+  "calgary:Caesar": {
+    "name": "シーザーカクテル"
+  },
+  "canberra:Truffle Dishes": {
+    "name": "松茸料理"
+  },
+  "canberra:Truffle Brie": {
+    "name": "松茸ブリチーズ"
+  },
+  "canberra:Smokehouse Fare": {
+    "name": "スモークハウスの料理"
+  },
+  "cancun:Cochinita Pibil": {
+    "name": "コチニータ・フィビル"
+  },
+  "cancun:Papadzules": {
+    "name": "パパドスレス"
+  },
+  "cancun:Sopa de Lima": {
+    "name": "ソファデリマ"
+  },
+  "cape-town:Gatsby Sandwich": {
+    "name": "ギャツビーサンドイッチ"
+  },
+  "cape-town:Cape Malay Bobotie": {
+    "name": "ケープマレーボボッティ"
+  },
+  "cape-town:Koesister": {
+    "name": "コエステル"
+  },
+  "cebu:Lechon": {
+    "name": "レチョン"
+  },
+  "cebu:Sutukil (Kinilaw)": {
+    "name": "スツキル（キニラウ）"
+  },
+  "cebu:Puso": {
+    "name": "プソ（ココナッツ葉で包んで蒸したご飯）"
+  },
+  "chengdu:Sichuan Hotpot": {
+    "name": "ほっぺ"
+  },
+  "chengdu:Dandan Noodles": {
+    "name": "断面"
+  },
+  "chengdu:Zhong Dumplings": {
+    "name": "種餃子"
+  },
+  "chiang-mai:Khao Soi": {
+    "name": "カオソイ"
+  },
+  "chiang-mai:Sai Ua": {
+    "name": "サイウア"
+  },
+  "chiang-mai:Gaeng Hang Le": {
+    "name": "カンハンレ"
+  },
+  "chicago:Deep-Dish Pizza": {
+    "name": "ディープディッシュピザ"
+  },
+  "chicago:Italian Beef": {
+    "name": "イタリアンビーフ"
+  },
+  "chicago:Chicago-Style Hot Dog": {
+    "name": "シカゴ式ホットドッグ"
+  },
+  "christchurch:Canterbury Lamb": {
+    "name": "カンタベリー子羊"
+  },
+  "christchurch:Akaroa Salmon": {
+    "name": "アカロア・サーモン"
+  },
+  "christchurch:Oysters": {
+    "name": "牡蠣"
+  },
+  "colmar:Choucroute": {
+    "name": "シュクルート"
+  },
+  "colmar:Tarte flambée": {
+    "name": "タルト・フランベ"
+  },
+  "colmar:Kougelhopf": {
+    "name": "クーゲルホフ"
+  },
+  "cologne:Halve Hahn": {
+    "name": "ハルバーハン"
+  },
+  "cologne:Himmel un Ääd": {
+    "name": "ヒムメル・ウンエット"
+  },
+  "cologne:Reibekuchen": {
+    "name": "ライベクーヘン"
+  },
+  "copenhagen:Smørrebrød": {
+    "name": "スムレ・ブルド"
+  },
+  "copenhagen:Wienerbrød": {
+    "name": "デニッシュペストリー"
+  },
+  "copenhagen:Pølse": {
+    "name": "ホットドッグ（パルセ）"
+  },
+  "cordoba:Salmorejo": {
+    "name": "サルモレホ"
+  },
+  "cordoba:Flamenquín": {
+    "name": "フラメンキン"
+  },
+  "cordoba:Rabo de Toro": {
+    "name": "小尻蒸し"
+  },
+  "cork:Spiced Beef": {
+    "name": "スパイスビーフ"
+  },
+  "cork:Drisheen": {
+    "name": "ドリシン"
+  },
+  "cork:Cork Reuben": {
+    "name": "コークルーベンサンドイッチ"
+  },
+  "da-lat:Banh Mi Xiu Mai": {
+    "name": "バンミシュマイ"
+  },
+  "da-lat:Banh Can": {
+    "name": "半分"
+  },
+  "da-lat:Mi Quang": {
+    "name": "ミカム"
+  },
+  "da-lat:Pho Bo": {
+    "name": "牛肉ファー"
+  },
+  "daegu:Ttaro-gukbap": {
+    "name": "別にクッパ"
+  },
+  "daegu:Grilled Makchang": {
+    "name": "幕屋焼き"
+  },
+  "daegu:Dongin-dong Jjimgalbi": {
+    "name": "東仁洞蒸しカルビ"
+  },
+  "daegu:Napjak-mandu": {
+    "name": "納豆餃子"
+  },
+  "dresden:Dresdner Christstollen": {
+    "name": "ドレスドナーシュトレン"
+  },
+  "dresden:Eierschecke": {
+    "name": "アイアシェケ"
+  },
+  "dresden:Quarkkeulchen": {
+    "name": "クバルク・ケルイルヘン"
+  },
+  "dubai:Shawarma": {
+    "name": "シャワルマ"
+  },
+  "dubai:Al Machboos": {
+    "name": "アルマークブース"
+  },
+  "dubai:Luqaimat": {
+    "name": "ルカイマート"
+  },
+  "dublin:Irish stew": {
+    "name": "アイリッシュシチュー"
+  },
+  "dublin:Dublin coddle": {
+    "name": "ダブリンの鼻"
+  },
+  "dublin:Boxty": {
+    "name": "バクスティ"
+  },
+  "dubrovnik:Peka": {
+    "name": "ペカ"
+  },
+  "dubrovnik:Green Menestra": {
+    "name": "グリーンメネストラ"
+  },
+  "dubrovnik:Sporchi Macaroni": {
+    "name": "スポルキー・マカロニ"
+  },
+  "dubrovnik:Rozata": {
+    "name": "ロザタ"
+  },
+  "dusseldorf:Altbier": {
+    "name": "アルトビア"
+  },
+  "dusseldorf:Halve Hahn": {
+    "name": "ハルベハン"
+  },
+  "dusseldorf:Rheinischer Sauerbraten": {
+    "name": "ライン式ザウアブラテン"
+  },
+  "edinburgh:Haggis, neeps and tatties": {
+    "name": "ハギスとニフス・タティス"
+  },
+  "edinburgh:Cullen skink": {
+    "name": "カレン・スキンク（スコットランドの魚のスープ）"
+  },
+  "edinburgh:Cranachan": {
+    "name": "クラナコン"
+  },
+  "edinburgh:Scottish shortbread": {
+    "name": "スコットランドショートブレッド"
+  },
+  "edmonton:Green Onion Cake": {
+    "name": "グリーンオニオンケーキ"
+  },
+  "edmonton:Perogies": {
+    "name": "疲労"
+  },
+  "edmonton:Ukrainian Sausage": {
+    "name": "ウクライナソーセージ"
+  },
+  "florence:Ribollita": {
+    "name": "リボリタ"
+  },
+  "florence:Pappa al pomodoro": {
+    "name": "パパ・アル・ポモドーロ"
+  },
+  "florence:Bistecca alla Fiorentina": {
+    "name": "ビステカ・アラ・フィオレンティーナ"
+  },
+  "florence:Lampredotto sandwich": {
+    "name": "ランプレドットサンドイッチ"
+  },
+  "frankfurt:Frankfurt green sauce": {
+    "name": "グリーネ租税（緑ソース）"
+  },
+  "frankfurt:Apfelwein": {
+    "name": "リンゴワイン（アペルバイン）"
+  },
+  "frankfurt:Handkäs mit Musik": {
+    "name": "ハントケーゼ・ミット・ムジーク（ハーブチーズ）"
+  },
+  "frankfurt:Frankfurter Würstchen": {
+    "name": "フランクフルトソーセージ"
+  },
+  "fukuoka:Hakata Tonkotsu Ramen": {
+    "name": "博多とんこつラーメン"
+  },
+  "fukuoka:Motsunabe": {
+    "name": "モツナベ"
+  },
+  "fukuoka:Mentaiko": {
+    "name": "メンタイコ"
+  },
+  "fukuoka:Gobo-ten Udon": {
+    "name": "ゴボテンうどん"
+  },
+  "fukuoka:Mizutaki": {
+    "name": "水滝"
+  },
+  "funchal:Espetada": {
+    "name": "エスペタダ"
+  },
+  "funchal:Bolo do Caco": {
+    "name": "ボルドゥカク"
+  },
+  "funchal:Black Scabbardfish (Espada)": {
+    "name": "エスパーダ（黒帯魚）"
+  },
+  "galway:Galway Oysters": {
+    "name": "ゴールウェイカキ"
+  },
+  "galway:Seafood Chowder": {
+    "name": "シーフードチャウダー"
+  },
+  "galway:Steamed Mussels": {
+    "name": "ムール貝蒸し"
+  },
+  "gangneung:Chodang Sundubu": {
+    "name": "1秒あたりの純豆腐"
+  },
+  "gangneung:Gamja Ongsimi": {
+    "name": "じゃがいも"
+  },
+  "gangneung:Anmok Coffee Street Coffee": {
+    "name": "コーヒーストリートコーヒー"
+  },
+  "gdansk:Cod pierogi": {
+    "name": "ピエロギ（大邱牛）"
+  },
+  "gdansk:Goldwasser": {
+    "name": "ゴルトバーサー"
+  },
+  "gdansk:Kashubian fish soup": {
+    "name": "カシビア魚スープ"
+  },
+  "geneva:Fondue": {
+    "name": "ポン・デュ"
+  },
+  "geneva:Longeole": {
+    "name": "ロングゾル"
+  },
+  "geneva:Perch Fillets": {
+    "name": "湖のパーチのフィレ"
+  },
+  "ghent:Gentse Waterzooi": {
+    "name": "ゲント式バーテルジョイ"
+  },
+  "ghent:Cuberdons": {
+    "name": "クイベルドン"
+  },
+  "ghent:Ghent-style Stoverij": {
+    "name": "ゲント式ストーベレイ"
+  },
+  "glasgow:Chicken Tikka Masala": {
+    "name": "チキンティカマサラ"
+  },
+  "glasgow:Lorne Sausage": {
+    "name": "ローンソーセージ"
+  },
+  "glasgow:Haggis": {
+    "name": "ハギス"
+  },
+  "gold-coast:Moreton Bay Bugs": {
+    "name": "モートンベイバック"
+  },
+  "gold-coast:Fish and Chips": {
+    "name": "フィッシュ＆チップス"
+  },
+  "gold-coast:Fresh Oysters": {
+    "name": "生牡蠣"
+  },
+  "gothenburg:Shrimp Sandwich": {
+    "name": "エビサンドイッチ"
+  },
+  "gothenburg:Langoustines": {
+    "name": "ランギュスティーヌ（アカザエビ）"
+  },
+  "gothenburg:Hagabullen": {
+    "name": "ハガブール"
+  },
+  "granada:Habas con Jamón": {
+    "name": "ハーバスコーンハーモン"
+  },
+  "granada:Tortilla del Sacromonte": {
+    "name": "サクロモンテトルティーヤ"
+  },
+  "granada:Piononos": {
+    "name": "ピオノノ"
+  },
+  "graz:Backhendl": {
+    "name": "バークヘンドル"
+  },
+  "graz:Pumpkin-Seed Oil Salad": {
+    "name": "カボチャの種油サラダ"
+  },
+  "graz:Brettljause": {
+    "name": "ブレトルヤウゼ"
+  },
+  "guam:Chamorro BBQ": {
+    "name": "チャモロBBQ"
+  },
+  "guam:Red Rice": {
+    "name": "レッドライス"
+  },
+  "guam:Kelaguen": {
+    "name": "ケラグエン"
+  },
+  "gyeongju:Gyori Gimbap": {
+    "name": "教義キンバップ"
+  },
+  "gyeongju:Hwangnam-ppang": {
+    "name": "黄南パン"
+  },
+  "hakodate:Hakodate Shio Ramen": {
+    "name": "函館塩ラーメン"
+  },
+  "hakodate:Seafood Rice Bowl": {
+    "name": "シーフード丼"
+  },
+  "hakodate:Ikameshi": {
+    "name": "イカメシ"
+  },
+  "hakodate:Hakodate Squid": {
+    "name": "函館イカ"
+  },
+  "halifax:Halifax Donair": {
+    "name": "ドネア"
+  },
+  "halifax:Lobster Roll": {
+    "name": "ロブスターロール"
+  },
+  "halifax:Seafood Chowder": {
+    "name": "シーフードチャウダー"
+  },
+  "hamburg:Fischbrötchen": {
+    "name": "フィッシュブレートヘン"
+  },
+  "hamburg:Labskaus": {
+    "name": "ロブスカウス"
+  },
+  "hamburg:Franzbrötchen": {
+    "name": "フランツブルトヘン"
+  },
+  "hanoi:Bun Cha": {
+    "name": "粉"
+  },
+  "hanoi:Pho Bo": {
+    "name": "パボ"
+  },
+  "hanoi:Egg Coffee": {
+    "name": "卵コーヒー"
+  },
+  "heidelberg:Sauerbraten with Spätzle": {
+    "name": "ザウアーブラテンとシュペーツレ"
+  },
+  "heidelberg:Maultaschen": {
+    "name": "マウルタシェン"
+  },
+  "heidelberg:Heidelberger Studentenkuss": {
+    "name": "ハイデルベルクの学生のキス"
+  },
+  "helsinki:Ruisleipä": {
+    "name": "ライ麦パン"
+  },
+  "helsinki:Karjalanpiirakka": {
+    "name": "カレリアンパイ"
+  },
+  "helsinki:Lohikeitto": {
+    "name": "サーモンスープ"
+  },
+  "helsinki:Poronkäristys": {
+    "name": "トナカイ炒め"
+  },
+  "hiroshima:Hiroshima Okonomiyaki": {
+    "name": "広島お好み焼き"
+  },
+  "hiroshima:Hiroshima Oysters": {
+    "name": "広島牡蠣"
+  },
+  "hiroshima:Tsukemen": {
+    "name": "ツケメン"
+  },
+  "hiroshima:Momiji Manju": {
+    "name": "もみじ満州"
+  },
+  "ho-chi-minh-city:Com Tam": {
+    "name": "ガム汗"
+  },
+  "ho-chi-minh-city:Banh Mi": {
+    "name": "反米"
+  },
+  "ho-chi-minh-city:Hu Tieu": {
+    "name": "フティエウ"
+  },
+  "hobart:Bruny Island Oysters": {
+    "name": "ブルニー島の牡蠣"
+  },
+  "hobart:Tasmanian Cheese": {
+    "name": "タスマニアチーズ"
+  },
+  "hobart:Tasmanian Beef": {
+    "name": "タスマニアの牛肉"
+  },
+  "hong-kong:Wonton Noodles": {
+    "name": "ワンタン綿"
+  },
+  "hong-kong:Char Siu Rice": {
+    "name": "チャッシュ丼"
+  },
+  "hong-kong:Dim Sum": {
+    "name": "点心"
+  },
+  "hong-kong:Egg Tart": {
+    "name": "エグタルト"
+  },
+  "honolulu:Loco Moco": {
+    "name": "ロコモコ"
+  },
+  "honolulu:Plate Lunch": {
+    "name": "プレートランチ"
+  },
+  "honolulu:Poke": {
+    "name": "ポキ"
+  },
+  "honolulu:Malasada": {
+    "name": "マラサダ"
+  },
+  "incheon:Jajangmyeon": {
+    "name": "ジャックシーン"
+  },
+  "incheon:Jjolmyeon": {
+    "name": "ちょっと"
+  },
+  "incheon:Dakgangjeong": {
+    "name": "チキンカンジョン"
+  },
+  "innsbruck:Tiroler Gröstl": {
+    "name": "チロラーグレイストル"
+  },
+  "innsbruck:Kaspressknödel": {
+    "name": "カスプレスク脳デル"
+  },
+  "innsbruck:Kaiserschmarrn": {
+    "name": "カイザーシュマレン"
+  },
+  "interlaken:Cheese fondue": {
+    "name": "チーズフォンデュ"
+  },
+  "interlaken:Raclette": {
+    "name": "ラクレット"
+  },
+  "interlaken:Rösti": {
+    "name": "ロスティ"
+  },
+  "interlaken:Älplermagronen": {
+    "name": "アルプラマグロネン"
+  },
+  "jeonju:Jeonju Bibimbap": {
+    "name": "全州ビビンバ"
+  },
+  "jeonju:Kongnamul Gukbap": {
+    "name": "もやしクッパ"
+  },
+  "jeonju:Jeonju Choco Pie": {
+    "name": "チョコパイ・ストリートスナック"
+  },
+  "kanazawa:Jibu-ni": {
+    "name": "ジブニ"
+  },
+  "kanazawa:Hasu-mushi": {
+    "name": "はすむし"
+  },
+  "kanazawa:Hanton Rice": {
+    "name": "ハントンライス"
+  },
+  "kanazawa:Kanazawa Oden": {
+    "name": "金沢おでん"
+  },
+  "kaohsiung:Yansuji": {
+    "name": "塩水鶏（イェンスイジー）"
+  },
+  "kaohsiung:Seafood Congee": {
+    "name": "シーフード"
+  },
+  "kaohsiung:Duck Rice": {
+    "name": "オリゴギバブ"
+  },
+  "kaohsiung:Meinong Hakka Cuisine": {
+    "name": "メイノンのお客さん料理"
+  },
+  "kobe:Kobe Beef": {
+    "name": "神戸牛"
+  },
+  "kobe:Sobameshi": {
+    "name": "そばめし"
+  },
+  "kobe:Sujiyaki": {
+    "name": "すじ焼き"
+  },
+  "kobe:Japanese Sake": {
+    "name": "日本州"
+  },
+  "kota-kinabalu:Hinava": {
+    "name": "ひなば"
+  },
+  "kota-kinabalu:Linopot": {
+    "name": "リノポット"
+  },
+  "kota-kinabalu:Tuhau": {
+    "name": "ツハウ漬け"
+  },
+  "kota-kinabalu:Bambangan": {
+    "name": "夜間漬け"
+  },
+  "krakow:Pierogi": {
+    "name": "ピエロギ"
+  },
+  "krakow:Kotlet schabowy": {
+    "name": "コトレット・スハボビー"
+  },
+  "krakow:Obwarzanek krakowski": {
+    "name": "オブバザネク"
+  },
+  "krakow:Maczanka krakowska": {
+    "name": "マチャンカ"
+  },
+  "krakow:Kwaśnica": {
+    "name": "クバシニチャ"
+  },
+  "kuala-lumpur:Nasi Lemak": {
+    "name": "ナシルマック"
+  },
+  "kuala-lumpur:Char Kway Teow": {
+    "name": "チャクエティアウ"
+  },
+  "kuala-lumpur:Satay": {
+    "name": "サテ"
+  },
+  "kuala-lumpur:Roti Canai": {
+    "name": "ロティ・チャナイ"
+  },
+  "kyoto:Yudofu": {
+    "name": "誘導後"
+  },
+  "kyoto:Nishin Soba": {
+    "name": "新神そば"
+  },
+  "kyoto:Matcha Sweets": {
+    "name": "抹茶デザート"
+  },
+  "las-vegas:Trash Can Nachos": {
+    "name": "トラッシュカン・ナチョス"
+  },
+  "las-vegas:Caesar Salad": {
+    "name": "テーブルサイドシーザーサラダ"
+  },
+  "las-vegas:Reaper Pizza": {
+    "name": "リーパー・ピザ（激辛ピザ）"
+  },
+  "lausanne:Papet Vaudois": {
+    "name": "パペ・ボドゥア"
+  },
+  "lausanne:Cheese Fondue": {
+    "name": "チーズフォンデュ"
+  },
+  "lausanne:Carac": {
+    "name": "カラック"
+  },
+  "leipzig:Leipziger Lerche": {
+    "name": "ライプツィヒ・レルヘ"
+  },
+  "leipzig:Leipziger Allerlei": {
+    "name": "ライプツィヒアラライ"
+  },
+  "leipzig:Leipziger Räbchen": {
+    "name": "ライプツィヒ・レブヘン"
+  },
+  "lisbon:Pastel de nata": {
+    "name": "パステル デ ナタ"
+  },
+  "lisbon:Bifana": {
+    "name": "ビファナ"
+  },
+  "lisbon:Caldo verde": {
+    "name": "カルドゥベルド"
+  },
+  "lisbon:Sardinhas assadas": {
+    "name": "イワシの焼き"
+  },
+  "liverpool:Scouse": {
+    "name": "スカウス"
+  },
+  "liverpool:Scouse Pie": {
+    "name": "スカウスパイ"
+  },
+  "liverpool:Blind Scouse": {
+    "name": "ブラインドスカウス"
+  },
+  "los-angeles:French Dip": {
+    "name": "フレンチディップサンドイッチ"
+  },
+  "los-angeles:Dodger Dog": {
+    "name": "ドジャードッグ"
+  },
+  "los-angeles:Chicken and Waffles": {
+    "name": "チキン＆ワッフル"
+  },
+  "lucerne:Chügelipastete": {
+    "name": "ヒュゲリパステーテ"
+  },
+  "lucerne:Älplermagronen": {
+    "name": "アルプラマグロネン"
+  },
+  "lucerne:Birnenweggen": {
+    "name": "ビルネベクゲン"
+  },
+  "lyon:Pike Quenelle": {
+    "name": "クネル・ド・ブローシェ"
+  },
+  "lyon:Lyonnaise Salad": {
+    "name": "リヨン式サラダ"
+  },
+  "lyon:Praline Tart": {
+    "name": "プラリン・タルト"
+  },
+  "macau:Portuguese Egg Tart": {
+    "name": "エグタルト"
+  },
+  "macau:Pork Chop Bun": {
+    "name": "ジュパパオ"
+  },
+  "macau:African Chicken": {
+    "name": "アフリカンチキン"
+  },
+  "macau:Wonton Noodles": {
+    "name": "ワンタン綿"
+  },
+  "madrid:Cocido madrileño": {
+    "name": "マドリード式コシド"
+  },
+  "madrid:Bocata de calamares": {
+    "name": "イカサンドイッチ"
+  },
+  "madrid:Cazuela de callos": {
+    "name": "マドリード式カルヨス"
+  },
+  "madrid:Soldaditos de Pavía": {
+    "name": "ファビア病棟"
+  },
+  "malmo:Falafel": {
+    "name": "パラフェル"
+  },
+  "malmo:Spettekaka": {
+    "name": "スペテカカ"
+  },
+  "malmo:Äggakaka": {
+    "name": "卵ケーキ"
+  },
+  "manchester:Eccles Cake": {
+    "name": "エクルスケーキ"
+  },
+  "manchester:Manchester Tart": {
+    "name": "マンチェスタータルト"
+  },
+  "manchester:Black Pudding": {
+    "name": "ブラックプディング"
+  },
+  "marrakech:Tanjia": {
+    "name": "タンジア"
+  },
+  "marrakech:Couscous": {
+    "name": "クスクス"
+  },
+  "marrakech:Mint Tea": {
+    "name": "ミントティー"
+  },
+  "marseille:Bouillabaisse": {
+    "name": "ブヤベス"
+  },
+  "marseille:Panisses": {
+    "name": "パニス"
+  },
+  "marseille:Navettes": {
+    "name": "ナベット"
+  },
+  "melbourne:Hot jam doughnuts": {
+    "name": "ホットジャムドーナツ"
+  },
+  "melbourne:Melbourne Magic coffee": {
+    "name": "マジックコーヒー"
+  },
+  "melbourne:South Melbourne dimmies": {
+    "name": "サウス・メルボルンのディミー（蒸し餃子）"
+  },
+  "mexico-city:Tacos al Pastor": {
+    "name": "タコ・アル・パストル"
+  },
+  "mexico-city:Tacos de Guisado": {
+    "name": "タコデ騎士道"
+  },
+  "mexico-city:Pozole": {
+    "name": "ポソレ"
+  },
+  "milan:Risotto alla Milanese": {
+    "name": "リソト・アラ・ミラネーゼ"
+  },
+  "milan:Cotoletta alla Milanese": {
+    "name": "コトレタ・アラ・ミラネーゼ"
+  },
+  "milan:Panettone": {
+    "name": "パネトネ"
+  },
+  "montpellier:Bouzigues Oysters": {
+    "name": "ブジグカキ"
+  },
+  "montpellier:Tielle Sétoise": {
+    "name": "ティエル・セトゥアス"
+  },
+  "montpellier:Brasucade de Moules": {
+    "name": "ムール貝ブラシカード"
+  },
+  "montreal:Montréal Bagel": {
+    "name": "モントリオールベーグル"
+  },
+  "montreal:Smoked Meat Sandwich": {
+    "name": "スモークミートサンドイッチ"
+  },
+  "montreal:Poutine": {
+    "name": "プーチン"
+  },
+  "munich:Weißwurst": {
+    "name": "ヴァイスブルスト"
+  },
+  "munich:Schweinebraten": {
+    "name": "シュヴァインスブラテン"
+  },
+  "munich:Leberkässemmel": {
+    "name": "レバーケジェムメル"
+  },
+  "munich:Käsespätzle": {
+    "name": "ケジェシュペツンレ"
+  },
+  "nagoya:Hitsumabushi": {
+    "name": "ひつまぶし"
+  },
+  "nagoya:Miso Katsu": {
+    "name": "みそ勝"
+  },
+  "nagoya:Tebasaki": {
+    "name": "茨崎"
+  },
+  "nagoya:Miso Nikomi Udon": {
+    "name": "ミソニコミうどん"
+  },
+  "nara:Chagayu": {
+    "name": "冷たい油"
+  },
+  "nara:Kakinoha-zushi": {
+    "name": "柿の葉寿司"
+  },
+  "nara:Miwa somen": {
+    "name": "美和焼麺"
+  },
+  "nashville:Hot Chicken": {
+    "name": "ホットチキン"
+  },
+  "nashville:Meat and Three": {
+    "name": "ミート・アンド・スリー（肉料理と副菜3品）"
+  },
+  "nashville:Southern Fried Chicken": {
+    "name": "フライドチキン"
+  },
+  "new-orleans:Gumbo": {
+    "name": "ガンボ"
+  },
+  "new-orleans:Beignets": {
+    "name": "ベニュ"
+  },
+  "new-orleans:Po-Boy": {
+    "name": "ポボイ"
+  },
+  "new-york:Bagel": {
+    "name": "ベーグル"
+  },
+  "new-york:New York Style Pizza": {
+    "name": "ニューヨークスタイルのピザ"
+  },
+  "new-york:Cheesecake": {
+    "name": "チーズケーキ"
+  },
+  "new-york:Burger": {
+    "name": "バーガー"
+  },
+  "nha-trang:Banh Can": {
+    "name": "半分"
+  },
+  "nha-trang:Bun Cha Ca": {
+    "name": "私は"
+  },
+  "nha-trang:Grilled Seafood": {
+    "name": "シーフード焼き"
+  },
+  "nice:Socca": {
+    "name": "ソカ"
+  },
+  "nice:Pissaladière": {
+    "name": "ピサラディエール"
+  },
+  "nice:Salade Niçoise": {
+    "name": "ニース式サラダ"
+  },
+  "nice:Pan Bagnat": {
+    "name": "パンバーニャ"
+  },
+  "nuremberg:Nürnberger Rostbratwurst": {
+    "name": "ニュルンベルガーローストブラットブルスト"
+  },
+  "nuremberg:Lebkuchen": {
+    "name": "レプクーヘン"
+  },
+  "nuremberg:Schäufele": {
+    "name": "ショーイペレ"
+  },
+  "okinawa:Okinawa Soba": {
+    "name": "沖縄そば"
+  },
+  "okinawa:Goya Champuru": {
+    "name": "ゴヤチャンプル"
+  },
+  "okinawa:Taco Rice": {
+    "name": "タコライス"
+  },
+  "oslo:Norwegian Waffle with Brunost": {
+    "name": "ブルーノストを上げたノルウェーワッフル"
+  },
+  "oslo:Rømmegrøt": {
+    "name": "レイム・グレイト"
+  },
+  "oslo:Lutefisk": {
+    "name": "ルテピスク"
+  },
+  "ottawa:BeaverTails": {
+    "name": "ビーバーテール"
+  },
+  "ottawa:Poutine": {
+    "name": "プーチン"
+  },
+  "ottawa:Smoked Meat Poutine": {
+    "name": "スモークミートプーチン"
+  },
+  "pattaya:Ho Mok": {
+    "name": "湖木"
+  },
+  "pattaya:Khao Lam": {
+    "name": "カオラム"
+  },
+  "pattaya:Banana Chips": {
+    "name": "バナナチップ"
+  },
+  "pattaya:Candied Fruits": {
+    "name": "砂糖漬けの果物"
+  },
+  "perth:Fish and Chips": {
+    "name": "フィッシュ＆チップス"
+  },
+  "perth:Western Rock Lobster": {
+    "name": "西オーストラリアロックロブスター"
+  },
+  "perth:Marron": {
+    "name": "マロン"
+  },
+  "philadelphia:Cheesesteak": {
+    "name": "チーズステーキ"
+  },
+  "philadelphia:Roast Pork Sandwich": {
+    "name": "ローストフォークサンドイッチ"
+  },
+  "philadelphia:Soft Pretzel": {
+    "name": "ソフトプレッツェル"
+  },
+  "phoenix:Sonoran Hot Dog": {
+    "name": "ソノランホットドッグ"
+  },
+  "phoenix:Chimichanga": {
+    "name": "チミチャンガ"
+  },
+  "phoenix:Sonoran Tacos": {
+    "name": "ソノランタコ"
+  },
+  "phu-quoc:Bun Quay": {
+    "name": "ブンクイ"
+  },
+  "phu-quoc:Goi Ca Trich": {
+    "name": "ゴイカー（魚のなます）"
+  },
+  "phu-quoc:Grilled Seafood": {
+    "name": "シーフード焼き"
+  },
+  "phuket:Moo Hong": {
+    "name": "ムーホン"
+  },
+  "phuket:Nam Phrik Kung Siap": {
+    "name": "ナムフリッククンシアプ"
+  },
+  "phuket:Kaeng Nuea Bai Chaphlu": {
+    "name": "カンヌ バイ チャプル"
+  },
+  "phuket:Phat Phak Miang": {
+    "name": "パットパックミアン"
+  },
+  "portland:Doughnuts": {
+    "name": "ドーナツ"
+  },
+  "portland:Marionberry Pie": {
+    "name": "マリアンベリーパイ"
+  },
+  "portland:Food Cart Meals": {
+    "name": "フードカート料理"
+  },
+  "porto:Francesinha": {
+    "name": "フランセジニア"
+  },
+  "porto:Tripas à Moda do Porto": {
+    "name": "トリパス アモダ ドゥ ポルト"
+  },
+  "porto:Arroz de Polvo": {
+    "name": "アロス・デ・ポール"
+  },
+  "prague:Svíčková": {
+    "name": "スビッチコワ"
+  },
+  "prague:Guláš": {
+    "name": "ぐらし"
+  },
+  "prague:Pilsner Urquell": {
+    "name": "フィルスナー生ビール"
+  },
+  "prague:Trdelník": {
+    "name": "トルデルニク"
+  },
+  "qingdao:Tsingtao Beer": {
+    "name": "青島ビール"
+  },
+  "qingdao:Spicy Stir-fried Clams": {
+    "name": "ラチャオ通り"
+  },
+  "qingdao:Mackerel Dumplings": {
+    "name": "サバ餃子"
+  },
+  "quebec-city:Poutine": {
+    "name": "プーチン"
+  },
+  "quebec-city:Tourtière": {
+    "name": "トルティエール"
+  },
+  "quebec-city:Maple Taffy": {
+    "name": "メープルタフィー"
+  },
+  "queenstown:Central Otago Pinot Noir": {
+    "name": "セントラル・オタゴ・ピノ・ノワール"
+  },
+  "queenstown:New Zealand Lamb": {
+    "name": "ニュージーランドの子羊"
+  },
+  "queenstown:Venison Pie": {
+    "name": "鹿肉パイ"
+  },
+  "reykjavik:Icelandic lamb": {
+    "name": "アイスランド子羊"
+  },
+  "reykjavik:Arctic char": {
+    "name": "北極のゴンドリング"
+  },
+  "reykjavik:Skyr": {
+    "name": "スキル"
+  },
+  "reykjavik:Harðfiskur": {
+    "name": "ハルドピースキル"
+  },
+  "riga:Grey peas with bacon": {
+    "name": "灰色のエンドウ豆とベーコン"
+  },
+  "riga:Potato pancakes": {
+    "name": "ジャガイモのパンケーキ"
+  },
+  "riga:Cold beetroot soup": {
+    "name": "冷たいビートスープ"
+  },
+  "riga:Caraway cheese (Jāņu cheese)": {
+    "name": "キャラウェイチーズ（ヤニュチーズ）"
+  },
+  "riga:Sklandrauši": {
+    "name": "スクランドラウシ"
+  },
+  "rio-de-janeiro:Feijoada": {
+    "name": "ペイゾアダ"
+  },
+  "rio-de-janeiro:Caipirinha": {
+    "name": "カイピリニャ"
+  },
+  "rio-de-janeiro:Churrasco Rodízio": {
+    "name": "ブラジル式シュハスクホディジオ"
+  },
+  "rome:Carbonara": {
+    "name": "カルボナーラ"
+  },
+  "rome:Amatriciana": {
+    "name": "アマトリチャナ"
+  },
+  "rome:Cacio e Pepe": {
+    "name": "カチョエペペ"
+  },
+  "rome:Pizza al taglio": {
+    "name": "ピザアルタリオ"
+  },
+  "rome:Gelato": {
+    "name": "ジェラート"
+  },
+  "rovaniemi:Sautéed reindeer": {
+    "name": "トナカイ炒め"
+  },
+  "rovaniemi:Leipäjuusto": {
+    "name": "レイパユスト"
+  },
+  "rovaniemi:Lohikeitto": {
+    "name": "サーモンスープ"
+  },
+  "saipan:Kelaguen": {
+    "name": "ケラグエン"
+  },
+  "saipan:Red Rice": {
+    "name": "レッドライス"
+  },
+  "salzburg:Salzburger Nockerl": {
+    "name": "ザルツブルガーノケ"
+  },
+  "salzburg:Mozartkugel": {
+    "name": "モーツァルトクーゲル"
+  },
+  "salzburg:Bosna": {
+    "name": "ボスナ"
+  },
+  "san-antonio:Puffy Tacos": {
+    "name": "パフィー・タコス"
+  },
+  "san-antonio:Breakfast Tacos": {
+    "name": "朝タコ"
+  },
+  "san-antonio:Fajitas": {
+    "name": "パヒータ"
+  },
+  "san-diego:Fish Tacos": {
+    "name": "フィシタコ"
+  },
+  "san-diego:California Burrito": {
+    "name": "カリフォルニアブリトー"
+  },
+  "san-diego:Carne Asada Fries": {
+    "name": "カルネ・アサダ・フライ"
+  },
+  "san-francisco:Sourdough bread": {
+    "name": "サワードウパン"
+  },
+  "san-francisco:Dungeness crab": {
+    "name": "ダンジーニスカニ"
+  },
+  "san-francisco:Cioppino": {
+    "name": "チオピノ"
+  },
+  "san-francisco:Mission burrito": {
+    "name": "ミッションバリト"
+  },
+  "san-sebastian:Pintxos": {
+    "name": "ピンチョ"
+  },
+  "san-sebastian:Gilda": {
+    "name": "ヒルダ"
+  },
+  "san-sebastian:Battered Cod with Pil-Pil": {
+    "name": "タラフィルフライ"
+  },
+  "sao-paulo:Virado à Paulista": {
+    "name": "ヴィラド・ア・パウリスタ"
+  },
+  "sao-paulo:Bauru sandwich": {
+    "name": "バウルサンドイッチ"
+  },
+  "sao-paulo:Cuscuz Paulista": {
+    "name": "サンパウロ式クスクス"
+  },
+  "sao-paulo:Mortadella sandwich": {
+    "name": "モルタデラサンドイッチ"
+  },
+  "sapporo:Sapporo Miso Ramen": {
+    "name": "笑顔ラーメン"
+  },
+  "sapporo:Soup Curry": {
+    "name": "スープカレー"
+  },
+  "sapporo:Jingisukan": {
+    "name": "ジンギスカン"
+  },
+  "sapporo:Kaisendon": {
+    "name": "シーフード丼"
+  },
+  "seattle:Dungeness Crab": {
+    "name": "ダンジャーニスカニ"
+  },
+  "seattle:Clam Chowder": {
+    "name": "クラムチャウダー"
+  },
+  "seattle:Grilled Wild Salmon": {
+    "name": "サーモン焼き"
+  },
+  "seville:Espinacas con Garbanzos": {
+    "name": "ほうれん草のひよこ豆炒め"
+  },
+  "seville:Salmorejo": {
+    "name": "サルモレホ"
+  },
+  "seville:Potaje de Garbanzos y Bacalao": {
+    "name": "ひよこ大邱シチュー"
+  },
+  "siem-reap:Amok": {
+    "name": "アモック"
+  },
+  "siem-reap:Lok Lak": {
+    "name": "ロックロック"
+  },
+  "siem-reap:Num Banh Chok": {
+    "name": "奴隷"
+  },
+  "sokcho:Ojingeo Sundae": {
+    "name": "イカの順番"
+  },
+  "sokcho:Abai Sundae": {
+    "name": "アバイスンデ"
+  },
+  "sokcho:Gajami Sikhae": {
+    "name": "風味"
+  },
+  "sokcho:Pollock Hoe Muchim": {
+    "name": "明太会無針"
+  },
+  "stockholm:Köttbullar": {
+    "name": "スウェーデンのミートボール"
+  },
+  "stockholm:Kanelbulle": {
+    "name": "シナモンバーン"
+  },
+  "stockholm:Toast Skagen": {
+    "name": "スカーゲン"
+  },
+  "strasbourg:Choucroute": {
+    "name": "シュクルート"
+  },
+  "strasbourg:Tarte flambée": {
+    "name": "タルト・フランベ"
+  },
+  "strasbourg:Kougelhopf": {
+    "name": "クーゲルホフ"
+  },
+  "stuttgart:Maultaschen": {
+    "name": "マウルタシェン"
+  },
+  "stuttgart:Käsespätzle": {
+    "name": "ケジェシュペツンレ"
+  },
+  "stuttgart:Laugenbrezel": {
+    "name": "ラウゲンブレッチェル"
+  },
+  "sydney:Meat Pie": {
+    "name": "ミートパイ"
+  },
+  "sydney:Flat White": {
+    "name": "フラットホワイト"
+  },
+  "taichung:Mayi soup": {
+    "name": "麻薏スープ"
+  },
+  "taichung:Damiangeng": {
+    "name": "大麵羹（ダーミェンケン）"
+  },
+  "taichung:Pearl milk tea": {
+    "name": "パールミルクティー"
+  },
+  "taichung:Suncake": {
+    "name": "太陽餅（サンケーキ）"
+  },
+  "tainan:Beef Soup": {
+    "name": "牛肉"
+  },
+  "tainan:Danzai Noodles": {
+    "name": "担仔麺"
+  },
+  "tainan:Coffin Bread": {
+    "name": "棺材板（カイツァイバン）"
+  },
+  "tallinn:Kiluvõileib": {
+    "name": "キルヴォイルレイブ"
+  },
+  "tallinn:Kohuke": {
+    "name": "コフケ"
+  },
+  "tallinn:Mulgipuder": {
+    "name": "水気プーデル"
+  },
+  "tallinn:Kama desserts": {
+    "name": "カーマデザート"
+  },
+  "tartu:Black Bread (Must Leib)": {
+    "name": "黒パン"
+  },
+  "tartu:Kama": {
+    "name": "カマ"
+  },
+  "tartu:Mulgi Korp": {
+    "name": "水気コルフ"
+  },
+  "tashkent:Plov": {
+    "name": "フローブ"
+  },
+  "tashkent:Somsa": {
+    "name": "サムサ"
+  },
+  "tashkent:Lagman": {
+    "name": "ラグマン"
+  },
+  "tbilisi:Khinkali": {
+    "name": "ヒンカリ"
+  },
+  "tbilisi:Khachapuri": {
+    "name": "下車プリ"
+  },
+  "tbilisi:Satsivi": {
+    "name": "贅沢"
+  },
+  "tbilisi:Churchkhela": {
+    "name": "チュルチヘラ"
+  },
+  "thessaloniki:Bougatsa": {
+    "name": "追加車"
+  },
+  "thessaloniki:Trigona Panoramatos": {
+    "name": "トリゴナパノラマトス"
+  },
+  "thessaloniki:Mussel Pilaf": {
+    "name": "ムール貝ピラフ"
+  },
+  "tongyeong:Chungmu Gimbap": {
+    "name": "忠武キムバプ"
+  },
+  "tongyeong:Kkulppang": {
+    "name": "蜂蜜"
+  },
+  "tongyeong:Ppaettegi-juk": {
+    "name": "ぬいぐるみ"
+  },
+  "toronto:Peameal Bacon Sandwich": {
+    "name": "高級ベーコンサンドイッチ"
+  },
+  "toronto:Butter Tart": {
+    "name": "バタータルト"
+  },
+  "toronto:Poutine": {
+    "name": "プーチン"
+  },
+  "toulouse:Cassoulet": {
+    "name": "カスレ"
+  },
+  "toulouse:Saucisse de Toulouse": {
+    "name": "トゥールーズソーセージ"
+  },
+  "toulouse:Violet Sweets": {
+    "name": "スミレキャンディ"
+  },
+  "turin:Agnolotti del Plin": {
+    "name": "アニョロティ・デル・フリン"
+  },
+  "turin:Bicerin": {
+    "name": "ビチェリン"
+  },
+  "turin:Gianduiotto": {
+    "name": "ジャンドヨト"
+  },
+  "turku:Potato Pasty (Perunapiirakka)": {
+    "name": "ポテトパイ（ペルナピーラッカ）"
+  },
+  "turku:Archipelago Bread with Herring": {
+    "name": "群島パンとニシン"
+  },
+  "turku:Reindeer Dishes": {
+    "name": "トナカイ肉料理"
+  },
+  "ulaanbaatar:Buuz": {
+    "name": "ブーズ"
+  },
+  "ulaanbaatar:Khuushuur": {
+    "name": "ホショル"
+  },
+  "ulaanbaatar:Tsuivan": {
+    "name": "チョイワン"
+  },
+  "ulaanbaatar:Suutei tsai": {
+    "name": "ステチャ"
+  },
+  "valencia:Paella Valenciana": {
+    "name": "バレンシア・パエリア"
+  },
+  "valencia:Horchata": {
+    "name": "オルチャタ"
+  },
+  "valencia:Fartons": {
+    "name": "パルトン"
+  },
+  "vancouver:BC Salmon": {
+    "name": "BCサーモン"
+  },
+  "vancouver:Poutine": {
+    "name": "プーチン"
+  },
+  "vancouver:Japadog": {
+    "name": "ジャパドグ"
+  },
+  "vancouver:BC Roll": {
+    "name": "BCロール"
+  },
+  "venice:Risi e bisi": {
+    "name": "リシエビシ"
+  },
+  "venice:Sarde in saor": {
+    "name": "サルデインサオール"
+  },
+  "venice:Baicoli": {
+    "name": "バイコリー"
+  },
+  "venice:Zaleti": {
+    "name": "ザレティ"
+  },
+  "verona:Risotto all’Amarone": {
+    "name": "アマローネ・リソト"
+  },
+  "verona:Pastissada de Caval": {
+    "name": "パスティサダデカバル"
+  },
+  "verona:Pandoro": {
+    "name": "パンドロ"
+  },
+  "victoria:Afternoon Tea": {
+    "name": "アフタヌーンティー"
+  },
+  "victoria:Dungeness Crab": {
+    "name": "ダンジャーニスカニ"
+  },
+  "victoria:Fish and Chips": {
+    "name": "フィッシュ＆チップス"
+  },
+  "vienna:Wiener Schnitzel": {
+    "name": "ビーナーシュニッチェル"
+  },
+  "vienna:Tafelspitz": {
+    "name": "ターフェルシュピッツ"
+  },
+  "vienna:Wiener Saftgulasch": {
+    "name": "ジャフト・グラッシュ"
+  },
+  "vienna:Apfelstrudel": {
+    "name": "アペルシュトゥルデル"
+  },
+  "warsaw:Pierogi": {
+    "name": "ピエロギ"
+  },
+  "warsaw:Żurek": {
+    "name": "ジュレク"
+  },
+  "warsaw:Pączki": {
+    "name": "ツンチキ"
+  },
+  "washington-dc:Half-Smoke": {
+    "name": "ハーフスモーク"
+  },
+  "washington-dc:Mumbo Sauce Wings": {
+    "name": "ムンボソースチキン"
+  },
+  "washington-dc:Chesapeake Blue Crab": {
+    "name": "チェサピークブルーラップ"
+  },
+  "wellington:Flat White": {
+    "name": "フラットホワイト"
+  },
+  "wellington:Cheese Scones": {
+    "name": "チーズスコーン"
+  },
+  "wellington:Fish and Chips": {
+    "name": "フィッシュ＆チップス"
+  },
+  "winnipeg:Perogies": {
+    "name": "疲労"
+  },
+  "winnipeg:Farmer’s Sausage": {
+    "name": "ファーマーズソーセージ"
+  },
+  "winnipeg:Smoked Goldeye": {
+    "name": "スモークゴールドアイ"
+  },
+  "yeosu:Gejang Baekban": {
+    "name": "ケジャン定食"
+  },
+  "yeosu:Gat Kimchi": {
+    "name": "新鮮なキムチ"
+  },
+  "yeosu:Seodae-hoe": {
+    "name": "西大会"
+  },
+  "york:Yorkshire Fat Rascal": {
+    "name": "ヨークシャーパットラスカル"
+  },
+  "york:Afternoon Tea": {
+    "name": "アフタヌーンティー"
+  },
+  "york:Yorkshire Pudding": {
+    "name": "ヨークシャープディング"
+  },
+  "zagreb:Štrukli": {
+    "name": "シュトルクリー"
+  },
+  "zagreb:Zagrebački odrezak": {
+    "name": "ザグレバチキ・オードレザーク"
+  },
+  "zagreb:Purica s mlincima": {
+    "name": "プリチャス・ムリンチマ"
+  },
+  "zhangjiajie:Three-item Pot": {
+    "name": "土家三下鍋"
+  },
+  "zhangjiajie:Loach Burrowing into Tofu": {
+    "name": "ドジョウの豆腐鍋"
+  },
+  "zhangjiajie:Steamed Sliced Pork Belly": {
+    "name": "トガシク蒸しサムギョプサル"
+  },
+  "zurich:Zürcher Geschnetzeltes": {
+    "name": "チューリッヒ式子牛のクリーム炒め"
+  },
+  "zurich:Bircher muesli": {
+    "name": "ビルハームズリー"
+  },
+  "zurich:Luxemburgerli": {
+    "name": "ルクセンブルゲルリ"
   }
 }

@@ -373,6 +373,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Khao_Pad_(Rosa's_Fried_Rice)_with_Chicken_-_Rosa's_Thai_2025-07-22.jpg"
     },
+    "nameJa": "カオポット",
     "reasonJa": "現地の大衆的な食事の目安",
     "budgetBand": "저",
     "linkedPriceIds": [
@@ -480,6 +481,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3_c%C3%A1,_th%C3%A1ng_8_n%C4%83m_2018.JPG"
     },
+    "nameJa": "私は",
     "reasonJa": "さつま揚げ入りの麺料理・朝食メニュー",
     "budgetBand": "저",
     "linkedPriceIds": [],
@@ -1303,6 +1305,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sm%C3%B8rrebr%C3%B8d-01.jpg"
     },
+    "nameJa": "スメレブロ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1327,6 +1330,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Aarhus_Street_Food.jpg"
     },
+    "nameJa": "屋台フード",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1345,6 +1349,7 @@
       "en": "Dishes from the Nicolinehus market hall",
       "ja": "港湾地区ニコリーネフスのフードホールのさまざまな料理"
     },
+    "nameJa": "フードホールのメニュー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1369,6 +1374,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Harees.JPG"
     },
+    "nameJa": "ハリース（羊肉と小麦のおかゆ）",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1393,6 +1399,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Machboos.JPG"
     },
+    "nameJa": "マークブース",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1417,6 +1424,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Lugainat.jpg"
     },
+    "nameJa": "ルカイマート",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1435,6 +1443,7 @@
       "en": "Emirati pancakes served with date molasses.",
       "ja": "デーツの糖蜜と一緒に食べるエミラティ風パンケーキです。"
     },
+    "nameJa": "チェバブ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1459,6 +1468,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Smiley_frtiz.jpg"
     },
+    "nameJa": "フリッツ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1483,6 +1493,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Frog_cakes.jpg"
     },
+    "nameJa": "プログケーキ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1507,6 +1518,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Australian_pasties.jpg"
     },
+    "nameJa": "バロッサ・ファスティ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1531,6 +1543,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kazakh_beshbarmak.jpg"
     },
+    "nameJa": "ベシバルマーク",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1555,6 +1568,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kazakh_national_food.jpg"
     },
+    "nameJa": "カジ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1579,6 +1593,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kazakh_quwyrdaq.jpg"
     },
+    "nameJa": "クイルダーク",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1603,6 +1618,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Uzbek_pilaf.jpg"
     },
+    "nameJa": "フローブ",
     "budgetBand": "저",
     "linkedPriceIds": [
       "ALA-FD-101"
@@ -1629,6 +1645,7 @@
       "license": "Public domain (PD-self)",
       "page": "https://commons.wikimedia.org/wiki/File:Bitterballen.JPG"
     },
+    "nameJa": "ヴィータバレン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1653,6 +1670,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Stroopwafel.jpg"
     },
+    "nameJa": "ストループワッフル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1677,6 +1695,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Herring_in_Amsterdam.JPG"
     },
+    "nameJa": "ニシン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1701,6 +1720,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kibbeling_is_a_famous_Dutch_street_food.jpg"
     },
+    "nameJa": "キーベリング",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1725,6 +1745,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Antwerpse_handjes.jpg"
     },
+    "nameJa": "アントウェルペンの手のお菓子",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1749,6 +1770,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Belgian_fries_with_sauce_andalouse_in_Brussels.jpg"
     },
+    "nameJa": "ベルギーフライドポテト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1773,6 +1795,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:De_Koninck_Bolleke.jpg"
     },
+    "nameJa": "ボレケ（デコニンクビール）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1797,6 +1820,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Horiatiki_salad.jpg"
     },
+    "nameJa": "ホリアティキサラダ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1821,6 +1845,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Souvlaki_in_Athens.JPG"
     },
+    "nameJa": "スブラキ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1845,6 +1870,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Moussaka.jpg"
     },
+    "nameJa": "ムサカ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1869,6 +1895,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tzatziki.jpg"
     },
+    "nameJa": "チャジキ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1893,6 +1920,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_u_Aucklandu.jpg"
     },
+    "nameJa": "フィッシュアンドチップス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1917,6 +1945,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Aussie_meat_pie_(cropped).jpg"
     },
+    "nameJa": "ミートパイ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1941,6 +1970,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pavlova.png"
     },
+    "nameJa": "パブロワ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1965,6 +1995,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hāngi_dinner.jpg"
     },
+    "nameJa": "港",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -1989,6 +2020,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Brisket_at_Stubb%27s_(4426216624).jpg"
     },
+    "nameJa": "ブリスケットバーベキュー",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2013,6 +2045,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Mexican_tacos_from_La_Fruita_Feliz_in_Austin_TX.jpg"
     },
+    "nameJa": "朝タコ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2037,6 +2070,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Qostibas_Queso.jpg"
     },
+    "nameJa": "ケソ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2061,6 +2095,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Babi_guling.jpg"
     },
+    "nameJa": "バービーグルリング",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2085,6 +2120,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Nasi_Campur_Bali.jpg"
     },
+    "nameJa": "ナシチャンプル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2109,6 +2145,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sate_Lilit.jpg"
     },
+    "nameJa": "サテリレット",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2133,6 +2170,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Paella_kamilo.jpg"
     },
+    "nameJa": "パエリア",
     "budgetBand": "중",
     "linkedPriceIds": [
       "BCN-FD-740"
@@ -2159,6 +2197,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tapas_in_Barcelona_02.jpg"
     },
+    "nameJa": "タパス",
     "budgetBand": "저~중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2183,6 +2222,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Segundo_plato_del_men%C3%BA_del_d%C3%ADa_(Espa%C3%B1a).jpg"
     },
+    "nameJa": "メヌ・デル・ディア",
     "budgetBand": "저~중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2207,6 +2247,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sangria_001.jpg"
     },
+    "nameJa": "サングリア",
     "budgetBand": "저~중",
     "linkedPriceIds": [
       "BCN-FD-009"
@@ -2233,6 +2274,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Basler_L%C3%A4ckerli_01.jpeg"
     },
+    "nameJa": "バスラー・レカリー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2257,6 +2299,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Basler-Mehlsuppe_2020-01-10_01.jpg"
     },
+    "nameJa": "バスラーメルジュフェ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2281,6 +2324,7 @@
       "license": "Public domain (PD-self)",
       "page": "https://commons.wikimedia.org/wiki/File:Zwiebelkuchen_1.JPG"
     },
+    "nameJa": "玉ねぎタルト（ツビベルベエ）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2305,6 +2349,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sally_lunns_buns_(1438593794).jpg"
     },
+    "nameJa": "サリーランバーン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2329,6 +2374,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Culture..._a_bath_bun_and_a_pot_of_tea,_Bath,_United_Kingdom_(9605677635).jpg"
     },
+    "nameJa": "バスバーン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2353,6 +2399,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A8vre_affin%C3%A9_cr%C3%A9meux.jpg"
     },
+    "nameJa": "バスソフトチーズ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2377,6 +2424,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Peking_duck.jpg"
     },
+    "nameJa": "北京カオヤ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2401,6 +2449,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Zhajiangmian_20180501.jpg"
     },
+    "nameJa": "ジャージャー麺",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2425,6 +2474,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Luzhu_Huoshao_(20191024192103).jpg"
     },
+    "nameJa": "ルージュ（北京の煮込み）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2449,6 +2499,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Douzhi_in_Beijing_(54587295652).jpg"
     },
+    "nameJa": "ドウジー（豆汁）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2473,6 +2524,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Original_Berliner_Currywurst.jpg"
     },
+    "nameJa": "カリーブースト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2497,6 +2549,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:D%C3%B6ner_kebap.jpg"
     },
+    "nameJa": "ケナブ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2521,6 +2574,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:BerlinerPfannkuchenVarianten.jpg"
     },
+    "nameJa": "ベルリナー・パンクーヘン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2545,6 +2599,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:240612_Eisbein_mit_Sauerkraut_und_Bratkartoffeln_Restaurant_St%C3%A4ndige_Vertretung_Berlin_anagoria.jpg"
     },
+    "nameJa": "アイスバイン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2569,6 +2624,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:BacalaoalPilpil.jpg"
     },
+    "nameJa": "バカラオ・アル・フィルフィル",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2593,6 +2649,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tintenfisch_in_eigener_Tinte_2014.JPG"
     },
+    "nameJa": "チピロネス・エン・スティンタ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2617,6 +2674,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pintxos_de_Bilbao.jpg"
     },
+    "nameJa": "ピンチョ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2641,6 +2699,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Lechon_Cebu_2.jpg"
     },
+    "nameJa": "レチョン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2665,6 +2724,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:PORK_ADOBO.jpg"
     },
+    "nameJa": "アドボ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2689,6 +2749,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Halo-Halo.jpg"
     },
+    "nameJa": "ハロハロ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2713,6 +2774,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Canele.JPG"
     },
+    "nameJa": "カヌレ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2737,6 +2799,7 @@
       "license": "CC BY-SA 2.5",
       "page": "https://commons.wikimedia.org/wiki/File:Entrecote.jpg"
     },
+    "nameJa": "アントルコート",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2755,6 +2818,7 @@
       "en": "Almonds in crunchy caramelised sugar",
       "ja": "カラメル状の砂糖をまとったカリカリのアーモンド菓子"
     },
+    "nameJa": "ブラエ・プラリン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2779,6 +2843,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Clam_chowder.jpg"
     },
+    "nameJa": "クラムチャウダー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2803,6 +2868,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Lobster_salad_roll.jpg"
     },
+    "nameJa": "ロブスターロール",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2827,6 +2893,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Oysters_(5225310695).jpg"
     },
+    "nameJa": "生牡蠣",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2851,6 +2918,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Braunkohl_und_Pinkel,_2017.jpg"
     },
+    "nameJa": "コールウントフィンケル",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2875,6 +2943,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bremer_Knipp_Domshof.jpg"
     },
+    "nameJa": "クニフ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2899,6 +2968,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Labskaus_in_Bremen_1.JPG"
     },
+    "nameJa": "ロブスカウス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2923,6 +2993,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cooked_whole_Moreton_Bay_Bug.JPG"
     },
+    "nameJa": "モートンベイバック",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2947,6 +3018,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Garlic_prawns_at_Southport_Surf_Life_Saving_Club.jpg"
     },
+    "nameJa": "クイーンズランドエビ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2971,6 +3043,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Boiled_mud_crab_(Scylla_serrata)_on_plate.jpg"
     },
+    "nameJa": "マッドクラップ",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -2995,6 +3068,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Belgian_chocolates_assortment.JPG"
     },
+    "nameJa": "ベルギーチョコレート",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3019,6 +3093,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Belgian_Waffle_served_at_Brasserie_Resto_Sandwiches,_Bruges,_Belgium.jpg"
     },
+    "nameJa": "ベルギーワッフル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3043,6 +3118,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Belgian_frites_with_andalouse_sauce.jpg"
     },
+    "nameJa": "フライドポテト（フリート）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3067,6 +3143,7 @@
       "license": "CC BY 2.5",
       "page": "https://commons.wikimedia.org/wiki/File:Belgian_beer_glass.jpg"
     },
+    "nameJa": "ベルギービール",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3091,6 +3168,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Brusselse_waffel.jpg"
     },
+    "nameJa": "ブリュッセルワッフル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3115,6 +3193,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Stoemp.001_-_Brugge.jpg"
     },
+    "nameJa": "スタンプ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3139,6 +3218,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Waterzooi_(543041596).jpg"
     },
+    "nameJa": "ワッテルジョイ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3163,6 +3243,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Carbonnade_flamande_accompagn%C3%A9e_de_stoemp.jpg"
     },
+    "nameJa": "カルボナード",
     "budgetBand": "중",
     "linkedPriceIds": [
       "BRU-FD-101"
@@ -3189,6 +3270,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Budapest_-_gulyás.jpg"
     },
+    "nameJa": "ぐらし",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3213,6 +3295,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Budapest,_Békásmegyer,_piac,_sajtos-tejfölös_lángos.jpg"
     },
+    "nameJa": "ランゴシ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3237,6 +3320,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kürtőskalács_in_Budapest.jpg"
     },
+    "nameJa": "クイール退時カラーチ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3261,6 +3345,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Rétes.jpg"
     },
+    "nameJa": "レテシ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3285,6 +3370,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Barramundi_dish_at_Yeerongpilly_Green_Village_restaurant,_2024.jpg"
     },
+    "nameJa": "バラムンディ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3309,6 +3395,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Boiled_mud_crab_(Scylla_serrata)_on_plate.jpg"
     },
+    "nameJa": "マッドクラップ",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3333,6 +3420,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tropical_North_Queensland_fruit.jpg"
     },
+    "nameJa": "トロピカルフルーツ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3357,6 +3445,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Koshari.jpg"
     },
+    "nameJa": "コシャリ",
     "budgetBand": "저",
     "linkedPriceIds": [
       "CAI-FD-102"
@@ -3383,6 +3472,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
     },
+    "nameJa": "フルメダムマス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3407,6 +3497,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tameya_Karoleen_Lindberg.jpg"
     },
+    "nameJa": "ためや",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3431,6 +3522,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Molokhia.JPG"
     },
+    "nameJa": "モロキヤ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3455,6 +3547,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ginger_Beef.jpg"
     },
+    "nameJa": "ジンジャービーフ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3479,6 +3572,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Beef_steak.jpg"
     },
+    "nameJa": "アルバータ牛のステーキ",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3503,6 +3597,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Caesar_cocktail.jpg"
     },
+    "nameJa": "シーザーカクテル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3527,6 +3622,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tagliatelle_al_tartufo.jpg"
     },
+    "nameJa": "松茸料理",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3551,6 +3647,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Three_cheese_plate_in_home.jpg"
     },
+    "nameJa": "松茸ブリチーズ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3575,6 +3672,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Buffet_table_with_smoked_meat_and_cheese_plate,_appetizers_and_other_finger_food_-_Flickr_-_Ivan_Radic.jpg"
     },
+    "nameJa": "スモークハウスの料理",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3599,6 +3697,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tacos_cochinita.jpg"
     },
+    "nameJa": "コチニータ・フィビル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3623,6 +3722,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Papadzules_(86823909).jpg"
     },
+    "nameJa": "パパドスレス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3647,6 +3747,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sopa_de_lima.jpg"
     },
+    "nameJa": "ソファデリマ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3671,6 +3772,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cape_Town_-_Vegan_Lekker_Nuggy_Gatsby_in_restaurant_Lekker_Vegan.jpg"
     },
+    "nameJa": "ギャツビーサンドイッチ",
     "budgetBand": "",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3695,6 +3797,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bobotie_South_Africa.jpg"
     },
+    "nameJa": "ケープマレーボボッティ",
     "budgetBand": "",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3719,6 +3822,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Koesisters_Cape_Malay_South_Africa.jpg"
     },
+    "nameJa": "コエステル",
     "budgetBand": "",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3743,6 +3847,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Lechon_Cebu_2.jpg"
     },
+    "nameJa": "レチョン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3767,6 +3872,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:KINILAW_(Carcar,_Cebu).jpg"
     },
+    "nameJa": "スツキル（キニラウ）",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3791,6 +3897,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Puso_or_Hanging_Rice.jpg"
     },
+    "nameJa": "プソ（ココナッツ葉で包んで蒸したご飯）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3815,6 +3922,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:%E9%BA%BB%E8%BE%A3%E7%81%AB%E9%94%85%E6%B1%A4_Sichuan_Hotpot_%281648194463%29.jpg"
     },
+    "nameJa": "ほっぺ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3839,6 +3947,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Dandannoodles.jpg"
     },
+    "nameJa": "断面",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3863,6 +3972,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Chengdu_Zhong_Dumpling(Zhong_Jiaozi).jpg"
     },
+    "nameJa": "種餃子",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3887,6 +3997,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Khao_soi_Chiang_Mai.jpg"
     },
+    "nameJa": "カオソイ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3911,6 +4022,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sai_ua.JPG"
     },
+    "nameJa": "サイウア",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3935,6 +4047,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:แกงฮังเล_ที่_หลู้ลำ.jpg"
     },
+    "nameJa": "カンハンレ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3959,6 +4072,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Chicago_deep_dish_pizza_from_pequod%27s.jpg"
     },
+    "nameJa": "ディープディッシュピザ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -3983,6 +4097,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Windy_City_Italian_Beef.jpg"
     },
+    "nameJa": "イタリアンビーフ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4007,6 +4122,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Chicago_style_hotdog.jpg"
     },
+    "nameJa": "シカゴ式ホットドッグ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4025,6 +4141,7 @@
       "en": "Lamb raised on the Canterbury Plains",
       "ja": "カンタベリー平野で育ったラム肉の料理"
     },
+    "nameJa": "カンタベリー子羊",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4049,6 +4166,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Salmon,_French_fries,_and_salad_-_Akaroa,_New_Zealand.jpg"
     },
+    "nameJa": "アカロア・サーモン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4073,6 +4191,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Marlborough_oysters_-_Picton,_New_Zealand.jpg"
     },
+    "nameJa": "牡蠣",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4097,6 +4216,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Choucroute_traditionnelle_d%27Alsace.jpg"
     },
+    "nameJa": "シュクルート",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4121,6 +4241,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tarte_flamb%C3%A9e.jpg"
     },
+    "nameJa": "タルト・フランベ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4145,6 +4266,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kougelhopf.jpg"
     },
+    "nameJa": "クーゲルホフ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4169,6 +4291,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:2018-10-28-Halve_Hahn-9087.jpg"
     },
+    "nameJa": "ハルバーハン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4193,6 +4316,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Himmel_un_%C3%84%C3%A4d.JPG"
     },
+    "nameJa": "ヒムメル・ウンエット",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4217,6 +4341,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Reibekuchen_mit_Apfelmus.jpg"
     },
+    "nameJa": "ライベクーヘン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4241,6 +4366,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sm%C3%B8rrebr%C3%B8d_on_table.jpg"
     },
+    "nameJa": "スムレ・ブルド",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4265,6 +4391,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Wienerbr%C3%B8d_01.jpg"
     },
+    "nameJa": "デニッシュペストリー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4289,6 +4416,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:P%C3%B8lse_med_br%C3%B8d_%285674879367%29.jpg"
     },
+    "nameJa": "ホットドッグ（パルセ）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4313,6 +4441,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Salmorejo.jpg"
     },
+    "nameJa": "サルモレホ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4337,6 +4466,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Flamenquín,_Córdoba,_2016.jpg"
     },
+    "nameJa": "フラメンキン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4361,6 +4491,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Rabo_de_toro,_Córdoba,_2016.jpg"
     },
+    "nameJa": "小尻蒸し",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4385,6 +4516,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Irish_Spiced_Beef.jpg"
     },
+    "nameJa": "スパイスビーフ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4409,6 +4541,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Drisheen_at_the_English_Market.jpg"
     },
+    "nameJa": "ドリシン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4433,6 +4566,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Corned_Beef_Sandwich_Reuben.jpeg"
     },
+    "nameJa": "コークルーベンサンドイッチ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4457,6 +4591,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Bánh_mì_xíu_mại-meatball-sandwich.jpg"
     },
+    "nameJa": "バンミシュマイ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4481,6 +4616,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bánh_căn_1.jpg"
     },
+    "nameJa": "半分",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4505,6 +4641,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Mì_Quảng.jpg"
     },
+    "nameJa": "ミカム",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4529,6 +4666,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pho_bo.jpg"
     },
+    "nameJa": "牛肉ファー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4553,6 +4691,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ttaro_gukbap_2.JPG"
     },
+    "nameJa": "別にクッパ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4577,6 +4716,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Makchang.jpg"
     },
+    "nameJa": "幕屋焼き",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4601,6 +4741,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:4미-동인동찜갈비.jpg"
     },
+    "nameJa": "東仁洞蒸しカルビ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4625,6 +4766,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Napjak_mandu_at_Miseongdang_Napjak_Mandu.jpg"
     },
+    "nameJa": "納豆餃子",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4649,6 +4791,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Dresdner_Stollen.jpg"
     },
+    "nameJa": "ドレスドナーシュトレン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4673,6 +4816,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Eierschecke.jpg"
     },
+    "nameJa": "アイアシェケ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4697,6 +4841,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Quarkk%C3%A4ulchen_mit_Apfelmus.JPG"
     },
+    "nameJa": "クバルク・ケルイルヘン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4721,6 +4866,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Sharwama_should_be_included_in_a_struggling_man’s_Meal.jpg"
     },
+    "nameJa": "シャワルマ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4745,6 +4891,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Machboos.JPG"
     },
+    "nameJa": "アルマークブース",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4769,6 +4916,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Luqaimat_an_arabic_dessert.jpg"
     },
+    "nameJa": "ルカイマート",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4793,6 +4941,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Irish_stew.jpg"
     },
+    "nameJa": "アイリッシュシチュー",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4817,6 +4966,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Coddle.jpg"
     },
+    "nameJa": "ダブリンの鼻",
     "budgetBand": "중",
     "linkedPriceIds": [
       "DUB-FD-502"
@@ -4843,6 +4993,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ansolas_boxty.jpg"
     },
+    "nameJa": "バクスティ",
     "budgetBand": "중",
     "linkedPriceIds": [
       "DUB-FD-503"
@@ -4869,6 +5020,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Domaća_peka.jpg"
     },
+    "nameJa": "ペカ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4887,6 +5039,7 @@
       "en": "Stew of leafy greens with several kinds of meat",
       "ja": "葉野菜と数種類の肉を煮込んだドゥブロヴニクの郷土料理"
     },
+    "nameJa": "グリーンメネストラ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4905,6 +5058,7 @@
       "en": "Pasta with meat sauce, made for the St. Blaise festival",
       "ja": "聖ブラシウス祭で作る肉ソースのパスタ"
     },
+    "nameJa": "スポルキー・マカロニ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4929,6 +5083,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Rožata-zg.jpg"
     },
+    "nameJa": "ロザタ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4953,6 +5108,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Diebels_Altbier.jpg"
     },
+    "nameJa": "アルトビア",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -4977,6 +5133,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Halver_Hahn_in_bakery_in_Cologne,_Germany_Cheese_on_rye_bread_roll.jpg"
     },
+    "nameJa": "ハルベハン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5001,6 +5158,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sauerbraten.jpg"
     },
+    "nameJa": "ライン式ザウアブラテン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5025,6 +5183,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Haggis,_neeps_and_tatties.jpg"
     },
+    "nameJa": "ハギスとニフス・タティス",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5049,6 +5208,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cullen_Skink_-_Depot_Cinema_and_Restaurant_2025-03-06.jpg"
     },
+    "nameJa": "カレン・スキンク（スコットランドの魚のスープ）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5073,6 +5233,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cranachan_(4332953688).jpg"
     },
+    "nameJa": "クラナコン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5097,6 +5258,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Shortbread_round.jpg"
     },
+    "nameJa": "スコットランドショートブレッド",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5121,6 +5283,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Green_onion_cakes_in_Edmonton.jpg"
     },
+    "nameJa": "グリーンオニオンケーキ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5145,6 +5308,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:20240218_140626_Pierogi.jpg"
     },
+    "nameJa": "疲労",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5169,6 +5333,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:MundareSausageRing.JPG"
     },
+    "nameJa": "ウクライナソーセージ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5193,6 +5358,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ribollita.jpg"
     },
+    "nameJa": "リボリタ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5217,6 +5383,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pappa_al_pomodoro.jpg"
     },
+    "nameJa": "パパ・アル・ポモドーロ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5241,6 +5408,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Bistecca_alla_fiorentina.jpg"
     },
+    "nameJa": "ビステカ・アラ・フィオレンティーナ",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5265,6 +5433,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Lampredotto_Sandwich.jpg"
     },
+    "nameJa": "ランプレドットサンドイッチ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5289,6 +5458,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Frankfurter_Gr%C3%BCne_So%C3%9Fe.jpg"
     },
+    "nameJa": "グリーネ租税（緑ソース）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5313,6 +5483,7 @@
       "license": "CC BY-SA 2.5",
       "page": "https://commons.wikimedia.org/wiki/File:Apfelwein_Geripptes_Bembel.jpg"
     },
+    "nameJa": "リンゴワイン（アペルバイン）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5337,6 +5508,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Handk%C3%A4se_mit_Musik.jpg"
     },
+    "nameJa": "ハントケーゼ・ミット・ムジーク（ハーブチーズ）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5361,6 +5533,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Frankfurter_wuerstchen.jpg"
     },
+    "nameJa": "フランクフルトソーセージ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5385,6 +5558,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Tonkotsu_ramen_in_Tokyo.jpg"
     },
+    "nameJa": "博多とんこつラーメン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5409,6 +5583,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Motsunabe_-_Japan_-_August_2014.jpg"
     },
+    "nameJa": "モツナベ",
     "budgetBand": "중",
     "linkedPriceIds": [
       "FUK-FD-002"
@@ -5435,6 +5610,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Myeongnanjeot_(salted_pollock_roe).jpg"
     },
+    "nameJa": "メンタイコ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5459,6 +5635,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Gobo-ten_Udon_Kyushu.JPG"
     },
+    "nameJa": "ゴボテンうどん",
     "budgetBand": "저",
     "linkedPriceIds": [
       "FUK-FD-001"
@@ -5479,6 +5656,7 @@
       "en": "Hakata chicken hot pot: chicken and vegetables simmered in a rich, milky chicken broth, dipped in ponzu",
       "ja": "鶏をじっくり炊いた白濁スープで鶏肉と野菜を煮て、ポン酢でいただく博多の鍋"
     },
+    "nameJa": "水滝",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5503,6 +5681,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Espetada_im_offenen_Ofen.JPG"
     },
+    "nameJa": "エスペタダ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5527,6 +5706,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bolo_do_caco.jpg"
     },
+    "nameJa": "ボルドゥカク",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5551,6 +5731,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Black_scabbardfish,_São_Vicente,_Madeira.jpg"
     },
+    "nameJa": "エスパーダ（黒帯魚）",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5575,6 +5756,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Oysters!_Galway_(6048008376).jpg"
     },
+    "nameJa": "ゴールウェイカキ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5599,6 +5781,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Seafood_Chowder_Bread_Guiness.JPG"
     },
+    "nameJa": "シーフードチャウダー",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5623,6 +5806,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Mussels_at_Oscar%27s,_Galway_(6047434519).jpg"
     },
+    "nameJa": "ムール貝蒸し",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5647,6 +5831,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Jjamppong_Sundubu_20220502_001.jpg"
     },
+    "nameJa": "1秒あたりの純豆腐",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5671,6 +5856,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kalguksu_with_Gamja-Ongsimi_20220430_001.jpg"
     },
+    "nameJa": "じゃがいも",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5695,6 +5881,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Gangneung_coffee_street.jpg"
     },
+    "nameJa": "コーヒーストリートコーヒー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5713,6 +5900,7 @@
       "en": "Polish dumplings filled with Baltic cod, Gdańsk-style",
       "ja": "ポーランドの餃子ピエロギをバルト海のタラで包んだグダニスク風"
     },
+    "nameJa": "ピエロギ（大邱牛）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5737,6 +5925,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Goldwasser_-_The_spirit_of_Gda%C5%84sk.jpg"
     },
+    "nameJa": "ゴルトバーサー",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5761,6 +5950,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kashubian_fish_soup.JPG"
     },
+    "nameJa": "カシビア魚スープ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5785,6 +5975,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Swiss_cheese_fondue.JPG"
     },
+    "nameJa": "ポン・デュ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5809,6 +6000,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sausages_from_Switzerland.jpg"
     },
+    "nameJa": "ロングゾル",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5833,6 +6025,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Filet_de_perche_meuniere_nov_2020.jpg"
     },
+    "nameJa": "湖のパーチのフィレ",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5857,6 +6050,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Waterzooi,_2010.jpg"
     },
+    "nameJa": "ゲント式バーテルジョイ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5881,6 +6075,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cuberdons.jpg"
     },
+    "nameJa": "クイベルドン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5905,6 +6100,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Vlaamse_stoverij01.jpg"
     },
+    "nameJa": "ゲント式ストーベレイ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5929,6 +6125,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Chicken_tikka_masala.jpg"
     },
+    "nameJa": "チキンティカマサラ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5953,6 +6150,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Scottish_breakfast_pack.jpg"
     },
+    "nameJa": "ローンソーセージ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -5977,6 +6175,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Haggis,_neeps_and_tatties.jpg"
     },
+    "nameJa": "ハギス",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6001,6 +6200,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cooked_whole_Moreton_Bay_Bug.JPG"
     },
+    "nameJa": "モートンベイバック",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6025,6 +6225,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg"
     },
+    "nameJa": "フィッシュ＆チップス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6049,6 +6250,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Oysters_on_ice.jpg"
     },
+    "nameJa": "生牡蠣",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6073,6 +6275,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Räksmörgås.jpg"
     },
+    "nameJa": "エビサンドイッチ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6097,6 +6300,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Langoustine.JPG"
     },
+    "nameJa": "ランギュスティーヌ（アカザエビ）",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6121,6 +6325,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hagabullen.jpg"
     },
+    "nameJa": "ハガブール",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6145,6 +6350,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Habitas_con_Jam%C3%B3n-Granada.jpg"
     },
+    "nameJa": "ハーバスコーンハーモン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6163,6 +6369,7 @@
       "en": "Omelette with offal and ham from the Sacromonte cave quarter",
       "ja": "サクロモンテの洞窟の街に由来する、内臓やハムを入れたオムレツ"
     },
+    "nameJa": "サクロモンテトルティーヤ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6187,6 +6394,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Granada_-_Piononos_de_Santa_Fe.jpg"
     },
+    "nameJa": "ピオノノ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6211,6 +6419,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Backhendl_1.JPG"
     },
+    "nameJa": "バークヘンドル",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6235,6 +6444,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Käferbohnensalat_Graz.jpg"
     },
+    "nameJa": "カボチャの種油サラダ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6259,6 +6469,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Brettljause_01.jpg"
     },
+    "nameJa": "ブレトルヤウゼ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6283,6 +6494,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Chamorro_bbq_meat_&_fried_rice_plate_(3914403609).jpg"
     },
+    "nameJa": "チャモロBBQ",
     "budgetBand": "중",
     "linkedPriceIds": [
       "GUM-FD-101"
@@ -6309,6 +6521,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Chamorro_red_rice.png"
     },
+    "nameJa": "レッドライス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6333,6 +6546,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pickled_eggs,_daigo,_&_chicken_kelaguen_(3915188142).jpg"
     },
+    "nameJa": "ケラグエン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6357,6 +6571,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Gyori_Gimbap_Gyeongju.jpg"
     },
+    "nameJa": "教義キンバップ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6381,6 +6596,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Hwangnam_bread_(cropped).JPG"
     },
+    "nameJa": "黄南パン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6405,6 +6621,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hakodate-Shio-Ramen.png"
     },
+    "nameJa": "函館塩ラーメン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6429,6 +6646,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Rice_bowl_with_toppings_of_three-colors_sea_food_(9323384).jpg"
     },
+    "nameJa": "シーフード丼",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6453,6 +6671,7 @@
       "license": "CC BY-SA 2.1 JP",
       "page": "https://commons.wikimedia.org/wiki/File:Ikameshi_(ekiben)_01.jpg"
     },
+    "nameJa": "イカメシ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6477,6 +6696,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Fishing_for_squid,_Hakodate_Morning_Market,_Hokkaido,_Japan.jpg"
     },
+    "nameJa": "函館イカ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6501,6 +6721,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Donair_(7357854402).jpg"
     },
+    "nameJa": "ドネア",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6525,6 +6746,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Nova_Scotia_Lobster_Roll_(23216849815).jpg"
     },
+    "nameJa": "ロブスターロール",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6549,6 +6771,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Seafood_chowder_with_bread_-_Taupo,_New_Zealand.jpg"
     },
+    "nameJa": "シーフードチャウダー",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6573,6 +6796,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Fischbr%C3%B6tchen_mit_Bismarckhering.jpg"
     },
+    "nameJa": "フィッシュブレートヘン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6597,6 +6821,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hamburger_Labskaus_1.jpg"
     },
+    "nameJa": "ロブスカウス",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6621,6 +6846,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Franzbrötchen_mit_Capuccino_in_Hamburg_2023.jpg"
     },
+    "nameJa": "フランツブルトヘン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6645,6 +6871,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bun_cha_Hanoi.jpg"
     },
+    "nameJa": "粉",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6669,6 +6896,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Phở_bò,_Cầu_Giấy,_Hà_Nội.jpg"
     },
+    "nameJa": "パボ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6693,6 +6921,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Egg_coffee_at_Café_Giang_closeup.jpg"
     },
+    "nameJa": "卵コーヒー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6717,6 +6946,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Sauerbraten_with_potato_dumplings.jpg"
     },
+    "nameJa": "ザウアーブラテンとシュペーツレ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6741,6 +6971,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Maultaschen_mit_Zwiebelschmelze_in_Stuttgart.jpg"
     },
+    "nameJa": "マウルタシェン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6765,6 +6996,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Heidelberger_Studentenkuss.JPG"
     },
+    "nameJa": "ハイデルベルクの学生のキス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6789,6 +7021,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ruisleip%C3%A4-limppu_reik%C3%A4leip%C3%A4_reissumies_hapankorppu-1.JPG"
     },
+    "nameJa": "ライ麦パン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6813,6 +7046,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Karjalanpiirakka.jpg"
     },
+    "nameJa": "カレリアンパイ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6837,6 +7071,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Lohikeitto.jpg"
     },
+    "nameJa": "サーモンスープ",
     "budgetBand": "중",
     "linkedPriceIds": [
       "HEL-FD-501"
@@ -6863,6 +7098,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Poronk%C3%A4ristys.jpg"
     },
+    "nameJa": "トナカイ炒め",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6887,6 +7123,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_of_Hiroshima.jpg"
     },
+    "nameJa": "広島お好み焼き",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6911,6 +7148,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Grilled_oysters_Food_in_Miyajima_-_DSC02189.JPG"
     },
+    "nameJa": "広島牡蠣",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6935,6 +7173,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_tsukemen_-_flickr_4868018529_14936dc677_o.jpg"
     },
+    "nameJa": "ツケメン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6959,6 +7198,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Momiji_Manju_Hiroshima.JPG"
     },
+    "nameJa": "もみじ満州",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -6983,6 +7223,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Cơm_tấm_SG_lề_đường_(cơm_sườn,_miếng_sườn_nướng_mật_ong)_ng30th7n2022_(3).jpg"
     },
+    "nameJa": "ガム汗",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7007,6 +7248,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bánh_mì_Việt_Anh,_Thành_phố_Hồ_Chí_Minh.jpg"
     },
+    "nameJa": "反米",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7031,6 +7273,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hu-tieu-sai-gon.jpg"
     },
+    "nameJa": "フティエウ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7055,6 +7298,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Platter_of_oysters.jpg"
     },
+    "nameJa": "ブルニー島の牡蠣",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7079,6 +7323,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cheese_platter.jpg"
     },
+    "nameJa": "タスマニアチーズ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7097,6 +7342,7 @@
       "en": "Pasture-raised Tasmanian beef",
       "ja": "放牧で育てたタスマニア産牛肉の料理"
     },
+    "nameJa": "タスマニアの牛肉",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7121,6 +7367,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Wanton_noodles.jpg"
     },
+    "nameJa": "ワンタン綿",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7145,6 +7392,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:HK_SSP_深水埗_Sham_Shui_Po_shop_朗益燒味工房_Long_Yick_Roasted_Meat_Kitchen_燒味店_siu_mei_shop_叉燒燒肉飯盒_Char_Siu_Rice_Box_May_2024_R12S_10.jpg"
     },
+    "nameJa": "チャッシュ丼",
     "budgetBand": "저",
     "linkedPriceIds": [
       "HKG-FD-101"
@@ -7171,6 +7419,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Eight_selection_of_Dim_Sum_in_Hong_Kong.jpg"
     },
+    "nameJa": "点心",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7195,6 +7444,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Two_Egg_Tarts_CC_02_HK.jpg"
     },
+    "nameJa": "エグタルト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7219,6 +7469,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Loco_Moco.jpg"
     },
+    "nameJa": "ロコモコ",
     "budgetBand": "저",
     "linkedPriceIds": [
       "HNL-FD-101"
@@ -7245,6 +7496,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Wardsplatelunch.jpg"
     },
+    "nameJa": "プレートランチ",
     "budgetBand": "저",
     "linkedPriceIds": [
       "HNL-FD-102"
@@ -7271,6 +7523,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ahi_poke_(poh-kay).jpg"
     },
+    "nameJa": "ポキ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7295,6 +7548,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Leonard's_malasadas.jpg"
     },
+    "nameJa": "マラサダ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7319,6 +7573,7 @@
       "license": "CC BY-SA 2.0 KR",
       "page": "https://commons.wikimedia.org/wiki/File:Jajangmyeon.jpg"
     },
+    "nameJa": "ジャックシーン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7343,6 +7598,7 @@
       "license": "CC BY-SA 2.0 KR",
       "page": "https://commons.wikimedia.org/wiki/File:Jjolmyeon.jpg"
     },
+    "nameJa": "ちょっと",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7367,6 +7623,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Dak-gangjeong_4.jpg"
     },
+    "nameJa": "チキンカンジョン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7391,6 +7648,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tiroler_Gr%C3%B6stl_mit_Spiegelei_(IMG_20260115_121842).jpg"
     },
+    "nameJa": "チロラーグレイストル",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7415,6 +7673,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kaspresskn%C3%B6del_mit_Salat.jpg"
     },
+    "nameJa": "カスプレスク脳デル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7439,6 +7698,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kaiserschmarrn,_Munich.jpg"
     },
+    "nameJa": "カイザーシュマレン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7463,6 +7723,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Swiss_cheese_fondue.JPG"
     },
+    "nameJa": "チーズフォンデュ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7487,6 +7748,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Raclette_20040817_140816.jpg"
     },
+    "nameJa": "ラクレット",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7511,6 +7773,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Roesti.jpg"
     },
+    "nameJa": "ロスティ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7535,6 +7798,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Älplermagronen.JPG"
     },
+    "nameJa": "アルプラマグロネン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7559,6 +7823,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_in_Jeonju.jpg"
     },
+    "nameJa": "全州ビビンバ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7583,6 +7848,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kongnamul_gukbap_20230408_002.jpg"
     },
+    "nameJa": "もやしクッパ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7607,6 +7873,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Korean_Chocopie.jpg"
     },
+    "nameJa": "チョコパイ・ストリートスナック",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7631,6 +7898,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Jibuni_01.jpg"
     },
+    "nameJa": "ジブニ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7649,6 +7917,7 @@
       "en": "Steamed grated lotus root topped with thick broth",
       "ja": "すりおろしたレンコンを蒸して餡をかけた料理"
     },
+    "nameJa": "はすむし",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7673,6 +7942,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Hanton-rice.JPG"
     },
+    "nameJa": "ハントンライス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7697,6 +7967,7 @@
       "license": "CC BY-SA 4.0 / GFDL 1.2+",
       "page": "https://commons.wikimedia.org/wiki/File:Mitsui_Garden_Hotel_Kanazawa_1F_Noukabanzai_Mantei_breakfast_buffet_20200104-001.jpg"
     },
+    "nameJa": "金沢おでん",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7721,6 +7992,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Yansuji,_Taiwanese_karaage.jpg"
     },
+    "nameJa": "塩水鶏（イェンスイジー）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7745,6 +8017,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cantonese_seafood_congee_at_home.jpg"
     },
+    "nameJa": "シーフード",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7769,6 +8042,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:2010-02-19_Duck_Rice_in_Tainan_City,_Taiwan.jpg"
     },
+    "nameJa": "オリゴギバブ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7793,6 +8067,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:美濃客家飲食_客家小炒、高麗菜封、豬腳.jpg"
     },
+    "nameJa": "メイノンのお客さん料理",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7817,6 +8092,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kobe_steak_preparation,_in_kobe,_03.jpg"
     },
+    "nameJa": "神戸牛",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7841,6 +8117,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Sobameshi_001.jpg"
     },
+    "nameJa": "そばめし",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7859,6 +8136,7 @@
       "en": "Griddle dish with sweet-simmered beef tendon and konjac",
       "ja": "甘辛く煮た牛すじとこんにゃくを入れた鉄板焼き"
     },
+    "nameJa": "すじ焼き",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -7883,6 +8161,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Japanese_sake_bottles_and_glasses.jpg"
     },
+    "nameJa": "日本州",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8226,6 +8505,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hinava_Sabah.jpg"
     },
+    "nameJa": "ひなば",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8250,6 +8530,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Makanan_tradisi(Linopot).jpg"
     },
+    "nameJa": "リノポット",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8274,6 +8555,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Serunding_Tuhau.jpg"
     },
+    "nameJa": "ツハウ漬け",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8298,6 +8580,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Nonsom_Bambangan.jpg"
     },
+    "nameJa": "夜間漬け",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8322,6 +8605,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pierogi_Polish_dumplings_Katowice_Poland_Aug_2024.jpg"
     },
+    "nameJa": "ピエロギ",
     "budgetBand": "저",
     "linkedPriceIds": [
       "KRK-FD-101"
@@ -8348,6 +8632,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kotlet_schabowy_z_ziemniakami_i_mizeri%C4%85_-_2025.11.16.jpg"
     },
+    "nameJa": "コトレット・スハボビー",
     "budgetBand": "중",
     "linkedPriceIds": [
       "KRK-FD-103"
@@ -8374,6 +8659,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Obwarzanek_krakowski_-_Wikimania_2024.jpg"
     },
+    "nameJa": "オブバザネク",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8392,6 +8678,7 @@
       "en": "Bread soaked in gravy with sliced pork, a local favorite",
       "ja": "ソースに浸したパンに肉を挟んだクラクフの名物"
     },
+    "nameJa": "マチャンカ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8416,6 +8703,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kwasnica.jpg"
     },
+    "nameJa": "クバシニチャ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8440,6 +8728,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Nasi_Lemak,_di_Lapangan_Terbang_Antarabangsa_Kuala_Lumpur_2_(KLIA_2).jpg"
     },
+    "nameJa": "ナシルマック",
     "budgetBand": "저",
     "linkedPriceIds": [
       "KUL-FD-101"
@@ -8466,6 +8755,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cook_Making_Char_Kuey_Teow.jpg"
     },
+    "nameJa": "チャクエティアウ",
     "budgetBand": "저",
     "linkedPriceIds": [
       "KUL-FD-102"
@@ -8492,6 +8782,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:CHICKEN_SATAY.jpg"
     },
+    "nameJa": "サテ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8516,6 +8807,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Roti_canai_with_dal_in_Kuala_Lumpur,_July_2014.jpg"
     },
+    "nameJa": "ロティ・チャナイ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8540,6 +8832,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Seizansoudou_Yudoufu.jpg"
     },
+    "nameJa": "誘導後",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8564,6 +8857,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Nishin_soba_by_rhosoi_in_Kyoto.jpg"
     },
+    "nameJa": "新神そば",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8588,6 +8882,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Matcha_with_wagashi_by_rhosoi_in_Kyoto.jpg"
     },
+    "nameJa": "抹茶デザート",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8606,6 +8901,7 @@
       "en": "A towering pile of nachos turned out of a can",
       "ja": "缶ごとひっくり返して出す山盛りナチョス"
     },
+    "nameJa": "トラッシュカン・ナチョス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8630,6 +8926,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tableside_caesar_salad_prep_(42965794772).jpg"
     },
+    "nameJa": "テーブルサイドシーザーサラダ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8648,6 +8945,7 @@
       "en": "A challenge pizza topped with very hot peppers",
       "ja": "激辛唐辛子をのせたチャレンジピザ"
     },
+    "nameJa": "リーパー・ピザ（激辛ピザ）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8672,6 +8970,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Papet_vaudois.jpg"
     },
+    "nameJa": "パペ・ボドゥア",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8696,6 +8995,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cheese_fondue_in_front_of_the_Matterhorn.jpg"
     },
+    "nameJa": "チーズフォンデュ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8720,6 +9020,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Carac_2.JPG"
     },
+    "nameJa": "カラック",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8744,6 +9045,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Leipzig_Lerchen_pastry.jpg"
     },
+    "nameJa": "ライプツィヒ・レルヘ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8768,6 +9070,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Leipziger_Allerlei_mit_Morchel-Kresse-Hollandaise_%26_Kartoffeln.jpg"
     },
+    "nameJa": "ライプツィヒアラライ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8792,6 +9095,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Leipziger_raebchen.jpg"
     },
+    "nameJa": "ライプツィヒ・レブヘン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8816,6 +9120,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Chefs_making_pastel_de_nata_in_cafe_in_central_Lisbon,_Portugal_(55181171191).jpg"
     },
+    "nameJa": "パステル デ ナタ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8840,6 +9145,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Delicious_Bifana_Sandwich,_As_Bifana_do_Afonso_(49652989992).jpg"
     },
+    "nameJa": "ビファナ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8864,6 +9170,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Caldo_Verde_(kale_soup)_at_O_Faia_(46934771085).jpg"
     },
+    "nameJa": "カルドゥベルド",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8888,6 +9195,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sardinhas_assadas.jpg"
     },
+    "nameJa": "イワシの焼き",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8912,6 +9220,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Day_2-_Scouse_(8369706279).jpg"
     },
+    "nameJa": "スカウス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8930,6 +9239,7 @@
       "en": "Pie filled with scouse",
       "ja": "スカウスを詰めて焼いたパイ"
     },
+    "nameJa": "スカウスパイ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8948,6 +9258,7 @@
       "en": "Meat-free version of scouse",
       "ja": "肉を使わず野菜だけで煮込んだスカウス"
     },
+    "nameJa": "ブラインドスカウス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8972,6 +9283,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:French_Dip.jpg"
     },
+    "nameJa": "フレンチディップサンドイッチ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -8996,6 +9308,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Dodger_Dog.jpg"
     },
+    "nameJa": "ドジャードッグ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9020,6 +9333,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Chicken_and_Waffles.jpg"
     },
+    "nameJa": "チキン＆ワッフル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9044,6 +9358,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Luzerner_Ch%C3%BCgelipastete.jpg"
     },
+    "nameJa": "ヒュゲリパステーテ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9068,6 +9383,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Älplermagronen,_2010.jpg"
     },
+    "nameJa": "アルプラマグロネン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9092,6 +9408,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Birnweggen.jpg"
     },
+    "nameJa": "ビルネベクゲン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9116,6 +9433,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Quenelle_de_brochet_sauce_Nantua.jpg"
     },
+    "nameJa": "クネル・ド・ブローシェ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9140,6 +9458,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Salade_lyonnaise_Bistrot_Bonnel_(Lyon)_en_f%C3%A9vrier_2023.jpg"
     },
+    "nameJa": "リヨン式サラダ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9164,6 +9483,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tartes_à_la_praline,_aux_halles_Paul_Bocuse_à_Lyon.jpg"
     },
+    "nameJa": "プラリン・タルト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9188,6 +9508,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Macau_Eggtart.jpg"
     },
+    "nameJa": "エグタルト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9212,6 +9533,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:PorkChopBun.jpg"
     },
+    "nameJa": "ジュパパオ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9236,6 +9558,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:African_chicken_macau.JPG"
     },
+    "nameJa": "アフリカンチキン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9260,6 +9583,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Food_Macau,_鮮蝦雲吞麵,_黃枝記粥麵,_新馬路,_澳門_(17284828216).jpg"
     },
+    "nameJa": "ワンタン綿",
     "budgetBand": "저",
     "linkedPriceIds": [
       "MFM-FD-107"
@@ -9286,6 +9610,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cocido.jpg"
     },
+    "nameJa": "マドリード式コシド",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9310,6 +9635,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bocata_de_calamares_con_salsa_brava_(Madrid).jpg"
     },
+    "nameJa": "イカサンドイッチ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9334,6 +9660,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Callos_a_la_Madrile%C3%B1a_(Lhardy)-2009.jpg"
     },
+    "nameJa": "マドリード式カルヨス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9358,6 +9685,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Soldaditos_de_Pavia-Bacalao.jpg"
     },
+    "nameJa": "ファビア病棟",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9382,6 +9710,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg"
     },
+    "nameJa": "パラフェル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9406,6 +9735,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Spettekaka_cake._Taken_at_70th_birthday_party_in_Osby,_Sweden.jpg"
     },
+    "nameJa": "スペテカカ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9430,6 +9760,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Äggakaka.jpg"
     },
+    "nameJa": "卵ケーキ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9454,6 +9785,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Eccles_Cake,_from_Greater_Manchester.jpg"
     },
+    "nameJa": "エクルスケーキ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9478,6 +9810,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Manchester_tart.jpg"
     },
+    "nameJa": "マンチェスタータルト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9502,6 +9835,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bury_black_puddings.jpg"
     },
+    "nameJa": "ブラックプディング",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9526,6 +9860,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tanjia.jpg"
     },
+    "nameJa": "タンジア",
     "budgetBand": "",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9550,6 +9885,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Moroccan_cuisine-Couscous_with_vegetables.jpg"
     },
+    "nameJa": "クスクス",
     "budgetBand": "",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9574,6 +9910,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Moroccan_mint_tea_on_a_traditional_tray.jpg"
     },
+    "nameJa": "ミントティー",
     "budgetBand": "",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9598,6 +9935,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Eng_Bouillabaisse_gett_preparéiert.jpg"
     },
+    "nameJa": "ブヤベス",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9622,6 +9960,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Panisses_marseillaises_4.jpg"
     },
+    "nameJa": "パニス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9646,6 +9985,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Navettedemarseille.jpg"
     },
+    "nameJa": "ナベット",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9670,6 +10010,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hot_Jam_Doughnuts.jpg"
     },
+    "nameJa": "ホットジャムドーナツ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9694,6 +10035,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Magic_coffee.jpg"
     },
+    "nameJa": "マジックコーヒー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9718,6 +10060,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Fried_and_steamed_dim_sim_(cropped).jpg"
     },
+    "nameJa": "サウス・メルボルンのディミー（蒸し餃子）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9742,6 +10085,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Tacosalpastor.JPG"
     },
+    "nameJa": "タコ・アル・パストル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9766,6 +10110,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tacos_de_guisado.jpg"
     },
+    "nameJa": "タコデ騎士道",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9790,6 +10135,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pozole_(2).jpg"
     },
+    "nameJa": "ポソレ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9814,6 +10160,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Risotto_alla_milanese.JPG"
     },
+    "nameJa": "リソト・アラ・ミラネーゼ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9838,6 +10185,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cotoletta_alla_milanese.jpg"
     },
+    "nameJa": "コトレタ・アラ・ミラネーゼ",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9862,6 +10210,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Nicol-Ettone_2011_edition_-_IMG_2261_(6527569819).jpg"
     },
+    "nameJa": "パネトネ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9886,6 +10235,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hu%C3%AEtres_de_Bouzigues_(%C3%A9tang_de_Thau).jpg"
     },
+    "nameJa": "ブジグカキ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9910,6 +10260,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tielle_s%C3%A9toise.jpg"
     },
+    "nameJa": "ティエル・セトゥアス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9928,6 +10279,7 @@
       "en": "Mussels grilled over a wood fire",
       "ja": "薪火で焼いたムール貝の料理"
     },
+    "nameJa": "ムール貝ブラシカード",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9952,6 +10304,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Montréal_bagel_with_lox.jpg"
     },
+    "nameJa": "モントリオールベーグル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -9976,6 +10329,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Montreal_Style_Smoked_Meat_Sandwich.jpg"
     },
+    "nameJa": "スモークミートサンドイッチ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10000,6 +10354,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:MontrealPoutine.jpg"
     },
+    "nameJa": "プーチン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10024,6 +10379,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Weißwurst,_Munich.jpg"
     },
+    "nameJa": "ヴァイスブルスト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10048,6 +10404,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:GER_—_BY_—_Oberbayern_—_München_(Schweinsbraten_mit_Soße,_Knedln_und_Rotkraut;_Alu-Behälter)_2021.jpg"
     },
+    "nameJa": "シュヴァインスブラテン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10072,6 +10429,7 @@
       "license": "CC BY-SA 2.5",
       "page": "https://commons.wikimedia.org/wiki/File:Leberkäsesemmel.jpg"
     },
+    "nameJa": "レバーケジェムメル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10096,6 +10454,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Käsespätzle_mit_Rostzwiebeln.jpg"
     },
+    "nameJa": "ケジェシュペツンレ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10120,6 +10479,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hitsumabushi_by_hirotomo_in_Nagoya.jpg"
     },
+    "nameJa": "ひつまぶし",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10144,6 +10504,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Miso_katsu,_tsukemono_and_miso_soup_by_shibainu_in_Nagoya.jpg"
     },
+    "nameJa": "みそ勝",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10168,6 +10529,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tebasaki_karaage_by_kawanet_in_Kanayama,_Nagoya.jpg"
     },
+    "nameJa": "茨崎",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10192,6 +10554,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Miso_nikomi_udon_1_naotakem.jpg"
     },
+    "nameJa": "ミソニコミうどん",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10216,6 +10579,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cha_Gayu_20141001.jpg"
     },
+    "nameJa": "冷たい油",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10240,6 +10604,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kakinoha-zushi_-_2.jpg"
     },
+    "nameJa": "柿の葉寿司",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10264,6 +10629,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Miwa_Somen_ac.jpg"
     },
+    "nameJa": "美和焼麺",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10288,6 +10654,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Nashville_Hot_Chicken_Drumsticks.jpg"
     },
+    "nameJa": "ホットチキン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10312,6 +10679,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Meat_and_three_at_Arnold%27s,_Nashville.jpg"
     },
+    "nameJa": "ミート・アンド・スリー（肉料理と副菜3品）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10336,6 +10704,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Princes_hot_chicken.jpg"
     },
+    "nameJa": "フライドチキン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10360,6 +10729,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Gumbo,_Antoine's,_French_Quarter,_New_Orleans,_Louisiana,_USA.jpg"
     },
+    "nameJa": "ガンボ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10384,6 +10754,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Beignets_and_Caf%C3%A9_au_Lait_at_Caf%C3%A9_du_Monde,_New_Orleans.jpg"
     },
+    "nameJa": "ベニュ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10408,6 +10779,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Po' boy (New Orleans, Louisiana).jpg"
     },
+    "nameJa": "ポボイ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10432,6 +10804,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bagel,_lox,_cream_cheese_and_Lox_collar_(24536458773).jpg"
     },
+    "nameJa": "ベーグル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10456,6 +10829,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Paulie_Gee's_Slice_Shop_(35386).jpg"
     },
+    "nameJa": "ニューヨークスタイルのピザ",
     "budgetBand": "저",
     "linkedPriceIds": [
       "NYC-SN-741"
@@ -10482,6 +10856,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_raspberries_and_blueberries.jpg"
     },
+    "nameJa": "チーズケーキ",
     "budgetBand": "저~중",
     "linkedPriceIds": [
       "NYC-FD-102"
@@ -10508,6 +10883,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Cheeseburger.jpg"
     },
+    "nameJa": "バーガー",
     "budgetBand": "저~중",
     "linkedPriceIds": [
       "NYC-FD-101"
@@ -10534,6 +10910,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Nha_Huong_Theo_Ban_Banh_Can._So,_46_Duong,_Tan_Trao_-_F,_Vinh_Nguyen_-_Nha_trang_-_Khanh_Hoa_-_panoramio.jpg"
     },
+    "nameJa": "半分",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10558,6 +10935,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bun_cha_ca.jpg"
     },
+    "nameJa": "私は",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10582,6 +10960,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Grilled_shrimp.jpg"
     },
+    "nameJa": "シーフード焼き",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10606,6 +10985,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Socca_a_Nice.jpg"
     },
+    "nameJa": "ソカ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10630,6 +11010,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pan-bagnat%2C_socca_et_pissaladi%C3%A8re_ni%C3%A7ois.jpg"
     },
+    "nameJa": "ピサラディエール",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10654,6 +11035,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Salade_Nicoise.jpg"
     },
+    "nameJa": "ニース式サラダ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10678,6 +11060,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pan-bagnat%2C_socca_et_pissaladi%C3%A8re_ni%C3%A7ois.jpg"
     },
+    "nameJa": "パンバーニャ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10702,6 +11085,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Rostbratw%C3%BCrste.JPG"
     },
+    "nameJa": "ニュルンベルガーローストブラットブルスト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10726,6 +11110,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Lebkuchen.jpg"
     },
+    "nameJa": "レプクーヘン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10750,6 +11135,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sch%C3%A4ufele_with_crispy_crust_and_dumpling.jpg"
     },
+    "nameJa": "ショーイペレ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10774,6 +11160,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Okinawa_soba_in_Yamabare_2.jpg"
     },
+    "nameJa": "沖縄そば",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10798,6 +11185,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Goya_Champuru.jpg"
     },
+    "nameJa": "ゴヤチャンプル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10822,6 +11210,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tacos_in_Okinawa.jpg"
     },
+    "nameJa": "タコライス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10840,6 +11229,7 @@
       "en": "Norwegian waffles are often served with sweet, caramel-like brown cheese (brunost), jam or sour cream.",
       "ja": "ノルウェー風ワッフルに、甘くキャラメルのような味のブラウンチーズ（ブルノスト）やジャム、サワークリームを添えます。"
     },
+    "nameJa": "ブルーノストを上げたノルウェーワッフル",
     "budgetBand": "",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10864,6 +11254,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:R%C3%B6mmegr%C3%B6t.jpg"
     },
+    "nameJa": "レイム・グレイト",
     "budgetBand": "",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10888,6 +11279,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Lutefisk.jpg"
     },
+    "nameJa": "ルテピスク",
     "budgetBand": "",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10912,6 +11304,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:BeavertailOttawa.jpg"
     },
+    "nameJa": "ビーバーテール",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10936,6 +11329,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ottawa_-_poutine_..._(2088775486).jpg"
     },
+    "nameJa": "プーチン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10954,6 +11348,7 @@
       "en": "Poutine topped with Montréal-style smoked meat",
       "ja": "モントリオール風スモークミートをのせたプーティン"
     },
+    "nameJa": "スモークミートプーチン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -10978,6 +11373,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ho_mok_pla.JPG"
     },
+    "nameJa": "湖木",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11002,6 +11398,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Khao_lam87.jpg"
     },
+    "nameJa": "カオラム",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11026,6 +11423,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Sweet_banana_crisps.jpg"
     },
+    "nameJa": "バナナチップ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11050,6 +11448,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:DFC_4431_Colorful_candied_fruit_skewers_glisten_under_the_night_market_lights.jpg"
     },
+    "nameJa": "砂糖漬けの果物",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11074,6 +11473,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Deluxe_Fish_%26_Chips,_Cicerello%27s_Fremantle,_2026_(01).jpg"
     },
+    "nameJa": "フィッシュ＆チップス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11092,6 +11492,7 @@
       "en": "Western rock lobster from the WA coast",
       "ja": "西オーストラリアの沿岸でとれるイセエビの料理"
     },
+    "nameJa": "西オーストラリアロックロブスター",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11116,6 +11517,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Marron_at_Quay.jpg"
     },
+    "nameJa": "マロン",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11140,6 +11542,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Philly_cheesesteak_sandwich,_Philadelphia,_Pennsylvania,_USA_-_20120502.jpg"
     },
+    "nameJa": "チーズステーキ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11164,6 +11567,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Philly_Roast_Pork.jpg"
     },
+    "nameJa": "ローストフォークサンドイッチ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11188,6 +11592,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Philly_style_pretzel.JPG"
     },
+    "nameJa": "ソフトプレッツェル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11212,6 +11617,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sonoran_hot_dog.jpg"
     },
+    "nameJa": "ソノランホットドッグ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11236,6 +11642,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Chimichanga_small.jpg"
     },
+    "nameJa": "チミチャンガ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11260,6 +11667,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tacos_de_carne_asada_Sonorense.jpg"
     },
+    "nameJa": "ソノランタコ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11284,6 +11692,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bún_quậy_ở_quán_Quê_Tôi_ngày_15_tháng_10_năm_2018_(1).jpg"
     },
+    "nameJa": "ブンクイ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11308,6 +11717,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Gỏi_Cá_Trích.jpg"
     },
+    "nameJa": "ゴイカー（魚のなます）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11332,6 +11742,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Grilled_squid.jpg"
     },
+    "nameJa": "シーフード焼き",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11350,6 +11761,7 @@
       "en": "Pork belly braised in soy sauce and black pepper, Phuket Peranakan style",
       "ja": "豚バラを醤油と黒胡椒で甘く煮込んだプーケットのプラナカン料理"
     },
+    "nameJa": "ムーホン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11368,6 +11780,7 @@
       "en": "Spicy dip made with smoked dried shrimp, eaten with vegetables",
       "ja": "燻製した干しエビの辛いディップを野菜につけて食べる料理"
     },
+    "nameJa": "ナムフリッククンシアプ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11386,6 +11799,7 @@
       "en": "Beef curry with wild betel leaves, served with rice noodles",
       "ja": "チャプルーの葉を入れた牛肉カレーを米麺と食べる料理"
     },
+    "nameJa": "カンヌ バイ チャプル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11404,6 +11818,7 @@
       "en": "Melinjo leaves stir-fried with glass noodles and shrimp paste",
       "ja": "メリンジョの葉を春雨とエビ味噌で炒めた郷土料理"
     },
+    "nameJa": "パットパックミアン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11428,6 +11843,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Voodoo_Doughtnuts_Portland_Fruit_Loop_Donut_(17426224995).jpg"
     },
+    "nameJa": "ドーナツ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11452,6 +11868,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Marionberry_Pie.jpg"
     },
+    "nameJa": "マリアンベリーパイ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11476,6 +11893,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Portland_food_cart_chicken_and_waffles.jpg"
     },
+    "nameJa": "フードカート料理",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11500,6 +11918,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Francesinha_encaixados_porto_portugal.jpg"
     },
+    "nameJa": "フランセジニア",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11524,6 +11943,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tripas_à_moda_do_Porto.JPG"
     },
+    "nameJa": "トリパス アモダ ドゥ ポルト",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11548,6 +11968,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Arroz_de_polvo_in_Lisbon.jpg"
     },
+    "nameJa": "アロス・デ・ポール",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11572,6 +11993,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Svíčková.JPG"
     },
+    "nameJa": "スビッチコワ",
     "budgetBand": "중",
     "linkedPriceIds": [
       "PRG-FD-101"
@@ -11598,6 +12020,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Goulash_in_Prague.jpg"
     },
+    "nameJa": "ぐらし",
     "budgetBand": "중",
     "linkedPriceIds": [
       "PRG-FD-102"
@@ -11624,6 +12047,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pilsner_Urquell_2.JPG"
     },
+    "nameJa": "フィルスナー生ビール",
     "budgetBand": "저",
     "linkedPriceIds": [
       "PRG-AL-101"
@@ -11650,6 +12074,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Trdelnik_Praha.JPG"
     },
+    "nameJa": "トルデルニク",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11674,6 +12099,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Bottle_and_glas_of_Chinese_Tsingtao_beer.jpg"
     },
+    "nameJa": "青島ビール",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11692,6 +12118,7 @@
       "en": "Clams stir-fried over high heat with chili",
       "ja": "アサリを唐辛子と強火で炒めた青島の定番料理"
     },
+    "nameJa": "ラチャオ通り",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11716,6 +12143,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Mackerel-stuffed_jiaozi_in_Qingdao_(20191002202358).jpg"
     },
+    "nameJa": "サバ餃子",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11740,6 +12168,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Poutine_classique.jpg"
     },
+    "nameJa": "プーチン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11764,6 +12193,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tourtière_Xmas_dinner_2012.JPG"
     },
+    "nameJa": "トルティエール",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11788,6 +12218,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tire_d'%C3%A9rable.jpg"
     },
+    "nameJa": "メープルタフィー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11812,6 +12243,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hinton_central_otago_Pinot.jpg"
     },
+    "nameJa": "セントラル・オタゴ・ピノ・ノワール",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11836,6 +12268,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Roast_lamb_leg.jpg"
     },
+    "nameJa": "ニュージーランドの子羊",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11860,6 +12293,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Peregrine_Pie.jpg"
     },
+    "nameJa": "鹿肉パイ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11884,6 +12318,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kj%C3%B6ts%C3%BApa.JPG"
     },
+    "nameJa": "アイスランド子羊",
     "budgetBand": "중",
     "linkedPriceIds": [
       "REK-FD-103"
@@ -11910,6 +12345,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Arctic_charr_smoked_fillet.jpg"
     },
+    "nameJa": "北極のゴンドリング",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11934,6 +12370,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Icelandic_Skyr.jpg"
     },
+    "nameJa": "スキル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11958,6 +12395,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Har%C3%B0fiskur.jpg"
     },
+    "nameJa": "ハルドピースキル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -11982,6 +12420,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Grey_peas_at_restaurant_Milda_in_Riga.jpg"
     },
+    "nameJa": "灰色のエンドウ豆とベーコン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12006,6 +12445,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Potato_Pancakes_with_Sour_Cream.jpg"
     },
+    "nameJa": "ジャガイモのパンケーキ",
     "budgetBand": "저",
     "linkedPriceIds": [
       "RIX-FD-101"
@@ -12032,6 +12472,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Latvian_cold_borscht.jpg"
     },
+    "nameJa": "冷たいビートスープ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12056,6 +12497,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Caraway_cheese.jpg"
     },
+    "nameJa": "キャラウェイチーズ（ヤニュチーズ）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12080,6 +12522,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ryga%2C_Sklandrausis.jpg"
     },
+    "nameJa": "スクランドラウシ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12104,6 +12547,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:FeijoadaBrasileira.jpg"
     },
+    "nameJa": "ペイゾアダ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12128,6 +12572,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Caipirinha_picture.jpg"
     },
+    "nameJa": "カイピリニャ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12152,6 +12597,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Brazilian_churrasco.jpg"
     },
+    "nameJa": "ブラジル式シュハスクホディジオ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12176,6 +12622,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Spaghetti_alla_Carbonara_(Madrid).JPG"
     },
+    "nameJa": "カルボナーラ",
     "budgetBand": "저~중",
     "linkedPriceIds": [
       "ROM-FD-104"
@@ -12202,6 +12649,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Bucatini_allamatriciana.jpg"
     },
+    "nameJa": "アマトリチャナ",
     "budgetBand": "저~중",
     "linkedPriceIds": [
       "ROM-FD-102"
@@ -12228,6 +12676,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cacio_e_pepe.jpg"
     },
+    "nameJa": "カチョエペペ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12252,6 +12701,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pizza_al_taglio_at_Messukeskus.jpg"
     },
+    "nameJa": "ピザアルタリオ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12276,6 +12726,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Mango_gelato_(9368461646).jpg"
     },
+    "nameJa": "ジェラート",
     "budgetBand": "저",
     "linkedPriceIds": [
       "ROM-FD-201"
@@ -12302,6 +12753,7 @@
       "license": "Public domain (PD-self)",
       "page": "https://commons.wikimedia.org/wiki/File:Poronk%C3%A4ristys.jpg"
     },
+    "nameJa": "トナカイ炒め",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12326,6 +12778,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Leip%C3%A4juusto_cheese_with_cloudberry_jam.jpg"
     },
+    "nameJa": "レイパユスト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12350,6 +12803,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Lohikeitto.jpg"
     },
+    "nameJa": "サーモンスープ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12374,6 +12828,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pickled_eggs,_daigo,_&_chicken_kelaguen_(3915188142).jpg"
     },
+    "nameJa": "ケラグエン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12398,6 +12853,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Chamorro_red_rice.png"
     },
+    "nameJa": "レッドライス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12422,6 +12878,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Salzburger_Nockerln_in_Wien_7.JPG"
     },
+    "nameJa": "ザルツブルガーノケ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12446,6 +12903,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Salzburger_Mozartkugel.jpg"
     },
+    "nameJa": "モーツァルトクーゲル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12470,6 +12928,7 @@
       "license": "CC BY-SA 2.5",
       "page": "https://commons.wikimedia.org/wiki/File:2174_-_Salzburg_-_Bosna.JPG"
     },
+    "nameJa": "ボスナ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12494,6 +12953,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Puffy_taco.jpg"
     },
+    "nameJa": "パフィー・タコス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12518,6 +12978,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:2009-265-56-_Two_Soft_Tacos_and_a_Microphone_(3310171849).jpg"
     },
+    "nameJa": "朝タコ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12542,6 +13003,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Fajitas.jpg"
     },
+    "nameJa": "パヒータ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12566,6 +13028,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Fish_tacos_food_cabbage_tortillas.jpg"
     },
+    "nameJa": "フィシタコ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12590,6 +13053,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Lolita's_California_Burrito.jpg"
     },
+    "nameJa": "カリフォルニアブリトー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12614,6 +13078,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Carne_asada_fries_-_October_2024.jpg"
     },
+    "nameJa": "カルネ・アサダ・フライ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12638,6 +13103,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sourdough_bread.jpg"
     },
+    "nameJa": "サワードウパン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12662,6 +13128,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:DungenessCrab.jpg"
     },
+    "nameJa": "ダンジーニスカニ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12686,6 +13153,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Carthay_Shellfish_Cioppino_(29428096016).jpg"
     },
+    "nameJa": "チオピノ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12710,6 +13178,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Missionburrito.JPG"
     },
+    "nameJa": "ミッションバリト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12734,6 +13203,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pintxos_Donostia_2014_9_6.JPG"
     },
+    "nameJa": "ピンチョ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12758,6 +13228,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Gildas_en_Donostia.jpg"
     },
+    "nameJa": "ヒルダ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12776,6 +13247,7 @@
       "en": "Battered cod with pil-pil emulsion",
       "ja": "ピルピルソースを添えたタラのフリット"
     },
+    "nameJa": "タラフィルフライ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12794,6 +13266,7 @@
       "en": "A São Paulo classic served with rice, beans and accompaniments such as pork, egg and collard greens.",
       "ja": "米と豆に豚肉、卵、コウラードなどを添えるサンパウロの郷土料理です。"
     },
+    "nameJa": "ヴィラド・ア・パウリスタ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12818,6 +13291,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sanduíche_Bauru.jpg"
     },
+    "nameJa": "バウルサンドイッチ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12842,6 +13316,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cuscuz_paulista.jpg"
     },
+    "nameJa": "サンパウロ式クスクス",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12866,6 +13341,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sanduíche_de_Mortadela_(Mercado_Municipal_de_São_Paulo).jpg"
     },
+    "nameJa": "モルタデラサンドイッチ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12890,6 +13366,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sapporo_miso_ramen.jpg"
     },
+    "nameJa": "笑顔ラーメン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12914,6 +13391,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:A_soup_curry_dish_in_Sapporo_-_Flickr_-_odako1.jpg"
     },
+    "nameJa": "スープカレー",
     "budgetBand": "중",
     "linkedPriceIds": [
       "SPK-FD-001"
@@ -12940,6 +13418,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Jingisukan_japanese_mutton_barbecue.jpg"
     },
+    "nameJa": "ジンギスカン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12964,6 +13443,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Jumbo_kaisendon.JPG"
     },
+    "nameJa": "シーフード丼",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -12988,6 +13468,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:PikePlaceMarket2006.jpg"
     },
+    "nameJa": "ダンジャーニスカニ",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13012,6 +13493,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Clam_Chowder.JPG"
     },
+    "nameJa": "クラムチャウダー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13036,6 +13518,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Grilled_salmon_in_restaurant.jpg"
     },
+    "nameJa": "サーモン焼き",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13060,6 +13543,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:GarbanzosConEspinacas.jpg"
     },
+    "nameJa": "ほうれん草のひよこ豆炒め",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13084,6 +13568,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Salmorejo_served_in_Seville,_Spain.png"
     },
+    "nameJa": "サルモレホ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13108,6 +13593,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:POTAJE_DE_GARBANZOS_CON_BACALAO.jpg"
     },
+    "nameJa": "ひよこ大邱シチュー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13132,6 +13618,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Amok_with_fish_(8259154034).jpg"
     },
+    "nameJa": "アモック",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13156,6 +13643,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Beef_Lok_Lak.jpg"
     },
+    "nameJa": "ロックロック",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13180,6 +13668,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Num_Banh_Chok.jpg"
     },
+    "nameJa": "奴隷",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13204,6 +13693,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ojingeo_Sundae.jpg"
     },
+    "nameJa": "イカの順番",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13228,6 +13718,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Abai-sundae.jpg"
     },
+    "nameJa": "アバイスンデ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13252,6 +13743,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Gajamisikhae_(fermented_righteye_flounders).jpg"
     },
+    "nameJa": "風味",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13270,6 +13762,7 @@
       "en": "Spicy and tangy seasoned raw pollock",
       "ja": "スケトウダラを甘辛酸っぱく和えた料理"
     },
+    "nameJa": "明太会無針",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13294,6 +13787,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Swedish_meatballs_in_Gamla_stan,_Stockholm.jpg"
     },
+    "nameJa": "スウェーデンのミートボール",
     "budgetBand": "중",
     "linkedPriceIds": [
       "STO-FD-503"
@@ -13320,6 +13814,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kanelbulle_in_Stockholm.jpg"
     },
+    "nameJa": "シナモンバーン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13344,6 +13839,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Toast_skagen.jpg"
     },
+    "nameJa": "スカーゲン",
     "budgetBand": "중",
     "linkedPriceIds": [
       "STO-FD-502"
@@ -13370,6 +13866,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Choucroute_%40_Le_Clou_%40_Strasbourg_(43730747970).jpg"
     },
+    "nameJa": "シュクルート",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13394,6 +13891,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:January_2008,_tarte_flamb%C3%A9e_in_Strasbourg.jpg"
     },
+    "nameJa": "タルト・フランベ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13418,6 +13916,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kougelhopf.jpg"
     },
+    "nameJa": "クーゲルホフ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13442,6 +13941,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Maultaschen_mit_Zwiebelschmelze_in_Stuttgart.jpg"
     },
+    "nameJa": "マウルタシェン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13466,6 +13966,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:K%C3%A4sesp%C3%A4tzle.jpg"
     },
+    "nameJa": "ケジェシュペツンレ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13490,6 +13991,7 @@
       "license": "CC BY-SA 2.5",
       "page": "https://commons.wikimedia.org/wiki/File:Laugenbrezel_(fcm).jpg"
     },
+    "nameJa": "ラウゲンブレッチェル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13514,6 +14016,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pie_and_peas.jpg"
     },
+    "nameJa": "ミートパイ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13538,6 +14041,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Flat_white.jpg"
     },
+    "nameJa": "フラットホワイト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13562,6 +14066,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Soup_of_Tender_Leaves_of_Jutes.jpg"
     },
+    "nameJa": "麻薏スープ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13580,6 +14085,7 @@
       "en": "Thick noodle soup, a Taichung breakfast",
       "ja": "太麺をとろみのあるスープで煮た台中の朝ごはん"
     },
+    "nameJa": "大麵羹（ダーミェンケン）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13604,6 +14110,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:PearlMilkTea-ChunShuiTang-Taichung.jpg"
     },
+    "nameJa": "パールミルクティー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13628,6 +14135,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Suncakes_in_taichung.jpg"
     },
+    "nameJa": "太陽餅（サンケーキ）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13652,6 +14160,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:16-%E5%8F%B0%E5%8D%97%E6%97%A9%E9%A4%90%E5%9C%8B%E8%8F%AF%E8%A1%97%E9%98%BF%E6%9D%91%E7%89%9B%E8%82%89%E6%B9%AF%EF%BC%8C%E5%8F%B0%E5%8D%97%E7%9C%9F%E5%A5%BD_(29484622036).jpg"
     },
+    "nameJa": "牛肉",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13676,6 +14185,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:DuSiaoYue_danzai_noodle_by_Prince_Roy_in_Tainan,_Taiwan.jpg"
     },
+    "nameJa": "担仔麺",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13700,6 +14210,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Coffin_bread_-_Tainan,_Taiwan_(2017).jpg"
     },
+    "nameJa": "棺材板（カイツァイバン）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13724,6 +14235,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kiluv%C3%B5ileib.IMG_4378.JPG"
     },
+    "nameJa": "キルヴォイルレイブ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13748,6 +14260,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kohuke_Poznan.jpg"
     },
+    "nameJa": "コフケ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13772,6 +14285,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Mulgipuder.jpg"
     },
+    "nameJa": "水気プーデル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13796,6 +14310,7 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kamadessert_i_Palmse.JPG"
     },
+    "nameJa": "カーマデザート",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13820,6 +14335,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kala%26Leib_t%C3%A4istera_rukkileib.jpg"
     },
+    "nameJa": "黒パン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13844,6 +14360,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kama.jpg"
     },
+    "nameJa": "カマ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13862,6 +14379,7 @@
       "en": "Bun filled with quark, egg and sugar",
       "ja": "コフピーム（クワルク）と卵、砂糖を詰めたパン"
     },
+    "nameJa": "水気コルフ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13886,6 +14404,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Plov_Tashkent.jpg"
     },
+    "nameJa": "フローブ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13910,6 +14429,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Uyda_tayyorlangan_somsa.jpg"
     },
+    "nameJa": "サムサ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13934,6 +14454,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B3%D0%BC%D0%B0%D0%BD.jpg"
     },
+    "nameJa": "ラグマン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -13958,6 +14479,7 @@
       "license": "CC BY-SA 2.5",
       "page": "https://commons.wikimedia.org/wiki/File:Khinkali.jpg"
     },
+    "nameJa": "ヒンカリ",
     "budgetBand": "저",
     "linkedPriceIds": [
       "TBS-FD-101"
@@ -13984,6 +14506,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Khachapuri.jpg"
     },
+    "nameJa": "下車プリ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14008,6 +14531,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Satsivi_(2).jpg"
     },
+    "nameJa": "贅沢",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14032,6 +14556,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Churchkhela,_Tbilisi_(2023).jpg"
     },
+    "nameJa": "チュルチヘラ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14056,6 +14581,7 @@
       "license": "CC BY-SA 2.5",
       "page": "https://commons.wikimedia.org/wiki/File:Bougatsa.jpg"
     },
+    "nameJa": "追加車",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14080,6 +14606,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Trigona_Panoramatos.jpg"
     },
+    "nameJa": "トリゴナパノラマトス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14104,6 +14631,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Midyeli_pilav,_traditional_Turkish_food.jpg"
     },
+    "nameJa": "ムール貝ピラフ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14128,6 +14656,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Chungmu_gimbab.jpg"
     },
+    "nameJa": "忠武キムバプ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14152,6 +14681,7 @@
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tongyeong-kkulppang_3.jpg"
     },
+    "nameJa": "蜂蜜",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14170,6 +14700,7 @@
       "en": "Sweet porridge made from dried sweet potato",
       "ja": "干しさつまいもで作る甘いお粥"
     },
+    "nameJa": "ぬいぐるみ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14194,6 +14725,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Peameal_bacon_sandwich.jpg"
     },
+    "nameJa": "高級ベーコンサンドイッチ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14218,6 +14750,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Butter_Tart_Bar.jpg"
     },
+    "nameJa": "バタータルト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14242,6 +14775,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Poutine_with_crispy_bacon_bits!_(53820118902).jpg"
     },
+    "nameJa": "プーチン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14266,6 +14800,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Haricots_tarbais_dans_un_cassoulet_gascon.jpg"
     },
+    "nameJa": "カスレ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14290,6 +14825,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Saucisse_de_Toulouse.jpg"
     },
+    "nameJa": "トゥールーズソーセージ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14314,6 +14850,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Violettes_de_Toulouse.jpg"
     },
+    "nameJa": "スミレキャンディ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14444,6 +14981,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Agnolotti_al_plin.JPG"
     },
+    "nameJa": "アニョロティ・デル・フリン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14468,6 +15006,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:2016_1128_Turin_Bicerin_02.jpg"
     },
+    "nameJa": "ビチェリン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14492,6 +15031,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Gianduiotto_e_cremino_Pernigotti.jpg"
     },
+    "nameJa": "ジャンドヨト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14516,6 +15056,7 @@
       "license": "CC0 1.0",
       "page": "https://commons.wikimedia.org/wiki/File:Perunapiirakka_in_a_finnish_supermarket.jpg"
     },
+    "nameJa": "ポテトパイ（ペルナピーラッカ）",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14534,6 +15075,7 @@
       "en": "Sweet archipelago bread topped with pickled herring",
       "ja": "甘い群島パンにニシンの酢漬けをのせた料理"
     },
+    "nameJa": "群島パンとニシン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14558,6 +15100,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Poronk%C3%A4ristys.jpg"
     },
+    "nameJa": "トナカイ肉料理",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14582,6 +15125,7 @@
       "license": "Public domain (PD-self)",
       "page": "https://commons.wikimedia.org/wiki/File:Buuz.JPG"
     },
+    "nameJa": "ブーズ",
     "budgetBand": "저",
     "linkedPriceIds": [
       "ULN-FD-101"
@@ -14608,6 +15152,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:MongolianKhuushuur.JPG"
     },
+    "nameJa": "ホショル",
     "budgetBand": "저",
     "linkedPriceIds": [
       "ULN-FD-102"
@@ -14634,6 +15179,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Tsuivan.jpg"
     },
+    "nameJa": "チョイワン",
     "budgetBand": "저",
     "linkedPriceIds": [
       "ULN-FD-103"
@@ -14660,6 +15206,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Suutei_tsai.jpg"
     },
+    "nameJa": "ステチャ",
     "budgetBand": "저",
     "linkedPriceIds": [
       "ULN-SN-102"
@@ -14686,6 +15233,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Paella_valenciana_02.jpg"
     },
+    "nameJa": "バレンシア・パエリア",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14710,6 +15258,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Vaso_de_horchata.png"
     },
+    "nameJa": "オルチャタ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14734,6 +15283,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Fartons_a_go-go._(10115304746).jpg"
     },
+    "nameJa": "パルトン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14758,6 +15308,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Salmon_dinner_(4675323331).jpg"
     },
+    "nameJa": "BCサーモン",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14782,6 +15333,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Flickr_dongkwan_124242873--Poutine.jpg"
     },
+    "nameJa": "プーチン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14806,6 +15358,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Japadog_(30376483875).jpg"
     },
+    "nameJa": "ジャパドグ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14830,6 +15383,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:BC_Roll.jpg"
     },
+    "nameJa": "BCロール",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14854,6 +15408,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Risi_e_Bisi.jpg"
     },
+    "nameJa": "リシエビシ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14878,6 +15433,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sarde_in_sa%C3%B2r.jpg"
     },
+    "nameJa": "サルデインサオール",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14902,6 +15458,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Baicoli.jpg"
     },
+    "nameJa": "バイコリー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14926,6 +15483,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Wikiraduno_Verona_ott_2023_abc9_zaletti.jpg"
     },
+    "nameJa": "ザレティ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14944,6 +15502,7 @@
       "en": "Risotto made with Amarone wine and Vialone Nano rice",
       "ja": "アマローネワインとヴィアローネ・ナノ米で作るリゾット"
     },
+    "nameJa": "アマローネ・リソト",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14968,6 +15527,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pastissada_de_caval.jpg"
     },
+    "nameJa": "パスティサダデカバル",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -14992,6 +15552,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pandoro_di_Verona.jpg"
     },
+    "nameJa": "パンドロ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15016,6 +15577,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:High_tea_at_the_Empress_Hotel.jpg"
     },
+    "nameJa": "アフタヌーンティー",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15040,6 +15602,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Baked_Whole_Dungeness_Crab_(13328993305).jpg"
     },
+    "nameJa": "ダンジャーニスカニ",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15064,6 +15627,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Gluten_Free_fish_and_chips_(7146612767).jpg"
     },
+    "nameJa": "フィッシュ＆チップス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15088,6 +15652,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Wiener_Schnitzel_in_Wien.JPG"
     },
+    "nameJa": "ビーナーシュニッチェル",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15112,6 +15677,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Tafelspitz_of_veal,_Vienna.jpg"
     },
+    "nameJa": "ターフェルシュピッツ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15136,6 +15702,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Classic_Vienna-style_beef_goulash.jpg"
     },
+    "nameJa": "ジャフト・グラッシュ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15160,6 +15727,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Apfelstrudel.jpg"
     },
+    "nameJa": "アペルシュトゥルデル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15184,6 +15752,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Pierogi_in_Warsaw,_2019.jpg"
     },
+    "nameJa": "ピエロギ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15208,6 +15777,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Food_of_Poland_-_żurek_soup_served_in_bread.jpg"
     },
+    "nameJa": "ジュレク",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15232,6 +15802,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Paczki.jpg"
     },
+    "nameJa": "ツンチキ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15256,6 +15827,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Chili_half_smoke_Bens.jpg"
     },
+    "nameJa": "ハーフスモーク",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15280,6 +15852,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Chicken_wings_and_mumbo_sauce.jpg"
     },
+    "nameJa": "ムンボソースチキン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15304,6 +15877,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Maryland_blue_crabs.jpg"
     },
+    "nameJa": "チェサピークブルーラップ",
     "budgetBand": "고",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15328,6 +15902,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Flat_white.jpg"
     },
+    "nameJa": "フラットホワイト",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15352,6 +15927,7 @@
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Cheese_scones.jpg"
     },
+    "nameJa": "チーズスコーン",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15376,6 +15952,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_-_Wellington,_New_Zealand.jpg"
     },
+    "nameJa": "フィッシュ＆チップス",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15400,6 +15977,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Perogies_(3009985278).jpg"
     },
+    "nameJa": "疲労",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15424,6 +16002,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Farmersausage.jpg"
     },
+    "nameJa": "ファーマーズソーセージ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15448,6 +16027,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Smoked_goldeye.jpg"
     },
+    "nameJa": "スモークゴールドアイ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15472,6 +16052,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Rotary_Korean_Traditional_Set_Menu.jpg"
     },
+    "nameJa": "ケジャン定食",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15496,6 +16077,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Gat-gimchi.jpg"
     },
+    "nameJa": "新鮮なキムチ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15520,6 +16102,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-_flat_fish_hoe(sashimi)_Yeosu_2015-08-13.jpg"
     },
+    "nameJa": "西大会",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15544,6 +16127,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Fat_Rascal_cookies.jpg"
     },
+    "nameJa": "ヨークシャーパットラスカル",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15568,6 +16152,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Scones_and_tea.jpg"
     },
+    "nameJa": "アフタヌーンティー",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15592,6 +16177,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:YorkshirePudding.jpg"
     },
+    "nameJa": "ヨークシャープディング",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15616,6 +16202,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:%C5%A0trukli_iz_Okrugljaka.jpg"
     },
+    "nameJa": "シュトルクリー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15640,6 +16227,7 @@
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Zagrebacki_odrezak.jpg"
     },
+    "nameJa": "ザグレバチキ・オードレザーク",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15658,6 +16246,7 @@
       "en": "Roast turkey with thin baked dough sheets (mlinci)",
       "ja": "ローストターキーに薄い生地（ムリンツィ）を添えた料理"
     },
+    "nameJa": "プリチャス・ムリンチマ",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15682,6 +16271,7 @@
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:China_WP_20160813_007_%2828643522724%29.jpg"
     },
+    "nameJa": "土家三下鍋",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15700,6 +16290,7 @@
       "en": "Tujia dish of loach cooked with tofu",
       "ja": "豆腐にドジョウを入れて煮たトゥチャ族料理"
     },
+    "nameJa": "ドジョウの豆腐鍋",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15718,6 +16309,7 @@
       "en": "Festive pork belly boiled, fried then steamed",
       "ja": "茹でて揚げてから蒸した祝いの豚バラ"
     },
+    "nameJa": "トガシク蒸しサムギョプサル",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15742,6 +16334,7 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrcher_Geschnetzeltes_at_Zur_rote_Buech.jpg"
     },
+    "nameJa": "チューリッヒ式子牛のクリーム炒め",
     "budgetBand": "중",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15766,6 +16359,7 @@
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Birchermuesli_TLodico.jpg"
     },
+    "nameJa": "ビルハームズリー",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",
@@ -15790,6 +16384,7 @@
       "license": "Public domain",
       "page": "https://commons.wikimedia.org/wiki/File:Luxemburgerli_zurich_Sprungli.JPG"
     },
+    "nameJa": "ルクセンブルゲルリ",
     "budgetBand": "저",
     "linkedPriceIds": [],
     "priceStatus": "대기",

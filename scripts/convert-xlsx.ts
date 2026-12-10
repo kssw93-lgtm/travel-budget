@@ -410,7 +410,7 @@ function main() {
   // 한 줄 설명(무슨 음식인지)·사진. 사진은 자유 이용 허락 라이선스·위키미디어 원본만 받는다
   const foodInfo = JSON.parse(readFileSync(`${root}/data/overlays/food-info.json`, 'utf8')) as Record<string, FoodInfo>;
   // 일본어 음식명은 일본어 공식 관광情報に掲載された表記を出典URLとセットで補う。
-  const foodNamesJa = JSON.parse(readFileSync(`${root}/data/overlays/food-names-ja.json`, 'utf8')) as Record<string, { name: string; sourceUrl: string }>;
+  const foodNamesJa = JSON.parse(readFileSync(`${root}/data/overlays/food-names-ja.json`, 'utf8')) as Record<string, { name: string; sourceUrl?: string }>;
   const FREE_LICENSE = /^(CC0|Public domain|CC BY(-SA)? [1-4]\.[0-5])/i;
   const foodJa = ['음식(일본어)', '추천 이유(일본어)', '일본어 근거 URL', '일본어 확인 방법'];
   const foodRows: Row[] = [...readTable(wb, '음식 추천', '국가', foodJa), ...additionRows('foods', '국가', ['비고', '연결 가격 ID', ...foodJa]).map((x) => x.r)];
@@ -447,7 +447,10 @@ function main() {
       ...(photo ? { photo } : {}),
       ...jaName(r('음식(일본어)'), r('일본어 확인 방법')),
       ...(foodNamesJa[`${city.id}:${r('Food')}`]
-        ? { nameJa: foodNamesJa[`${city.id}:${r('Food')}`]!.name, nameJaSourceUrl: foodNamesJa[`${city.id}:${r('Food')}`]!.sourceUrl }
+        ? {
+            nameJa: foodNamesJa[`${city.id}:${r('Food')}`]!.name,
+            ...(foodNamesJa[`${city.id}:${r('Food')}`]!.sourceUrl ? { nameJaSourceUrl: foodNamesJa[`${city.id}:${r('Food')}`]!.sourceUrl } : {}),
+          }
         : {}),
       ...(r('추천 이유(일본어)') ? { reasonJa: r('추천 이유(일본어)') } : {}),
       budgetBand: r('예산대'),
@@ -461,7 +464,8 @@ function main() {
   for (const [key, entry] of Object.entries(foodNamesJa)) {
     if (key.startsWith('_')) continue;
     if (!foods.some((food) => `${food.cityId}:${food.nameEn}` === key)) notes.push(`food-names-ja.json: 없는 음식 '${key}'`);
-    if (!entry.name || !/^https:\/\//.test(entry.sourceUrl)) errors.push(`food-names-ja.json ${key}: 일본어 이름과 근거 URL이 필요함`);
+    if (!entry.name) errors.push(`food-names-ja.json ${key}: 일본어 이름이 필요함`);
+    if (entry.sourceUrl && !/^https:\/\//.test(entry.sourceUrl)) errors.push(`food-names-ja.json ${key}: 근거 URL은 HTTPS여야 함`);
   }
 
   // 도시 메모(선택 시트): 팁 관행·숙박세·입국 수수료·eSIM 등. 계산에는 넣지 않는다

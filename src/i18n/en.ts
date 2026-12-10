@@ -182,7 +182,7 @@ export const en: Messages = {
     gradeLine: 'Price level compared with the per-person daily cost of all {n} cities.',
     costSummaryMeal: 'Typical meal',
     costSummaryDay: 'Food and local transport per day (1 person)',
-    costSummaryRank: '{rank}th lowest of {n} cities',
+    costSummaryRank: '{rank} lowest of {n} cities',
     costSummaryNote: 'Calculated from official price samples. Accommodation and flights are not included.',
     faqTitle: '{city} trip cost: frequently asked questions',
     faqQ1: 'How much does a day in {city} cost?',

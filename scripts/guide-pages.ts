@@ -26,6 +26,8 @@ import { en } from '../src/i18n/en';
 import { ja } from '../src/i18n/ja';
 import { ko } from '../src/i18n/ko';
 import { localizeUnit } from '../src/i18n/unit';
+import { sourceLabel } from '../src/i18n/source';
+import { fixEnPlural, ordinal } from '../src/i18n/display';
 import { CITY_JA, COUNTRY_JA } from '../src/i18n/places';
 import { allCities } from '../src/data/catalog';
 import { escapeHtml as e, type PageMeta } from './site-files';
@@ -136,7 +138,7 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
     .join('');
   const airportFares = airportFareRows(city.id, d.extras)
     .filter((fare) => (!fare.validFrom || fare.validFrom <= d.refDate) && (!fare.validTo || fare.validTo >= d.refDate))
-    .map((fare) => `<tr><th scope="row">${e(pick(lang, fare.nameKo, fare.nameEn, fare.nameJa))}</th><td>${e(range(fare, fare.currency))}</td><td>${e(localizeUnit(lang, fare.unit))}</td><td><a href="${e(fare.sourceUrl)}" target="_blank" rel="noopener noreferrer">${e(fare.sourceName)}</a> <small>${e(fare.checkedAt)}</small></td></tr>`)
+    .map((fare) => `<tr><th scope="row">${e(pick(lang, fare.nameKo, fare.nameEn, fare.nameJa))}</th><td>${e(range(fare, fare.currency))}</td><td>${e(localizeUnit(lang, fare.unit))}</td><td><a href="${e(fare.sourceUrl)}" target="_blank" rel="noopener noreferrer">${e(sourceLabel(lang, fare.sourceName, fare.sourceUrl))}</a> <small>${e(fare.checkedAt)}</small></td></tr>`)
     .join('');
   const airportFareTable = airportFares || taxiRows
     ? `<h3>${e(t.airportFareTitle)}</h3><p>${e(t.airportFareLead)}</p><table><thead><tr><th>${e(t.airportFareRoute)}</th><th>${e(t.airportFarePrice)}</th><th>${e(t.airportFareUnit)}</th><th>${e(t.airportFareSource)}</th></tr></thead><tbody>${airportFares}${taxiRows}</tbody></table>`
@@ -204,7 +206,7 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
   const calcBase = `${localizedPagePath('/', lang)}?lang=${lang}`;
   const cta = `        <p><a href="${calcBase}&amp;city=${e(city.id)}${days ? `&amp;nights=${days.nights}` : ''}">${e(ctaText)}</a></p>`;
   const presetNights = days?.nights ?? 3;
-  const quickStart = `<section class="guide-quickstart" aria-labelledby="guide-quickstart-title"><h2 id="guide-quickstart-title">${e(t.quickStartTitle)}</h2><p>${e(fill(t.quickStartLead, { nights: presetNights, days: presetNights + 1 }))}</p><div class="guide-quickstart-links"><a href="${calcBase}&amp;city=${e(city.id)}&amp;nights=${presetNights}&amp;adults=2&amp;children=0&amp;style=standard">${e(fill(t.quickStartCouple, { nights: presetNights, days: presetNights + 1 }))}</a><a href="${calcBase}&amp;city=${e(city.id)}&amp;nights=${presetNights}&amp;adults=2&amp;children=1&amp;style=standard">${e(fill(t.quickStartFamily, { nights: presetNights, days: presetNights + 1 }))}</a></div></section>`;
+  const quickStart = `<section class="guide-quickstart" aria-labelledby="guide-quickstart-title"><h2 id="guide-quickstart-title">${e(t.quickStartTitle)}</h2><p>${e(fill(t.quickStartLead, { nights: presetNights, days: presetNights + 1 }))}</p><div class="guide-quickstart-links"><a href="${calcBase}&amp;city=${e(city.id)}&amp;nights=${presetNights}&amp;adults=2&amp;children=0&amp;style=standard">${e(fixEnPlural(lang, fill(t.quickStartCouple, { nights: presetNights, days: presetNights + 1 })))}</a><a href="${calcBase}&amp;city=${e(city.id)}&amp;nights=${presetNights}&amp;adults=2&amp;children=1&amp;style=standard">${e(fixEnPlural(lang, fill(t.quickStartFamily, { nights: presetNights, days: presetNights + 1 })))}</a></div></section>`;
   const attractions = g.attractions
     .map((o) => {
       const x = o.adult.sample;
@@ -224,7 +226,7 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
         .join('')
     : '';
   const localPriceExamples = g.priceExamples
-    .map(({ kind, samples, range: observedRange }) => `<tbody>${samples.length > 1 ? `<tr><th scope="row">${e(t.localPriceKinds[kind] ?? '')}</th><td>${e(fill(t.localPriceObservedCount, { count: samples.length }))}</td><td>${e(range(observedRange, city.currency))}</td><td colspan="2"></td></tr>` : ''}${samples.map((sample) => `<tr><td>${samples.length === 1 ? e(t.localPriceKinds[kind] ?? '') : ''}</td><th scope="row">${e(pick(lang, sample.nameKo, sample.nameEn, sample.nameJa))} <small>(${e(localizeUnit(lang, sample.unit))})</small></th><td>${e(range(sample, sample.currency))}</td><td>${e(priceExampleCity(sample.cityId))}</td><td>${e(sample.sourceName)} <small>${e(sample.checkedAt)}</small></td></tr>`).join('')}</tbody>`)
+    .map(({ kind, samples, range: observedRange }) => `<tbody>${samples.length > 1 ? `<tr><th scope="row">${e(t.localPriceKinds[kind] ?? '')}</th><td>${e(fill(t.localPriceObservedCount, { count: samples.length }))}</td><td>${e(range(observedRange, city.currency))}</td><td colspan="2"></td></tr>` : ''}${samples.map((sample) => `<tr><td>${samples.length === 1 ? e(t.localPriceKinds[kind] ?? '') : ''}</td><th scope="row">${e(pick(lang, sample.nameKo, sample.nameEn, sample.nameJa))} <small>(${e(localizeUnit(lang, sample.unit, sample.category === 'attraction' ? 'attraction' : sample.category === 'transport' ? 'transport' : 'food'))})</small></th><td>${e(range(sample, sample.currency))}</td><td>${e(priceExampleCity(sample.cityId))}</td><td>${e(sourceLabel(lang, sample.sourceName, sample.sourceUrl))} <small>${e(sample.checkedAt)}</small></td></tr>`).join('')}</tbody>`)
     .join('');
   const localPrices = localPriceExamples
     ? `<h2>${e(fill(t.localPricesTitle, { city: name }))}</h2><p>${e(t.localPricesLead)}</p><table><thead><tr><th>${e(t.localPriceType)}</th><th>${e(t.localPriceItem)}</th><th>${e(t.localPrice)}</th><th>${e(t.localPriceOrigin)}</th><th>${e(t.localPriceSource)}</th></tr></thead>${localPriceExamples}</table>`
@@ -239,7 +241,7 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
   const scenarioRows = g.scenarios
     .filter((x) => x.total)
     .map((x) => {
-      const label = x.nights === 0 ? t.scenarioOneDay : fill(t.scenarioNights, { nights: x.nights, days: x.days });
+      const label = x.nights === 0 ? t.scenarioOneDay : fixEnPlural(lang, fill(t.scenarioNights, { nights: x.nights, days: x.days }));
       const perDay = x.total ? range({ min: x.total.min / x.days, max: x.total.max / x.days }, cur) : '';
       return `<tr><th scope="row">${e(label)}</th><td>${e(MSG[lang].styles[x.style].name)}</td><td>${e(range(x.total!, cur))}</td><td>${e(perDay)}</td></tr>`;
     })
@@ -252,7 +254,7 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
   const summaryParts = [
     gradeRow?.meal != null ? `${t.costSummaryMeal} ${money(gradeRow.meal, cur)}` : '',
     summaryStd?.perDay ? `${t.costSummaryDay} ${range(summaryStd.perDay, cur)}` : '',
-    gradeRow?.rankUsd ? fill(t.costSummaryRank, { n: gradeRow.countUsd ?? 0, rank: gradeRow.rankUsd }) : '',
+    gradeRow?.rankUsd ? fill(t.costSummaryRank, { n: gradeRow.countUsd ?? 0, rank: lang === 'en' ? ordinal(gradeRow.rankUsd) : gradeRow.rankUsd }) : '',
   ].filter(Boolean);
   const costSummary = summaryParts.length
     ? `<p class="cost-summary">${e(summaryParts.join(' · '))}</p><p class="hint">${e(t.costSummaryNote)}</p>`

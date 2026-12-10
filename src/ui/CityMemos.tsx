@@ -1,5 +1,6 @@
 import type { City, CityMemo } from '../core/types';
 import { fmt, useI18n } from '../i18n';
+import { sourceLabel } from '../i18n/source';
 import { ExternalLink } from './ExternalLink';
 import { cityName } from './TripForm';
 
@@ -30,7 +31,7 @@ export function CityMemos({ city, memos }: { city: City; memos: CityMemo[] }) {
                 {r.unit && (lang === 'ko' || !/[가-힣]/.test(r.unit)) ? ` ${r.unit}` : ''}
               </td>
               <td data-label={m.source}>
-                <ExternalLink href={r.sourceUrl}>{r.sourceName || new URL(r.sourceUrl).hostname}</ExternalLink>{' '}
+                <ExternalLink href={r.sourceUrl}>{sourceLabel(lang, r.sourceName, r.sourceUrl) || new URL(r.sourceUrl).hostname}</ExternalLink>{' '}
                 <small className="muted">{r.checkedAt}</small>
               </td>
             </tr>

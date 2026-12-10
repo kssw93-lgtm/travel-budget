@@ -28,6 +28,7 @@ const pages = [
   ['개인정보처리방침(영어)', '/privacy?lang=en'],
   ['도시별 경비 비교(일본어)', '/compare?lang=ja'],
   ['계산 방법', '/how-it-works?lang=ko'],
+  ['계산기(첫 화면·도시 선택 전)', '/?lang=en'],
 ] as const;
 
 for (const [name, url] of pages) {

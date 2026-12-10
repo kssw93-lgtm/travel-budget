@@ -4,6 +4,7 @@ import { CATEGORIES, MODEL, minSamplesForCategory } from '../core/model-config';
 import { formatMoney, isSupported } from '../core/money';
 import type { Category, CategoryEstimate, City, CityMemo, Estimate, ExtraSample, PriceSample, Range, TripInput, Warning } from '../core/types';
 import { fmt, localName, useI18n, type Lang } from '../i18n';
+import { sourceLabel } from '../i18n/source';
 import { AdSlot } from './AdSlot';
 import { CategoryDetail } from './CategoryDetail';
 import { convertRange, RangeText } from './money';
@@ -310,7 +311,7 @@ export function ResultView({ estimate: e, trip, city, display, rates, samples, e
               {est.sources.length > 0 ? (
                 <p>
                   {t.result.sources}:{' '}
-                  {numberedSources(est.sources).map((s, i) => (
+                  {numberedSources(est.sources.map((s) => ({ ...s, name: sourceLabel(lang, s.name, s.url) }))).map((s, i) => (
                     <span key={s.url + i}>
                       {i > 0 && ', '}
                       <ExternalLink href={s.url}>{s.label}</ExternalLink>
@@ -335,7 +336,7 @@ export function ResultView({ estimate: e, trip, city, display, rates, samples, e
             {e.extras.map((x) => (
               <li key={x.id}>
                 <strong>{x.kind === 'airport' ? t.extras.rowAirport : t.extras.rowRental}</strong> · {localName(lang, x.nameKo, x.nameEn, x.nameJa)} ·{' '}
-                <ExternalLink href={x.sourceUrl}>{x.sourceName}</ExternalLink> · {fmt(t.extras.checked, { date: x.checkedAt })}
+                <ExternalLink href={x.sourceUrl}>{sourceLabel(lang, x.sourceName, x.sourceUrl)}</ExternalLink> · {fmt(t.extras.checked, { date: x.checkedAt })}
                 {x.variable ? ` · ${t.extras.variable}` : ''}
                 {x.kind === 'airport' && trip.children > 0 && !x.childPrice ? ` · ${t.extras.noChild}` : ''}
               </li>

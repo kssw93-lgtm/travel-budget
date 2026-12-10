@@ -68,9 +68,22 @@ const LABELS: Record<Lang, Array<[RegExp, string]>> = {
   ],
 };
 
-/** Localize the Korean source unit while preserving its numbers, sizes, and fare conditions. */
-export function localizeUnit(lang: Lang, unit: string): string {
+/**
+ * 화면에 쓰는 가격 단위. `kind` 는 표본 종류라, 같은 "1인 1회"라도 식사면 "1 serving",
+ * 관광지면 "1 admission" 처럼 뜻이 맞게 옮긴다(교통은 기본값인 ride).
+ */
+export function localizeUnit(lang: Lang, unit: string, kind?: 'food' | 'attraction' | 'transport'): string {
   if (lang === 'ko') return unit;
+  if (lang === 'en' && kind) {
+    const words: Record<string, string> =
+      kind === 'food'
+        ? { '성인 1인 1회': '1 adult, 1 serving', '아동 1인 1회': '1 child, 1 serving', '1인 1회': '1 person, 1 serving', '1회': '1 serving' }
+        : kind === 'attraction'
+          ? { '성인 1인 1회': '1 adult, 1 admission', '아동 1인 1회': '1 child, 1 admission', '1인 1회': '1 person, 1 admission', '1회': '1 admission' }
+          : {};
+    const fixed = words[unit.trim()];
+    if (fixed) return fixed;
+  }
   let localized = LABELS[lang].reduce((value, [pattern, replacement]) => value.replace(pattern, replacement), unit)
     .replace(/\s*\/\s*(?=\D)/g, ' / ')
     .replace(/\s+/g, ' ')

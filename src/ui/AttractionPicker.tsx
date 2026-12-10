@@ -1,6 +1,7 @@
 import { attractionOptions } from '../core/attractions';
 import type { City, PriceSample, Range } from '../core/types';
 import { fmt, localName, useI18n } from '../i18n';
+import { sourceLabel } from '../i18n/source';
 import { ExternalLink } from './ExternalLink';
 import { formatMoney } from '../core/money';
 import { convertRange, RangeText } from './money';
@@ -107,7 +108,7 @@ export function AttractionPicker({ city, samples, selected, onChange, display, r
                   )}
                   <div className="attr-meta muted">
                     {flags.length > 0 && <span className="badge">{flags.join(' · ')}</span>}{' '}
-                    <ExternalLink href={s.sourceUrl}>{s.sourceName}</ExternalLink> · {fmt(t.attractions.checked, { date: s.checkedAt })}
+                    <ExternalLink href={s.sourceUrl}>{sourceLabel(lang, s.sourceName, s.sourceUrl)}</ExternalLink> · {fmt(t.attractions.checked, { date: s.checkedAt })}
                   </div>
                 </li>
               );

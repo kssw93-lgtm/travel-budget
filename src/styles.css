@@ -98,7 +98,10 @@ table { border-collapse: collapse; width: 100%; font-size: .93rem; }
 th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th small { display: block; font-weight: 400; color: var(--muted); }
 td.insufficient, .insufficient { color: var(--err); }
-.table-wrap { overflow-x: auto; }
+/* position: relative makes this the containing block, so absolutely positioned helpers inside
+   (e.g. .sr-only window labels in table links) are clipped by the scroll area instead of
+   stretching the whole document into horizontal scroll on phones. */
+.table-wrap { overflow-x: auto; position: relative; }
 .table-wrap:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
 .quality details { border-top: 1px solid var(--line); padding: 8px 0; } .quality p { margin: .3rem 0; font-size: .92rem; } .warnings { margin: .3rem 0; padding-left: 1.2rem; font-size: .9rem; color: var(--muted); }
 .food-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 12px; }

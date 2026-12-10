@@ -7,6 +7,8 @@ import { localizedPagePath } from '../core/site-url';
 import type { City, PriceSample } from '../core/types';
 import { allCities, cities, dataDate, extras, foods, memos, samples } from '../data';
 import { localizeUnit } from '../i18n/unit';
+import { sourceLabel } from '../i18n/source';
+import { fixEnPlural, ordinal } from '../i18n/display';
 import { CITY_GUIDES, type Localized } from '../data/city-guides';
 import { CITY_SEASON_EVENTS } from '../data/city-season-events';
 import { CITY_INTROS } from '../data/city-intros';
@@ -401,10 +403,10 @@ function LocalPriceExamples({ guide }: { guide: CityGuideData }) {
               {examples.map((sample) => (
                 <tr key={sample.id}>
                   <td data-label={g.localPriceType}>{examples.length === 1 ? g.localPriceKinds[kind] : ''}</td>
-                  <th scope="row">{localName(lang, sample.nameKo, sample.nameEn, sample.nameJa)} <small className="muted">({localizeUnit(lang, sample.unit)})</small></th>
+                  <th scope="row">{localName(lang, sample.nameKo, sample.nameEn, sample.nameJa)} <small className="muted">({localizeUnit(lang, sample.unit, sample.category === 'attraction' ? 'attraction' : sample.category === 'transport' ? 'transport' : 'food')})</small></th>
                   <td data-label={g.localPrice}><RangeText range={{ min: sample.min, max: sample.max }} currency={sample.currency} /></td>
                   <td data-label={g.localPriceOrigin}>{sourceCityName(sample.cityId)}</td>
-                  <td data-label={g.localPriceSource}>{sample.sourceName} <small className="muted">{sample.checkedAt}</small></td>
+                  <td data-label={g.localPriceSource}>{sourceLabel(lang, sample.sourceName, sample.sourceUrl)} <small className="muted">{sample.checkedAt}</small></td>
                 </tr>
               ))}
             </tbody>
@@ -442,7 +444,7 @@ function DailyBudget({ guide, display, rates }: { guide: CityGuideData; display:
   const summary = [
     meal ? `${g.costSummaryMeal} ${formatMoney(meal.median, guide.city.currency, lang)}` : '',
     standard?.perDay ? `${g.costSummaryDay} ${rangeText(standard.perDay, guide.city.currency, lang)}` : '',
-    rank ? fmt(g.costSummaryRank, { n: rank.count, rank: rank.rank }) : '',
+    rank ? fmt(g.costSummaryRank, { n: rank.count, rank: lang === 'en' ? ordinal(rank.rank) : rank.rank }) : '',
   ].filter(Boolean);
   return (
     <section id="daily-budget" className="card" aria-labelledby="guide-daily-budget-title" data-testid="guide-daily-budget">
@@ -522,7 +524,7 @@ function AttractionTable({ guide, display, rates }: { guide: ReturnType<typeof c
                   <td data-label={g.adult}>{price(s, o.adult.fromPrice, o.variable)}</td>
                   {hasChild && <td data-label={g.child}>{o.child ? price(o.child.sample, o.child.fromPrice) : <span className="muted">—</span>}</td>}
                   <td data-label={g.source}>
-                    <ExternalLink href={s.sourceUrl}>{s.sourceName}</ExternalLink> <small className="muted">{s.checkedAt}</small>
+                    <ExternalLink href={s.sourceUrl}>{sourceLabel(lang, s.sourceName, s.sourceUrl)}</ExternalLink> <small className="muted">{s.checkedAt}</small>
                   </td>
                 </tr>
               );
@@ -557,7 +559,7 @@ function TripScenarios({ guide }: { guide: ReturnType<typeof cityGuide> }) {
         <tbody>
           {rows.map((x) => (
             <tr key={`${x.nights}-${x.style}`}>
-              <th scope="row">{x.nights === 0 ? g.scenarioOneDay : fmt(g.scenarioNights, { nights: x.nights, days: x.days })}</th>
+              <th scope="row">{x.nights === 0 ? g.scenarioOneDay : fixEnPlural(lang, fmt(g.scenarioNights, { nights: x.nights, days: x.days }))}</th>
               <td data-label={g.scenarioColStyle}>{t.styles[x.style].name}</td>
               <td data-label={g.scenarioColTotal}>
                 <RangeText range={x.total!} currency={guide.city.currency} />
@@ -692,8 +694,8 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
           <h2 id="guide-quickstart-title">{g.quickStartTitle}</h2>
           <p>{fmt(g.quickStartLead, { nights: presetNights, days: presetNights + 1 })}</p>
           <div className="guide-quickstart-links">
-            <InternalLink to={coupleCalc} go={go}>{fmt(g.quickStartCouple, { nights: presetNights, days: presetNights + 1 })}</InternalLink>
-            <InternalLink to={familyCalc} go={go}>{fmt(g.quickStartFamily, { nights: presetNights, days: presetNights + 1 })}</InternalLink>
+            <InternalLink to={coupleCalc} go={go}>{fixEnPlural(lang, fmt(g.quickStartCouple, { nights: presetNights, days: presetNights + 1 }))}</InternalLink>
+            <InternalLink to={familyCalc} go={go}>{fixEnPlural(lang, fmt(g.quickStartFamily, { nights: presetNights, days: presetNights + 1 }))}</InternalLink>
           </div>
         </section>
         <p className="guide-links" data-testid="guide-cost-compare">

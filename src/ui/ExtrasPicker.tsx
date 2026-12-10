@@ -2,6 +2,7 @@ import { extraOptions, type ExtraOption } from '../core/extras';
 import { MODEL } from '../core/model-config';
 import type { City, ExtraSample, Range } from '../core/types';
 import { fmt, localName, useI18n } from '../i18n';
+import { sourceLabel } from '../i18n/source';
 import { ExternalLink } from './ExternalLink';
 import { PartnerLink } from './PartnerLink';
 import type { FieldError, FormState } from './form';
@@ -78,7 +79,7 @@ export function ExtrasPicker({ city, extras, form, onChange, display, rates, nig
           )}
         </div>
         <div className="attr-meta muted">
-          {o.variable && <span className="badge">{x.variable}</span>} <ExternalLink href={s.sourceUrl}>{s.sourceName}</ExternalLink> · {fmt(x.checked, { date: s.checkedAt })}
+          {o.variable && <span className="badge">{x.variable}</span>} <ExternalLink href={s.sourceUrl}>{sourceLabel(lang, s.sourceName, s.sourceUrl)}</ExternalLink> · {fmt(x.checked, { date: s.checkedAt })}
         </div>
       </li>
     );

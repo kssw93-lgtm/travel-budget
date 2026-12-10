@@ -15,6 +15,15 @@ describe('영어·일본어 가격 단위', () => {
     expect(localizeUnit('ja', '작은 병 1병')).toBe('小瓶1本');
   });
 
+  it('식사·관광지 표본의 "1인 1회"는 ride 가 아니라 그 항목에 맞는 단위로 옮긴다', () => {
+    expect(localizeUnit('en', '성인 1인 1회', 'food')).toBe('1 adult, 1 serving');
+    expect(localizeUnit('en', '1인 1회', 'food')).toBe('1 person, 1 serving');
+    expect(localizeUnit('en', '성인 1인 1회', 'attraction')).toBe('1 adult, 1 admission');
+    expect(localizeUnit('en', '성인 1인 1회', 'transport')).toBe('1 adult, 1 ride');
+    expect(localizeUnit('en', '성인 1인 1회')).toBe('1 adult, 1 ride');
+    expect(localizeUnit('ja', '성인 1인 1회', 'food')).toBe('大人1人1回');
+  });
+
   it('현재 가격 표본의 모든 단위에서 한국어 잔여와 깨진 괄호가 없다', () => {
     const units = [...new Set(samples.map((sample) => sample.unit))];
     for (const unit of units) {

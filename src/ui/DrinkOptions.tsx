@@ -4,6 +4,7 @@ import { MODEL } from '../core/model-config';
 import type { City, PriceSample } from '../core/types';
 import { fmt, localName, useI18n } from '../i18n';
 import { localizeUnit } from '../i18n/unit';
+import { sourceLabel } from '../i18n/source';
 import { PLAN_LIMITS, type FieldError, type FormState, type MustEatInput } from './form';
 import { RangeText } from './money';
 
@@ -78,7 +79,7 @@ export function DrinkOptions({ city, samples, form, onChange, errors }: Props) {
                       />
                       {s ? (
                         <p className="hint">
-                          {p.priceAuto} <RangeText range={{ min: s.min, max: s.max }} currency={s.currency} /> · {localizeUnit(lang, s.unit)} · {s.sourceName}
+                          {p.priceAuto} <RangeText range={{ min: s.min, max: s.max }} currency={s.currency} /> · {localizeUnit(lang, s.unit)} · {sourceLabel(lang, s.sourceName, s.sourceUrl)}
                         </p>
                       ) : (
                         missing && (

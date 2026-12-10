@@ -55,7 +55,7 @@ export function HomeReference() {
           <p>{fmt(t.home.tripExampleLead, { nights: example.nights, days: example.days, adults: example.adults, date: example.priceDate })}</p>
           <div className="table-wrap">
             <table>
-              <caption className="sr-only">{t.home.tripExampleTitle}</caption>
+              <caption className="sr-only">{fmt(t.home.tripExampleTitle, { city: example.cityName[lang] })}</caption>
               <thead><tr><th scope="col">{t.home.tripExampleItem}</th><th scope="col">{t.home.tripExampleAmount}</th></tr></thead>
               <tbody>
                 <tr><th scope="row">{t.home.tripExampleFood}</th><td>{moneyRange(example.food, example.currency, locale)}</td></tr>

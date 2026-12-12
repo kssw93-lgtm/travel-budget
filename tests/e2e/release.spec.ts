@@ -30,6 +30,8 @@ test.describe('접근성(axe, WCAG 2.1 AA)', () => {
   test('키보드만으로 입력·스타일 선택·언어 전환이 가능하고 포커스가 보인다', async ({ page }) => {
     await mockRates(page);
     await page.goto('/');
+    // 화면(React)이 붙은 뒤에 Tab 을 눌러야 첫 초점이 건너뛰기 링크로 간다(그 전에는 정적 HTML 만 있다)
+    await page.getByRole('link', { name: '본문으로 건너뛰기' }).waitFor({ state: 'attached' });
     await page.keyboard.press('Tab');
     await expect(page.getByRole('link', { name: '본문으로 건너뛰기' })).toBeFocused();
     await page.locator('input[name="style"][value="standard"]').focus();

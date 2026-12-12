@@ -6,8 +6,11 @@ type CitySeoCopy = { title: string; description: string };
 export const CITY_SEO_COPY: Record<string, Partial<Record<Lang, CitySeoCopy>>> = {
   'kota-kinabalu': {
     ko: {
-      title: '{city} 물가·여행 경비 | 식비·교통·관광지 가격',
-      description: '{city}의 식사·커피·대중교통·관광지 입장료 사례와 1일 현지 경비를 확인하세요. 공항 이동, 섬 투어 부두, 사바주 버스터미널별 목적지도 살펴볼 수 있습니다.',
+      // 검색 결과에서 바로 금액이 보이도록 1일·일정 총액을 앞에 둔다(숙박·항공 제외 기준을 함께 적는다).
+      // 금액은 data/rates·가격 표본으로 계산한 값이므로, 표본이 크게 바뀌면 tests/build/guide-seo-copy.test.ts 가 알린다.
+      title: '{city} 물가 | 숙박·항공 빼고 3박 4일 약 23만원',
+      description:
+        '{city} 물가를 공식 메뉴·요금표로 계산했습니다. 1인 1일 식비·교통 5만8천~6만원, 3박 4일 약 23만~24만원(숙박·항공 제외). 툰쿠 압둘 라만 해양공원 8,000원, 키나발루 공원 16,000원 등 입장료와 환전·팁·공항 이동 방법까지 정리했습니다.',
     },
     en: {
       title: '{city} Travel Costs | Food, Transport & Attractions',
@@ -68,8 +71,10 @@ export const CITY_SEO_COPY: Record<string, Partial<Record<Lang, CitySeoCopy>>> =
   },
   ulaanbaatar: {
     ko: {
-      title: '{city} 여행 경비 | 몽골 5박 6일·겨울 여행 예산',
-      description: '{city} 여행의 식사·교통·관광 비용 사례를 살펴보고 여행 기간과 인원에 맞춰 현지 경비를 계산하세요. 겨울 방문 팁도 확인할 수 있습니다.',
+      // '몽골 여행 비용' 검색어를 제목 앞에 그대로 두고, 일정 총액을 바로 보여 준다.
+      title: '몽골 여행 비용 | {city} 5박 6일 약 33만원·겨울 여행 팁',
+      description:
+        '{city} 여행 비용을 공식 메뉴·시내버스 요금표로 계산했습니다. 1인 1일 식비·교통 5만4천~5만8천원, 5박 6일 약 33만~35만원(숙박·항공·투어 제외). 시내버스 370원, 칭기즈칸 박물관 11,000원, 겨울 복장과 나담 축제 시기까지 함께 확인하세요.',
     },
     en: {
       title: '{city} Travel Costs | Daily Budget & Winter Tips',

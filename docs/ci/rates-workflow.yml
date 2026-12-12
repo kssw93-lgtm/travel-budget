@@ -1,0 +1,75 @@
+name: Rates
+
+# 매일 08:30 KST(ECB 는 전 영업일 16:00 CET 고시)에 공식 환율표(data/rates/rates-current.json)를 다시 만든다.
+# 값이 바뀌면 lint·typecheck·test·build 를 통과한 뒤 main 에 커밋하고, Cloudflare Workers Builds 가 자동 배포한다.
+# GITHUB_TOKEN 으로 만든 push 는 다른 워크플로(CI)를 다시 돌리지 않으므로 검사는 여기서 직접 돌린다.
+on:
+  schedule:
+    - cron: '30 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rates
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CI: 'true'
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      # ECB 일일 XML + ECB 미고시 통화(ExchangeRate-API) → 상식 범위·고정 환율·전일 변동 검증.
+      # 기준일이 이미 반영돼 있으면(주말·공휴일) 실패하지 않고 그냥 끝난다.
+      - name: Fetch official rates
+        run: node scripts/rates-update.mjs
+
+      - name: Check for changes
+        id: diff
+        run: |
+          if [ -n "$(git status --porcelain -- data/rates)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "asOf=$(node -p 'require("./data/rates/rates-current.json").asOf')" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "환율 기준일이 그대로입니다. 커밋하지 않습니다."
+          fi
+
+      - name: Lint
+        if: steps.diff.outputs.changed == 'true'
+        run: npm run lint
+
+      - name: Typecheck
+        if: steps.diff.outputs.changed == 'true'
+        run: npm run typecheck
+
+      - name: Unit tests
+        if: steps.diff.outputs.changed == 'true'
+        run: npm test
+
+      - name: Build
+        if: steps.diff.outputs.changed == 'true'
+        run: npm run build
+
+      - name: Commit and push
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name 'howmuchthere rates bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/rates
+          git commit -m "환율 자동 갱신: ECB ${{ steps.diff.outputs.asOf }} 기준"
+          git push

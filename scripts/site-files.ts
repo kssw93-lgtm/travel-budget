@@ -72,18 +72,24 @@ export function robotsTxt(site: string | undefined): string {
 }
 
 /** AI 검색·답변 엔진용 사이트 안내(llms.txt). 영어로 쓰고 영어 주소를 건다 */
-export function llmsTxt(site: string, guides: Array<{ path: string; name: string; country: string }>, date: string): string {
+export function llmsTxt(
+  site: string,
+  guides: Array<{ path: string; name: string; country: string }>,
+  date: string,
+  rates: { asOf: string; count: number },
+): string {
   const u = (path: string) => localizedPageUrl(site, path, 'en');
   return [
     '# Travel Budget Calculator (howmuchthere.com)',
     '',
-    `> Free calculator and city guides for on-the-ground travel costs — meals, local transport and attraction tickets — in ${guides.length} cities. Every price comes from an official source (transit operators, attractions, restaurant menus) with its source and check date. Results are min–max ranges; flights and accommodation are added only if the user enters them. Pages are available in Korean, English and Japanese (?lang=ko|en|ja). Price data as of ${date}.`,
+    `> Free calculator and city guides for on-the-ground travel costs — meals, local transport and attraction tickets — in ${guides.length} cities. Every price comes from an official source (transit operators, attractions, restaurant menus) with its source and check date. Results are min–max ranges; flights and accommodation are added only if the user enters them. Pages are available in Korean, English and Japanese (?lang=ko|en|ja). Price data as of ${date}; exchange rates as of ${rates.asOf} (${rates.count} currencies, refreshed daily from ECB reference rates and official sources). Currency conversion is a planning reference, not a bank or exchange-counter quote.`,
     '',
     '## Key pages',
     `- [Travel budget calculator](${u('/')})`,
     `- [City travel cost guides](${u('/guides')})`,
     `- [How the estimate is calculated](${u('/how-it-works')})`,
     `- [Compare daily costs between cities](${u('/compare')})`,
+    `- [Currency exchange and card payment guide](${u('/guide/currency')})`,
     `- [About the site](${u('/about')})`,
     '',
     '## City guides',

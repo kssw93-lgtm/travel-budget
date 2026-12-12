@@ -1,0 +1,171 @@
+[
+  {
+    "cityId": "tallinn",
+    "nameKo": "킬루뵈일레이브",
+    "nameEn": "Kiluvõileib",
+    "reason": "흑빵에 작은 청어류 생선(스프랫)을 올린 오픈 샌드위치로 삶은 달걀을 곁들이기도 함",
+    "reasonEn": "Sprat open sandwich",
+    "desc": {
+      "ko": "흑빵에 작은 청어류 생선(스프랫)을 올린 오픈 샌드위치",
+      "en": "Open sandwich of sprats on dark rye bread, often with boiled egg",
+      "ja": "黒パンに小魚（スプラット）をのせたオープンサンド"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Kiluv%C3%B5ileib.IMG_4378.JPG/960px-Kiluv%C3%B5ileib.IMG_4378.JPG",
+      "author": "Ave Maria Mõistlik",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kiluv%C3%B5ileib.IMG_4378.JPG"
+    },
+    "nameJa": "キルヴォイルレイブ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Estonia",
+    "recommendUrl": "https://visitestonia.com/en/what-to-do/five-classic-foods-to-try-in-estonia",
+    "note": ""
+  },
+  {
+    "cityId": "tallinn",
+    "nameKo": "코후케",
+    "nameEn": "Kohuke",
+    "reason": "달콤한 커드 치즈를 초콜릿으로 감싼 간식",
+    "reasonEn": "Chocolate-coated curd snack",
+    "desc": {
+      "ko": "달콤한 커드 치즈를 초콜릿으로 감싼 간식",
+      "en": "Sweet curd-cheese snack coated in chocolate",
+      "ja": "甘いカード（凝乳）チーズをチョコでコーティングしたおやつ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Kohuke_Poznan.jpg/960px-Kohuke_Poznan.jpg",
+      "author": "MOs810",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kohuke_Poznan.jpg"
+    },
+    "nameJa": "コフケ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Estonia",
+    "recommendUrl": "https://visitestonia.com/en/what-to-do/five-classic-foods-to-try-in-estonia",
+    "note": ""
+  },
+  {
+    "cityId": "tallinn",
+    "nameKo": "물기푸데르",
+    "nameEn": "Mulgipuder",
+    "reason": "감자와 보리를 섞어 만든 물기마 지방의 전통 죽",
+    "reasonEn": "Potato and barley porridge",
+    "desc": {
+      "ko": "감자와 보리를 섞어 만든 물기마 지방의 전통 죽",
+      "en": "Traditional Mulgi-region porridge of potato and barley",
+      "ja": "じゃがいもと大麦で作るムルギ地方の伝統的な粥"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Mulgipuder.jpg/960px-Mulgipuder.jpg",
+      "author": "M0d3M",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mulgipuder.jpg"
+    },
+    "nameJa": "水気プーデル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Estonia",
+    "recommendUrl": "https://visitestonia.com/en/what-to-do/five-classic-foods-to-try-in-estonia",
+    "note": ""
+  },
+  {
+    "cityId": "tallinn",
+    "nameKo": "카마 디저트",
+    "nameEn": "Kama desserts",
+    "reason": "볶은 곡물 가루인 카마를 넣어 만든 디저트",
+    "reasonEn": "Roasted-grain kama desserts",
+    "desc": {
+      "ko": "볶은 곡물 가루인 카마를 넣어 만든 디저트",
+      "en": "Desserts made with kama, a roasted grain flour",
+      "ja": "炒った穀物の粉「カマ」を使ったデザート"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Kamadessert_i_Palmse.JPG/960px-Kamadessert_i_Palmse.JPG",
+      "author": "Orf3us",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kamadessert_i_Palmse.JPG"
+    },
+    "nameJa": "カーマデザート",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Estonia",
+    "recommendUrl": "https://visitestonia.com/en/what-to-do/five-classic-foods-to-try-in-estonia",
+    "note": ""
+  },
+  {
+    "cityId": "tartu",
+    "nameKo": "흑빵",
+    "nameEn": "Black Bread (Must Leib)",
+    "reason": "호밀로 만든 에스토니아 전통 흑빵",
+    "reasonEn": "Traditional Estonian dark rye bread",
+    "desc": {
+      "ko": "호밀로 만든 에스토니아 전통 흑빵",
+      "en": "Traditional Estonian dark rye bread",
+      "ja": "ライ麦で作るエストニアの伝統的な黒パン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Kala%26Leib_t%C3%A4istera_rukkileib.jpg/960px-Kala%26Leib_t%C3%A4istera_rukkileib.jpg",
+      "author": "Kala&Leib",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kala%26Leib_t%C3%A4istera_rukkileib.jpg"
+    },
+    "nameJa": "黒パン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Estonia",
+    "recommendUrl": "https://visitestonia.com/en/what-to-do/estonias-national-bread",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "tartu",
+    "nameKo": "카마",
+    "nameEn": "Kama",
+    "reason": "보리·호밀·귀리·완두 가루를 발효유에 섞어 먹는 음식",
+    "reasonEn": "Roasted grain-flour mix eaten with sour milk",
+    "desc": {
+      "ko": "보리·호밀·귀리·완두 가루를 발효유에 섞어 먹는 음식",
+      "en": "Roasted grain-flour mix eaten with sour milk",
+      "ja": "大麦・ライ麦・オーツ麦・エンドウ豆の粉を発酵乳に混ぜて食べる料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Kama.jpg/960px-Kama.jpg",
+      "author": "Mmh",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kama.jpg"
+    },
+    "nameJa": "カマ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Estonia",
+    "recommendUrl": "https://visitestonia.com/en/what-to-do/five-classic-foods-to-try-in-estonia",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "tartu",
+    "nameKo": "물기 코르프",
+    "nameEn": "Mulgi Korp",
+    "reason": "코후피임(쿼크)과 달걀·설탕을 채운 빵",
+    "reasonEn": "Bun filled with quark, egg and sugar",
+    "desc": {
+      "ko": "코후피임(쿼크)과 달걀·설탕을 채운 빵",
+      "en": "Bun filled with quark, egg and sugar",
+      "ja": "コフピーム（クワルク）と卵、砂糖を詰めたパン"
+    },
+    "nameJa": "水気コルフ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Estonia",
+    "recommendUrl": "https://visitestonia.com/en/what-to-do/where-to-go-for-breakfast-and-brunch-in-estonia",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

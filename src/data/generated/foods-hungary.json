@@ -1,0 +1,102 @@
+[
+  {
+    "cityId": "budapest",
+    "nameKo": "굴라시",
+    "nameEn": "Gulyás",
+    "reason": "소고기·감자·파프리카를 넣고 끓인 헝가리 대표 수프",
+    "reasonEn": "Hungary's paprika soup",
+    "desc": {
+      "ko": "소고기·감자·파프리카를 넣고 끓인 헝가리 대표 수프",
+      "en": "Hungarian beef soup with potatoes and paprika",
+      "ja": "牛肉・じゃがいも・パプリカを煮込んだハンガリーの代表的なスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Budapest_-_guly%C3%A1s.jpg/960px-Budapest_-_guly%C3%A1s.jpg",
+      "author": "Bultro",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Budapest_-_gulyás.jpg"
+    },
+    "nameJa": "ぐらし",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Hungary",
+    "recommendUrl": "https://visithungary.com/articles/all-you-need-to-know-about-hungarian-cuisine",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "budapest",
+    "nameKo": "랑고시",
+    "nameEn": "Lángos",
+    "reason": "튀긴 납작빵에 사워크림·치즈를 올린 길거리 음식",
+    "reasonEn": "A fried street flatbread",
+    "desc": {
+      "ko": "튀긴 납작빵에 사워크림·치즈를 올린 길거리 음식",
+      "en": "Deep-fried flatbread topped with sour cream and cheese",
+      "ja": "揚げた平たいパンにサワークリームとチーズをのせた屋台料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Budapest%2C_B%C3%A9k%C3%A1smegyer%2C_piac%2C_sajtos-tejf%C3%B6l%C3%B6s_l%C3%A1ngos.jpg/960px-Budapest%2C_B%C3%A9k%C3%A1smegyer%2C_piac%2C_sajtos-tejf%C3%B6l%C3%B6s_l%C3%A1ngos.jpg",
+      "author": "Random photos 1989",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Budapest,_Békásmegyer,_piac,_sajtos-tejfölös_lángos.jpg"
+    },
+    "nameJa": "ランゴシ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Hungary",
+    "recommendUrl": "https://visithungary.com/articles/all-you-need-to-know-about-hungarian-cuisine",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "budapest",
+    "nameKo": "퀴르퇴시컬라치",
+    "nameEn": "Kürtőskalács",
+    "reason": "반죽을 막대에 감아 구운 뒤 설탕을 묻힌 굴뚝빵",
+    "reasonEn": "A sweet chimney cake",
+    "desc": {
+      "ko": "반죽을 막대에 감아 구운 뒤 설탕을 묻힌 굴뚝빵",
+      "en": "Chimney cake: dough wrapped on a spit, grilled and sugared",
+      "ja": "生地を棒に巻いて焼き砂糖をまぶした煙突パン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/K%C3%BCrt%C5%91skal%C3%A1cs_in_Budapest.jpg/960px-K%C3%BCrt%C5%91skal%C3%A1cs_in_Budapest.jpg",
+      "author": "Brandon Burns",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kürtőskalács_in_Budapest.jpg"
+    },
+    "nameJa": "クイール退時カラーチ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Hungary",
+    "recommendUrl": "https://visithungary.com/articles/all-you-need-to-know-about-hungarian-cuisine",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "budapest",
+    "nameKo": "레테시",
+    "nameEn": "Rétes",
+    "reason": "얇은 반죽에 사과·체리·양귀비씨 등을 말아 구운 헝가리식 슈트루델",
+    "reasonEn": "Hungarian strudel",
+    "desc": {
+      "ko": "얇은 반죽에 사과·체리·양귀비씨 등을 말아 구운 헝가리식 슈트루델",
+      "en": "Hungarian strudel filled with apple, cherry or poppy seed",
+      "ja": "薄い生地にリンゴやサクランボ、ケシの実を巻いたハンガリー風シュトゥルーデル"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/R%C3%A9tes.jpg/960px-R%C3%A9tes.jpg",
+      "author": "Christo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rétes.jpg"
+    },
+    "nameJa": "レテシ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Hungary",
+    "recommendUrl": "https://visithungary.com/articles/hungarian-gastro-glossary",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  }
+]

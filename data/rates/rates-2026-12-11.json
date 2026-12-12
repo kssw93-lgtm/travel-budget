@@ -1,0 +1,115 @@
+{
+  "asOf": "2026-12-11",
+  "researchedAt": "2026-12-12",
+  "note": "2026-12-11 ECB 기준환율 29개를 원값 그대로 보존하고, ECB 표에 없는 12개 통화는 ExchangeRate-API 무료 엔드포인트의 1 USD 당 시장 환율로 채웠다. 사이트 표시값은 1 USD 기준이며 EUR 는 EUR/USD 의 역수다. 자동 갱신 스크립트(scripts/rates-update.mjs)가 만든 파일이며, 환율은 예산 참고값이라 실제 환전 매매율·수수료와 다를 수 있다.",
+  "ecb": {
+    "name": "European Central Bank euro foreign exchange reference rates",
+    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+    "date": "2026-12-11",
+    "perEUR": {
+      "USD": 1.082,
+      "JPY": 174.42,
+      "CZK": 24.495,
+      "DKK": 7.4751,
+      "GBP": 0.83505,
+      "HUF": 368.43,
+      "PLN": 4.4675,
+      "RON": 5.3491,
+      "SEK": 11.2785,
+      "CHF": 0.9297,
+      "ISK": 136.8,
+      "NOK": 10.726,
+      "TRY": 55.4064,
+      "AUD": 1.6561,
+      "BRL": 6.2078,
+      "CAD": 1.5524,
+      "CNY": 7.2284,
+      "HKD": 8.4751,
+      "IDR": 19898.95,
+      "ILS": 3.5935,
+      "INR": 100.004,
+      "KRW": 1434.19,
+      "MXN": 21.5423,
+      "MYR": 4.5152,
+      "NZD": 2.0065,
+      "PHP": 69.292,
+      "SGD": 1.4024,
+      "THB": 36.745,
+      "ZAR": 18.9058
+    }
+  },
+  "perUSD": {
+    "AED": {
+      "rate": 3.6725,
+      "url": "https://www.exchangerate-api.com/docs/free",
+      "date": "2026-12-12",
+      "name": "아랍에미리트 디르함 — ECB 미고시 통화, UAE 중앙은행 고정 환율(3.6725 AED/USD) (ExchangeRate-API 시장 환율)"
+    },
+    "EGP": {
+      "rate": 54.239745,
+      "url": "https://www.exchangerate-api.com/docs/free",
+      "date": "2026-12-12",
+      "name": "이집트 파운드 — ECB 미고시 통화, 이집트 중앙은행 시장 환율 (ExchangeRate-API 시장 환율)"
+    },
+    "GEL": {
+      "rate": 2.593376,
+      "url": "https://www.exchangerate-api.com/docs/free",
+      "date": "2026-12-12",
+      "name": "조지아 라리 — ECB 미고시 통화, 조지아 국립은행 공식 환율 (ExchangeRate-API 시장 환율)"
+    },
+    "KZT": {
+      "rate": 470.390067,
+      "url": "https://www.exchangerate-api.com/docs/free",
+      "date": "2026-12-12",
+      "name": "카자흐스탄 텡게 — ECB 미고시 통화, 카자흐스탄 국립은행 공식 시장 환율 (ExchangeRate-API 시장 환율)"
+    },
+    "LAK": {
+      "rate": 22589.890329,
+      "url": "https://www.exchangerate-api.com/docs/free",
+      "date": "2026-12-12",
+      "name": "라오스 킵 — ECB 미고시 통화, 라오스 중앙은행 기준환율 (ExchangeRate-API 시장 환율)"
+    },
+    "MAD": {
+      "rate": 10.180727,
+      "url": "https://www.exchangerate-api.com/docs/free",
+      "date": "2026-12-12",
+      "name": "모로코 디르함 — ECB 미고시 통화, 모로코 중앙은행(Bank Al-Maghrib) 기준 시장 환율 (ExchangeRate-API 시장 환율)"
+    },
+    "MNT": {
+      "rate": 3592.163636,
+      "url": "https://www.exchangerate-api.com/docs/free",
+      "date": "2026-12-12",
+      "name": "몽골 투그릭 — ECB 미고시 통화, 몽골 중앙은행 공식 환율 (ExchangeRate-API 시장 환율)"
+    },
+    "MOP": {
+      "rate": 8.0677939,
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html; https://cdn.amcm.gov.mo/uploads/media/research_and_stats/annual_reports/2024/annual_report_2024_en_web.pdf",
+      "date": "2026-12-11",
+      "name": "마카오 파타카 — ECB EUR/HKD 와 AMCM 고정 관계(HKD 1 = MOP 1.03)로 교차 계산 (ECB EUR/HKD 7.8328, EUR/USD 1.082)"
+    },
+    "SAR": {
+      "rate": 3.75,
+      "url": "https://www.exchangerate-api.com/docs/free",
+      "date": "2026-12-12",
+      "name": "사우디 리얄 — ECB 미고시 통화, SAMA 고정 환율(3.7500 SAR/USD) (ExchangeRate-API 시장 환율)"
+    },
+    "TWD": {
+      "rate": 33.07321,
+      "url": "https://www.exchangerate-api.com/docs/free",
+      "date": "2026-12-12",
+      "name": "대만 달러 — ECB 미고시 통화, 대만 중앙은행 은행간 환율 (ExchangeRate-API 시장 환율)"
+    },
+    "UZS": {
+      "rate": 12199.745705,
+      "url": "https://www.exchangerate-api.com/docs/free",
+      "date": "2026-12-12",
+      "name": "우즈베키스탄 숨 — ECB 미고시 통화, 우즈베키스탄 중앙은행 공식 환율 (ExchangeRate-API 시장 환율)"
+    },
+    "VND": {
+      "rate": 26085.884254,
+      "url": "https://www.exchangerate-api.com/docs/free",
+      "date": "2026-12-12",
+      "name": "베트남 동 — ECB 미고시 통화, 베트남 중앙은행(NHNN) 평균 은행간 환율 (ExchangeRate-API 시장 환율)"
+    }
+  }
+}

@@ -1,0 +1,534 @@
+[
+  {
+    "cityId": "da-nang",
+    "nameKo": "미꽝",
+    "nameEn": "Mi Quang",
+    "reason": "다낭·꽝남 대표 면요리",
+    "reasonEn": "The signature noodle dish of Da Nang and Quang Nam",
+    "desc": {
+      "ko": "강황으로 노랗게 물들인 넓은 쌀국수에 국물을 자작하게 붓고 새우·고기를 올린 꽝남 지방 국수",
+      "en": "Quang Nam noodles: wide turmeric rice noodles with a little broth, shrimp and pork",
+      "ja": "ターメリック色の平たい米麺に少なめのスープとえび・豚肉をのせたクアンナム地方の麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Mi_Quang_at_Ngoc_Mai_%28with_noodles_uncovered%29.jpg/960px-Mi_Quang_at_Ngoc_Mai_%28with_noodles_uncovered%29.jpg",
+      "author": "Gary Stevens",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mi_Quang_at_Ngoc_Mai_(with_noodles_uncovered).jpg"
+    },
+    "nameJa": "ミークアン",
+    "reasonJa": "ダナン・クアンナムを代表する麺料理",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "DAD-FD-001"
+    ],
+    "priceStatus": "확보",
+    "recommendSource": "Vietnam Tourism",
+    "recommendUrl": "https://www.vietnamtourism.com/en/da-nang-food-scene-what-and-where-to-eat",
+    "note": "길거리와 전문점 범위 확보"
+  },
+  {
+    "cityId": "da-nang",
+    "nameKo": "반쎄오",
+    "nameEn": "Banh Xeo",
+    "reason": "중부 베트남식 부침 요리",
+    "reasonEn": "Central Vietnamese-style savory pancake",
+    "desc": {
+      "ko": "쌀가루 반죽에 새우·숙주를 넣고 바삭하게 부쳐 채소에 싸 먹는 부침개",
+      "en": "Crispy rice-flour crepe with shrimp and bean sprouts, wrapped in greens",
+      "ja": "米粉の生地にえびともやしを入れてパリッと焼き、葉野菜で包んで食べる料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg/960px-B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg",
+      "author": "Ser Amantio di Nicolao",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg"
+    },
+    "nameJa": "バインセオ",
+    "reasonJa": "ベトナム中部風のお好み焼き",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism",
+    "recommendUrl": "https://www.vietnamtourism.com/en/da-nang-food-scene-what-and-where-to-eat",
+    "note": "1인분 단위 통일 필요"
+  },
+  {
+    "cityId": "da-nang",
+    "nameKo": "분짜까",
+    "nameEn": "Bun Cha Ca",
+    "reason": "어묵 국수·아침 메뉴",
+    "reasonEn": "Fish cake noodle soup, a breakfast favourite",
+    "desc": {
+      "ko": "어묵과 생선을 넣은 맑은 국물에 쌀국수를 말아 먹는 다낭 국수",
+      "en": "Da Nang noodle soup with fish cakes and fish in a light broth",
+      "ja": "さつま揚げと魚を入れた澄んだスープに米麺を入れたダナンの麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/B%C3%BAn_ch%E1%BA%A3_c%C3%A1%2C_th%C3%A1ng_8_n%C4%83m_2018.JPG/960px-B%C3%BAn_ch%E1%BA%A3_c%C3%A1%2C_th%C3%A1ng_8_n%C4%83m_2018.JPG",
+      "author": "Phương Huy",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3_c%C3%A1,_th%C3%A1ng_8_n%C4%83m_2018.JPG"
+    },
+    "nameJa": "私は",
+    "reasonJa": "さつま揚げ入りの麺料理・朝食メニュー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism",
+    "recommendUrl": "https://www.vietnamtourism.com/en/da-nang-food-scene-what-and-where-to-eat",
+    "note": "아침 영업점 조사"
+  },
+  {
+    "cityId": "da-nang",
+    "nameKo": "해산물",
+    "nameEn": "Seafood",
+    "reason": "해안 도시 대표 식사",
+    "reasonEn": "The signature meal of a coastal city",
+    "desc": {
+      "ko": "바닷가 식당에서 새우·조개·게 등을 골라 굽거나 쪄 먹는 해산물 요리",
+      "en": "Seaside restaurants where you pick shrimp, clams or crab to be grilled or steamed",
+      "ja": "海辺の店でえび・貝・かになどを選び、焼いたり蒸したりしてもらう海鮮料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Steamed_mussels._Vietnamse_style_-_Flickr_-_morning_rumtea.jpg/960px-Steamed_mussels._Vietnamse_style_-_Flickr_-_morning_rumtea.jpg",
+      "author": "Nha Le Hoan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Steamed_mussels._Vietnamse_style_-_Flickr_-_morning_rumtea.jpg"
+    },
+    "nameJa": "海鮮料理",
+    "reasonJa": "海辺の都市を代表する食事",
+    "budgetBand": "중~고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism",
+    "recommendUrl": "https://www.vietnamtourism.com/en/da-nang-food-scene-what-and-where-to-eat",
+    "note": "kg 가격·2인 식사 총액 분리"
+  },
+  {
+    "cityId": "da-nang",
+    "nameKo": "반미",
+    "nameEn": "Banh Mi",
+    "reason": "휴대하기 쉬운 저가 한 끼",
+    "reasonEn": "An easy-to-carry, low-cost meal",
+    "desc": {
+      "ko": "바삭한 바게트에 고기·파테·채소·고수를 넣은 베트남식 샌드위치",
+      "en": "Vietnamese sandwich: crisp baguette with meat, pâté, pickles and herbs",
+      "ja": "パリッとしたバゲットに肉・パテ・野菜・香草を挟んだベトナムのサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/B%C3%A1nh_m%C3%AC.jpg/960px-B%C3%A1nh_m%C3%AC.jpg",
+      "author": "Stu Spivack",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC.jpg"
+    },
+    "nameJa": "バインミー",
+    "reasonJa": "持ち運びやすく安価な一食",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism",
+    "recommendUrl": "https://www.vietnamtourism.com/en/da-nang-food-scene-what-and-where-to-eat",
+    "note": "관광지/현지 매장 분리"
+  },
+  {
+    "cityId": "da-lat",
+    "nameKo": "반미 슈마이",
+    "nameEn": "Banh Mi Xiu Mai",
+    "reason": "미트볼 수프에 바게트를 찍어 먹는 달랏식 아침",
+    "reasonEn": "Meatball baguette",
+    "desc": {
+      "ko": "미트볼 수프에 바게트를 찍어 먹는 달랏식 아침",
+      "en": "Baguette dipped in meatball soup, a Da Lat breakfast",
+      "ja": "ミートボールスープにバゲットをつけて食べるダラットの朝食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/B%C3%A1nh_m%C3%AC_x%C3%ADu_m%E1%BA%A1i-meatball-sandwich.jpg/960px-B%C3%A1nh_m%C3%AC_x%C3%ADu_m%E1%BA%A1i-meatball-sandwich.jpg",
+      "author": "Nummymuffin",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Bánh_mì_xíu_mại-meatball-sandwich.jpg"
+    },
+    "nameJa": "バンミシュマイ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://vietnam.travel/jp/things-to-do/eating-dalat-chef-peter",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "da-lat",
+    "nameKo": "반깐",
+    "nameEn": "Banh Can",
+    "reason": "숯불에 구운 쌀 반죽에 메추리알을 올린 간식",
+    "reasonEn": "Grilled rice cakes",
+    "desc": {
+      "ko": "숯불에 구운 쌀 반죽에 메추리알을 올린 간식",
+      "en": "Charcoal-grilled rice cakes topped with quail egg",
+      "ja": "炭火で焼いた米粉の生地にうずらの卵をのせたおやつ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/B%C3%A1nh_c%C4%83n_1.jpg/960px-B%C3%A1nh_c%C4%83n_1.jpg",
+      "author": "Memberofc1",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bánh_căn_1.jpg"
+    },
+    "nameJa": "半分",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://vietnam.travel/jp/things-to-do/eating-dalat-chef-peter",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "da-lat",
+    "nameKo": "미꽝",
+    "nameEn": "Mi Quang",
+    "reason": "강황빛 쌀국수에 진한 돼지고기 국물을 조금 붓는 국수",
+    "reasonEn": "Turmeric noodles",
+    "desc": {
+      "ko": "강황빛 쌀국수에 진한 돼지고기 국물을 조금 붓는 국수",
+      "en": "Turmeric rice noodles with a little rich pork broth",
+      "ja": "ターメリック色の米麺に濃厚な豚スープをかけた麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/M%C3%AC_Qu%E1%BA%A3ng.jpg/960px-M%C3%AC_Qu%E1%BA%A3ng.jpg",
+      "author": "SauceSupreme",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mì_Quảng.jpg"
+    },
+    "nameJa": "ミカム",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://vietnam.travel/jp/things-to-do/eating-dalat-chef-peter",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "da-lat",
+    "nameKo": "소고기 퍼",
+    "nameEn": "Pho Bo",
+    "reason": "상추와 생허브를 곁들인 소고기 쌀국수",
+    "reasonEn": "Beef pho",
+    "desc": {
+      "ko": "상추와 생허브를 곁들인 소고기 쌀국수",
+      "en": "Beef noodle soup with lettuce and fresh herbs",
+      "ja": "レタスとハーブを添えた牛肉のフォー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Pho_bo.jpg/960px-Pho_bo.jpg",
+      "author": "Blue Lotus",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pho_bo.jpg"
+    },
+    "nameJa": "牛肉ファー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://vietnam.travel/jp/things-to-do/eating-dalat-chef-peter",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "hanoi",
+    "nameKo": "분짜",
+    "nameEn": "Bun Cha",
+    "reason": "숯불에 구운 돼지고기와 완자를 새콤달콤한 느억맘 국물에 쌀국수와 찍어 먹는 하노이 대표 음식",
+    "reasonEn": "Hanoi's signature grilled pork noodles",
+    "desc": {
+      "ko": "숯불에 구운 돼지고기와 완자를 새콤달콤한 느억맘 국물에 쌀국수와 찍어 먹는 하노이 대표 음식",
+      "en": "Grilled pork and patties in sweet-sour fish sauce broth with rice noodles, Hanoi's signature dish",
+      "ja": "炭火焼きの豚肉とつくねを甘酸っぱいヌクマムのたれでブンと食べるハノイ名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Bun_cha_Hanoi.jpg/960px-Bun_cha_Hanoi.jpg",
+      "author": "Weetjesman",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bun_cha_Hanoi.jpg"
+    },
+    "nameJa": "粉",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism (관광청 공식 사이트)",
+    "recommendUrl": "https://vietnam.travel/node/1305",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "hanoi",
+    "nameKo": "퍼보",
+    "nameEn": "Pho Bo",
+    "reason": "맑고 깊은 소뼈 육수에 쌀국수와 소고기를 넣은 베트남 쌀국수의 원조",
+    "reasonEn": "The original Vietnamese pho",
+    "desc": {
+      "ko": "맑고 깊은 소뼈 육수에 쌀국수와 소고기를 넣은 베트남 쌀국수의 원조",
+      "en": "Beef noodle soup in clear, deep bone broth, born in Hanoi",
+      "ja": "澄んだ牛骨スープに米麺と牛肉を入れたベトナムのフォーの元祖"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Ph%E1%BB%9F_b%C3%B2%2C_C%E1%BA%A7u_Gi%E1%BA%A5y%2C_H%C3%A0_N%E1%BB%99i.jpg/960px-Ph%E1%BB%9F_b%C3%B2%2C_C%E1%BA%A7u_Gi%E1%BA%A5y%2C_H%C3%A0_N%E1%BB%99i.jpg",
+      "author": "Codename5281",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Phở_bò,_Cầu_Giấy,_Hà_Nội.jpg"
+    },
+    "nameJa": "パボ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism (관광청 공식 사이트)",
+    "recommendUrl": "https://vietnam.travel/node/1305",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "hanoi",
+    "nameKo": "에그 커피",
+    "nameEn": "Egg Coffee",
+    "reason": "달걀노른자 크림을 진한 커피 위에 올린 하노이 명물 커피",
+    "reasonEn": "Hanoi's famous café drink",
+    "desc": {
+      "ko": "달걀노른자 크림을 진한 커피 위에 올린 하노이 명물 커피",
+      "en": "Strong coffee topped with whipped egg-yolk cream, a Hanoi café classic",
+      "ja": "濃いコーヒーに卵黄クリームをのせたハノイ名物のコーヒー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Egg_coffee_at_Caf%C3%A9_Giang_closeup.jpg/960px-Egg_coffee_at_Caf%C3%A9_Giang_closeup.jpg",
+      "author": "Amenoc",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Egg_coffee_at_Café_Giang_closeup.jpg"
+    },
+    "nameJa": "卵コーヒー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism (관광청 공식 사이트)",
+    "recommendUrl": "https://vietnam.travel/node/1305",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "ho-chi-minh-city",
+    "nameKo": "껌땀",
+    "nameEn": "Com Tam",
+    "reason": "부서진 쌀로 지은 밥에 구운 돼지갈비·달걀을 올린 호치민 대표 덮밥",
+    "reasonEn": "Saigon's classic broken-rice plate",
+    "desc": {
+      "ko": "부서진 쌀로 지은 밥에 구운 돼지갈비·달걀을 올린 호치민 대표 덮밥",
+      "en": "Broken rice with grilled pork chop and egg, Saigon's everyday favorite",
+      "ja": "砕き米のご飯に焼いた豚スペアリブや卵をのせたホーチミンの定番"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/C%C6%A1m_t%E1%BA%A5m_SG_l%E1%BB%81_%C4%91%C6%B0%E1%BB%9Dng_%28c%C6%A1m_s%C6%B0%E1%BB%9Dn%2C_mi%E1%BA%BFng_s%C6%B0%E1%BB%9Dn_n%C6%B0%E1%BB%9Bng_m%E1%BA%ADt_ong%29_ng30th7n2022_%283%29.jpg/960px-C%C6%A1m_t%E1%BA%A5m_SG_l%E1%BB%81_%C4%91%C6%B0%E1%BB%9Dng_%28c%C6%A1m_s%C6%B0%E1%BB%9Dn%2C_mi%E1%BA%BFng_s%C6%B0%E1%BB%9Dn_n%C6%B0%E1%BB%9Bng_m%E1%BA%ADt_ong%29_ng30th7n2022_%283%29.jpg",
+      "author": "Phương Huy",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cơm_tấm_SG_lề_đường_(cơm_sườn,_miếng_sườn_nướng_mật_ong)_ng30th7n2022_(3).jpg"
+    },
+    "nameJa": "ガム汗",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit HCMC (호치민시 관광홍보센터)",
+    "recommendUrl": "https://visithcmc.vn/vi/chao-mung-den-voi-thanh-pho-ho-chi-minh/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "ho-chi-minh-city",
+    "nameKo": "반미",
+    "nameEn": "Banh Mi",
+    "reason": "바삭한 바게트에 고기·채소·소스를 채운 베트남식 샌드위치",
+    "reasonEn": "The iconic Vietnamese sandwich",
+    "desc": {
+      "ko": "바삭한 바게트에 고기·채소·소스를 채운 베트남식 샌드위치",
+      "en": "Crisp baguette filled with meats, pickled vegetables and herbs",
+      "ja": "パリッとしたバゲットに肉や野菜、ソースを挟んだベトナム風サンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/B%C3%A1nh_m%C3%AC_Vi%E1%BB%87t_Anh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh.jpg/960px-B%C3%A1nh_m%C3%AC_Vi%E1%BB%87t_Anh%2C_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh.jpg",
+      "author": "Matt Stabile",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bánh_mì_Việt_Anh,_Thành_phố_Hồ_Chí_Minh.jpg"
+    },
+    "nameJa": "反米",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit HCMC (호치민시 관광홍보센터)",
+    "recommendUrl": "https://visithcmc.vn/vi/chao-mung-den-voi-thanh-pho-ho-chi-minh/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "ho-chi-minh-city",
+    "nameKo": "후띠에우",
+    "nameEn": "Hu Tieu",
+    "reason": "맑은 돼지뼈 국물에 쌀국수와 새우·돼지고기를 넣은 남부식 국수",
+    "reasonEn": "A Southern Vietnamese noodle soup",
+    "desc": {
+      "ko": "맑은 돼지뼈 국물에 쌀국수와 새우·돼지고기를 넣은 남부식 국수",
+      "en": "Southern-style noodle soup with pork, shrimp and clear pork broth",
+      "ja": "澄んだ豚骨スープに米麺と海老や豚肉を入れた南部のフーティウ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Hu-tieu-sai-gon.jpg/960px-Hu-tieu-sai-gon.jpg",
+      "author": "Vanthanh1220064",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hu-tieu-sai-gon.jpg"
+    },
+    "nameJa": "フティエウ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit HCMC (호치민시 관광홍보센터)",
+    "recommendUrl": "https://visithcmc.vn/vi/an-uong-nhu-nguoi-sai-gon/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "nha-trang",
+    "nameKo": "반깐",
+    "nameEn": "Banh Can",
+    "reason": "작은 틀에 구운 쌀 반죽 위에 달걀·해산물을 올려 소스에 찍어 먹는 나트랑 간식",
+    "reasonEn": "A Nha Trang street favorite",
+    "desc": {
+      "ko": "작은 틀에 구운 쌀 반죽 위에 달걀·해산물을 올려 소스에 찍어 먹는 나트랑 간식",
+      "en": "Mini rice-batter cakes with egg or seafood, dipped in fish sauce, a Nha Trang street snack",
+      "ja": "小さな型で焼いた米粉生地に卵や海鮮をのせ、たれにつけて食べるニャチャンの軽食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Nha_Huong_Theo_Ban_Banh_Can._So%2C_46_Duong%2C_Tan_Trao_-_F%2C_Vinh_Nguyen_-_Nha_trang_-_Khanh_Hoa_-_panoramio.jpg/960px-Nha_Huong_Theo_Ban_Banh_Can._So%2C_46_Duong%2C_Tan_Trao_-_F%2C_Vinh_Nguyen_-_Nha_trang_-_Khanh_Hoa_-_panoramio.jpg",
+      "author": "nguyenquoctuan",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nha_Huong_Theo_Ban_Banh_Can._So,_46_Duong,_Tan_Trao_-_F,_Vinh_Nguyen_-_Nha_trang_-_Khanh_Hoa_-_panoramio.jpg"
+    },
+    "nameJa": "半分",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism (Vietnam National Authority of Tourism)",
+    "recommendUrl": "https://vietnam.travel/node/1333",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "nha-trang",
+    "nameKo": "분짜까",
+    "nameEn": "Bun Cha Ca",
+    "reason": "어묵과 생선을 올린 쌀국수를 맑은 생선 국물에 말아 낸 나트랑 대표 국수",
+    "reasonEn": "Nha Trang's fish-cake noodle soup",
+    "desc": {
+      "ko": "어묵과 생선을 올린 쌀국수를 맑은 생선 국물에 말아 낸 나트랑 대표 국수",
+      "en": "Rice noodles with fish cake in clear fish broth, Nha Trang's signature noodle",
+      "ja": "さつま揚げと魚をのせた米麺を魚だしのスープでいただくニャチャン名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Bun_cha_ca.jpg/960px-Bun_cha_ca.jpg",
+      "author": "Everyday English",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bun_cha_ca.jpg"
+    },
+    "nameJa": "私は",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism (베트남 관광청)",
+    "recommendUrl": "https://vietnam.travel/node/195",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "nha-trang",
+    "nameKo": "해산물 구이",
+    "nameEn": "Grilled Seafood",
+    "reason": "바닷가 도시답게 새우·조개·오징어를 숯불에 구워 먹는 요리",
+    "reasonEn": "Fresh catch by the beach",
+    "desc": {
+      "ko": "바닷가 도시답게 새우·조개·오징어를 숯불에 구워 먹는 요리",
+      "en": "Charcoal-grilled prawns, clams and squid in this beach city",
+      "ja": "海辺の町らしく海老や貝、イカを炭火で焼く料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Grilled_shrimp.jpg/960px-Grilled_shrimp.jpg",
+      "author": "Baoothersks",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilled_shrimp.jpg"
+    },
+    "nameJa": "シーフード焼き",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism (Vietnam National Authority of Tourism)",
+    "recommendUrl": "https://vietnam.travel/things-to-do/phu-quoc-specialty-seafood",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "phu-quoc",
+    "nameKo": "분꾸이",
+    "nameEn": "Bun Quay",
+    "reason": "즉석에서 만든 쌀국수에 새우·어묵을 넣고 직접 양념해 먹는 푸꾸옥 명물 국수",
+    "reasonEn": "Phu Quoc's signature noodle",
+    "desc": {
+      "ko": "즉석에서 만든 쌀국수에 새우·어묵을 넣고 직접 양념해 먹는 푸꾸옥 명물 국수",
+      "en": "Fresh-made rice noodles with prawn and fish cake, seasoned at the table, a Phu Quoc specialty",
+      "ja": "その場で作る米麺に海老やすり身を入れ、自分で味付けするフーコック名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/B%C3%BAn_qu%E1%BA%ADy_%E1%BB%9F_qu%C3%A1n_Qu%C3%AA_T%C3%B4i_ng%C3%A0y_15_th%C3%A1ng_10_n%C4%83m_2018_%281%29.jpg/960px-B%C3%BAn_qu%E1%BA%ADy_%E1%BB%9F_qu%C3%A1n_Qu%C3%AA_T%C3%B4i_ng%C3%A0y_15_th%C3%A1ng_10_n%C4%83m_2018_%281%29.jpg",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bún_quậy_ở_quán_Quê_Tôi_ngày_15_tháng_10_năm_2018_(1).jpg"
+    },
+    "nameJa": "ブンクイ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism (Vietnam National Authority of Tourism)",
+    "recommendUrl": "https://vietnam.travel/things-to-do/phu-quoc-signature-noodle-bun-quay",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "phu-quoc",
+    "nameKo": "고이까 뜨이",
+    "nameEn": "Goi Ca Trich",
+    "reason": "날 정어리를 코코넛·채소와 버무려 라이스페이퍼에 싸 먹는 푸꾸옥 샐러드",
+    "reasonEn": "An island-style fish salad",
+    "desc": {
+      "ko": "날 정어리를 코코넛·채소와 버무려 라이스페이퍼에 싸 먹는 푸꾸옥 샐러드",
+      "en": "Raw herring salad with coconut and herbs wrapped in rice paper",
+      "ja": "生のニシンをココナッツや香草と和え、ライスペーパーで包む島のサラダ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/G%E1%BB%8Fi_C%C3%A1_Tr%C3%ADch.jpg/960px-G%E1%BB%8Fi_C%C3%A1_Tr%C3%ADch.jpg",
+      "author": "OlBoes",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gỏi_Cá_Trích.jpg"
+    },
+    "nameJa": "ゴイカー（魚のなます）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism (Vietnam National Authority of Tourism)",
+    "recommendUrl": "https://vietnam.travel/things-to-do/phu-quoc-specialty-seafood",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "phu-quoc",
+    "nameKo": "해산물 구이",
+    "nameEn": "Grilled Seafood",
+    "reason": "야시장과 해변 식당에서 즐기는 성게·새우·조개 숯불구이",
+    "reasonEn": "Night-market seafood",
+    "desc": {
+      "ko": "야시장과 해변 식당에서 즐기는 성게·새우·조개 숯불구이",
+      "en": "Charcoal-grilled sea urchin, prawns and clams at night markets and beach restaurants",
+      "ja": "ナイトマーケットや浜辺の店で味わうウニや海老、貝の炭火焼き"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Grilled_squid.jpg/960px-Grilled_squid.jpg",
+      "author": "Baoothersks",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilled_squid.jpg"
+    },
+    "nameJa": "シーフード焼き",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Vietnam Tourism (Vietnam National Authority of Tourism)",
+    "recommendUrl": "https://vietnam.travel/things-to-do/phu-quoc-specialty-seafood",
+    "note": "Claude 초안(2026-10-11)"
+  }
+]

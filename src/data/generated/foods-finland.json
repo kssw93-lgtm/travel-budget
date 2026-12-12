@@ -1,0 +1,248 @@
+[
+  {
+    "cityId": "helsinki",
+    "nameKo": "호밀빵",
+    "nameEn": "Ruisleipä",
+    "reason": "시큼하고 촘촘한 핀란드 주식 호밀빵",
+    "reasonEn": "Finnish rye bread",
+    "desc": {
+      "ko": "시큼하고 촘촘한 핀란드 주식 호밀빵",
+      "en": "Dense, sour Finnish rye bread",
+      "ja": "酸味のある密なフィンランドのライ麦パン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Ruisleip%C3%A4-limppu_reik%C3%A4leip%C3%A4_reissumies_hapankorppu-1.JPG/960px-Ruisleip%C3%A4-limppu_reik%C3%A4leip%C3%A4_reissumies_hapankorppu-1.JPG",
+      "author": "Hellahulla",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ruisleip%C3%A4-limppu_reik%C3%A4leip%C3%A4_reissumies_hapankorppu-1.JPG"
+    },
+    "nameJa": "ライ麦パン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Finland",
+    "recommendUrl": "https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/",
+    "note": "관광청 공식 안내 기준(GPT 2026-10-16)"
+  },
+  {
+    "cityId": "helsinki",
+    "nameKo": "카렐리안 파이",
+    "nameEn": "Karjalanpiirakka",
+    "reason": "호밀 반죽에 쌀죽을 채운 작은 파이",
+    "reasonEn": "Rice-filled rye pasty",
+    "desc": {
+      "ko": "호밀 반죽에 쌀죽을 채운 작은 파이",
+      "en": "Rye pastry filled with rice porridge",
+      "ja": "ライ麦生地に米粥を詰めた小さなパイ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Karjalanpiirakka.jpg/960px-Karjalanpiirakka.jpg",
+      "author": "Glome83",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Karjalanpiirakka.jpg"
+    },
+    "nameJa": "カレリアンパイ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Finland",
+    "recommendUrl": "https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/",
+    "note": "관광청 공식 안내 기준(GPT 2026-10-16)"
+  },
+  {
+    "cityId": "helsinki",
+    "nameKo": "연어 수프",
+    "nameEn": "Lohikeitto",
+    "reason": "크림 국물에 연어와 감자를 넣은 수프",
+    "reasonEn": "Creamy salmon soup",
+    "desc": {
+      "ko": "크림 국물에 연어와 감자를 넣은 수프",
+      "en": "Creamy salmon and potato soup",
+      "ja": "サーモンとじゃがいものクリームスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Lohikeitto.jpg/960px-Lohikeitto.jpg",
+      "author": "Tuijasal",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lohikeitto.jpg"
+    },
+    "nameJa": "サーモンスープ",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "HEL-FD-501"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Finland",
+    "recommendUrl": "https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/",
+    "note": "관광청 공식 안내 기준(GPT 2026-10-16)"
+  },
+  {
+    "cityId": "helsinki",
+    "nameKo": "순록 볶음",
+    "nameEn": "Poronkäristys",
+    "reason": "얇게 저민 순록 고기를 볶아 으깬 감자와 먹는 요리",
+    "reasonEn": "Sautéed reindeer",
+    "desc": {
+      "ko": "얇게 저민 순록 고기를 볶아 으깬 감자와 먹는 요리",
+      "en": "Sautéed reindeer with mashed potatoes",
+      "ja": "薄切りトナカイ肉の炒め物、マッシュポテト添え"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Poronk%C3%A4ristys.jpg/960px-Poronk%C3%A4ristys.jpg",
+      "author": "Htm",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Poronk%C3%A4ristys.jpg"
+    },
+    "nameJa": "トナカイ炒め",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Finland",
+    "recommendUrl": "https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/",
+    "note": "관광청 공식 안내 기준(GPT 2026-10-16)"
+  },
+  {
+    "cityId": "rovaniemi",
+    "nameKo": "순록 볶음",
+    "nameEn": "Sautéed reindeer",
+    "reason": "얇게 썬 순록 고기를 볶아 으깬 감자·링곤베리와 먹는 라플란드 요리",
+    "reasonEn": "Sautéed reindeer",
+    "desc": {
+      "ko": "얇게 썬 순록 고기를 볶아 으깬 감자·링곤베리와 먹는 라플란드 요리",
+      "en": "Sautéed reindeer with mashed potato and lingonberries",
+      "ja": "薄切りのトナカイ肉を炒め、マッシュポテトとコケモモを添えたラップランド料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Poronk%C3%A4ristys.jpg/960px-Poronk%C3%A4ristys.jpg",
+      "author": "Htm",
+      "license": "Public domain (PD-self)",
+      "page": "https://commons.wikimedia.org/wiki/File:Poronk%C3%A4ristys.jpg"
+    },
+    "nameJa": "トナカイ炒め",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Finland",
+    "recommendUrl": "https://www.visitfinland.com/en/have-some-finnish/lapland-tasting/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "rovaniemi",
+    "nameKo": "레이패유스토",
+    "nameEn": "Leipäjuusto",
+    "reason": "구워서 먹는 핀란드식 「빵 치즈」로 클라우드베리 잼과 곁들임",
+    "reasonEn": "Baked bread cheese",
+    "desc": {
+      "ko": "구워서 먹는 핀란드식 「빵 치즈」로 클라우드베리 잼과 곁들임",
+      "en": "Finnish baked “bread cheese”, often with cloudberry jam",
+      "ja": "焼いて食べるフィンランドの「パンチーズ」、クラウドベリージャム添え"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Leip%C3%A4juusto_cheese_with_cloudberry_jam.jpg/960px-Leip%C3%A4juusto_cheese_with_cloudberry_jam.jpg",
+      "author": "Teemu Rajala",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Leip%C3%A4juusto_cheese_with_cloudberry_jam.jpg"
+    },
+    "nameJa": "レイパユスト",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Finland",
+    "recommendUrl": "https://www.visitfinland.com/en/have-some-finnish/lapland-tasting/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "rovaniemi",
+    "nameKo": "연어 수프",
+    "nameEn": "Lohikeitto",
+    "reason": "연어와 감자를 크림 국물에 끓인 핀란드식 수프",
+    "reasonEn": "Creamy salmon soup",
+    "desc": {
+      "ko": "연어와 감자를 크림 국물에 끓인 핀란드식 수프",
+      "en": "Finnish creamy salmon and potato soup",
+      "ja": "サーモンとじゃがいものクリームスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Lohikeitto.jpg/960px-Lohikeitto.jpg",
+      "author": "Tuijasal",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lohikeitto.jpg"
+    },
+    "nameJa": "サーモンスープ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Finland",
+    "recommendUrl": "https://www.visitfinland.com/en/have-some-finnish/lapland-tasting/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "turku",
+    "nameKo": "감자 파이",
+    "nameEn": "Potato Pasty (Perunapiirakka)",
+    "reason": "감자를 채운 투르쿠식 파이",
+    "reasonEn": "Turku-style pasty filled with potato",
+    "desc": {
+      "ko": "감자를 채운 투르쿠식 파이",
+      "en": "Turku-style pasty filled with potato",
+      "ja": "じゃがいもを詰めたトゥルク風のパイ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Perunapiirakka%20in%20a%20finnish%20supermarket.jpg/960px-Perunapiirakka%20in%20a%20finnish%20supermarket.jpg",
+      "author": "Apinanaivot",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Perunapiirakka_in_a_finnish_supermarket.jpg"
+    },
+    "nameJa": "ポテトパイ（ペルナピーラッカ）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Turku",
+    "recommendUrl": "https://en.visitturku.fi/kohdekortit/turku-market-hall",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "turku",
+    "nameKo": "군도 빵과 청어",
+    "nameEn": "Archipelago Bread with Herring",
+    "reason": "달콤한 군도 빵에 절인 청어를 얹은 음식",
+    "reasonEn": "Sweet archipelago bread topped with pickled herring",
+    "desc": {
+      "ko": "달콤한 군도 빵에 절인 청어를 얹은 음식",
+      "en": "Sweet archipelago bread topped with pickled herring",
+      "ja": "甘い群島パンにニシンの酢漬けをのせた料理"
+    },
+    "nameJa": "群島パンとニシン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Turku",
+    "recommendUrl": "https://en.visitturku.fi/kohdekortit/turku-market-hall",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "turku",
+    "nameKo": "순록 고기 요리",
+    "nameEn": "Reindeer Dishes",
+    "reason": "실내 시장에서 파는 순록·사냥 고기 요리",
+    "reasonEn": "Reindeer and game meat from the market hall",
+    "desc": {
+      "ko": "실내 시장에서 파는 순록·사냥 고기 요리",
+      "en": "Reindeer and game meat from the market hall",
+      "ja": "屋内市場で売られるトナカイや狩猟肉の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Poronk%C3%A4ristys.jpg/960px-Poronk%C3%A4ristys.jpg",
+      "author": "Htm",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Poronk%C3%A4ristys.jpg"
+    },
+    "nameJa": "トナカイ肉料理",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Turku",
+    "recommendUrl": "https://en.visitturku.fi/kohdekortit/turku-market-hall",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

@@ -1,0 +1,405 @@
+[
+  {
+    "cityId": "taipei",
+    "nameKo": "샤오롱바오",
+    "nameEn": "XiaoLongBao",
+    "reason": "타이베이 대표 만두",
+    "reasonEn": "Taipei's signature dumplings",
+    "desc": {
+      "ko": "얇은 피 안에 고기와 뜨거운 육즙을 담아 찐 작은 만두",
+      "en": "Small steamed dumplings with thin skin, filled with pork and hot soup",
+      "ja": "薄い皮に豚肉と熱いスープを包んで蒸した小さな包子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Din_Tai_Fung_XiaoLongBao_2019.jpg/960px-Din_Tai_Fung_XiaoLongBao_2019.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Din_Tai_Fung_XiaoLongBao_2019.jpg"
+    },
+    "nameJa": "ショウロンポウ",
+    "reasonJa": "台北を代表する点心",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "TPE-FD-001"
+    ],
+    "priceStatus": "재검증",
+    "recommendSource": "Taipei Travel",
+    "recommendUrl": "https://www.travel.taipei/en/must-visit/eat",
+    "note": "공식 매장가 보강"
+  },
+  {
+    "cityId": "taipei",
+    "nameKo": "우육면",
+    "nameEn": "Beef Noodle Soup",
+    "reason": "타이베이 대표 면요리",
+    "reasonEn": "Taipei's signature noodle dish",
+    "desc": {
+      "ko": "푹 고은 소고기와 진한 간장 국물에 굵은 면을 넣은 대만 국수",
+      "en": "Taiwanese noodles with slow-braised beef in a rich soy-based broth",
+      "ja": "じっくり煮込んだ牛肉と濃い醤油スープに太麺を入れた台湾の麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Beef_noodle_soup.JPG/960px-Beef_noodle_soup.JPG",
+      "author": "未命名",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_noodle_soup.JPG"
+    },
+    "nameJa": "牛肉麺",
+    "reasonJa": "台北を代表する麺料理",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "TPE-FD-002"
+    ],
+    "priceStatus": "재검증",
+    "recommendSource": "Taipei Travel",
+    "recommendUrl": "https://www.travel.taipei/en/must-visit/eat",
+    "note": "고기 포함 일반 메뉴 표본 필요"
+  },
+  {
+    "cityId": "taipei",
+    "nameKo": "망고빙수",
+    "nameEn": "Mango Shaved Ice",
+    "reason": "관광객 인기 디저트",
+    "reasonEn": "A dessert popular with visitors",
+    "desc": {
+      "ko": "곱게 간 얼음 위에 생망고와 연유를 듬뿍 올린 빙수",
+      "en": "Finely shaved ice piled with fresh mango and condensed milk",
+      "ja": "細かく削った氷に生のマンゴーと練乳をたっぷりのせたかき氷"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Taipei_mangguobing.JPG/960px-Taipei_mangguobing.JPG",
+      "author": "(WT-en) SuperMidget",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Taipei_mangguobing.JPG"
+    },
+    "nameJa": "マンゴーかき氷",
+    "reasonJa": "観光客に人気のデザート",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Taipei Travel",
+    "recommendUrl": "https://www.travel.taipei/en/must-visit/eat",
+    "note": "망고 계절성 확인"
+  },
+  {
+    "cityId": "taipei",
+    "nameKo": "루러우판",
+    "nameEn": "Braised Pork Rice",
+    "reason": "야시장·대중 식사 기준점",
+    "reasonEn": "A night-market and everyday meal baseline",
+    "desc": {
+      "ko": "간장에 졸인 다진 돼지고기를 밥에 얹은 대만 가정식 덮밥",
+      "en": "Rice topped with minced pork braised in soy sauce",
+      "ja": "醤油で煮込んだ豚ひき肉をご飯にかけた台湾の家庭料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/L%C3%B3%CD%98-bah-pn%CC%84g_of_the_Wang%27s_Broth_at_Huaxi_Street_in_Wanhua%2C_Taipei_2023-04-28.jpg/960px-L%C3%B3%CD%98-bah-pn%CC%84g_of_the_Wang%27s_Broth_at_Huaxi_Street_in_Wanhua%2C_Taipei_2023-04-28.jpg",
+      "author": "總統府",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:L%C3%B3%CD%98-bah-pn%CC%84g_of_the_Wang's_Broth_at_Huaxi_Street_in_Wanhua,_Taipei_2023-04-28.jpg"
+    },
+    "nameJa": "滷肉飯（ルーローハン）",
+    "reasonJa": "夜市・大衆的な食事の目安",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Taipei Travel",
+    "recommendUrl": "https://www.travel.taipei/en/must-visit/eat",
+    "note": "야시장 3곳 표본"
+  },
+  {
+    "cityId": "taipei",
+    "nameKo": "지파이",
+    "nameEn": "Fried Chicken Cutlet",
+    "reason": "야시장 대표 간식",
+    "reasonEn": "A signature night-market snack",
+    "desc": {
+      "ko": "얼굴만 한 크기로 얇게 펴서 튀긴 대만 야시장 닭튀김",
+      "en": "Night-market chicken cutlet, pounded thin and fried, often bigger than your face",
+      "ja": "薄くのばして揚げた、顔ほどの大きさがある夜市のチキンカツ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Fried_chicken_steak_at_Shilin_Market_20070729.jpg/960px-Fried_chicken_steak_at_Shilin_Market_20070729.jpg",
+      "author": "(WT-en) Ash rex",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Fried_chicken_steak_at_Shilin_Market_20070729.jpg"
+    },
+    "nameJa": "鶏排（チキンカツ）",
+    "reasonJa": "夜市を代表する軽食",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Taipei Travel",
+    "recommendUrl": "https://www.travel.taipei/en/must-visit/eat",
+    "note": "크기/브랜드별 가격"
+  },
+  {
+    "cityId": "kaohsiung",
+    "nameKo": "옌수지",
+    "nameEn": "Yansuji",
+    "reason": "한입 크기로 튀겨 소금·후추를 뿌린 대만식 닭튀김",
+    "reasonEn": "Taiwanese popcorn chicken",
+    "desc": {
+      "ko": "한입 크기로 튀겨 소금·후추를 뿌린 대만식 닭튀김",
+      "en": "Bite-sized Taiwanese fried chicken with salt and pepper",
+      "ja": "一口大に揚げて塩胡椒をふった台湾式唐揚げ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Yansuji%2C_Taiwanese_karaage.jpg/960px-Yansuji%2C_Taiwanese_karaage.jpg",
+      "author": "Chocola Lala",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yansuji,_Taiwanese_karaage.jpg"
+    },
+    "nameJa": "塩水鶏（イェンスイジー）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://khh.travel/zh-tw/board-and-lodging/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "kaohsiung",
+    "nameKo": "해산물죽",
+    "nameEn": "Seafood Congee",
+    "reason": "해산물을 넣고 끓인 야식 대표 죽",
+    "reasonEn": "Seafood rice porridge",
+    "desc": {
+      "ko": "해산물을 넣고 끓인 야식 대표 죽",
+      "en": "Rice porridge with seafood, a late-night favorite",
+      "ja": "海鮮を入れて煮た夜食の定番のお粥"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Cantonese_seafood_congee_at_home.jpg/960px-Cantonese_seafood_congee_at_home.jpg",
+      "author": "Peachyeung316",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cantonese_seafood_congee_at_home.jpg"
+    },
+    "nameJa": "シーフード",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://takao.kcg.gov.tw/article/837",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "kaohsiung",
+    "nameKo": "오리고기밥",
+    "nameEn": "Duck Rice",
+    "reason": "훈제 오리고기를 밥 위에 올린 요리",
+    "reasonEn": "Duck over rice",
+    "desc": {
+      "ko": "훈제 오리고기를 밥 위에 올린 요리",
+      "en": "Smoked duck slices over rice",
+      "ja": "燻製した鴨肉をご飯にのせた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/2010-02-19_Duck_Rice_in_Tainan_City%2C_Taiwan.jpg/960px-2010-02-19_Duck_Rice_in_Tainan_City%2C_Taiwan.jpg",
+      "author": "eazytraveler",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2010-02-19_Duck_Rice_in_Tainan_City,_Taiwan.jpg"
+    },
+    "nameJa": "オリゴギバブ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://khh.travel/zh-tw/shop/gourmet/786/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "kaohsiung",
+    "nameKo": "메이농 객가요리",
+    "nameEn": "Meinong Hakka Cuisine",
+    "reason": "메이농 지역의 전통 객가 요리(반탸오 국수 등)",
+    "reasonEn": "Hakka home cooking",
+    "desc": {
+      "ko": "메이농 지역의 전통 객가 요리(반탸오 국수 등)",
+      "en": "Traditional Hakka dishes from Meinong, such as flat rice noodles",
+      "ja": "美濃地区の伝統的な客家料理（板條など）"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/%E7%BE%8E%E6%BF%83%E5%AE%A2%E5%AE%B6%E9%A3%B2%E9%A3%9F_%E5%AE%A2%E5%AE%B6%E5%B0%8F%E7%82%92%E3%80%81%E9%AB%98%E9%BA%97%E8%8F%9C%E5%B0%81%E3%80%81%E8%B1%AC%E8%85%B3.jpg/960px-%E7%BE%8E%E6%BF%83%E5%AE%A2%E5%AE%B6%E9%A3%B2%E9%A3%9F_%E5%AE%A2%E5%AE%B6%E5%B0%8F%E7%82%92%E3%80%81%E9%AB%98%E9%BA%97%E8%8F%9C%E5%B0%81%E3%80%81%E8%B1%AC%E8%85%B3.jpg",
+      "author": "Sin-siōng",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:美濃客家飲食_客家小炒、高麗菜封、豬腳.jpg"
+    },
+    "nameJa": "メイノンのお客さん料理",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://khh.travel/zh-tw/board-and-lodging/cuisines/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "taichung",
+    "nameKo": "마이수프",
+    "nameEn": "Mayi soup",
+    "reason": "황마 어린잎으로 끓인 중부 대만 전통 수프",
+    "reasonEn": "Jute leaf soup",
+    "desc": {
+      "ko": "황마 어린잎으로 끓인 중부 대만 전통 수프",
+      "en": "Central Taiwan soup of young jute leaves",
+      "ja": "黄麻の若葉で作る台湾中部の伝統スープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Soup_of_Tender_Leaves_of_Jutes.jpg/960px-Soup_of_Tender_Leaves_of_Jutes.jpg",
+      "author": "Yoxem",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Soup_of_Tender_Leaves_of_Jutes.jpg"
+    },
+    "nameJa": "麻薏スープ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Taichung Travel",
+    "recommendUrl": "https://travel.taichung.gov.tw/zh-tw/experience/gourmet-guide",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "taichung",
+    "nameKo": "다미엔껑",
+    "nameEn": "Damiangeng",
+    "reason": "굵은 면을 걸쭉하게 끓인 타이중 아침 간식",
+    "reasonEn": "Thick noodle soup",
+    "desc": {
+      "ko": "굵은 면을 걸쭉하게 끓인 타이중 아침 간식",
+      "en": "Thick noodle soup, a Taichung breakfast",
+      "ja": "太麺をとろみのあるスープで煮た台中の朝ごはん"
+    },
+    "nameJa": "大麵羹（ダーミェンケン）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Taichung Travel",
+    "recommendUrl": "https://travel.taichung.gov.tw/zh-tw/Experience/Souvenirs",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "taichung",
+    "nameKo": "펄 밀크티",
+    "nameEn": "Pearl milk tea",
+    "reason": "타이중에서 시작된 것으로 알려진 버블티",
+    "reasonEn": "Bubble tea",
+    "desc": {
+      "ko": "타이중에서 시작된 것으로 알려진 버블티",
+      "en": "Bubble tea, said to have started in Taichung",
+      "ja": "台中発祥とされるタピオカミルクティー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/PearlMilkTea-ChunShuiTang-Taichung.jpg/960px-PearlMilkTea-ChunShuiTang-Taichung.jpg",
+      "author": "Coronium",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:PearlMilkTea-ChunShuiTang-Taichung.jpg"
+    },
+    "nameJa": "パールミルクティー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Taichung Travel",
+    "recommendUrl": "https://travel.taichung.gov.tw/zh-tw/experience/gourmet-guide",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "taichung",
+    "nameKo": "타이양빙",
+    "nameEn": "Suncake",
+    "reason": "바삭한 껍질에 맥아 소를 넣은 타이중 대표 과자",
+    "reasonEn": "Malt pastry",
+    "desc": {
+      "ko": "바삭한 껍질에 맥아 소를 넣은 타이중 대표 과자",
+      "en": "Flaky pastry with malt filling, Taichung’s signature snack",
+      "ja": "サクサクの生地に麦芽あんを包んだ台中名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Suncakes_in_taichung.jpg/960px-Suncakes_in_taichung.jpg",
+      "author": "Derek T's Photos",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Suncakes_in_taichung.jpg"
+    },
+    "nameJa": "太陽餅（サンケーキ）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Taichung Travel",
+    "recommendUrl": "https://travel.taichung.gov.tw/zh-tw/Experience/Souvenirs",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "tainan",
+    "nameKo": "소고기탕",
+    "nameEn": "Beef Soup",
+    "reason": "갓 잡은 생소고기를 얇게 썰어 뜨거운 육수를 부어 익혀 먹는 타이난 아침 음식",
+    "reasonEn": "Thin slices of fresh beef cooked by pouring over hot broth, a Tainan breakfast",
+    "desc": {
+      "ko": "갓 잡은 생소고기를 얇게 썰어 뜨거운 육수를 부어 익혀 먹는 타이난 아침 음식",
+      "en": "Thin slices of fresh beef cooked by pouring over hot broth, a Tainan breakfast",
+      "ja": "新鮮な牛肉の薄切りに熱いスープを注いで火を通す台南の朝ごはん"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/16-%E5%8F%B0%E5%8D%97%E6%97%A9%E9%A4%90%E5%9C%8B%E8%8F%AF%E8%A1%97%E9%98%BF%E6%9D%91%E7%89%9B%E8%82%89%E6%B9%AF%EF%BC%8C%E5%8F%B0%E5%8D%97%E7%9C%9F%E5%A5%BD_(29484622036).jpg/960px-16-%E5%8F%B0%E5%8D%97%E6%97%A9%E9%A4%90%E5%9C%8B%E8%8F%AF%E8%A1%97%E9%98%BF%E6%9D%91%E7%89%9B%E8%82%89%E6%B9%AF%EF%BC%8C%E5%8F%B0%E5%8D%97%E7%9C%9F%E5%A5%BD_(29484622036).jpg",
+      "author": "Sinchen.Lin",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:16-%E5%8F%B0%E5%8D%97%E6%97%A9%E9%A4%90%E5%9C%8B%E8%8F%AF%E8%A1%97%E9%98%BF%E6%9D%91%E7%89%9B%E8%82%89%E6%B9%AF%EF%BC%8C%E5%8F%B0%E5%8D%97%E7%9C%9F%E5%A5%BD_(29484622036).jpg"
+    },
+    "nameJa": "牛肉",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tainan Travel",
+    "recommendUrl": "https://www.twtainan.net/zh-tw/shop/cuisines/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "tainan",
+    "nameKo": "단자이면",
+    "nameEn": "Danzai Noodles",
+    "reason": "작은 그릇에 고기 소스와 새우를 얹은 타이난 전통 국수",
+    "reasonEn": "Small bowls of noodles with minced-pork sauce and shrimp",
+    "desc": {
+      "ko": "작은 그릇에 고기 소스와 새우를 얹은 타이난 전통 국수",
+      "en": "Small bowls of noodles with minced-pork sauce and shrimp",
+      "ja": "小さな器に肉そぼろとエビをのせた台南伝統の麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/DuSiaoYue_danzai_noodle_by_Prince_Roy_in_Tainan%2C_Taiwan.jpg/960px-DuSiaoYue_danzai_noodle_by_Prince_Roy_in_Tainan%2C_Taiwan.jpg",
+      "author": "Prince Roy",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:DuSiaoYue_danzai_noodle_by_Prince_Roy_in_Tainan,_Taiwan.jpg"
+    },
+    "nameJa": "担仔麺",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tainan Travel",
+    "recommendUrl": "https://www.twtainan.net/zh-tw/event/newsdetail/5155/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "tainan",
+    "nameKo": "관차이반",
+    "nameEn": "Coffin Bread",
+    "reason": "두꺼운 토스트 속을 파내 크림 스튜를 채운 타이난 간식",
+    "reasonEn": "Thick hollowed toast filled with creamy stew",
+    "desc": {
+      "ko": "두꺼운 토스트 속을 파내 크림 스튜를 채운 타이난 간식",
+      "en": "Thick hollowed toast filled with creamy stew",
+      "ja": "厚切りトーストの中をくり抜いてクリームシチューを詰めた台南の軽食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Coffin_bread_-_Tainan%2C_Taiwan_(2017).jpg/960px-Coffin_bread_-_Tainan%2C_Taiwan_(2017).jpg",
+      "author": "Riblet15",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Coffin_bread_-_Tainan,_Taiwan_(2017).jpg"
+    },
+    "nameJa": "棺材板（カイツァイバン）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tainan Travel",
+    "recommendUrl": "https://www.twtainan.net/zh-tw/shop/cuisines/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

@@ -1,0 +1,552 @@
+[
+  {
+    "cityId": "florence",
+    "nameKo": "리볼리타",
+    "nameEn": "Ribollita",
+    "reason": "빵·양배추·콩으로 끓인 토스카나식 수프",
+    "reasonEn": "Bread and bean soup",
+    "desc": {
+      "ko": "빵·양배추·콩으로 끓인 토스카나식 수프",
+      "en": "Tuscan bread, cabbage and bean soup",
+      "ja": "パン・キャベツ・豆のトスカーナ風スープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Ribollita.jpg/960px-Ribollita.jpg",
+      "author": "Xaura",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ribollita.jpg"
+    },
+    "nameJa": "リボリタ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Tuscany",
+    "recommendUrl": "https://www.visittuscany.com/en/ideas/florence-food-guide/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "florence",
+    "nameKo": "파파 알 포모도로",
+    "nameEn": "Pappa al pomodoro",
+    "reason": "토마토와 빵으로 만든 걸쭉한 수프",
+    "reasonEn": "Tomato bread soup",
+    "desc": {
+      "ko": "토마토와 빵으로 만든 걸쭉한 수프",
+      "en": "Thick tomato and bread soup",
+      "ja": "トマトとパンで作る濃厚なスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Pappa_al_pomodoro.jpg/960px-Pappa_al_pomodoro.jpg",
+      "author": "fugzu",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pappa_al_pomodoro.jpg"
+    },
+    "nameJa": "パパ・アル・ポモドーロ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Tuscany",
+    "recommendUrl": "https://www.visittuscany.com/en/ideas/florence-food-guide/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "florence",
+    "nameKo": "비스테카 알라 피오렌티나",
+    "nameEn": "Bistecca alla Fiorentina",
+    "reason": "숯불에 굽는 두툼한 피렌체식 티본 스테이크",
+    "reasonEn": "Florentine T-bone",
+    "desc": {
+      "ko": "숯불에 굽는 두툼한 피렌체식 티본 스테이크",
+      "en": "Thick Florentine T-bone grilled over charcoal",
+      "ja": "炭火で焼く分厚いフィレンツェ風Tボーンステーキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Bistecca_alla_fiorentina.jpg/960px-Bistecca_alla_fiorentina.jpg",
+      "author": "Microsoikos",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Bistecca_alla_fiorentina.jpg"
+    },
+    "nameJa": "ビステカ・アラ・フィオレンティーナ",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Tuscany",
+    "recommendUrl": "https://www.visittuscany.com/en/ideas/florence-food-guide/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "florence",
+    "nameKo": "람프레도토 샌드위치",
+    "nameEn": "Lampredotto sandwich",
+    "reason": "삶은 소 위를 빵에 끼운 피렌체 길거리 음식",
+    "reasonEn": "Tripe sandwich",
+    "desc": {
+      "ko": "삶은 소 위를 빵에 끼운 피렌체 길거리 음식",
+      "en": "Florentine street sandwich of slow-cooked tripe",
+      "ja": "煮込んだ牛の胃をパンに挟んだフィレンツェの屋台料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Lampredotto_Sandwich.jpg/960px-Lampredotto_Sandwich.jpg",
+      "author": "William Held",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lampredotto_Sandwich.jpg"
+    },
+    "nameJa": "ランプレドットサンドイッチ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Tuscany",
+    "recommendUrl": "https://www.visittuscany.com/en/ideas/florence-food-guide/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "milan",
+    "nameKo": "리소토 알라 밀라네제",
+    "nameEn": "Risotto alla Milanese",
+    "reason": "사프란으로 노랗게 물들인 밀라노식 리소토",
+    "reasonEn": "Saffron-yellow Milanese risotto",
+    "desc": {
+      "ko": "사프란으로 노랗게 물들인 밀라노식 리소토",
+      "en": "Saffron-yellow Milanese risotto",
+      "ja": "サフランで黄色く色づけたミラノ風リゾット"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Risotto_alla_milanese.JPG/960px-Risotto_alla_milanese.JPG",
+      "author": "Tamorlan",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Risotto_alla_milanese.JPG"
+    },
+    "nameJa": "リソト・アラ・ミラネーゼ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "YesMilano",
+    "recommendUrl": "https://www.yesmilano.it/en/articles/traditional-dishes-milano",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "milan",
+    "nameKo": "코톨레타 알라 밀라네제",
+    "nameEn": "Cotoletta alla Milanese",
+    "reason": "뼈째 두툼한 송아지고기에 빵가루를 입혀 버터에 튀긴 커틀릿",
+    "reasonEn": "Thick bone-in veal cutlet breaded and fried in butter",
+    "desc": {
+      "ko": "뼈째 두툼한 송아지고기에 빵가루를 입혀 버터에 튀긴 커틀릿",
+      "en": "Thick bone-in veal cutlet breaded and fried in butter",
+      "ja": "骨付きの厚い子牛肉にパン粉をつけてバターで揚げたカツレツ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Cotoletta_alla_milanese.jpg/960px-Cotoletta_alla_milanese.jpg",
+      "author": "pier",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cotoletta_alla_milanese.jpg"
+    },
+    "nameJa": "コトレタ・アラ・ミラネーゼ",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "YesMilano",
+    "recommendUrl": "https://www.yesmilano.it/en/articles/traditional-dishes-milano",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "milan",
+    "nameKo": "파네토네",
+    "nameEn": "Panettone",
+    "reason": "건포도와 설탕에 절인 과일을 넣은 밀라노의 크리스마스 빵",
+    "reasonEn": "Milan’s Christmas bread with raisins and candied fruit",
+    "desc": {
+      "ko": "건포도와 설탕에 절인 과일을 넣은 밀라노의 크리스마스 빵",
+      "en": "Milan’s Christmas bread with raisins and candied fruit",
+      "ja": "レーズンと砂糖漬けの果物を入れたミラノのクリスマスの菓子パン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Nicol-Ettone_2011_edition_-_IMG_2261_(6527569819).jpg/960px-Nicol-Ettone_2011_edition_-_IMG_2261_(6527569819).jpg",
+      "author": "N i c o l a from Fiumicino (Rome), Italy",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nicol-Ettone_2011_edition_-_IMG_2261_(6527569819).jpg"
+    },
+    "nameJa": "パネトネ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "YesMilano",
+    "recommendUrl": "https://www.yesmilano.it/en/articles/traditional-dishes-milano",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "rome",
+    "nameKo": "카르보나라",
+    "nameEn": "Carbonara",
+    "reason": "달걀·페코리노·관찰레로 만드는 로마 대표 파스타",
+    "reasonEn": "Rome's signature pasta made with egg, pecorino and guanciale.",
+    "desc": {
+      "ko": "달걀노른자·페코리노 치즈·관찰레(돼지 볼살)·후추로 만든 로마 파스타. 크림은 넣지 않는다",
+      "en": "Roman pasta with egg yolk, pecorino, guanciale and black pepper; no cream",
+      "ja": "卵黄・ペコリーノ・グアンチャーレ・黒こしょうで作るローマのパスタ。生クリームは使わない"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Spaghetti_alla_Carbonara_%28Madrid%29.JPG/960px-Spaghetti_alla_Carbonara_%28Madrid%29.JPG",
+      "author": "Tamorlan",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Spaghetti_alla_Carbonara_(Madrid).JPG"
+    },
+    "nameJa": "カルボナーラ",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "ROM-FD-104"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo Roma",
+    "recommendUrl": "https://turismoroma.it/en",
+    "note": "추천 출처 재확인 필요(받은 주소가 숙박세 안내 페이지였음)"
+  },
+  {
+    "cityId": "rome",
+    "nameKo": "아마트리차나",
+    "nameEn": "Amatriciana",
+    "reason": "토마토 소스에 관찰레와 페코리노를 넣은 전통 파스타",
+    "reasonEn": "Traditional pasta in tomato sauce with guanciale and pecorino.",
+    "desc": {
+      "ko": "관찰레와 토마토소스, 페코리노 치즈로 만든 파스타",
+      "en": "Pasta with guanciale, tomato sauce and pecorino",
+      "ja": "グアンチャーレとトマトソース、ペコリーノで作るパスタ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Bucatini_allamatriciana.jpg/960px-Bucatini_allamatriciana.jpg",
+      "author": "Popo le Chien",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bucatini_allamatriciana.jpg"
+    },
+    "nameJa": "アマトリチャナ",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "ROM-FD-102"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo Roma",
+    "recommendUrl": "https://turismoroma.it/en",
+    "note": "추천 출처 재확인 필요(받은 주소가 숙박세 안내 페이지였음)"
+  },
+  {
+    "cityId": "rome",
+    "nameKo": "카초 에 페페",
+    "nameEn": "Cacio e Pepe",
+    "reason": "페코리노 치즈와 후추만으로 만드는 로마식 파스타",
+    "reasonEn": "A minimalist Roman pasta made with just pecorino cheese and black pepper.",
+    "desc": {
+      "ko": "페코리노 치즈와 후추만으로 만든 단순하고 진한 로마 파스타",
+      "en": "Simple Roman pasta made with just pecorino cheese and black pepper",
+      "ja": "ペコリーノチーズと黒こしょうだけで作るシンプルなローマのパスタ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Cacio_e_pepe.jpg/960px-Cacio_e_pepe.jpg",
+      "author": "Popo le Chien",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cacio_e_pepe.jpg"
+    },
+    "nameJa": "カチョエペペ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo Roma",
+    "recommendUrl": "https://turismoroma.it/en",
+    "note": "추천 출처 재확인 필요(받은 주소가 숙박세 안내 페이지였음)"
+  },
+  {
+    "cityId": "rome",
+    "nameKo": "피자 알 탈리오",
+    "nameEn": "Pizza al taglio",
+    "reason": "네모나게 잘라 무게로 파는 로마식 피자",
+    "reasonEn": "Roman-style pizza baked in trays and sold by the slice by weight.",
+    "desc": {
+      "ko": "넓은 판에 구운 피자를 원하는 만큼 잘라 무게로 파는 로마식 조각 피자",
+      "en": "Roman pizza baked in large trays and sold by weight, cut to the size you want",
+      "ja": "大きな天板で焼いたピザを好きな大きさに切って量り売りするローマ式"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Pizza_al_taglio_at_Messukeskus.jpg/960px-Pizza_al_taglio_at_Messukeskus.jpg",
+      "author": "JIP",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pizza_al_taglio_at_Messukeskus.jpg"
+    },
+    "nameJa": "ピザアルタリオ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo Roma",
+    "recommendUrl": "https://turismoroma.it/en",
+    "note": "추천 출처 재확인 필요(받은 주소가 숙박세 안내 페이지였음)"
+  },
+  {
+    "cityId": "rome",
+    "nameKo": "젤라토",
+    "nameEn": "Gelato",
+    "reason": "로마 거리 곳곳의 젤라테리아에서 즐기는 이탈리아식 아이스크림",
+    "reasonEn": "Italian ice cream from the gelaterie found on almost every Roman street.",
+    "desc": {
+      "ko": "우유 함량이 높고 공기가 적어 쫀득하고 진한 이탈리아 아이스크림",
+      "en": "Italian ice cream, dense and creamy with less air than regular ice cream",
+      "ja": "空気が少なく、なめらかで濃厚なイタリアのアイスクリーム"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Mango_gelato_%289368461646%29.jpg/960px-Mango_gelato_%289368461646%29.jpg",
+      "author": "Ruth Hartnup",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mango_gelato_(9368461646).jpg"
+    },
+    "nameJa": "ジェラート",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "ROM-FD-201"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo Roma",
+    "recommendUrl": "https://turismoroma.it/en",
+    "note": "추천 출처 재확인 필요(받은 주소가 숙박세 안내 페이지였음)"
+  },
+  {
+    "cityId": "turin",
+    "nameKo": "아뇰로티 델 플린",
+    "nameEn": "Agnolotti del Plin",
+    "reason": "고기를 채워 작게 집은 피에몬테식 파스타",
+    "reasonEn": "Small pinched pasta parcels filled with meat, Piedmont style",
+    "desc": {
+      "ko": "고기를 채워 작게 집은 피에몬테식 파스타",
+      "en": "Small pinched pasta parcels filled with meat, Piedmont style",
+      "ja": "肉を詰めて小さくつまんだピエモンテ風のパスタ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Agnolotti_al_plin.JPG/960px-Agnolotti_al_plin.JPG",
+      "author": "Andrea Marchisio",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Agnolotti_al_plin.JPG"
+    },
+    "nameJa": "アニョロティ・デル・フリン",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo Torino",
+    "recommendUrl": "https://turismotorino.org/en/visit/things-to-do-and-things-to-see/food-and-wine/traditional-dishes",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "turin",
+    "nameKo": "비체린",
+    "nameEn": "Bicerin",
+    "reason": "에스프레소·초콜릿·크림을 층층이 담은 토리노 전통 음료",
+    "reasonEn": "Layered espresso, chocolate and cream, Turin’s traditional drink",
+    "desc": {
+      "ko": "에스프레소·초콜릿·크림을 층층이 담은 토리노 전통 음료",
+      "en": "Layered espresso, chocolate and cream, Turin’s traditional drink",
+      "ja": "エスプレッソ・チョコレート・クリームを層にしたトリノ伝統の飲み物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/2016_1128_Turin_Bicerin_02.jpg/960px-2016_1128_Turin_Bicerin_02.jpg",
+      "author": "Takeaway",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2016_1128_Turin_Bicerin_02.jpg"
+    },
+    "nameJa": "ビチェリン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo Torino",
+    "recommendUrl": "https://turismotorino.org/en/visit/things-to-do-and-things-to-see/food-and-wine/traditional-dishes",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "turin",
+    "nameKo": "잔두요토",
+    "nameEn": "Gianduiotto",
+    "reason": "헤이즐넛을 섞은 토리노의 배 모양 초콜릿",
+    "reasonEn": "Boat-shaped hazelnut chocolate from Turin",
+    "desc": {
+      "ko": "헤이즐넛을 섞은 토리노의 배 모양 초콜릿",
+      "en": "Boat-shaped hazelnut chocolate from Turin",
+      "ja": "ヘーゼルナッツを混ぜたトリノの舟形チョコレート"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Gianduiotto_e_cremino_Pernigotti.jpg/960px-Gianduiotto_e_cremino_Pernigotti.jpg",
+      "author": "Massimiliano1985max",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gianduiotto_e_cremino_Pernigotti.jpg"
+    },
+    "nameJa": "ジャンドヨト",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo Torino",
+    "recommendUrl": "https://turismotorino.org/en/visit/things-to-do-and-things-to-see/food-and-wine/typical-products",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "venice",
+    "nameKo": "리시 에 비시",
+    "nameEn": "Risi e bisi",
+    "reason": "완두콩과 쌀로 만든 베네치아 전통 요리",
+    "reasonEn": "Rice and peas",
+    "desc": {
+      "ko": "완두콩과 쌀로 만든 베네치아 전통 요리",
+      "en": "Venetian rice and peas",
+      "ja": "グリーンピースと米で作るヴェネツィアの伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Risi_e_Bisi.jpg/960px-Risi_e_Bisi.jpg",
+      "author": "Solde",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Risi_e_Bisi.jpg"
+    },
+    "nameJa": "リシエビシ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Veneto Region",
+    "recommendUrl": "https://scultura.veneto.eu/stampa-dettaglio?template=%2Fregioneveneto%2Fpresentation%2Fvenetoqualita-detail&uuid=a69a66f1-53f1-4cb8-aa99-fb6102de3ed3",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "venice",
+    "nameKo": "사르데 인 사오르",
+    "nameEn": "Sarde in saor",
+    "reason": "튀긴 정어리를 식초·양파 양념에 재운 새콤달콤한 요리",
+    "reasonEn": "Sweet-sour sardines",
+    "desc": {
+      "ko": "튀긴 정어리를 식초·양파 양념에 재운 새콤달콤한 요리",
+      "en": "Fried sardines marinated in vinegar and onions",
+      "ja": "揚げたイワシを酢と玉ねぎに漬けた甘酸っぱい料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Sarde_in_sa%C3%B2r.jpg/960px-Sarde_in_sa%C3%B2r.jpg",
+      "author": "ezioman",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sarde_in_sa%C3%B2r.jpg"
+    },
+    "nameJa": "サルデインサオール",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Veneto Region",
+    "recommendUrl": "https://scultura.veneto.eu/veneto-qualita-dettaglio?lang=it&uuid=99afbf42-3611-43f6-8535-bf908baafdb4",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "venice",
+    "nameKo": "바이콜리",
+    "nameEn": "Baicoli",
+    "reason": "베네치아의 바삭한 마른 과자",
+    "reasonEn": "Venetian biscuits",
+    "desc": {
+      "ko": "베네치아의 바삭한 마른 과자",
+      "en": "Crisp Venetian biscuits",
+      "ja": "ヴェネツィアのサクサクした焼き菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Baicoli.jpg/960px-Baicoli.jpg",
+      "author": "Semolo75",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Baicoli.jpg"
+    },
+    "nameJa": "バイコリー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Veneto Region",
+    "recommendUrl": "https://scultura.veneto.eu/dove-andare-dettaglio?lang=it&path=%2FDoveAndare%2FVeneziaLaguna%2FVenezia",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "venice",
+    "nameKo": "잘레티",
+    "nameEn": "Zaleti",
+    "reason": "건포도와 옥수수 가루로 만든 작은 과자",
+    "reasonEn": "Cornmeal cookies",
+    "desc": {
+      "ko": "건포도와 옥수수 가루로 만든 작은 과자",
+      "en": "Small cornmeal and raisin cookies",
+      "ja": "レーズンとトウモロコシ粉の小さなクッキー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Wikiraduno_Verona_ott_2023_abc9_zaletti.jpg/960px-Wikiraduno_Verona_ott_2023_abc9_zaletti.jpg",
+      "author": "Patafisik",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Wikiraduno_Verona_ott_2023_abc9_zaletti.jpg"
+    },
+    "nameJa": "ザレティ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Veneto Region",
+    "recommendUrl": "https://scultura.veneto.eu/dove-andare-dettaglio?lang=it&path=%2FDoveAndare%2FVeneziaLaguna%2FVenezia",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "verona",
+    "nameKo": "아마로네 리소토",
+    "nameEn": "Risotto all’Amarone",
+    "reason": "아마로네 와인과 비알로네 나노 쌀로 지은 리소토",
+    "reasonEn": "Risotto made with Amarone wine and Vialone Nano rice",
+    "desc": {
+      "ko": "아마로네 와인과 비알로네 나노 쌀로 지은 리소토",
+      "en": "Risotto made with Amarone wine and Vialone Nano rice",
+      "ja": "アマローネワインとヴィアローネ・ナノ米で作るリゾット"
+    },
+    "nameJa": "アマローネ・リソト",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Verona",
+    "recommendUrl": "https://www.visitverona.it/it/esplora/degustare-verona",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "verona",
+    "nameKo": "파스티사다 데 카발",
+    "nameEn": "Pastissada de Caval",
+    "reason": "말고기를 레드와인과 채소로 오래 끓인 베로나 전통 스튜",
+    "reasonEn": "Slow-cooked horse-meat stew in red wine, served with polenta or gnocchi",
+    "desc": {
+      "ko": "말고기를 레드와인과 채소로 오래 끓인 베로나 전통 스튜",
+      "en": "Slow-cooked horse-meat stew in red wine, served with polenta or gnocchi",
+      "ja": "馬肉を赤ワインと野菜で長時間煮込んだヴェローナの伝統シチュー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Pastissada_de_caval.jpg/960px-Pastissada_de_caval.jpg",
+      "author": "Pentti Helenius (PenttiH)",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pastissada_de_caval.jpg"
+    },
+    "nameJa": "パスティサダデカバル",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Comune di Verona",
+    "recommendUrl": "https://turismo.comune.verona.it/nqcontent.cfm?a_id=36312",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "verona",
+    "nameKo": "판도로",
+    "nameEn": "Pandoro",
+    "reason": "별 모양의 베로나 전통 크리스마스 빵",
+    "reasonEn": "Verona’s star-shaped Christmas sweet bread",
+    "desc": {
+      "ko": "별 모양의 베로나 전통 크리스마스 빵",
+      "en": "Verona’s star-shaped Christmas sweet bread",
+      "ja": "星形をしたヴェローナの伝統的なクリスマスの菓子パン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Pandoro_di_Verona.jpg/960px-Pandoro_di_Verona.jpg",
+      "author": "Garonzi Stefania",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pandoro_di_Verona.jpg"
+    },
+    "nameJa": "パンドロ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Comune di Verona",
+    "recommendUrl": "https://turismo.comune.verona.it/nqcontent.cfm?a_id=35632",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "cityId": "aarhus",
+    "nameKo": "스뫼레브뢰",
+    "nameEn": "Smørrebrød",
+    "reason": "호밀빵 위에 청어·고기·달걀 등을 얹은 덴마크식 오픈 샌드위치",
+    "reasonEn": "Danish open sandwiches on rye with herring, meats or egg",
+    "desc": {
+      "ko": "호밀빵 위에 청어·고기·달걀 등을 얹은 덴마크식 오픈 샌드위치",
+      "en": "Danish open sandwiches on rye with herring, meats or egg",
+      "ja": "ライ麦パンにニシンや肉、卵などをのせたデンマーク風オープンサンド"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Sm%C3%B8rrebr%C3%B8d-01.jpg/960px-Sm%C3%B8rrebr%C3%B8d-01.jpg",
+      "author": "angermann",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sm%C3%B8rrebr%C3%B8d-01.jpg"
+    },
+    "nameJa": "スメレブロ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitAarhus",
+    "recommendUrl": "https://www.visitaarhus.com/aarhus-region/plan-your-trip/cafe-special-smorrebrod-as-danish-as-it-gets-gdk1120585",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "aarhus",
+    "nameKo": "길거리 음식",
+    "nameEn": "Street Food",
+    "reason": "옛 버스 차고 시장의 세계 각국 음식",
+    "reasonEn": "Global dishes at the former bus-garage market",
+    "desc": {
+      "ko": "옛 버스 차고 시장의 세계 각국 음식",
+      "en": "Global dishes at the former bus-garage market",
+      "ja": "古いバス車庫の市場で味わう世界各国の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Aarhus_Street_Food.jpg/960px-Aarhus_Street_Food.jpg",
+      "author": "RhinoMind",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aarhus_Street_Food.jpg"
+    },
+    "nameJa": "屋台フード",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitAarhus",
+    "recommendUrl": "https://www.visitaarhus.com/aarhus-region/plan-your-trip/aarhus-street-food-gdk1083331",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "aarhus",
+    "nameKo": "푸드홀 메뉴",
+    "nameEn": "Food Hall Fare",
+    "reason": "항구 지구 니콜리네후스 푸드홀의 다양한 음식",
+    "reasonEn": "Dishes from the Nicolinehus market hall",
+    "desc": {
+      "ko": "항구 지구 니콜리네후스 푸드홀의 다양한 음식",
+      "en": "Dishes from the Nicolinehus market hall",
+      "ja": "港湾地区ニコリーネフスのフードホールのさまざまな料理"
+    },
+    "nameJa": "フードホールのメニュー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitDenmark",
+    "recommendUrl": "https://www.visitdenmark.com/denmark/plan-your-trip/the-nicolinehus-market-hall-gdk1136585",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "copenhagen",
+    "nameKo": "스뫼레브뢰드",
+    "nameEn": "Smørrebrød",
+    "reason": "호밀빵 위에 청어·새우·로스트비프 등을 올린 오픈 샌드위치",
+    "reasonEn": "Open sandwich",
+    "desc": {
+      "ko": "호밀빵 위에 청어·새우·로스트비프 등을 올린 오픈 샌드위치",
+      "en": "Open sandwiches on rye with herring, shrimp or roast beef",
+      "ja": "ライ麦パンにニシンやエビをのせたオープンサンド"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Sm%C3%B8rrebr%C3%B8d_on_table.jpg/960px-Sm%C3%B8rrebr%C3%B8d_on_table.jpg",
+      "author": "Nillerdk",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sm%C3%B8rrebr%C3%B8d_on_table.jpg"
+    },
+    "nameJa": "スムレ・ブルド",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitDenmark / VisitCopenhagen",
+    "recommendUrl": "https://www.visitdenmark.com/denmark/destinations/copenhagen/restaurants",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "copenhagen",
+    "nameKo": "데니시 페이스트리",
+    "nameEn": "Wienerbrød",
+    "reason": "버터를 겹겹이 넣어 구운 덴마크 빵",
+    "reasonEn": "Danish pastry",
+    "desc": {
+      "ko": "버터를 겹겹이 넣어 구운 덴마크 빵",
+      "en": "Flaky buttery Danish pastry",
+      "ja": "バターを重ねて焼いたデンマークのパン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Wienerbr%C3%B8d_01.jpg/960px-Wienerbr%C3%B8d_01.jpg",
+      "author": "RhinoMind",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Wienerbr%C3%B8d_01.jpg"
+    },
+    "nameJa": "デニッシュペストリー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitDenmark / VisitCopenhagen",
+    "recommendUrl": "https://www.visitdenmark.com/denmark/destinations/copenhagen/restaurants",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "copenhagen",
+    "nameKo": "핫도그(펄세)",
+    "nameEn": "Pølse",
+    "reason": "거리 노점에서 파는 덴마크식 핫도그",
+    "reasonEn": "Danish hot dog",
+    "desc": {
+      "ko": "거리 노점에서 파는 덴마크식 핫도그",
+      "en": "Danish hot dog from street stands",
+      "ja": "屋台で売られるデンマーク風ホットドッグ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/P%C3%B8lse_med_br%C3%B8d_(5674879367).jpg/960px-P%C3%B8lse_med_br%C3%B8d_(5674879367).jpg",
+      "author": "cyclonebill",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:P%C3%B8lse_med_br%C3%B8d_%285674879367%29.jpg"
+    },
+    "nameJa": "ホットドッグ（パルセ）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitDenmark / VisitCopenhagen",
+    "recommendUrl": "https://www.visitdenmark.com/denmark/destinations/copenhagen/restaurants",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  }
+]

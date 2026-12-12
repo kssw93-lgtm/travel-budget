@@ -4,7 +4,7 @@ export const en: Messages = {
   meta: {
     title: 'Travel Budget Calculator | Costs in 189 Cities',
     brand: 'Travel Budget Calculator',
-    description: 'Estimate meals, transit and attraction costs in 189 cities across 41 currencies. Set your dates and group, then add lodging and flights to plan a trip budget.',
+    description: 'Estimate meals, transit and attraction costs in 189 cities across 42 currencies. Set your dates and group, then add lodging and flights to plan a trip budget.',
     aboutDescription: 'What the travel budget calculator shows, where its prices come from and how the site is run.',
     privacyDescription: 'Privacy policy of the travel budget calculator: inputs, browser storage and advertising cookies.',
     termsDescription: 'Terms for the travel budget calculator: estimate limits, external links, and service use.',
@@ -151,6 +151,8 @@ export const en: Messages = {
     indexDescription: 'Check local meal and transport prices, attraction tickets and highlights, then estimate your trip budget for each city.',
     indexLead: 'Explore local prices and attraction tickets, then estimate your own trip budget.',
     perDayShort: 'about {amount} per person per day',
+    rateNote: 'Converted amounts use the exchange rates of {date}. Actual exchange and card charges may differ.',
+    currencyNav: 'Currency exchange guide',
     notComputable: 'More price data needed',
     title: '{city} travel cost guide',
     metaTitle: '{city} travel costs & prices | food, transit and attraction tickets',
@@ -383,8 +385,8 @@ export const en: Messages = {
     enough: '{n} independent samples',
   },
   preview: {
-    banner: 'Demo preview. Exchange rates use a researched fixed table updated weekly (as of 2026-11-27).',
-    rates: 'Exchange rates use a fixed table based on official sources and are updated weekly. Actual exchange rates and fees may differ.',
+    banner: 'Demo preview. Exchange rates use a table built from official sources and refreshed automatically every day (as of {date}).',
+    rates: 'Exchange rates come from a table built on official sources and are refreshed automatically every day. Actual exchange rates and fees may differ.',
   },
   detail: {
     open: 'Show details',
@@ -521,7 +523,7 @@ export const en: Messages = {
     title: 'Exchange rates',
     loading: 'Loading exchange rates…',
     info: 'Per 1 USD · as of {date} · source {source}',
-    stale: 'The latest refresh failed, so the previous rates as of {date} are being used.',
+    stale: 'These rates are dated {date}. The daily refresh has stopped, so treat them as a rough reference only.',
     failed: 'Exchange rates could not be loaded. Only local-currency amounts are shown; converted and USD amounts are unavailable.',
     unsupported: '{code} is not supported by the current exchange rate provider. Please choose another currency.',
     none: 'N/A',

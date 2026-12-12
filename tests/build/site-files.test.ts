@@ -193,11 +193,13 @@ describe('RSS 피드(네이버 서치어드바이저 제출용)', () => {
   });
 
   it('llms.txt: 요약·주요 페이지·도시 가이드 영어 주소, 나라와 같은 이름은 한 번만', () => {
-    const txt = llmsTxt('https://example.com', [{ path: '/guide/tokyo', name: 'Tokyo', country: 'Japan' }, { path: '/guide/singapore', name: 'Singapore', country: 'Singapore' }], '2026-10-17');
+    const txt = llmsTxt('https://example.com', [{ path: '/guide/tokyo', name: 'Tokyo', country: 'Japan' }, { path: '/guide/singapore', name: 'Singapore', country: 'Singapore' }], '2026-10-17', { asOf: '2026-10-16', count: 42 });
     expect(txt).toMatch(/^# Travel Budget Calculator/);
     expect(txt).toContain('in 2 cities');
     expect(txt).toContain('- [Tokyo, Japan](https://example.com/guide/tokyo?lang=en)');
     expect(txt).toContain('- [Singapore](https://example.com/guide/singapore?lang=en)');
-    expect(txt).toContain('Price data as of 2026-10-17.');
+    expect(txt).toContain('Price data as of 2026-10-17');
+    expect(txt).toContain('exchange rates as of 2026-10-16 (42 currencies');
+    expect(txt).toContain('/guide/currency?lang=en');
   });
 });

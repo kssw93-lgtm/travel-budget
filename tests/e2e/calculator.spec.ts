@@ -88,7 +88,7 @@ test.describe('계산기 핵심 흐름', () => {
     await expect(page.locator('details.evidence')).not.toHaveAttribute('open', '');
     await page.locator('details.evidence > summary').click();
     await expect(page.getByTestId('quality').getByRole('link').first()).toHaveAttribute('href', /^https?:\/\//);
-    await expect(page.getByTestId('rates-info')).toContainText('2026-11-27');
+    await expect(page.getByTestId('rates-info')).toContainText(/1 USD 기준 · \d{4}-\d{2}-\d{2} 기준/);
     await expect(page.getByTestId('rates-info')).toContainText('ECB');
 
     // 홈은 정적 HTML부터 AdSense 표준 스크립트를 싣지만 빈 광고 슬롯은 숨긴다.
@@ -274,15 +274,14 @@ test.describe('검수 지적 사항 화면 확인', () => {
 
 test.describe('환율(조사 고정값)', () => {
   test('외부 환율 API 없이 조사한 환율표로 환산하고 기준일·출처를 보여준다', async ({ page }) => {
-    // 환율 서버·공개 환율 API 를 모두 막아도 환산이 된다
-    await page.route('**/api/rates', (route) => route.abort());
+    // 공개 환율 API 를 모두 막아도 화면은 빌드된 고정표로 환산한다(외부 요청 없음)
     await page.route(/open\.er-api\.com|frankfurter|jsdelivr/, (route) => route.abort());
     await page.goto('/');
     await fillTrip(page);
     await page.selectOption('#currency', 'KRW');
     await expect(page.getByTestId('rates-error')).toHaveCount(0);
     await expect(page.getByTestId('total')).toContainText('₩');
-    await expect(page.getByTestId('rates-info')).toContainText('2026-11-27');
+    await expect(page.getByTestId('rates-info')).toContainText(/1 USD 기준 · \d{4}-\d{2}-\d{2} 기준/);
     await expect(page.getByTestId('rates-info')).toContainText('ECB');
   });
 

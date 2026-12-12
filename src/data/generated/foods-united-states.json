@@ -1,0 +1,1246 @@
+[
+  {
+    "cityId": "austin",
+    "nameKo": "브리스킷 바비큐",
+    "nameEn": "Brisket Barbecue",
+    "reason": "오랜 시간 훈연한 소 양지 바비큐",
+    "reasonEn": "Slow-smoked beef brisket",
+    "desc": {
+      "ko": "오랜 시간 훈연한 소 양지 바비큐",
+      "en": "Slow-smoked beef brisket",
+      "ja": "長時間燻製した牛肩バラ肉のバーベキュー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Brisket_at_Stubb's_(4426216624).jpg/960px-Brisket_at_Stubb's_(4426216624).jpg",
+      "author": "Ryan Snyder",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Brisket_at_Stubb%27s_(4426216624).jpg"
+    },
+    "nameJa": "ブリスケットバーベキュー",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Austin",
+    "recommendUrl": "https://www.austintexas.org/austin-insider-blog/blog/post/iconic-austin-restaurants/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "austin",
+    "nameKo": "아침 타코",
+    "nameEn": "Breakfast Tacos",
+    "reason": "달걀·베이컨·콩 등을 토르티야에 싼 아침 타코",
+    "reasonEn": "Tortillas filled with eggs, bacon or beans",
+    "desc": {
+      "ko": "달걀·베이컨·콩 등을 토르티야에 싼 아침 타코",
+      "en": "Tortillas filled with eggs, bacon or beans",
+      "ja": "卵やベーコン、豆などをトルティーヤで包んだ朝食タコス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Mexican_tacos_from_La_Fruita_Feliz_in_Austin_TX.jpg/960px-Mexican_tacos_from_La_Fruita_Feliz_in_Austin_TX.jpg",
+      "author": "TreyDanger",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mexican_tacos_from_La_Fruita_Feliz_in_Austin_TX.jpg"
+    },
+    "nameJa": "朝タコ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Austin",
+    "recommendUrl": "https://www.austintexas.org/austin-insider-blog/blog/post/essential-breakfast-tacos-in-austin/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "austin",
+    "nameKo": "퀘소",
+    "nameEn": "Queso",
+    "reason": "칩을 찍어 먹는 텍스멕스식 녹인 치즈 딥",
+    "reasonEn": "Tex-Mex melted cheese dip with chips",
+    "desc": {
+      "ko": "칩을 찍어 먹는 텍스멕스식 녹인 치즈 딥",
+      "en": "Tex-Mex melted cheese dip with chips",
+      "ja": "チップスにつけて食べるテクスメクス風の溶かしチーズのディップ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Qostibas_Queso.jpg/960px-Qostibas_Queso.jpg",
+      "author": "Alexi Kostibas",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Qostibas_Queso.jpg"
+    },
+    "nameJa": "ケソ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Austin",
+    "recommendUrl": "https://www.austintexas.org/austin-insider-blog/blog/post/top-queso-in-austin/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "boston",
+    "nameKo": "클램차우더",
+    "nameEn": "New England Clam Chowder",
+    "reason": "조개와 감자를 크림 수프로 끓인 보스턴 대표 음식",
+    "reasonEn": "Creamy soup of clams and potatoes, Boston’s classic",
+    "desc": {
+      "ko": "조개와 감자를 크림 수프로 끓인 보스턴 대표 음식",
+      "en": "Creamy soup of clams and potatoes, Boston’s classic",
+      "ja": "貝とじゃがいもをクリームスープで煮たボストンの代表料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Clam_chowder.jpg/960px-Clam_chowder.jpg",
+      "author": "Jon Sullivan",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Clam_chowder.jpg"
+    },
+    "nameJa": "クラムチャウダー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Meet Boston",
+    "recommendUrl": "https://www.meetboston.com/blog/post/best-seafood-in-boston/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "boston",
+    "nameKo": "랍스터 롤",
+    "nameEn": "Lobster Roll",
+    "reason": "버터나 마요네즈로 버무린 랍스터 살을 빵에 채운 샌드위치",
+    "reasonEn": "Lobster meat dressed in butter or mayo in a toasted roll",
+    "desc": {
+      "ko": "버터나 마요네즈로 버무린 랍스터 살을 빵에 채운 샌드위치",
+      "en": "Lobster meat dressed in butter or mayo in a toasted roll",
+      "ja": "バターやマヨネーズで和えたロブスターの身をパンに挟んだサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Lobster_salad_roll.jpg/960px-Lobster_salad_roll.jpg",
+      "author": "إيان",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lobster_salad_roll.jpg"
+    },
+    "nameJa": "ロブスターロール",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Meet Boston",
+    "recommendUrl": "https://www.meetboston.com/blog/post/best-seafood-in-boston/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "boston",
+    "nameKo": "생굴",
+    "nameEn": "Oysters",
+    "reason": "뉴잉글랜드 바다에서 나는 신선한 생굴",
+    "reasonEn": "Fresh New England oysters on the half shell",
+    "desc": {
+      "ko": "뉴잉글랜드 바다에서 나는 신선한 생굴",
+      "en": "Fresh New England oysters on the half shell",
+      "ja": "ニューイングランドの海でとれる新鮮な生ガキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Oysters_(5225310695).jpg/960px-Oysters_(5225310695).jpg",
+      "author": "Jules Morgan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oysters_(5225310695).jpg"
+    },
+    "nameJa": "生牡蠣",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Meet Boston",
+    "recommendUrl": "https://www.meetboston.com/blog/post/top-oysters-spots-in-boston/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "chicago",
+    "nameKo": "딥디시 피자",
+    "nameEn": "Deep-Dish Pizza",
+    "reason": "그릇 모양 도우에 치즈·토마토 소스·토핑을 두툼하게 채운 시카고식 피자",
+    "reasonEn": "Bowl-shaped crust filled with cheese, tomato sauce and toppings",
+    "desc": {
+      "ko": "그릇 모양 도우에 치즈·토마토 소스·토핑을 두툼하게 채운 시카고식 피자",
+      "en": "Bowl-shaped crust filled with cheese, tomato sauce and toppings",
+      "ja": "器のような生地にチーズ・トマトソース・具をたっぷり詰めたシカゴ風ピザ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Chicago_deep_dish_pizza_from_pequod's.jpg/960px-Chicago_deep_dish_pizza_from_pequod's.jpg",
+      "author": "Goose Green Photography",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicago_deep_dish_pizza_from_pequod%27s.jpg"
+    },
+    "nameJa": "ディープディッシュピザ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Choose Chicago",
+    "recommendUrl": "https://www.choosechicago.com/blog/dining/chicago-pizza-13-must-try-local-spots/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "chicago",
+    "nameKo": "이탈리안 비프",
+    "nameEn": "Italian Beef",
+    "reason": "얇게 썬 로스트 비프를 육즙에 적신 빵에 끼우고 매운 지아르디니에라를 얹은 샌드위치",
+    "reasonEn": "Thin-sliced roast beef in a jus-soaked roll with spicy giardiniera",
+    "desc": {
+      "ko": "얇게 썬 로스트 비프를 육즙에 적신 빵에 끼우고 매운 지아르디니에라를 얹은 샌드위치",
+      "en": "Thin-sliced roast beef in a jus-soaked roll with spicy giardiniera",
+      "ja": "薄切りローストビーフを肉汁に浸したパンに挟み、辛いジャルディニエラをのせたサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Windy_City_Italian_Beef.jpg/960px-Windy_City_Italian_Beef.jpg",
+      "author": "SauceSupreme",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Windy_City_Italian_Beef.jpg"
+    },
+    "nameJa": "イタリアンビーフ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Choose Chicago",
+    "recommendUrl": "https://www.choosechicago.com/articles/food-drink/20-things-to-eat-in-chicago/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "chicago",
+    "nameKo": "시카고식 핫도그",
+    "nameEn": "Chicago-Style Hot Dog",
+    "reason": "양귀비씨 빵에 소고기 소시지와 머스터드·양파·렐리시·피클·토마토를 얹은 핫도그(케첩 없음)",
+    "reasonEn": "All-beef frank on a poppy-seed bun with mustard, onion, relish, pickle and tomato — no ketchup",
+    "desc": {
+      "ko": "양귀비씨 빵에 소고기 소시지와 머스터드·양파·렐리시·피클·토마토를 얹은 핫도그(케첩 없음)",
+      "en": "All-beef frank on a poppy-seed bun with mustard, onion, relish, pickle and tomato — no ketchup",
+      "ja": "ケシの実のパンに牛肉ソーセージとマスタード・玉ねぎ・レリッシュ・ピクルス・トマトをのせたホットドッグ（ケチャップなし）"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Chicago_style_hotdog.jpg/960px-Chicago_style_hotdog.jpg",
+      "author": "Pion",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicago_style_hotdog.jpg"
+    },
+    "nameJa": "シカゴ式ホットドッグ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Choose Chicago",
+    "recommendUrl": "https://www.choosechicago.com/articles/food-drink/20-things-to-eat-in-chicago/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "las-vegas",
+    "nameKo": "트래시 캔 나초",
+    "nameEn": "Trash Can Nachos",
+    "reason": "양동이째 뒤집어 내는 푸짐한 나초",
+    "reasonEn": "Towering nachos",
+    "desc": {
+      "ko": "양동이째 뒤집어 내는 푸짐한 나초",
+      "en": "A towering pile of nachos turned out of a can",
+      "ja": "缶ごとひっくり返して出す山盛りナチョス"
+    },
+    "nameJa": "トラッシュカン・ナチョス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Las Vegas",
+    "recommendUrl": "https://www.visitlasvegas.com/experience/post/cant-miss-las-vegas-dishes/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-14)"
+  },
+  {
+    "cityId": "las-vegas",
+    "nameKo": "테이블사이드 시저 샐러드",
+    "nameEn": "Caesar Salad",
+    "reason": "직원이 테이블 옆에서 바로 버무려 주는 클래식 샐러드",
+    "reasonEn": "Tableside Caesar salad",
+    "desc": {
+      "ko": "직원이 테이블 옆에서 바로 버무려 주는 클래식 샐러드",
+      "en": "Classic salad tossed tableside",
+      "ja": "テーブルの横でその場で作るクラシックなサラダ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Tableside_caesar_salad_prep_(42965794772).jpg/960px-Tableside_caesar_salad_prep_(42965794772).jpg",
+      "author": "T.Tseng",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tableside_caesar_salad_prep_(42965794772).jpg"
+    },
+    "nameJa": "テーブルサイドシーザーサラダ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Las Vegas",
+    "recommendUrl": "https://www.visitlasvegas.com/experience/post/cant-miss-las-vegas-dishes/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-14)"
+  },
+  {
+    "cityId": "las-vegas",
+    "nameKo": "리퍼 피자",
+    "nameEn": "Reaper Pizza",
+    "reason": "아주 매운 고추를 올린 도전형 피자",
+    "reasonEn": "Extra-spicy challenge pizza",
+    "desc": {
+      "ko": "아주 매운 고추를 올린 도전형 피자",
+      "en": "A challenge pizza topped with very hot peppers",
+      "ja": "激辛唐辛子をのせたチャレンジピザ"
+    },
+    "nameJa": "リーパー・ピザ（激辛ピザ）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Las Vegas",
+    "recommendUrl": "https://www.visitlasvegas.com/experience/post/cant-miss-las-vegas-dishes/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-14)"
+  },
+  {
+    "cityId": "los-angeles",
+    "nameKo": "프렌치 딥 샌드위치",
+    "nameEn": "French Dip",
+    "reason": "다운타운 LA에서 시작된 로스트 비프 샌드위치, 고기 육즙에 적셔 먹음",
+    "reasonEn": "LA-born roast beef sandwich",
+    "desc": {
+      "ko": "다운타운 LA에서 시작된 로스트 비프 샌드위치, 고기 육즙에 적셔 먹음",
+      "en": "Roast beef sandwich born in downtown LA, dipped in meat juices",
+      "ja": "ダウンタウンLA発祥のローストビーフサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/French_Dip.jpg/960px-French_Dip.jpg",
+      "author": "milo-photo",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:French_Dip.jpg"
+    },
+    "nameJa": "フレンチディップサンドイッチ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Discover Los Angeles",
+    "recommendUrl": "https://www.discoverlosangeles.com/eat-drink/las-most-iconic-dishes-the-classics",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-14)"
+  },
+  {
+    "cityId": "los-angeles",
+    "nameKo": "다저 도그",
+    "nameEn": "Dodger Dog",
+    "reason": "다저 스타디움에서 1962년부터 팔아 온 긴 핫도그",
+    "reasonEn": "Dodger Stadium hot dog",
+    "desc": {
+      "ko": "다저 스타디움에서 1962년부터 팔아 온 긴 핫도그",
+      "en": "Foot-long hot dog sold at Dodger Stadium since 1962",
+      "ja": "1962年からドジャー・スタジアムで売られている長いホットドッグ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Dodger_Dog.jpg/960px-Dodger_Dog.jpg",
+      "author": "bryce_edwards",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Dodger_Dog.jpg"
+    },
+    "nameJa": "ドジャードッグ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Discover Los Angeles",
+    "recommendUrl": "https://www.discoverlosangeles.com/eat-drink/las-most-iconic-dishes-the-classics",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-14)"
+  },
+  {
+    "cityId": "los-angeles",
+    "nameKo": "치킨 앤 와플",
+    "nameEn": "Chicken and Waffles",
+    "reason": "튀긴 치킨과 와플을 함께 먹는 단짠 조합",
+    "reasonEn": "Fried chicken and waffles",
+    "desc": {
+      "ko": "튀긴 치킨과 와플을 함께 먹는 단짠 조합",
+      "en": "Fried chicken with waffles, sweet and salty",
+      "ja": "フライドチキンとワッフルの甘じょっぱい組み合わせ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Chicken_and_Waffles.jpg/960px-Chicken_and_Waffles.jpg",
+      "author": "Joost.janssens",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_and_Waffles.jpg"
+    },
+    "nameJa": "チキン＆ワッフル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Discover Los Angeles",
+    "recommendUrl": "https://www.discoverlosangeles.com/eat-drink/las-most-iconic-dishes-the-classics",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-14)"
+  },
+  {
+    "cityId": "nashville",
+    "nameKo": "핫 치킨",
+    "nameEn": "Hot Chicken",
+    "reason": "카이엔 고추 양념을 듬뿍 바른 매운 프라이드치킨",
+    "reasonEn": "Fried chicken coated in fiery cayenne paste",
+    "desc": {
+      "ko": "카이엔 고추 양념을 듬뿍 바른 매운 프라이드치킨",
+      "en": "Fried chicken coated in fiery cayenne paste",
+      "ja": "カイエンペッパーのペーストをたっぷり塗った辛いフライドチキン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Nashville_Hot_Chicken_Drumsticks.jpg/960px-Nashville_Hot_Chicken_Drumsticks.jpg",
+      "author": "Myspiritanimalisamanatee",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nashville_Hot_Chicken_Drumsticks.jpg"
+    },
+    "nameJa": "ホットチキン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Music City",
+    "recommendUrl": "https://www.visitmusiccity.com/things-to-do-in-nashville/food-drink/hot-chicken",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "nashville",
+    "nameKo": "미트 앤드 스리",
+    "nameEn": "Meat and Three",
+    "reason": "고기 요리 하나와 곁들이 세 가지를 고르는 남부식 한 끼",
+    "reasonEn": "A Southern plate of one meat and three sides",
+    "desc": {
+      "ko": "고기 요리 하나와 곁들이 세 가지를 고르는 남부식 한 끼",
+      "en": "A Southern plate of one meat and three sides",
+      "ja": "肉料理1品とおかず3品を選ぶ南部の定食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Meat_and_three_at_Arnold's%2C_Nashville.jpg/960px-Meat_and_three_at_Arnold's%2C_Nashville.jpg",
+      "author": "Missy Caulk",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Meat_and_three_at_Arnold%27s,_Nashville.jpg"
+    },
+    "nameJa": "ミート・アンド・スリー（肉料理と副菜3品）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Music City",
+    "recommendUrl": "https://www.visitmusiccity.com/things-to-do-in-nashville/food-drink/meat-and-three",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "nashville",
+    "nameKo": "프라이드치킨",
+    "nameEn": "Southern Fried Chicken",
+    "reason": "미트 앤드 스리 식당의 대표 메뉴인 남부식 프라이드치킨",
+    "reasonEn": "Southern fried chicken, a meat-and-three staple",
+    "desc": {
+      "ko": "미트 앤드 스리 식당의 대표 메뉴인 남부식 프라이드치킨",
+      "en": "Southern fried chicken, a meat-and-three staple",
+      "ja": "ミート・アンド・スリー食堂の定番、南部風フライドチキン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Princes_hot_chicken.jpg/960px-Princes_hot_chicken.jpg",
+      "author": "Sean Russell",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Princes_hot_chicken.jpg"
+    },
+    "nameJa": "フライドチキン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Music City",
+    "recommendUrl": "https://www.visitmusiccity.com/things-to-do-in-nashville/food-drink/meat-and-three",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "new-orleans",
+    "nameKo": "검보",
+    "nameEn": "Gumbo",
+    "reason": "짙은 루에 닭고기·소시지·해산물·오크라를 넣고 끓인 스튜",
+    "reasonEn": "Dark-roux stew with chicken, andouille, seafood or okra",
+    "desc": {
+      "ko": "짙은 루에 닭고기·소시지·해산물·오크라를 넣고 끓인 스튜",
+      "en": "Dark-roux stew with chicken, andouille, seafood or okra",
+      "ja": "濃いルーに鶏肉やソーセージ、魚介、オクラを入れて煮込んだシチュー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Gumbo%2C_Antoine's%2C_French_Quarter%2C_New_Orleans%2C_Louisiana%2C_USA.jpg/960px-Gumbo%2C_Antoine's%2C_French_Quarter%2C_New_Orleans%2C_Louisiana%2C_USA.jpg",
+      "author": "Cory Doctorow",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gumbo,_Antoine's,_French_Quarter,_New_Orleans,_Louisiana,_USA.jpg"
+    },
+    "nameJa": "ガンボ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "New Orleans & Company",
+    "recommendUrl": "https://www.neworleans.com/blog/post/foods-that-are-worth-the-hype/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "new-orleans",
+    "nameKo": "베녜",
+    "nameEn": "Beignets",
+    "reason": "슈거파우더를 듬뿍 뿌린 네모난 튀긴 빵",
+    "reasonEn": "Fried dough squares under powdered sugar",
+    "desc": {
+      "ko": "슈거파우더를 듬뿍 뿌린 네모난 튀긴 빵",
+      "en": "Fried dough squares under powdered sugar",
+      "ja": "粉砂糖をたっぷりかけた四角い揚げパン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Beignets_and_Caf%C3%A9_au_Lait_at_Caf%C3%A9_du_Monde%2C_New_Orleans.jpg/960px-Beignets_and_Caf%C3%A9_au_Lait_at_Caf%C3%A9_du_Monde%2C_New_Orleans.jpg",
+      "author": "Pburka",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Beignets_and_Caf%C3%A9_au_Lait_at_Caf%C3%A9_du_Monde,_New_Orleans.jpg"
+    },
+    "nameJa": "ベニュ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "New Orleans & Company",
+    "recommendUrl": "https://www.neworleans.com/blog/post/foods-that-are-worth-the-hype/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "new-orleans",
+    "nameKo": "포보이",
+    "nameEn": "Po-Boy",
+    "reason": "튀긴 해산물이나 로스트 비프를 바게트에 끼운 샌드위치",
+    "reasonEn": "Sandwich of fried seafood or roast beef on French bread",
+    "desc": {
+      "ko": "튀긴 해산물이나 로스트 비프를 바게트에 끼운 샌드위치",
+      "en": "Sandwich of fried seafood or roast beef on French bread",
+      "ja": "揚げた魚介やローストビーフをフランスパンに挟んだサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Po'_boy_(New_Orleans%2C_Louisiana).jpg/960px-Po'_boy_(New_Orleans%2C_Louisiana).jpg",
+      "author": "Shubert Ciencia",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Po' boy (New Orleans, Louisiana).jpg"
+    },
+    "nameJa": "ポボイ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "New Orleans & Company",
+    "recommendUrl": "https://www.neworleans.com/blog/post/foods-that-are-worth-the-hype/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "new-york",
+    "nameKo": "베이글",
+    "nameEn": "Bagel",
+    "reason": "크림치즈나 훈제연어를 곁들여 먹는 뉴욕의 대표 아침 메뉴",
+    "reasonEn": "New York's classic breakfast, eaten with cream cheese or smoked salmon.",
+    "desc": {
+      "ko": "삶은 뒤 구워 쫄깃한 빵에 크림치즈나 훈제 연어를 넣어 먹는다",
+      "en": "Boiled-then-baked chewy bread, often with cream cheese or smoked salmon",
+      "ja": "ゆでてから焼いたもちもちのパン。クリームチーズやスモークサーモンを挟む"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bagel%2C_lox%2C_cream_cheese_and_Lox_collar_%2824536458773%29.jpg/960px-Bagel%2C_lox%2C_cream_cheese_and_Lox_collar_%2824536458773%29.jpg",
+      "author": "T.Tseng",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bagel,_lox,_cream_cheese_and_Lox_collar_(24536458773).jpg"
+    },
+    "nameJa": "ベーグル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "NYC Tourism",
+    "recommendUrl": "https://www.nyctourism.com/",
+    "note": "추천 근거 페이지가 홈페이지라 재확인 필요"
+  },
+  {
+    "cityId": "new-york",
+    "nameKo": "뉴욕 스타일 피자",
+    "nameEn": "New York Style Pizza",
+    "reason": "크고 얇은 조각을 접어 먹는 뉴욕식 피자",
+    "reasonEn": "Big, thin slices you fold to eat — the New York way.",
+    "desc": {
+      "ko": "얇고 넓은 조각을 반으로 접어 들고 먹는 뉴욕식 피자",
+      "en": "Large thin slices you fold in half and eat on the go",
+      "ja": "薄くて大きな一切れを半分に折って食べるニューヨークスタイルのピザ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Paulie_Gee%27s_Slice_Shop_%2835386%29.jpg/960px-Paulie_Gee%27s_Slice_Shop_%2835386%29.jpg",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Paulie_Gee's_Slice_Shop_(35386).jpg"
+    },
+    "nameJa": "ニューヨークスタイルのピザ",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "NYC-SN-741"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "NYC Tourism",
+    "recommendUrl": "https://www.nyctourism.com/",
+    "note": "추천 근거 페이지가 홈페이지라 재확인 필요"
+  },
+  {
+    "cityId": "new-york",
+    "nameKo": "치즈케이크",
+    "nameEn": "Cheesecake",
+    "reason": "진하고 부드러운 뉴욕식 치즈케이크",
+    "reasonEn": "Rich, creamy New York–style cheesecake.",
+    "desc": {
+      "ko": "크림치즈를 듬뿍 넣어 진하고 묵직하게 구운 치즈케이크",
+      "en": "Rich, dense baked cheesecake made with plenty of cream cheese",
+      "ja": "クリームチーズをたっぷり使った濃厚でずっしりしたベイクドチーズケーキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Baked_cheesecake_with_raspberries_and_blueberries.jpg/960px-Baked_cheesecake_with_raspberries_and_blueberries.jpg",
+      "author": "zingyyellow",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_raspberries_and_blueberries.jpg"
+    },
+    "nameJa": "チーズケーキ",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "NYC-FD-102"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "NYC Tourism",
+    "recommendUrl": "https://www.nyctourism.com/",
+    "note": "추천 근거 페이지가 홈페이지라 재확인 필요"
+  },
+  {
+    "cityId": "new-york",
+    "nameKo": "버거",
+    "nameEn": "Burger",
+    "reason": "뉴욕에서 시작한 버거 체인과 다이너의 대표 메뉴",
+    "reasonEn": "The signature item of burger chains and diners born in New York.",
+    "desc": {
+      "ko": "두툼한 소고기 패티를 번에 넣은 미국식 햄버거",
+      "en": "Classic American hamburger with a thick beef patty",
+      "ja": "厚い牛肉のパティをバンズで挟んだアメリカのハンバーガー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cheeseburger.jpg/960px-Cheeseburger.jpg",
+      "author": "Renee Comet (photographer)",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Cheeseburger.jpg"
+    },
+    "nameJa": "バーガー",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "NYC-FD-101"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "NYC Tourism",
+    "recommendUrl": "https://www.nyctourism.com/",
+    "note": "추천 근거 페이지가 홈페이지라 재확인 필요"
+  },
+  {
+    "cityId": "philadelphia",
+    "nameKo": "치즈스테이크",
+    "nameEn": "Cheesesteak",
+    "reason": "얇게 썬 소고기와 치즈를 긴 빵에 끼운 샌드위치",
+    "reasonEn": "Thin-sliced beef with provolone, American or Cheez Whiz on a roll",
+    "desc": {
+      "ko": "얇게 썬 소고기와 치즈를 긴 빵에 끼운 샌드위치",
+      "en": "Thin-sliced beef with provolone, American or Cheez Whiz on a roll",
+      "ja": "薄切り牛肉とチーズを長いパンに挟んだサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Philly_cheesesteak_sandwich%2C_Philadelphia%2C_Pennsylvania%2C_USA_-_20120502.jpg/960px-Philly_cheesesteak_sandwich%2C_Philadelphia%2C_Pennsylvania%2C_USA_-_20120502.jpg",
+      "author": "Smuconlaw.",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Philly_cheesesteak_sandwich,_Philadelphia,_Pennsylvania,_USA_-_20120502.jpg"
+    },
+    "nameJa": "チーズステーキ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Philadelphia",
+    "recommendUrl": "https://www.visitphilly.com/articles/philadelphia/iconic-philadelphia-foods-must-have-philly-eats/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "philadelphia",
+    "nameKo": "로스트 포크 샌드위치",
+    "nameEn": "Roast Pork Sandwich",
+    "reason": "천천히 구운 돼지고기에 샤프 프로볼로네와 브로콜리 라베를 얹은 샌드위치",
+    "reasonEn": "Slow-roasted pork, sharp provolone and broccoli rabe on an Italian roll",
+    "desc": {
+      "ko": "천천히 구운 돼지고기에 샤프 프로볼로네와 브로콜리 라베를 얹은 샌드위치",
+      "en": "Slow-roasted pork, sharp provolone and broccoli rabe on an Italian roll",
+      "ja": "じっくり焼いた豚肉にシャープ・プロヴォローネとブロッコリー・ラーブをのせたサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Philly_Roast_Pork.jpg/960px-Philly_Roast_Pork.jpg",
+      "author": "Bottyguy",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Philly_Roast_Pork.jpg"
+    },
+    "nameJa": "ローストフォークサンドイッチ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Philadelphia",
+    "recommendUrl": "https://www.visitphilly.com/articles/philadelphia/the-best-roast-pork-sandwiches-in-philadelphia/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "philadelphia",
+    "nameKo": "소프트 프레첼",
+    "nameEn": "Soft Pretzel",
+    "reason": "머스터드를 곁들여 먹는 필라델피아식 부드러운 프레첼",
+    "reasonEn": "Philly-style soft pretzel, eaten with mustard",
+    "desc": {
+      "ko": "머스터드를 곁들여 먹는 필라델피아식 부드러운 프레첼",
+      "en": "Philly-style soft pretzel, eaten with mustard",
+      "ja": "マスタードを添えて食べるフィラデルフィア風の柔らかいプレッツェル"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Philly_style_pretzel.JPG/960px-Philly_style_pretzel.JPG",
+      "author": "Vinchenzo8",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Philly_style_pretzel.JPG"
+    },
+    "nameJa": "ソフトプレッツェル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Philadelphia",
+    "recommendUrl": "https://www.visitphilly.com/articles/philadelphia/iconic-philadelphia-foods-must-have-philly-eats/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "phoenix",
+    "nameKo": "소노란 핫도그",
+    "nameEn": "Sonoran Hot Dog",
+    "reason": "베이컨으로 감싼 소시지에 콩·토마토·양파를 얹은 핫도그",
+    "reasonEn": "Bacon-wrapped frank with beans, tomato and onion in a bolillo bun",
+    "desc": {
+      "ko": "베이컨으로 감싼 소시지에 콩·토마토·양파를 얹은 핫도그",
+      "en": "Bacon-wrapped frank with beans, tomato and onion in a bolillo bun",
+      "ja": "ベーコンで巻いたソーセージに豆・トマト・玉ねぎをのせたホットドッグ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Sonoran_hot_dog.jpg/960px-Sonoran_hot_dog.jpg",
+      "author": "stu_spivack",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sonoran_hot_dog.jpg"
+    },
+    "nameJa": "ソノランホットドッグ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Phoenix",
+    "recommendUrl": "https://www.visitphoenix.com/stories/post/top-hot-dogs-phoenix/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "phoenix",
+    "nameKo": "치미창가",
+    "nameEn": "Chimichanga",
+    "reason": "속을 채운 부리토를 튀긴 요리",
+    "reasonEn": "Deep-fried filled burrito",
+    "desc": {
+      "ko": "속을 채운 부리토를 튀긴 요리",
+      "en": "Deep-fried filled burrito",
+      "ja": "具を詰めたブリトーを揚げた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Chimichanga_small.jpg/960px-Chimichanga_small.jpg",
+      "author": "Corn cheese",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chimichanga_small.jpg"
+    },
+    "nameJa": "チミチャンガ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Phoenix",
+    "recommendUrl": "https://www.visitphoenix.com/stories/post/5-signature-phoenix-dishes/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "phoenix",
+    "nameKo": "소노란 타코",
+    "nameEn": "Sonoran Tacos",
+    "reason": "메스키트 숯불에 구운 고기를 얹은 타코",
+    "reasonEn": "Tacos of mesquite-grilled meats",
+    "desc": {
+      "ko": "메스키트 숯불에 구운 고기를 얹은 타코",
+      "en": "Tacos of mesquite-grilled meats",
+      "ja": "メスキートの炭火で焼いた肉をのせたタコス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Tacos_de_carne_asada_Sonorense.jpg/960px-Tacos_de_carne_asada_Sonorense.jpg",
+      "author": "EmmanuelRuiz1988",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tacos_de_carne_asada_Sonorense.jpg"
+    },
+    "nameJa": "ソノランタコ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Phoenix",
+    "recommendUrl": "https://www.visitphoenix.com/stories/post/5-signature-phoenix-dishes/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "portland",
+    "nameKo": "도넛",
+    "nameEn": "Doughnuts",
+    "reason": "부두 도넛으로 유명한 포틀랜드의 개성 있는 도넛",
+    "reasonEn": "Portland’s quirky doughnuts, led by Voodoo Doughnut",
+    "desc": {
+      "ko": "부두 도넛으로 유명한 포틀랜드의 개성 있는 도넛",
+      "en": "Portland’s quirky doughnuts, led by Voodoo Doughnut",
+      "ja": "ブードゥー・ドーナツで知られるポートランドの個性的なドーナツ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Voodoo_Doughtnuts_Portland_Fruit_Loop_Donut_(17426224995).jpg/960px-Voodoo_Doughtnuts_Portland_Fruit_Loop_Donut_(17426224995).jpg",
+      "author": "Tony Webster",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Voodoo_Doughtnuts_Portland_Fruit_Loop_Donut_(17426224995).jpg"
+    },
+    "nameJa": "ドーナツ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Travel Portland",
+    "recommendUrl": "https://www.travelportland.com/culture/food-portlands-known-for/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "portland",
+    "nameKo": "메리언베리 파이",
+    "nameEn": "Marionberry Pie",
+    "reason": "오리건에서 개발된 블랙베리 품종으로 만든 주(州) 대표 파이",
+    "reasonEn": "Oregon’s state pie, made with the local marionberry",
+    "desc": {
+      "ko": "오리건에서 개발된 블랙베리 품종으로 만든 주(州) 대표 파이",
+      "en": "Oregon’s state pie, made with the local marionberry",
+      "ja": "オレゴンで生まれたブラックベリーの品種で作る州を代表するパイ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Marionberry_Pie.jpg/960px-Marionberry_Pie.jpg",
+      "author": "ozmafan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Marionberry_Pie.jpg"
+    },
+    "nameJa": "マリアンベリーパイ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Travel Portland",
+    "recommendUrl": "https://www.travelportland.com/culture/food-portlands-known-for/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "portland",
+    "nameKo": "푸드 카트 요리",
+    "nameEn": "Food Cart Meals",
+    "reason": "푸드 카트 포드에서 파는 세계 각국의 저렴한 한 끼",
+    "reasonEn": "Affordable global dishes from food-cart pods",
+    "desc": {
+      "ko": "푸드 카트 포드에서 파는 세계 각국의 저렴한 한 끼",
+      "en": "Affordable global dishes from food-cart pods",
+      "ja": "フードカートのポッドで売られる世界各国の手頃な料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Portland_food_cart_chicken_and_waffles.jpg/960px-Portland_food_cart_chicken_and_waffles.jpg",
+      "author": "Justinhawthorne",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Portland_food_cart_chicken_and_waffles.jpg"
+    },
+    "nameJa": "フードカート料理",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Travel Portland",
+    "recommendUrl": "https://www.travelportland.com/culture/food-portlands-known-for/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "san-antonio",
+    "nameKo": "퍼피 타코",
+    "nameEn": "Puffy Tacos",
+    "reason": "튀겨서 부풀린 토르티야에 속을 채운 타코",
+    "reasonEn": "Tacos in a fried, puffed tortilla shell",
+    "desc": {
+      "ko": "튀겨서 부풀린 토르티야에 속을 채운 타코",
+      "en": "Tacos in a fried, puffed tortilla shell",
+      "ja": "揚げて膨らませたトルティーヤに具を詰めたタコス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Puffy_taco.jpg/960px-Puffy_taco.jpg",
+      "author": "y6y6y6",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Puffy_taco.jpg"
+    },
+    "nameJa": "パフィー・タコス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit San Antonio",
+    "recommendUrl": "https://www.visitsanantonio.com/blog/post/a-first-timers-guide-to-eating-your-way-through-san-antonio/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "san-antonio",
+    "nameKo": "아침 타코",
+    "nameEn": "Breakfast Tacos",
+    "reason": "달걀·감자·베이컨을 부드러운 밀 토르티야에 싼 타코",
+    "reasonEn": "Egg, potato and bacon in soft flour tortillas",
+    "desc": {
+      "ko": "달걀·감자·베이컨을 부드러운 밀 토르티야에 싼 타코",
+      "en": "Egg, potato and bacon in soft flour tortillas",
+      "ja": "卵・じゃがいも・ベーコンを柔らかい小麦のトルティーヤで包んだタコス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/2009-265-56-_Two_Soft_Tacos_and_a_Microphone_(3310171849).jpg/960px-2009-265-56-_Two_Soft_Tacos_and_a_Microphone_(3310171849).jpg",
+      "author": "cogdogblog",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:2009-265-56-_Two_Soft_Tacos_and_a_Microphone_(3310171849).jpg"
+    },
+    "nameJa": "朝タコ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit San Antonio",
+    "recommendUrl": "https://www.visitsanantonio.com/blog/post/a-first-timers-guide-to-eating-your-way-through-san-antonio/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "san-antonio",
+    "nameKo": "파히타",
+    "nameEn": "Fajitas",
+    "reason": "구운 고기와 채소를 토르티야에 싸 먹는 텍스멕스 요리",
+    "reasonEn": "Grilled meat and peppers wrapped in tortillas",
+    "desc": {
+      "ko": "구운 고기와 채소를 토르티야에 싸 먹는 텍스멕스 요리",
+      "en": "Grilled meat and peppers wrapped in tortillas",
+      "ja": "焼いた肉と野菜をトルティーヤで包んで食べるテクスメクス料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fajitas.jpg/960px-Fajitas.jpg",
+      "author": "FranksValli",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fajitas.jpg"
+    },
+    "nameJa": "パヒータ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit San Antonio",
+    "recommendUrl": "https://www.visitsanantonio.com/blog/post/12-authentic-tex-mex-restaurants-to-check-out-in-san-antonio/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "san-diego",
+    "nameKo": "피시 타코",
+    "nameEn": "Fish Tacos",
+    "reason": "바하 캘리포니아식으로 튀기거나 구운 생선을 토르티야에 싼 샌디에이고 명물",
+    "reasonEn": "Baja-style battered or grilled fish in a tortilla — San Diego’s unofficial mascot",
+    "desc": {
+      "ko": "바하 캘리포니아식으로 튀기거나 구운 생선을 토르티야에 싼 샌디에이고 명물",
+      "en": "Baja-style battered or grilled fish in a tortilla — San Diego’s unofficial mascot",
+      "ja": "バハ・カリフォルニア風に揚げたり焼いたりした魚をトルティーヤで包んだサンディエゴ名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Fish_tacos_food_cabbage_tortillas.jpg/960px-Fish_tacos_food_cabbage_tortillas.jpg",
+      "author": "Jon Sullivan",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Fish_tacos_food_cabbage_tortillas.jpg"
+    },
+    "nameJa": "フィシタコ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "San Diego Tourism Authority",
+    "recommendUrl": "https://www.sandiego.org/article/enjoy-some-of-the-best-seafood-in-san-diego",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "san-diego",
+    "nameKo": "캘리포니아 부리토",
+    "nameEn": "California Burrito",
+    "reason": "카르네 아사다와 감자튀김, 치즈, 과카몰레를 넣은 부리토",
+    "reasonEn": "Carne asada, fries, cheese and guacamole in a flour tortilla",
+    "desc": {
+      "ko": "카르네 아사다와 감자튀김, 치즈, 과카몰레를 넣은 부리토",
+      "en": "Carne asada, fries, cheese and guacamole in a flour tortilla",
+      "ja": "カルネ・アサダとフライドポテト、チーズ、ワカモレを包んだブリトー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Lolita's_California_Burrito.jpg/960px-Lolita's_California_Burrito.jpg",
+      "author": "permanently scatterbrained",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lolita's_California_Burrito.jpg"
+    },
+    "nameJa": "カリフォルニアブリトー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "San Diego Tourism Authority",
+    "recommendUrl": "https://www.sandiego.org/article/only-in-san-diego",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "san-diego",
+    "nameKo": "카르네 아사다 프라이",
+    "nameEn": "Carne Asada Fries",
+    "reason": "감자튀김 위에 구운 소고기와 과카몰레, 사워크림, 치즈를 얹은 음식",
+    "reasonEn": "Fries topped with carne asada, guacamole, sour cream and cheese",
+    "desc": {
+      "ko": "감자튀김 위에 구운 소고기와 과카몰레, 사워크림, 치즈를 얹은 음식",
+      "en": "Fries topped with carne asada, guacamole, sour cream and cheese",
+      "ja": "フライドポテトに焼いた牛肉とワカモレ、サワークリーム、チーズをのせた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Carne_asada_fries_-_October_2024.jpg/960px-Carne_asada_fries_-_October_2024.jpg",
+      "author": "RightCowLeftCoast",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Carne_asada_fries_-_October_2024.jpg"
+    },
+    "nameJa": "カルネ・アサダ・フライ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "San Diego Tourism Authority",
+    "recommendUrl": "https://www.sandiego.org/article/only-in-san-diego",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "san-francisco",
+    "nameKo": "사워도우 빵",
+    "nameEn": "Sourdough bread",
+    "reason": "샌프란시스코를 대표하는 시큼한 발효 빵",
+    "reasonEn": "Tangy sourdough",
+    "desc": {
+      "ko": "샌프란시스코를 대표하는 시큼한 발효 빵",
+      "en": "San Francisco’s famous tangy sourdough",
+      "ja": "サンフランシスコを代表する酸味のあるパン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Sourdough_bread.jpg/960px-Sourdough_bread.jpg",
+      "author": "Anasuyas",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sourdough_bread.jpg"
+    },
+    "nameJa": "サワードウパン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "San Francisco Travel",
+    "recommendUrl": "https://www.sftravel.com/eat-drink",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "san-francisco",
+    "nameKo": "던지니스 크랩",
+    "nameEn": "Dungeness crab",
+    "reason": "샌프란시스코 대표 해산물인 큼직한 게",
+    "reasonEn": "Local crab",
+    "desc": {
+      "ko": "샌프란시스코 대표 해산물인 큼직한 게",
+      "en": "Big local crab, the city’s signature seafood",
+      "ja": "サンフランシスコを代表する大ぶりのカニ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/DungenessCrab.jpg/960px-DungenessCrab.jpg",
+      "author": "Dan Boone",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:DungenessCrab.jpg"
+    },
+    "nameJa": "ダンジーニスカニ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "San Francisco Travel",
+    "recommendUrl": "https://www.sftravel.com/eat-drink",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "san-francisco",
+    "nameKo": "치오피노",
+    "nameEn": "Cioppino",
+    "reason": "샌프란시스코에서 시작된 토마토 해산물 스튜",
+    "reasonEn": "Seafood stew",
+    "desc": {
+      "ko": "샌프란시스코에서 시작된 토마토 해산물 스튜",
+      "en": "Tomato seafood stew born in San Francisco",
+      "ja": "サンフランシスコ発祥のトマト魚介シチュー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Carthay_Shellfish_Cioppino_(29428096016).jpg/960px-Carthay_Shellfish_Cioppino_(29428096016).jpg",
+      "author": "HarshLight",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Carthay_Shellfish_Cioppino_(29428096016).jpg"
+    },
+    "nameJa": "チオピノ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "San Francisco Travel",
+    "recommendUrl": "https://www.sftravel.com/eat-drink",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "san-francisco",
+    "nameKo": "미션 버리토",
+    "nameEn": "Mission burrito",
+    "reason": "미션 지구에서 유명해진 큼직한 버리토",
+    "reasonEn": "Big burrito",
+    "desc": {
+      "ko": "미션 지구에서 유명해진 큼직한 버리토",
+      "en": "Hefty burrito made famous in the Mission District",
+      "ja": "ミッション地区で有名になった大きなブリトー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Missionburrito.JPG/960px-Missionburrito.JPG",
+      "author": "Sfmissionstyle",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Missionburrito.JPG"
+    },
+    "nameJa": "ミッションバリト",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "San Francisco Travel",
+    "recommendUrl": "https://www.sftravel.com/eat-drink",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "seattle",
+    "nameKo": "던저니스 크랩",
+    "nameEn": "Dungeness Crab",
+    "reason": "워싱턴주 바다에서 나는 달큰한 맛의 대게류",
+    "reasonEn": "Washington’s native crab with a delicate, sweet taste",
+    "desc": {
+      "ko": "워싱턴주 바다에서 나는 달큰한 맛의 대게류",
+      "en": "Washington’s native crab with a delicate, sweet taste",
+      "ja": "ワシントン州の海でとれる甘みのあるカニ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/PikePlaceMarket2006.jpg/960px-PikePlaceMarket2006.jpg",
+      "author": "Epukas",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:PikePlaceMarket2006.jpg"
+    },
+    "nameJa": "ダンジャーニスカニ",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Seattle",
+    "recommendUrl": "https://visitseattle.org/food-drink/restaurants/26-ways-to-tastethe-emerald-city/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "seattle",
+    "nameKo": "클램차우더",
+    "nameEn": "Clam Chowder",
+    "reason": "파이크 플레이스 마켓에서 맛볼 수 있는 조개 크림 수프",
+    "reasonEn": "Creamy clam soup, a Pike Place Market favourite",
+    "desc": {
+      "ko": "파이크 플레이스 마켓에서 맛볼 수 있는 조개 크림 수프",
+      "en": "Creamy clam soup, a Pike Place Market favourite",
+      "ja": "パイク・プレイス・マーケットで味わえる貝のクリームスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Clam_Chowder.JPG/960px-Clam_Chowder.JPG",
+      "author": "Marlith",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Clam_Chowder.JPG"
+    },
+    "nameJa": "クラムチャウダー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Seattle",
+    "recommendUrl": "https://visitseattle.org/food-drink/restaurants/chowder-champs/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "seattle",
+    "nameKo": "연어 구이",
+    "nameEn": "Grilled Wild Salmon",
+    "reason": "태평양 북서부에서 잡은 자연산 연어 구이",
+    "reasonEn": "Wild Pacific Northwest salmon, grilled",
+    "desc": {
+      "ko": "태평양 북서부에서 잡은 자연산 연어 구이",
+      "en": "Wild Pacific Northwest salmon, grilled",
+      "ja": "太平洋北西部でとれた天然サーモンのグリル"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Grilled_salmon_in_restaurant.jpg/960px-Grilled_salmon_in_restaurant.jpg",
+      "author": "exilexi",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilled_salmon_in_restaurant.jpg"
+    },
+    "nameJa": "サーモン焼き",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Seattle",
+    "recommendUrl": "https://visitseattle.org/food-drink/restaurants/26-ways-to-tastethe-emerald-city/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "washington-dc",
+    "nameKo": "하프스모크",
+    "nameEn": "Half-Smoke",
+    "reason": "돼지고기·소고기 반반으로 만든 훈제 소시지에 칠리를 얹은 워싱턴 대표 음식",
+    "reasonEn": "Smoked half-pork, half-beef sausage topped with chili",
+    "desc": {
+      "ko": "돼지고기·소고기 반반으로 만든 훈제 소시지에 칠리를 얹은 워싱턴 대표 음식",
+      "en": "Smoked half-pork, half-beef sausage topped with chili",
+      "ja": "豚肉と牛肉を半々で作った燻製ソーセージにチリをかけたワシントン名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Chili_half_smoke_Bens.jpg/960px-Chili_half_smoke_Bens.jpg",
+      "author": "bionicgrrrl / Diádoco",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chili_half_smoke_Bens.jpg"
+    },
+    "nameJa": "ハーフスモーク",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination DC",
+    "recommendUrl": "https://washington.org/visit-dc/dc-signature-half-smoke-all-you-need-to-know",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "washington-dc",
+    "nameKo": "멈보 소스 치킨",
+    "nameEn": "Mumbo Sauce Wings",
+    "reason": "달콤새콤한 붉은 멈보 소스를 곁들인 튀긴 닭날개",
+    "reasonEn": "Fried wings with sweet-tangy red mumbo sauce",
+    "desc": {
+      "ko": "달콤새콤한 붉은 멈보 소스를 곁들인 튀긴 닭날개",
+      "en": "Fried wings with sweet-tangy red mumbo sauce",
+      "ja": "甘酸っぱい赤いマンボソースを添えたフライドチキンウィング"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Chicken_wings_and_mumbo_sauce.jpg/960px-Chicken_wings_and_mumbo_sauce.jpg",
+      "author": "tanyaboza",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_wings_and_mumbo_sauce.jpg"
+    },
+    "nameJa": "ムンボソースチキン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination DC",
+    "recommendUrl": "https://washington.org/visit-dc/ways-fit-local",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "washington-dc",
+    "nameKo": "체서피크 블루크랩",
+    "nameEn": "Chesapeake Blue Crab",
+    "reason": "인근 체서피크만에서 잡히는 푸른 꽃게 요리",
+    "reasonEn": "Blue crab from the nearby Chesapeake Bay",
+    "desc": {
+      "ko": "인근 체서피크만에서 잡히는 푸른 꽃게 요리",
+      "en": "Blue crab from the nearby Chesapeake Bay",
+      "ja": "近くのチェサピーク湾でとれるブルークラブの料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Maryland_blue_crabs.jpg/960px-Maryland_blue_crabs.jpg",
+      "author": "bigbirdz",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Maryland_blue_crabs.jpg"
+    },
+    "nameJa": "チェサピークブルーラップ",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination DC",
+    "recommendUrl": "https://washington.org/visit-dc/all-american-eats-washington-dc",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

@@ -1,0 +1,599 @@
+[
+  {
+    "cityId": "london",
+    "nameKo": "피시앤칩스",
+    "nameEn": "Fish and Chips",
+    "reason": "대표 영국식 한 끼",
+    "reasonEn": "A signature British meal",
+    "desc": {
+      "ko": "흰살생선 튀김과 두툼한 감자튀김. 식초와 소금을 뿌려 먹는다",
+      "en": "Battered white fish with thick-cut chips, sprinkled with salt and vinegar",
+      "ja": "白身魚のフライと太いポテト。塩とビネガーをかけて食べる"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Fish_and_chips_blackpool.jpg/960px-Fish_and_chips_blackpool.jpg",
+      "author": "Matthias Meckel",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg"
+    },
+    "nameJa": "フィッシュ＆チップス",
+    "reasonJa": "代表的なイギリス料理の一食",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "LON-FD-004"
+    ],
+    "priceStatus": "재검증",
+    "recommendSource": "Visit London",
+    "recommendUrl": "https://www.visitlondon.com/blog/british-food-to-try-in-london",
+    "note": "공식 펍/전문점 3곳"
+  },
+  {
+    "cityId": "london",
+    "nameKo": "선데이 로스트",
+    "nameEn": "Sunday Roast",
+    "reason": "영국 일요일 전통 식사",
+    "reasonEn": "The traditional British Sunday meal",
+    "desc": {
+      "ko": "구운 고기에 감자·채소·요크셔푸딩과 그레이비를 곁들인 일요일 점심",
+      "en": "Roast meat with potatoes, vegetables, Yorkshire pudding and gravy, traditionally on Sundays",
+      "ja": "ローストした肉にじゃがいも・野菜・ヨークシャープディングとグレイビーを添えた日曜の食事"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/A_roast_lamb_dinner_at_Black_Horse_Inn%2C_Nuthurst_West_Sussex_England.jpg/960px-A_roast_lamb_dinner_at_Black_Horse_Inn%2C_Nuthurst_West_Sussex_England.jpg",
+      "author": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:A_roast_lamb_dinner_at_Black_Horse_Inn,_Nuthurst_West_Sussex_England.jpg"
+    },
+    "nameJa": "サンデーロースト",
+    "reasonJa": "イギリスの日曜日の伝統的な食事",
+    "budgetBand": "중~고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit London",
+    "recommendUrl": "https://www.visitlondon.com/blog/british-food-to-try-in-london",
+    "note": "요일 한정·세트 구성"
+  },
+  {
+    "cityId": "london",
+    "nameKo": "애프터눈티",
+    "nameEn": "Afternoon Tea",
+    "reason": "런던 대표 체험형 식사",
+    "reasonEn": "London's signature experience meal",
+    "desc": {
+      "ko": "홍차와 함께 샌드위치·스콘·작은 케이크를 단계별로 즐기는 오후 차 문화",
+      "en": "Tea served with sandwiches, scones and small cakes in the afternoon",
+      "ja": "紅茶とサンドイッチ・スコーン・小さなケーキを楽しむ午後のお茶"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Afternoon_tea_with_biscuits.jpg/960px-Afternoon_tea_with_biscuits.jpg",
+      "author": "Shreya13jain",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Afternoon_tea_with_biscuits.jpg"
+    },
+    "nameJa": "アフタヌーンティー",
+    "reasonJa": "ロンドンを代表する体験型の食事",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit London",
+    "recommendUrl": "https://www.visitlondon.com/blog/british-food-to-try-in-london",
+    "note": "호텔/일반 카페 가격 분리"
+  },
+  {
+    "cityId": "london",
+    "nameKo": "스테이크 앤 에일 파이",
+    "nameEn": "Steak and Ale Pie",
+    "reason": "대표 펍 음식",
+    "reasonEn": "A signature pub dish",
+    "desc": {
+      "ko": "에일 맥주로 조린 소고기를 파이 반죽에 넣어 구운 펍 대표 메뉴",
+      "en": "Beef braised in ale, baked in pastry; a pub classic",
+      "ja": "エールビールで煮込んだ牛肉をパイ生地で包んで焼いたパブの定番"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/British_steak_%26_ale_pie_-_Brewhouse_%26_Kitchen%2C_Worthing_2026-06-08.jpg/960px-British_steak_%26_ale_pie_-_Brewhouse_%26_Kitchen%2C_Worthing_2026-06-08.jpg",
+      "author": "Andy Li",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:British_steak_%26_ale_pie_-_Brewhouse_%26_Kitchen,_Worthing_2026-06-08.jpg"
+    },
+    "nameJa": "ステーキ＆エールパイ",
+    "reasonJa": "代表的なパブ料理",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit London",
+    "recommendUrl": "https://www.visitlondon.com/blog/british-food-to-try-in-london",
+    "note": "펍 3곳 메뉴"
+  },
+  {
+    "cityId": "london",
+    "nameKo": "풀 잉글리시 브렉퍼스트",
+    "nameEn": "Full English Breakfast",
+    "reason": "대표 영국식 아침",
+    "reasonEn": "The classic English breakfast",
+    "desc": {
+      "ko": "달걀·베이컨·소시지·콩·토마토·버섯·토스트가 한 접시에 나오는 영국식 아침",
+      "en": "Eggs, bacon, sausage, beans, tomato, mushrooms and toast on one plate",
+      "ja": "卵・ベーコン・ソーセージ・豆・トマト・きのこ・トーストを一皿に盛った英国式朝食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Full_English_breakfast_at_the_Chalet_Cafe%2C_Cowfold%2C_West_Sussex%2C_England.jpg/960px-Full_English_breakfast_at_the_Chalet_Cafe%2C_Cowfold%2C_West_Sussex%2C_England.jpg",
+      "author": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Full_English_breakfast_at_the_Chalet_Cafe,_Cowfold,_West_Sussex,_England.jpg"
+    },
+    "nameJa": "フル・イングリッシュ・ブレックファスト",
+    "reasonJa": "代表的なイギリスの朝食",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "LON-FD-003"
+    ],
+    "priceStatus": "재검증",
+    "recommendSource": "Visit London",
+    "recommendUrl": "https://www.visitlondon.com/blog/british-food-to-try-in-london",
+    "note": "공식 지점별 가격 확보"
+  },
+  {
+    "cityId": "bath",
+    "nameKo": "샐리 런 번",
+    "nameEn": "Sally Lunn Bun",
+    "reason": "가볍고 부드러운 브리오슈 스타일의 바스 명물 빵",
+    "reasonEn": "Light, brioche-style bun, Bath’s famous delicacy",
+    "desc": {
+      "ko": "가볍고 부드러운 브리오슈 스타일의 바스 명물 빵",
+      "en": "Light, brioche-style bun, Bath’s famous delicacy",
+      "ja": "軽くて柔らかいブリオッシュ風のバース名物のパン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Sally_lunns_buns_(1438593794).jpg/960px-Sally_lunns_buns_(1438593794).jpg",
+      "author": "Laura Burns",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sally_lunns_buns_(1438593794).jpg"
+    },
+    "nameJa": "サリーランバーン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Bath",
+    "recommendUrl": "https://www.visitbath.co.uk/food-and-drink/sally-lunns-historic-eating-house-p29431",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "bath",
+    "nameKo": "바스 번",
+    "nameEn": "Bath Bun",
+    "reason": "건포도와 설탕을 얹은 달콤한 빵",
+    "reasonEn": "Sweet yeast bun with currants and sugar on top",
+    "desc": {
+      "ko": "건포도와 설탕을 얹은 달콤한 빵",
+      "en": "Sweet yeast bun with currants and sugar on top",
+      "ja": "干しぶどうと砂糖をのせた甘いパン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Culture..._a_bath_bun_and_a_pot_of_tea%2C_Bath%2C_United_Kingdom_(9605677635).jpg/960px-Culture..._a_bath_bun_and_a_pot_of_tea%2C_Bath%2C_United_Kingdom_(9605677635).jpg",
+      "author": "Richard Allaway",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Culture..._a_bath_bun_and_a_pot_of_tea,_Bath,_United_Kingdom_(9605677635).jpg"
+    },
+    "nameJa": "バスバーン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Bath",
+    "recommendUrl": "https://www.visitbath.co.uk/food-and-drink/local-specialities-and-produce",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "bath",
+    "nameKo": "바스 소프트 치즈",
+    "nameEn": "Bath Soft Cheese",
+    "reason": "바스 근교에서 만드는 부드러운 치즈",
+    "reasonEn": "Soft cheese made near Bath",
+    "desc": {
+      "ko": "바스 근교에서 만드는 부드러운 치즈",
+      "en": "Soft cheese made near Bath",
+      "ja": "バース近郊で作られる柔らかいチーズ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Ch%C3%A8vre_affin%C3%A9_cr%C3%A9meux.jpg/960px-Ch%C3%A8vre_affin%C3%A9_cr%C3%A9meux.jpg",
+      "author": "Véronique PAGNIER",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A8vre_affin%C3%A9_cr%C3%A9meux.jpg"
+    },
+    "nameJa": "バスソフトチーズ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Bath",
+    "recommendUrl": "https://www.visitbath.co.uk/food-and-drink/local-specialities-and-produce",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "edinburgh",
+    "nameKo": "해기스와 니프스·태티스",
+    "nameEn": "Haggis, neeps and tatties",
+    "reason": "양 내장·귀리로 만든 해기스에 순무·감자 으깬 것을 곁들인 스코틀랜드 대표 요리",
+    "reasonEn": "Haggis with swede and potato",
+    "desc": {
+      "ko": "양 내장·귀리로 만든 해기스에 순무·감자 으깬 것을 곁들인 스코틀랜드 대표 요리",
+      "en": "Haggis with mashed swede and potatoes, Scotland’s national dish",
+      "ja": "ハギスにカブとじゃがいものマッシュを添えたスコットランドの代表料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Haggis%2C_neeps_and_tatties.jpg/960px-Haggis%2C_neeps_and_tatties.jpg",
+      "author": "Colin",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Haggis,_neeps_and_tatties.jpg"
+    },
+    "nameJa": "ハギスとニフス・タティス",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitScotland",
+    "recommendUrl": "https://www.visitscotland.com/things-to-do/food-drink/must-try-food",
+    "note": ""
+  },
+  {
+    "cityId": "edinburgh",
+    "nameKo": "컬런 스킨크",
+    "nameEn": "Cullen skink",
+    "reason": "훈제 해덕·감자·양파로 끓인 진한 스코틀랜드 수프",
+    "reasonEn": "Smoked haddock soup",
+    "desc": {
+      "ko": "훈제 해덕·감자·양파로 끓인 진한 스코틀랜드 수프",
+      "en": "Thick Scottish soup of smoked haddock, potato and onion",
+      "ja": "燻製ハドック・じゃがいも・玉ねぎの濃厚なスコットランドのスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Cullen_Skink_-_Depot_Cinema_and_Restaurant_2025-03-06.jpg/960px-Cullen_Skink_-_Depot_Cinema_and_Restaurant_2025-03-06.jpg",
+      "author": "Andy Li",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cullen_Skink_-_Depot_Cinema_and_Restaurant_2025-03-06.jpg"
+    },
+    "nameJa": "カレン・スキンク（スコットランドの魚のスープ）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitScotland",
+    "recommendUrl": "https://www.visitscotland.com/things-to-do/food-drink/must-try-food",
+    "note": ""
+  },
+  {
+    "cityId": "edinburgh",
+    "nameKo": "크래너컨",
+    "nameEn": "Cranachan",
+    "reason": "크림·라즈베리·귀리·위스키·꿀을 섞은 전통 디저트",
+    "reasonEn": "Raspberry-oat cream dessert",
+    "desc": {
+      "ko": "크림·라즈베리·귀리·위스키·꿀을 섞은 전통 디저트",
+      "en": "Dessert of cream, raspberries, toasted oats, whisky and honey",
+      "ja": "クリーム・ラズベリー・オーツ・ウイスキー・蜂蜜を合わせた伝統デザート"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Cranachan_%284332953688%29.jpg/960px-Cranachan_%284332953688%29.jpg",
+      "author": "Saskia van de Nieuwenhof",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cranachan_(4332953688).jpg"
+    },
+    "nameJa": "クラナコン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitScotland",
+    "recommendUrl": "https://www.visitscotland.com/things-to-do/food-drink/must-try-food",
+    "note": ""
+  },
+  {
+    "cityId": "edinburgh",
+    "nameKo": "스코틀랜드 쇼트브레드",
+    "nameEn": "Scottish shortbread",
+    "reason": "버터를 듬뿍 넣어 구운 바삭한 스코틀랜드 과자",
+    "reasonEn": "Butter shortbread",
+    "desc": {
+      "ko": "버터를 듬뿍 넣어 구운 바삭한 스코틀랜드 과자",
+      "en": "Rich, crumbly butter biscuit from Scotland",
+      "ja": "バターたっぷりのサクサクしたスコットランドの焼き菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Shortbread_round.jpg/960px-Shortbread_round.jpg",
+      "author": "Hortensja Bukietowa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shortbread_round.jpg"
+    },
+    "nameJa": "スコットランドショートブレッド",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitScotland",
+    "recommendUrl": "https://www.visitscotland.com/things-to-do/food-drink/must-try-food",
+    "note": ""
+  },
+  {
+    "cityId": "glasgow",
+    "nameKo": "치킨 티카 마살라",
+    "nameEn": "Chicken Tikka Masala",
+    "reason": "글래스고에서 처음 만들어졌다고 알려진 크림 카레",
+    "reasonEn": "Creamy curry said to have been created in Glasgow",
+    "desc": {
+      "ko": "글래스고에서 처음 만들어졌다고 알려진 크림 카레",
+      "en": "Creamy curry said to have been created in Glasgow",
+      "ja": "グラスゴーで生まれたといわれるクリーミーなカレー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Chicken_tikka_masala.jpg/960px-Chicken_tikka_masala.jpg",
+      "author": "Michael Hays",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chicken_tikka_masala.jpg"
+    },
+    "nameJa": "チキンティカマサラ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitScotland",
+    "recommendUrl": "https://www.visitscotland.com/info/food-drink/namaste-by-delhi-darbar-p3109501",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "glasgow",
+    "nameKo": "론 소시지",
+    "nameEn": "Lorne Sausage",
+    "reason": "다진 고기를 네모나게 썬 스코틀랜드식 소시지로, 아침 빵에 끼워 먹습니다",
+    "reasonEn": "Square sliced sausage, often in a breakfast roll",
+    "desc": {
+      "ko": "다진 고기를 네모나게 썬 스코틀랜드식 소시지로, 아침 빵에 끼워 먹습니다",
+      "en": "Square sliced sausage, often in a breakfast roll",
+      "ja": "ひき肉を四角く切ったスコットランドのソーセージで、朝食のパンに挟んで食べます"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Scottish_breakfast_pack.jpg/960px-Scottish_breakfast_pack.jpg",
+      "author": "Mutt Lunker",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Scottish_breakfast_pack.jpg"
+    },
+    "nameJa": "ローンソーセージ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitScotland",
+    "recommendUrl": "https://www.visitscotland.com/things-to-do/food-drink/must-try-food",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "glasgow",
+    "nameKo": "해기스",
+    "nameEn": "Haggis",
+    "reason": "양 내장과 귀리, 향신료로 만든 스코틀랜드 전통 음식",
+    "reasonEn": "Scotland’s national dish of sheep offal, oats and spices",
+    "desc": {
+      "ko": "양 내장과 귀리, 향신료로 만든 스코틀랜드 전통 음식",
+      "en": "Scotland’s national dish of sheep offal, oats and spices",
+      "ja": "羊の内臓とオーツ麦、スパイスで作るスコットランドの伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Haggis_neeps_and_tatties.jpg/960px-Haggis_neeps_and_tatties.jpg",
+      "author": "Biology Big Brother",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Haggis,_neeps_and_tatties.jpg"
+    },
+    "nameJa": "ハギス",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitScotland",
+    "recommendUrl": "https://www.visitscotland.com/things-to-do/food-drink/haggis",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "liverpool",
+    "nameKo": "스카우스",
+    "nameEn": "Scouse",
+    "reason": "양고기나 소고기에 감자·당근·양파를 넣고 끓인 리버풀 대표 스튜",
+    "reasonEn": "Hearty stew of lamb or beef with potatoes, carrots and onions",
+    "desc": {
+      "ko": "양고기나 소고기에 감자·당근·양파를 넣고 끓인 리버풀 대표 스튜",
+      "en": "Hearty stew of lamb or beef with potatoes, carrots and onions",
+      "ja": "ラム肉や牛肉にじゃがいも・にんじん・玉ねぎを入れて煮込んだリバプール名物のシチュー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Day_2-_Scouse_(8369706279).jpg/960px-Day_2-_Scouse_(8369706279).jpg",
+      "author": "Takashi Hososhima",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Day_2-_Scouse_(8369706279).jpg"
+    },
+    "nameJa": "スカウス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Liverpool",
+    "recommendUrl": "https://www.visitliverpool.com/blog/post/places-to-try-scouse-in-liverpool/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "liverpool",
+    "nameKo": "스카우스 파이",
+    "nameEn": "Scouse Pie",
+    "reason": "스카우스를 채워 구운 파이",
+    "reasonEn": "Pie filled with scouse",
+    "desc": {
+      "ko": "스카우스를 채워 구운 파이",
+      "en": "Pie filled with scouse",
+      "ja": "スカウスを詰めて焼いたパイ"
+    },
+    "nameJa": "スカウスパイ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Liverpool",
+    "recommendUrl": "https://www.visitliverpool.com/blog/post/places-to-try-scouse-in-liverpool/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "liverpool",
+    "nameKo": "블라인드 스카우스",
+    "nameEn": "Blind Scouse",
+    "reason": "고기 없이 채소로만 끓인 스카우스",
+    "reasonEn": "Meat-free version of scouse",
+    "desc": {
+      "ko": "고기 없이 채소로만 끓인 스카우스",
+      "en": "Meat-free version of scouse",
+      "ja": "肉を使わず野菜だけで煮込んだスカウス"
+    },
+    "nameJa": "ブラインドスカウス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Liverpool",
+    "recommendUrl": "https://www.visitliverpool.com/blog/post/places-to-try-scouse-in-liverpool/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "manchester",
+    "nameKo": "에클스 케이크",
+    "nameEn": "Eccles Cake",
+    "reason": "건포도·설탕·향신료를 채운 작고 둥근 페이스트리",
+    "reasonEn": "Small round flaky pastry filled with currants, sugar and spice",
+    "desc": {
+      "ko": "건포도·설탕·향신료를 채운 작고 둥근 페이스트리",
+      "en": "Small round flaky pastry filled with currants, sugar and spice",
+      "ja": "干しぶどう・砂糖・スパイスを詰めた小さく丸いパイ菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Eccles_Cake%2C_from_Greater_Manchester.jpg/960px-Eccles_Cake%2C_from_Greater_Manchester.jpg",
+      "author": "Jamesjones79",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Eccles_Cake,_from_Greater_Manchester.jpg"
+    },
+    "nameJa": "エクルスケーキ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Manchester",
+    "recommendUrl": "https://www.visitmanchester.com/ideas-and-inspiration/blog/post/greater-manchester-local-delicacies/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "manchester",
+    "nameKo": "맨체스터 타르트",
+    "nameEn": "Manchester Tart",
+    "reason": "라즈베리 잼과 커스터드, 코코넛을 얹은 타르트",
+    "reasonEn": "Shortcrust tart with raspberry jam, custard and coconut",
+    "desc": {
+      "ko": "라즈베리 잼과 커스터드, 코코넛을 얹은 타르트",
+      "en": "Shortcrust tart with raspberry jam, custard and coconut",
+      "ja": "ラズベリージャムとカスタード、ココナッツをのせたタルト"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Manchester_tart.jpg/960px-Manchester_tart.jpg",
+      "author": "Jamesjones79",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Manchester_tart.jpg"
+    },
+    "nameJa": "マンチェスタータルト",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Manchester",
+    "recommendUrl": "https://www.visitmanchester.com/ideas-and-inspiration/blog/post/greater-manchester-local-delicacies/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "manchester",
+    "nameKo": "블랙 푸딩",
+    "nameEn": "Black Pudding",
+    "reason": "근교 베리의 명물인 선지 소시지로, 시장에서 따뜻하게 먹습니다",
+    "reasonEn": "Blood sausage from nearby Bury, eaten hot at markets",
+    "desc": {
+      "ko": "근교 베리의 명물인 선지 소시지로, 시장에서 따뜻하게 먹습니다",
+      "en": "Blood sausage from nearby Bury, eaten hot at markets",
+      "ja": "近郊ベリーの名物の血のソーセージで、市場で温かいまま食べます"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Bury_black_puddings.jpg/960px-Bury_black_puddings.jpg",
+      "author": "Rathfelder",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bury_black_puddings.jpg"
+    },
+    "nameJa": "ブラックプディング",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Manchester",
+    "recommendUrl": "https://www.visitmanchester.com/ideas-and-inspiration/blog/post/greater-manchester-local-delicacies/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "york",
+    "nameKo": "요크셔 팻 래스컬",
+    "nameEn": "Yorkshire Fat Rascal",
+    "reason": "건포도와 체리, 아몬드를 얹은 큼직한 스콘 과자",
+    "reasonEn": "Large fruity scone-like bun with cherries and almonds",
+    "desc": {
+      "ko": "건포도와 체리, 아몬드를 얹은 큼직한 스콘 과자",
+      "en": "Large fruity scone-like bun with cherries and almonds",
+      "ja": "干しぶどうやチェリー、アーモンドをのせた大きなスコーン風の焼き菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Fat_Rascal_cookies.jpg/960px-Fat_Rascal_cookies.jpg",
+      "author": "Wendy Slattery",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fat_Rascal_cookies.jpg"
+    },
+    "nameJa": "ヨークシャーパットラスカル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit York",
+    "recommendUrl": "https://visityork.org/business-directory/bettys-cafe-tea-rooms",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "york",
+    "nameKo": "애프터눈 티",
+    "nameEn": "Afternoon Tea",
+    "reason": "전통 찻집에서 즐기는 영국식 오후 차",
+    "reasonEn": "Traditional English afternoon tea",
+    "desc": {
+      "ko": "전통 찻집에서 즐기는 영국식 오후 차",
+      "en": "Traditional English afternoon tea",
+      "ja": "伝統的なティールームで楽しむイギリス式のティータイム"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Scones_and_tea.jpg/960px-Scones_and_tea.jpg",
+      "author": "AlphaLemur",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Scones_and_tea.jpg"
+    },
+    "nameJa": "アフタヌーンティー",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit York",
+    "recommendUrl": "https://visityork.org/media/media-visits/taste-of-york",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "york",
+    "nameKo": "요크셔 푸딩",
+    "nameEn": "Yorkshire Pudding",
+    "reason": "로스트 고기와 그레이비에 곁들이는 부풀린 구운 반죽",
+    "reasonEn": "Puffed baked batter served with roast meat and gravy",
+    "desc": {
+      "ko": "로스트 고기와 그레이비에 곁들이는 부풀린 구운 반죽",
+      "en": "Puffed baked batter served with roast meat and gravy",
+      "ja": "ローストした肉とグレイビーに添える、膨らませて焼いた生地"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/YorkshirePudding.jpg/960px-YorkshirePudding.jpg",
+      "author": "Mr Barndoor",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:YorkshirePudding.jpg"
+    },
+    "nameJa": "ヨークシャープディング",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit York",
+    "recommendUrl": "https://visityork.org/business-directory/the-york-roast-co-stonegate",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

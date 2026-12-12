@@ -1,0 +1,252 @@
+[
+  {
+    "cityId": "funchal",
+    "nameKo": "에스페타다",
+    "nameEn": "Espetada",
+    "reason": "월계수 가지에 꽂아 구운 소고기 꼬치",
+    "reasonEn": "Beef skewers grilled on bay-laurel sticks",
+    "desc": {
+      "ko": "월계수 가지에 꽂아 구운 소고기 꼬치",
+      "en": "Beef skewers grilled on bay-laurel sticks",
+      "ja": "月桂樹の枝に刺して焼いた牛肉の串焼き"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Espetada_im_offenen_Ofen.JPG/960px-Espetada_im_offenen_Ofen.JPG",
+      "author": "Dirk Klaassen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Espetada_im_offenen_Ofen.JPG"
+    },
+    "nameJa": "エスペタダ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Madeira",
+    "recommendUrl": "https://visitmadeira.com/en/what-to-do/food-and-wine-enthusiasts/traditional-madeira-food/typical-dishes/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "funchal",
+    "nameKo": "볼루 두 카쿠",
+    "nameEn": "Bolo do Caco",
+    "reason": "고구마를 넣어 돌판에 구운 납작한 빵으로, 마늘 버터를 발라 먹습니다",
+    "reasonEn": "Sweet-potato flatbread with garlic butter",
+    "desc": {
+      "ko": "고구마를 넣어 돌판에 구운 납작한 빵으로, 마늘 버터를 발라 먹습니다",
+      "en": "Sweet-potato flatbread with garlic butter",
+      "ja": "さつまいもを入れて石板で焼いた平たいパンで、ガーリックバターを塗って食べます"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bolo_do_caco.jpg/960px-Bolo_do_caco.jpg",
+      "author": "Kostia",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bolo_do_caco.jpg"
+    },
+    "nameJa": "ボルドゥカク",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Madeira",
+    "recommendUrl": "https://visitmadeira.com/en/what-to-do/food-and-wine-enthusiasts/traditional-madeira-food/bolo-do-caco/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "funchal",
+    "nameKo": "검은갈치 요리",
+    "nameEn": "Black Scabbardfish (Espada)",
+    "reason": "마데이라 심해에서 잡히는 검은갈치 필레 요리",
+    "reasonEn": "Fillet of deep-sea black scabbardfish",
+    "desc": {
+      "ko": "마데이라 심해에서 잡히는 검은갈치 필레 요리",
+      "en": "Fillet of deep-sea black scabbardfish",
+      "ja": "マデイラの深海でとれる黒太刀魚のフィレ料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Black_scabbardfish%2C_S%C3%A3o_Vicente%2C_Madeira.jpg/960px-Black_scabbardfish%2C_S%C3%A3o_Vicente%2C_Madeira.jpg",
+      "author": "Gerda Arendt",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Black_scabbardfish,_São_Vicente,_Madeira.jpg"
+    },
+    "nameJa": "エスパーダ（黒帯魚）",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Madeira",
+    "recommendUrl": "https://visitmadeira.com/en/what-to-do/food-and-wine-enthusiasts/traditional-madeira-food/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "lisbon",
+    "nameKo": "파스텔 드 나타",
+    "nameEn": "Pastel de nata",
+    "reason": "바삭한 페이스트리에 커스터드를 채워 구운 에그타르트",
+    "reasonEn": "Portugal's custard tart",
+    "desc": {
+      "ko": "바삭한 페이스트리에 커스터드를 채워 구운 에그타르트",
+      "en": "Custard tart in crisp puff pastry",
+      "ja": "サクサクの生地にカスタードを詰めて焼いたエッグタルト"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chefs_making_pastel_de_nata_in_cafe_in_central_Lisbon%2C_Portugal_%2855181171191%29.jpg/960px-Chefs_making_pastel_de_nata_in_cafe_in_central_Lisbon%2C_Portugal_%2855181171191%29.jpg",
+      "author": "Philip Mallis from Melbourne",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chefs_making_pastel_de_nata_in_cafe_in_central_Lisbon,_Portugal_(55181171191).jpg"
+    },
+    "nameJa": "パステル デ ナタ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Lisboa",
+    "recommendUrl": "https://www.visitlisboa.com/pt-pt/p/lisbon-flavours/especialidades/pastel-de-nata",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "lisbon",
+    "nameKo": "비파나",
+    "nameEn": "Bifana",
+    "reason": "마늘·와인에 재운 돼지고기를 빵에 끼운 샌드위치",
+    "reasonEn": "A Portuguese pork sandwich",
+    "desc": {
+      "ko": "마늘·와인에 재운 돼지고기를 빵에 끼운 샌드위치",
+      "en": "Garlic and wine marinated pork in a bread roll",
+      "ja": "ニンニクとワインに漬けた豚肉をパンに挟んだサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Delicious_Bifana_Sandwich%2C_As_Bifana_do_Afonso_%2849652989992%29.jpg/960px-Delicious_Bifana_Sandwich%2C_As_Bifana_do_Afonso_%2849652989992%29.jpg",
+      "author": "Sonse",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Delicious_Bifana_Sandwich,_As_Bifana_do_Afonso_(49652989992).jpg"
+    },
+    "nameJa": "ビファナ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo de Portugal (Visit Portugal)",
+    "recommendUrl": "https://www.visitportugal.com/en/content/time-to-taste-portugal",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "lisbon",
+    "nameKo": "칼두 베르드",
+    "nameEn": "Caldo verde",
+    "reason": "감자 수프에 케일과 초리소를 넣은 포르투갈 국민 수프",
+    "reasonEn": "Portugal's kale soup",
+    "desc": {
+      "ko": "감자 수프에 케일과 초리소를 넣은 포르투갈 국민 수프",
+      "en": "Potato soup with kale and chouriço",
+      "ja": "じゃがいものスープにケールとチョリソーを入れたポルトガルの定番スープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Caldo_Verde_%28kale_soup%29_at_O_Faia_%2846934771085%29.jpg/960px-Caldo_Verde_%28kale_soup%29_at_O_Faia_%2846934771085%29.jpg",
+      "author": "MollySVH",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Caldo_Verde_(kale_soup)_at_O_Faia_(46934771085).jpg"
+    },
+    "nameJa": "カルドゥベルド",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo de Portugal (Visit Portugal)",
+    "recommendUrl": "https://www.visitportugal.com/en/content/time-to-taste-portugal",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "lisbon",
+    "nameKo": "정어리 구이",
+    "nameEn": "Sardinhas assadas",
+    "reason": "숯불에 통째로 구운 정어리",
+    "reasonEn": "Grilled sardines",
+    "desc": {
+      "ko": "숯불에 통째로 구운 정어리",
+      "en": "Whole sardines grilled over charcoal",
+      "ja": "炭火で丸ごと焼いたイワシ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Sardinhas_assadas.jpg/960px-Sardinhas_assadas.jpg",
+      "author": "Duarte Briz",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sardinhas_assadas.jpg"
+    },
+    "nameJa": "イワシの焼き",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo de Lisboa (Visit Lisboa)",
+    "recommendUrl": "https://www.visitlisboa.com/en/p/lisbon-flavours/gastronomy/grilled-sardines",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "porto",
+    "nameKo": "프란세지냐",
+    "nameEn": "Francesinha",
+    "reason": "햄·소시지·스테이크를 넣은 빵에 치즈를 녹이고 맥주 토마토 소스를 부은 포르투 명물",
+    "reasonEn": "Ham, sausage and steak sandwich under melted cheese and a beer-tomato sauce",
+    "desc": {
+      "ko": "햄·소시지·스테이크를 넣은 빵에 치즈를 녹이고 맥주 토마토 소스를 부은 포르투 명물",
+      "en": "Ham, sausage and steak sandwich under melted cheese and a beer-tomato sauce",
+      "ja": "ハム・ソーセージ・ステーキを挟んだパンにチーズを溶かし、ビール入りトマトソースをかけたポルト名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Francesinha_encaixados_porto_portugal.jpg/960px-Francesinha_encaixados_porto_portugal.jpg",
+      "author": "Ih8connecticut",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Francesinha_encaixados_porto_portugal.jpg"
+    },
+    "nameJa": "フランセジニア",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Porto",
+    "recommendUrl": "https://visitporto.travel/pt-PT/global-kitchen",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "porto",
+    "nameKo": "트리파스 아 모다 두 포르투",
+    "nameEn": "Tripas à Moda do Porto",
+    "reason": "소 내장과 흰콩·소시지를 끓인 포르투 전통 스튜",
+    "reasonEn": "Stew of tripe, white beans and sausage, Porto’s traditional dish",
+    "desc": {
+      "ko": "소 내장과 흰콩·소시지를 끓인 포르투 전통 스튜",
+      "en": "Stew of tripe, white beans and sausage, Porto’s traditional dish",
+      "ja": "牛の胃袋と白インゲン豆、ソーセージを煮込んだポルトの伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Tripas_%C3%A0_moda_do_Porto.JPG/960px-Tripas_%C3%A0_moda_do_Porto.JPG",
+      "author": "MariaCartas",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tripas_à_moda_do_Porto.JPG"
+    },
+    "nameJa": "トリパス アモダ ドゥ ポルト",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Porto",
+    "recommendUrl": "https://visitporto.travel/pt-PT/global-kitchen",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "porto",
+    "nameKo": "아로스 드 폴부",
+    "nameEn": "Arroz de Polvo",
+    "reason": "문어를 넣고 촉촉하게 지은 포르투갈식 밥 요리",
+    "reasonEn": "Moist Portuguese octopus rice",
+    "desc": {
+      "ko": "문어를 넣고 촉촉하게 지은 포르투갈식 밥 요리",
+      "en": "Moist Portuguese octopus rice",
+      "ja": "タコを入れてしっとり炊いたポルトガル風の米料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Arroz_de_polvo_in_Lisbon.jpg/960px-Arroz_de_polvo_in_Lisbon.jpg",
+      "author": "Kritzolina",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Arroz_de_polvo_in_Lisbon.jpg"
+    },
+    "nameJa": "アロス・デ・ポール",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Porto",
+    "recommendUrl": "https://visitporto.travel/pt-PT/global-kitchen",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

@@ -10,6 +10,8 @@ import { buildHomeReferenceData } from '../src/core/home-reference';
 import { localPaymentRules } from '../src/core/local-payment';
 import { airportTaxiFares } from '../src/data/airport-taxis';
 import { STATIC_RATES } from '../src/core/rates/static';
+import { conversionRows, reverseRows } from '../src/core/currency-amounts';
+import { CURRENCY_GUIDE } from '../src/content/currency-guide';
 import { formatMoney } from '../src/core/money';
 import { methodContent } from '../src/ui/method-content';
 import { localizedPagePath } from '../src/core/site-url';
@@ -235,8 +237,9 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
     .filter((x) => x.perDay)
     .map((x) => `<tr><th scope="row">${e(MSG[lang].styles[x.style].name)}</th><td>${e(range(x.perDay!, cur))}</td></tr>`)
     .join('');
+  const rateNote = `<p class="hint">${e(fill(t.rateNote, { date: STATIC_RATES.asOf }))}</p>`;
   const dailyBudget = dailyBudgetRows
-    ? `<h2>${e(fill(t.dailyBudgetTitle, { city: name }))}</h2><p>${e(t.dailyBudgetLead)}</p><table><thead><tr><th>${e(t.dailyBudgetStyle)}</th><th>${e(t.dailyBudgetAmount)}</th></tr></thead><tbody>${dailyBudgetRows}</tbody></table>`
+    ? `<h2>${e(fill(t.dailyBudgetTitle, { city: name }))}</h2><p>${e(t.dailyBudgetLead)}</p><table><thead><tr><th>${e(t.dailyBudgetStyle)}</th><th>${e(t.dailyBudgetAmount)}</th></tr></thead><tbody>${dailyBudgetRows}</tbody></table>${rateNote}`
     : '';
   const scenarioRows = g.scenarios
     .filter((x) => x.total)
@@ -383,7 +386,7 @@ export function guideIndexMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
     path: '/guides',
     lang,
     ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: t.indexTitle, inLanguage: lang },
-    fallbackHtml: `        <h1>${e(t.indexTitle)}</h1>\n        <p>${e(t.indexLead)}</p>\n        <p><a href="/compare?lang=${lang}">${e(MSG[lang].compare.title)}</a></p>\n${groups}`,
+    fallbackHtml: `        <h1>${e(t.indexTitle)}</h1>\n        <p>${e(t.indexLead)}</p>\n        <p><a href="/compare?lang=${lang}">${e(MSG[lang].compare.title)}</a> · <a href="/guide/currency?lang=${lang}">${e(t.currencyNav)}</a></p>\n${groups}`,
   };
 }
 
@@ -452,6 +455,52 @@ export function methodPageMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
     path: '/how-it-works',
     lang,
     ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: m.title, description: m.description, inLanguage: lang },
+    fallbackHtml: body,
+  };
+}
+
+/**
+ * 환전·해외결제 가이드(/guide/currency)의 정적 HTML. 화면(React)과 같은 문구·같은 환율표로 계산한 표를 쓴다.
+ */
+export function currencyPageMeta(lang: Lang = 'ko'): PageMeta {
+  const c = CURRENCY_GUIDE[lang]!;
+  const locale = LOCALE[lang];
+  const rows = (items: Array<{ from: string; to: string }>) =>
+    items.map((row) => `<tr><th scope="row">${e(row.from)}</th><td>≈ ${e(row.to)}</td></tr>`).join('');
+  const list = (items: string[]) => `<ul>${items.map((item) => `<li>${e(item)}</li>`).join('')}</ul>`;
+  const table = `<h2>${e(c.tableTitle)}</h2><p>${e(c.rateLead)}</p><table><thead><tr><th>${e(c.tableTitle)}</th><th>KRW</th></tr></thead><tbody>${rows(conversionRows(locale))}${rows(reverseRows(locale))}</tbody></table><p>${e(c.tableNote)}</p>`;
+  const body = [
+    `        <h1>${e(c.title)}</h1>`,
+    `        <p>${e(c.lead)}</p>`,
+    `        <p>${e(fill(MSG[lang].cityGuide.rateNote, { date: STATIC_RATES.asOf }))}</p>`,
+    table,
+    ...c.sections.map((section) => `        <h2>${e(section.h)}</h2>${section.body.map((paragraph) => `<p>${e(paragraph)}</p>`).join('')}${section.list ? list(section.list) : ''}`),
+    `        <h2>${e(c.faqTitle)}</h2><dl>${c.faq.map(([q, a]) => `<dt>${e(q)}</dt><dd>${e(a)}</dd>`).join('')}</dl>`,
+    `        <p>${e(c.closing)}</p>`,
+    `        <p><a href="${localizedPagePath('/', lang)}?lang=${lang}">${e(c.cta)}</a></p>`,
+  ].join('\n');
+  return {
+    title: `${c.title} — ${siteTitle(lang)}`,
+    description: c.description,
+    path: '/guide/currency',
+    lang,
+    ld: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        { '@type': 'Article', headline: c.title, description: c.description, inLanguage: lang, author: { '@type': 'Organization', name: siteTitle(lang) } },
+        {
+          '@type': 'FAQPage',
+          mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: MSG[lang].cityGuide.indexTitle, item: `/guides?lang=${lang}` },
+            { '@type': 'ListItem', position: 2, name: c.title },
+          ],
+        },
+      ],
+    },
     fallbackHtml: body,
   };
 }

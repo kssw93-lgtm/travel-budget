@@ -1,0 +1,749 @@
+[
+  {
+    "cityId": "paris",
+    "nameKo": "바게트",
+    "nameEn": "Baguette",
+    "reason": "파리 일상 식문화 대표",
+    "reasonEn": "The staple of everyday Parisian food culture",
+    "desc": {
+      "ko": "겉은 바삭하고 속은 쫄깃한 프랑스 대표 빵. 동네 빵집에서 갓 구운 걸 산다",
+      "en": "France's classic bread, crisp outside and chewy inside, bought fresh at the local bakery",
+      "ja": "外はパリッと中はもちっとしたフランスの代表的なパン。街のパン屋で焼きたてを買う"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Baguette_mie.jpg/960px-Baguette_mie.jpg",
+      "author": "Popo le Chien",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Baguette_mie.jpg"
+    },
+    "nameJa": "バゲット",
+    "reasonJa": "パリの日常の食文化を代表する",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Paris je t'aime",
+    "recommendUrl": "https://parisjetaime.com/eng/article/what-to-eat-in-paris-a954",
+    "note": "동네 빵집 3곳"
+  },
+  {
+    "cityId": "paris",
+    "nameKo": "크루아상",
+    "nameEn": "Croissant",
+    "reason": "대표 아침 페이스트리",
+    "reasonEn": "The classic breakfast pastry",
+    "desc": {
+      "ko": "버터를 겹겹이 넣어 구운 결이 살아 있는 아침 빵",
+      "en": "Flaky, buttery pastry eaten for breakfast",
+      "ja": "バターを何層も折り込んで焼いた、朝食の定番パン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Croissant_hk_DIY.jpg/960px-Croissant_hk_DIY.jpg",
+      "author": "SUBARU sti 2020",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Croissant_hk_DIY.jpg"
+    },
+    "nameJa": "クロワッサン",
+    "reasonJa": "代表的な朝食のペストリー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Paris je t'aime",
+    "recommendUrl": "https://parisjetaime.com/eng/article/what-to-eat-in-paris-a954",
+    "note": "커피 세트와 단품 분리"
+  },
+  {
+    "cityId": "paris",
+    "nameKo": "양파수프",
+    "nameEn": "French Onion Soup",
+    "reason": "전통 파리 비스트로 메뉴",
+    "reasonEn": "A traditional Parisian bistro dish",
+    "desc": {
+      "ko": "오래 볶은 양파 수프 위에 빵과 치즈를 얹어 오븐에 구운 요리",
+      "en": "Slow-cooked onion soup topped with bread and melted cheese",
+      "ja": "じっくり炒めた玉ねぎのスープにパンとチーズをのせてオーブンで焼いた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Mmm...onion_soup_%285344349906%29.jpg/960px-Mmm...onion_soup_%285344349906%29.jpg",
+      "author": "jeffreyw",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mmm...onion_soup_(5344349906).jpg"
+    },
+    "nameJa": "オニオングラタンスープ",
+    "reasonJa": "パリの伝統的なビストロ料理",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "PAR-FD-721"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Paris je t'aime",
+    "recommendUrl": "https://parisjetaime.com/eng/article/what-to-eat-in-paris-a954",
+    "note": "부용/호텔 가격대 분리"
+  },
+  {
+    "cityId": "paris",
+    "nameKo": "크레프",
+    "nameEn": "Crêpe",
+    "reason": "거리 음식·간단한 한 끼",
+    "reasonEn": "Street food and a quick bite",
+    "desc": {
+      "ko": "얇게 부친 밀가루 전병에 설탕·초콜릿이나 햄·치즈를 넣어 먹는 간식",
+      "en": "Thin pancake filled with sugar, chocolate, or ham and cheese",
+      "ja": "薄く焼いた生地に砂糖やチョコ、ハムやチーズを包んだもの"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Crepes_dsc07085.jpg/960px-Crepes_dsc07085.jpg",
+      "author": "David Monniaux",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg"
+    },
+    "nameJa": "クレープ",
+    "reasonJa": "屋台料理・手軽な一食",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Paris je t'aime",
+    "recommendUrl": "https://parisjetaime.com/eng/article/what-to-eat-in-paris-a954",
+    "note": "달콤/식사용 분리"
+  },
+  {
+    "cityId": "paris",
+    "nameKo": "마카롱",
+    "nameEn": "Macaron",
+    "reason": "인기 디저트·기념품",
+    "reasonEn": "A popular dessert and souvenir",
+    "desc": {
+      "ko": "아몬드 머랭 과자 두 장 사이에 크림을 넣은 알록달록한 디저트",
+      "en": "Colorful almond meringue cookies sandwiched with cream",
+      "ja": "アーモンドのメレンゲ生地2枚でクリームを挟んだ色とりどりの菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Des_macarons_de_chez_Bouillet_%28mars_2023%29.jpg/960px-Des_macarons_de_chez_Bouillet_%28mars_2023%29.jpg",
+      "author": "Benoît Prieur",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Des_macarons_de_chez_Bouillet_(mars_2023).jpg"
+    },
+    "nameJa": "マカロン",
+    "reasonJa": "人気のデザート・お土産",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "PAR-SV-003"
+    ],
+    "priceStatus": "재검증",
+    "recommendSource": "Paris je t'aime",
+    "recommendUrl": "https://parisjetaime.com/eng/article/what-to-eat-in-paris-a954",
+    "note": "3개 브랜드 공식몰 수집"
+  },
+  {
+    "cityId": "bordeaux",
+    "nameKo": "카눌레",
+    "nameEn": "Canelé",
+    "reason": "겉은 캐러멜처럼 바삭하고 속은 촉촉한 럼·바닐라 향의 보르도 과자",
+    "reasonEn": "Rum-and-vanilla pastry with a caramelised crust and soft centre",
+    "desc": {
+      "ko": "겉은 캐러멜처럼 바삭하고 속은 촉촉한 럼·바닐라 향의 보르도 과자",
+      "en": "Rum-and-vanilla pastry with a caramelised crust and soft centre",
+      "ja": "外はカラメルのように香ばしく中はしっとりした、ラムとバニラ香るボルドーの菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Canele.JPG/960px-Canele.JPG",
+      "author": "Bordeaux",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Canele.JPG"
+    },
+    "nameJa": "カヌレ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Bordeaux Tourisme",
+    "recommendUrl": "https://www.bordeaux-tourisme.com/gastronomie/produits-locaux/canneles-gourmandises-bordelaises",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "bordeaux",
+    "nameKo": "앙트르코트",
+    "nameEn": "Entrecôte",
+    "reason": "보르도식 소스와 감자튀김을 곁들인 소고기 등심 스테이크",
+    "reasonEn": "Rib steak with Bordeaux-style sauce and fries",
+    "desc": {
+      "ko": "보르도식 소스와 감자튀김을 곁들인 소고기 등심 스테이크",
+      "en": "Rib steak with Bordeaux-style sauce and fries",
+      "ja": "ボルドー風ソースとフライドポテトを添えた牛リブロースのステーキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Entrecote.jpg/960px-Entrecote.jpg",
+      "author": "Monster1000",
+      "license": "CC BY-SA 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Entrecote.jpg"
+    },
+    "nameJa": "アントルコート",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Bordeaux Tourisme",
+    "recommendUrl": "https://www.bordeaux-tourisme.com/gastronomie/restaurants/restaurants-traditionnels",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "bordeaux",
+    "nameKo": "블라예 프랄린",
+    "nameEn": "Pralines de Blaye",
+    "reason": "캐러멜 설탕을 입힌 바삭한 아몬드 과자",
+    "reasonEn": "Almonds in crunchy caramelised sugar",
+    "desc": {
+      "ko": "캐러멜 설탕을 입힌 바삭한 아몬드 과자",
+      "en": "Almonds in crunchy caramelised sugar",
+      "ja": "カラメル状の砂糖をまとったカリカリのアーモンド菓子"
+    },
+    "nameJa": "ブラエ・プラリン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Bordeaux Tourisme",
+    "recommendUrl": "https://www.bordeaux-tourisme.com/gastronomie/produits-locaux/canneles-gourmandises-bordelaises",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "colmar",
+    "nameKo": "슈크루트",
+    "nameEn": "Choucroute",
+    "reason": "발효 양배추에 소시지·고기·감자를 곁들인 알자스 요리",
+    "reasonEn": "Alsatian sauerkraut platter",
+    "desc": {
+      "ko": "발효 양배추에 소시지·고기·감자를 곁들인 알자스 요리",
+      "en": "Alsatian sauerkraut with sausages, meats and potatoes",
+      "ja": "発酵キャベツにソーセージや肉、じゃがいもを添えたアルザス料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Choucroute_traditionnelle_d'Alsace.jpg/960px-Choucroute_traditionnelle_d'Alsace.jpg",
+      "author": "Lidine Mia",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Choucroute_traditionnelle_d%27Alsace.jpg"
+    },
+    "nameJa": "シュクルート",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Alsace (Alsace Regional Tourism Committee)",
+    "recommendUrl": "https://pro.visit.alsace/plaisirs-culinaires-en-alsace/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "colmar",
+    "nameKo": "타르트 플랑베",
+    "nameEn": "Tarte flambée",
+    "reason": "얇은 반죽에 크림·양파·베이컨을 올려 화덕에 구운 알자스식 납작 파이",
+    "reasonEn": "Alsatian flatbread",
+    "desc": {
+      "ko": "얇은 반죽에 크림·양파·베이컨을 올려 화덕에 구운 알자스식 납작 파이",
+      "en": "Thin Alsatian flatbread with cream, onion and bacon",
+      "ja": "薄い生地にクリーム・玉ねぎ・ベーコンをのせて焼いたアルザスの薄焼き"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Tarte_flamb%C3%A9e.jpg/960px-Tarte_flamb%C3%A9e.jpg",
+      "author": "Will Bakker",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tarte_flamb%C3%A9e.jpg"
+    },
+    "nameJa": "タルト・フランベ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Alsace (Alsace Regional Tourism Committee)",
+    "recommendUrl": "https://pro.visit.alsace/plaisirs-culinaires-en-alsace/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "colmar",
+    "nameKo": "쿠겔호프",
+    "nameEn": "Kougelhopf",
+    "reason": "특유의 틀에 구운 건포도가 든 알자스 빵",
+    "reasonEn": "Fluted raisin bread",
+    "desc": {
+      "ko": "특유의 틀에 구운 건포도가 든 알자스 빵",
+      "en": "Raisin bread baked in a distinctive fluted mould",
+      "ja": "独特の型で焼くレーズン入りのアルザスのパン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Kougelhopf.jpg/960px-Kougelhopf.jpg",
+      "author": "CaHeSo",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kougelhopf.jpg"
+    },
+    "nameJa": "クーゲルホフ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Alsace",
+    "recommendUrl": "https://pro.visit.alsace/plaisirs-culinaires-en-alsace/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "lyon",
+    "nameKo": "크넬 드 브로셰",
+    "nameEn": "Pike Quenelle",
+    "reason": "강꼬치고기 살을 반죽해 크림 소스에 구운 리옹 부숑의 대표 요리",
+    "reasonEn": "Pike dumpling baked in a creamy sauce, the signature bouchon dish",
+    "desc": {
+      "ko": "강꼬치고기 살을 반죽해 크림 소스에 구운 리옹 부숑의 대표 요리",
+      "en": "Pike dumpling baked in a creamy sauce, the signature bouchon dish",
+      "ja": "川カマスのすり身を団子にしてクリームソースで焼いたリヨンのブションの代表料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Quenelle_de_brochet_sauce_Nantua.jpg/960px-Quenelle_de_brochet_sauce_Nantua.jpg",
+      "author": "Fryke27",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Quenelle_de_brochet_sauce_Nantua.jpg"
+    },
+    "nameJa": "クネル・ド・ブローシェ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Lyon Tourist Office",
+    "recommendUrl": "https://en.visiterlyon.com/taste-the-finest/restaurants-and-gastronomy/the-cuisine-of-lyon/la-mere-cottivet",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "lyon",
+    "nameKo": "리옹식 샐러드",
+    "nameEn": "Lyonnaise Salad",
+    "reason": "베이컨·반숙 달걀·크루통을 올린 리옹식 샐러드",
+    "reasonEn": "Salad topped with bacon, a soft-poached egg and croutons",
+    "desc": {
+      "ko": "베이컨·반숙 달걀·크루통을 올린 리옹식 샐러드",
+      "en": "Salad topped with bacon, a soft-poached egg and croutons",
+      "ja": "ベーコンと半熟卵、クルトンをのせたリヨン風サラダ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Salade_lyonnaise_Bistrot_Bonnel_(Lyon)_en_f%C3%A9vrier_2023.jpg/960px-Salade_lyonnaise_Bistrot_Bonnel_(Lyon)_en_f%C3%A9vrier_2023.jpg",
+      "author": "Benoît Prieur",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Salade_lyonnaise_Bistrot_Bonnel_(Lyon)_en_f%C3%A9vrier_2023.jpg"
+    },
+    "nameJa": "リヨン式サラダ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Lyon Tourist Office",
+    "recommendUrl": "https://en.visiterlyon.com/taste-the-finest/restaurants-and-gastronomy/label-bouchons-lyonnais/bouchon-les-lyonnais",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "lyon",
+    "nameKo": "프랄린 타르트",
+    "nameEn": "Praline Tart",
+    "reason": "분홍색 설탕 아몬드(프랄린)를 녹여 만든 리옹 디저트",
+    "reasonEn": "Tart of melted pink sugared almonds, a Lyon dessert",
+    "desc": {
+      "ko": "분홍색 설탕 아몬드(프랄린)를 녹여 만든 리옹 디저트",
+      "en": "Tart of melted pink sugared almonds, a Lyon dessert",
+      "ja": "ピンク色の砂糖がけアーモンド（プラリーヌ）を溶かして作るリヨンのタルト"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Tartes_%C3%A0_la_praline%2C_aux_halles_Paul_Bocuse_%C3%A0_Lyon.jpg/960px-Tartes_%C3%A0_la_praline%2C_aux_halles_Paul_Bocuse_%C3%A0_Lyon.jpg",
+      "author": "Benoît Prieur",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tartes_à_la_praline,_aux_halles_Paul_Bocuse_à_Lyon.jpg"
+    },
+    "nameJa": "プラリン・タルト",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Lyon Tourist Office",
+    "recommendUrl": "https://en.visiterlyon.com/taste-the-finest/restaurants-and-gastronomy/label-bouchons-lyonnais/bouchon-les-lyonnais",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "marseille",
+    "nameKo": "부야베스",
+    "nameEn": "Bouillabaisse",
+    "reason": "암초 물고기를 사프란·펜넬과 끓여 국물과 생선을 따로 내는 마르세유 대표 요리",
+    "reasonEn": "Rock-fish stew with saffron and fennel, broth and fish served separately",
+    "desc": {
+      "ko": "암초 물고기를 사프란·펜넬과 끓여 국물과 생선을 따로 내는 마르세유 대표 요리",
+      "en": "Rock-fish stew with saffron and fennel, broth and fish served separately",
+      "ja": "岩礁の魚をサフランやフェンネルと煮込み、スープと魚を別々に出すマルセイユの名物料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Eng_Bouillabaisse_gett_prepar%C3%A9iert.jpg/960px-Eng_Bouillabaisse_gett_prepar%C3%A9iert.jpg",
+      "author": "Ernmuhl at lb.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Eng_Bouillabaisse_gett_preparéiert.jpg"
+    },
+    "nameJa": "ブヤベス",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Marseille Tourisme",
+    "recommendUrl": "https://www.marseille-tourisme.com/en/discover-marseille/gastronomy-in-marseille/culinary-specialities-of-marseille/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "marseille",
+    "nameKo": "파니스",
+    "nameEn": "Panisses",
+    "reason": "병아리콩 가루 반죽을 썰어 튀긴 레스타크 지역의 간식",
+    "reasonEn": "Fried slices of chickpea-flour batter from l’Estaque",
+    "desc": {
+      "ko": "병아리콩 가루 반죽을 썰어 튀긴 레스타크 지역의 간식",
+      "en": "Fried slices of chickpea-flour batter from l’Estaque",
+      "ja": "ひよこ豆の粉の生地を切って揚げたレスタック地区の軽食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Panisses_marseillaises_4.jpg/960px-Panisses_marseillaises_4.jpg",
+      "author": "Fr.Latreille",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panisses_marseillaises_4.jpg"
+    },
+    "nameJa": "パニス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Marseille Tourisme",
+    "recommendUrl": "https://www.marseille-tourisme.com/en/discover-marseille/gastronomy-in-marseille/culinary-specialities-of-marseille/panisses/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "marseille",
+    "nameKo": "나베트",
+    "nameEn": "Navettes",
+    "reason": "오렌지꽃 향을 넣은 배 모양 과자로, 1781년 마르세유에서 시작됐습니다",
+    "reasonEn": "Boat-shaped orange-blossom biscuits, made in Marseille since 1781",
+    "desc": {
+      "ko": "오렌지꽃 향을 넣은 배 모양 과자로, 1781년 마르세유에서 시작됐습니다",
+      "en": "Boat-shaped orange-blossom biscuits, made in Marseille since 1781",
+      "ja": "オレンジフラワーの香りの舟形の焼き菓子で、1781年にマルセイユで生まれました"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Navettedemarseille.jpg/960px-Navettedemarseille.jpg",
+      "author": "Cyrille Valota",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Navettedemarseille.jpg"
+    },
+    "nameJa": "ナベット",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Marseille Tourisme",
+    "recommendUrl": "https://www.marseille-tourisme.com/en/discover-marseille/gastronomy-in-marseille/culinary-specialities-of-marseille/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "montpellier",
+    "nameKo": "부지그 굴",
+    "nameEn": "Bouzigues Oysters",
+    "reason": "근교 토 석호에서 기른 굴",
+    "reasonEn": "Oysters from the nearby Thau lagoon",
+    "desc": {
+      "ko": "근교 토 석호에서 기른 굴",
+      "en": "Oysters from the nearby Thau lagoon",
+      "ja": "近郊のトー潟で育てたカキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Hu%C3%AEtres_de_Bouzigues_(%C3%A9tang_de_Thau).jpg/960px-Hu%C3%AEtres_de_Bouzigues_(%C3%A9tang_de_Thau).jpg",
+      "author": "INRA DIST",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hu%C3%AEtres_de_Bouzigues_(%C3%A9tang_de_Thau).jpg"
+    },
+    "nameJa": "ブジグカキ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Hérault Tourisme",
+    "recommendUrl": "https://www.herault-tourisme.com/fr/decouvrir/nos-incontournables/etang-de-thau/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "montpellier",
+    "nameKo": "티엘 세투아즈",
+    "nameEn": "Tielle Sétoise",
+    "reason": "토마토 소스로 버무린 오징어를 채운 세트식 파이",
+    "reasonEn": "Sète’s pie filled with squid in tomato sauce",
+    "desc": {
+      "ko": "토마토 소스로 버무린 오징어를 채운 세트식 파이",
+      "en": "Sète’s pie filled with squid in tomato sauce",
+      "ja": "トマトソースで和えたイカを詰めたセート風のパイ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Tielle_s%C3%A9toise.jpg/960px-Tielle_s%C3%A9toise.jpg",
+      "author": "Assassas77",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tielle_s%C3%A9toise.jpg"
+    },
+    "nameJa": "ティエル・セトゥアス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Hérault Tourisme",
+    "recommendUrl": "https://www.herault-tourisme.com/fr/bien-manger/nos-specialites-terre-et-mer/top-des-accords-mets-et-vins/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "montpellier",
+    "nameKo": "홍합 브라쉬카드",
+    "nameEn": "Brasucade de Moules",
+    "reason": "장작불에 구운 홍합 요리",
+    "reasonEn": "Mussels grilled over a wood fire",
+    "desc": {
+      "ko": "장작불에 구운 홍합 요리",
+      "en": "Mussels grilled over a wood fire",
+      "ja": "薪火で焼いたムール貝の料理"
+    },
+    "nameJa": "ムール貝ブラシカード",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Hérault Tourisme",
+    "recommendUrl": "https://www.herault-tourisme.com/fr/fiche/producteurs-du-terroir/le-saint-pierre-loupian_TFODEGLAR034V524I8R/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "nice",
+    "nameKo": "소카",
+    "nameEn": "Socca",
+    "reason": "병아리콩 가루로 얇게 구운 니스 전통 전병",
+    "reasonEn": "Chickpea pancake",
+    "desc": {
+      "ko": "병아리콩 가루로 얇게 구운 니스 전통 전병",
+      "en": "Thin chickpea-flour pancake, a Nice classic",
+      "ja": "ひよこ豆の粉で薄く焼いたニースの伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Socca_a_Nice.jpg/960px-Socca_a_Nice.jpg",
+      "author": "Myrabella",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Socca_a_Nice.jpg"
+    },
+    "nameJa": "ソカ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Explore Nice Côte d’Azur",
+    "recommendUrl": "https://www.explorenicecotedazur.com/en/explore/art-of-living/gastronomy-and-local-produce/nicoise-recipes/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "nice",
+    "nameKo": "피살라디에르",
+    "nameEn": "Pissaladière",
+    "reason": "부드럽게 익힌 양파를 올린 니스식 타르트",
+    "reasonEn": "Onion tart",
+    "desc": {
+      "ko": "부드럽게 익힌 양파를 올린 니스식 타르트",
+      "en": "Niçoise tart topped with slow-cooked onions",
+      "ja": "じっくり炒めた玉ねぎをのせたニース風タルト"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Pan-bagnat%2C_socca_et_pissaladi%C3%A8re_ni%C3%A7ois.jpg/960px-Pan-bagnat%2C_socca_et_pissaladi%C3%A8re_ni%C3%A7ois.jpg",
+      "author": "Arnaud 25",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pan-bagnat%2C_socca_et_pissaladi%C3%A8re_ni%C3%A7ois.jpg"
+    },
+    "nameJa": "ピサラディエール",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Explore Nice Côte d’Azur",
+    "recommendUrl": "https://www.explorenicecotedazur.com/en/explore/art-of-living/gastronomy-and-local-produce/nicoise-recipes/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "nice",
+    "nameKo": "니스식 샐러드",
+    "nameEn": "Salade Niçoise",
+    "reason": "신선한 채소·달걀·참치를 담은 니스 대표 샐러드",
+    "reasonEn": "Niçoise salad",
+    "desc": {
+      "ko": "신선한 채소·달걀·참치를 담은 니스 대표 샐러드",
+      "en": "Nice’s signature salad of fresh vegetables, egg and tuna",
+      "ja": "新鮮な野菜・卵・ツナのニースを代表するサラダ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Salade_Nicoise.jpg/960px-Salade_Nicoise.jpg",
+      "author": "Nelson Minar",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Salade_Nicoise.jpg"
+    },
+    "nameJa": "ニース式サラダ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Explore Nice Côte d’Azur",
+    "recommendUrl": "https://www.explorenicecotedazur.com/en/explore/art-of-living/gastronomy-and-local-produce/nicoise-recipes/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "nice",
+    "nameKo": "빵 바냐",
+    "nameEn": "Pan Bagnat",
+    "reason": "둥근 빵에 니스식 샐러드 재료를 채운 샌드위치",
+    "reasonEn": "Niçoise sandwich",
+    "desc": {
+      "ko": "둥근 빵에 니스식 샐러드 재료를 채운 샌드위치",
+      "en": "Round bread filled with Niçoise salad",
+      "ja": "ニース風サラダの具を丸パンに挟んだサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Pan-bagnat%2C_socca_et_pissaladi%C3%A8re_ni%C3%A7ois.jpg/960px-Pan-bagnat%2C_socca_et_pissaladi%C3%A8re_ni%C3%A7ois.jpg",
+      "author": "Arnaud 25",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pan-bagnat%2C_socca_et_pissaladi%C3%A8re_ni%C3%A7ois.jpg"
+    },
+    "nameJa": "パンバーニャ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Explore Nice Côte d’Azur",
+    "recommendUrl": "https://www.explorenicecotedazur.com/en/explore/art-of-living/gastronomy-and-local-produce/nicoise-recipes/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "strasbourg",
+    "nameKo": "슈크루트",
+    "nameEn": "Choucroute",
+    "reason": "발효 양배추에 소시지·고기·감자를 곁들인 알자스 요리",
+    "reasonEn": "Alsatian sauerkraut platter",
+    "desc": {
+      "ko": "발효 양배추에 소시지·고기·감자를 곁들인 알자스 요리",
+      "en": "Alsatian sauerkraut with sausages, meats and potatoes",
+      "ja": "発酵キャベツにソーセージや肉、じゃがいもを添えたアルザス料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Choucroute_%40_Le_Clou_%40_Strasbourg_(43730747970).jpg/960px-Choucroute_%40_Le_Clou_%40_Strasbourg_(43730747970).jpg",
+      "author": "Guilhem Vellut",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Choucroute_%40_Le_Clou_%40_Strasbourg_(43730747970).jpg"
+    },
+    "nameJa": "シュクルート",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Strasbourg Tourism Office",
+    "recommendUrl": "https://www.visitstrasbourg.fr/en/discover/as-you-like-it/gastronomy/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "strasbourg",
+    "nameKo": "타르트 플랑베",
+    "nameEn": "Tarte flambée",
+    "reason": "얇은 반죽에 크림·양파·베이컨을 올려 화덕에 구운 알자스식 납작 파이",
+    "reasonEn": "Alsatian flatbread",
+    "desc": {
+      "ko": "얇은 반죽에 크림·양파·베이컨을 올려 화덕에 구운 알자스식 납작 파이",
+      "en": "Thin Alsatian flatbread with cream, onion and bacon",
+      "ja": "薄い生地にクリーム・玉ねぎ・ベーコンをのせて焼いたアルザスの薄焼き"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/January_2008%2C_tarte_flamb%C3%A9e_in_Strasbourg.jpg/960px-January_2008%2C_tarte_flamb%C3%A9e_in_Strasbourg.jpg",
+      "author": "Syced",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:January_2008,_tarte_flamb%C3%A9e_in_Strasbourg.jpg"
+    },
+    "nameJa": "タルト・フランベ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Strasbourg Tourism Office",
+    "recommendUrl": "https://www.visitstrasbourg.fr/en/discover/as-you-like-it/gastronomy/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "strasbourg",
+    "nameKo": "쿠겔호프",
+    "nameEn": "Kougelhopf",
+    "reason": "특유의 틀에 구운 건포도가 든 알자스 빵",
+    "reasonEn": "Fluted raisin bread",
+    "desc": {
+      "ko": "특유의 틀에 구운 건포도가 든 알자스 빵",
+      "en": "Raisin bread baked in a distinctive fluted mould",
+      "ja": "独特の型で焼くレーズン入りのアルザスのパン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Kougelhopf.jpg/960px-Kougelhopf.jpg",
+      "author": "CaHeSo",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kougelhopf.jpg"
+    },
+    "nameJa": "クーゲルホフ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Strasbourg Tourism Office",
+    "recommendUrl": "https://www.visitstrasbourg.fr/en/discover/as-you-like-it/gastronomy/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "toulouse",
+    "nameKo": "카술레",
+    "nameEn": "Cassoulet",
+    "reason": "흰콩과 오리 콩피, 툴루즈 소시지를 질그릇에 오래 익힌 요리",
+    "reasonEn": "White beans, duck confit and Toulouse sausage slow-cooked in a cassole",
+    "desc": {
+      "ko": "흰콩과 오리 콩피, 툴루즈 소시지를 질그릇에 오래 익힌 요리",
+      "en": "White beans, duck confit and Toulouse sausage slow-cooked in a cassole",
+      "ja": "白いんげん豆と鴨のコンフィ、トゥールーズ・ソーセージを土鍋で煮込んだ料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Haricots_tarbais_dans_un_cassoulet_gascon.jpg/960px-Haricots_tarbais_dans_un_cassoulet_gascon.jpg",
+      "author": "Pierre LANNES",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Haricots_tarbais_dans_un_cassoulet_gascon.jpg"
+    },
+    "nameJa": "カスレ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Toulouse Tourisme",
+    "recommendUrl": "https://www.toulouse-tourisme.com/manger-boire-un-verre/les-specialites-culinaires-de-toulouse/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "toulouse",
+    "nameKo": "툴루즈 소시지",
+    "nameEn": "Saucisse de Toulouse",
+    "reason": "카술레와 바비큐에 빠지지 않는 툴루즈식 돼지고기 소시지",
+    "reasonEn": "Toulouse’s pork sausage, star of cassoulet and barbecues",
+    "desc": {
+      "ko": "카술레와 바비큐에 빠지지 않는 툴루즈식 돼지고기 소시지",
+      "en": "Toulouse’s pork sausage, star of cassoulet and barbecues",
+      "ja": "カスレやバーベキューに欠かせないトゥールーズの豚肉ソーセージ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Saucisse_de_Toulouse.jpg/960px-Saucisse_de_Toulouse.jpg",
+      "author": "Slastic",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Saucisse_de_Toulouse.jpg"
+    },
+    "nameJa": "トゥールーズソーセージ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Toulouse Tourisme",
+    "recommendUrl": "https://www.toulouse-tourisme.com/manger-boire-un-verre/les-specialites-culinaires-de-toulouse/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "toulouse",
+    "nameKo": "제비꽃 사탕",
+    "nameEn": "Violet Sweets",
+    "reason": "툴루즈의 상징인 제비꽃으로 만든 사탕과 과자",
+    "reasonEn": "Candies and treats made with Toulouse’s emblem violet",
+    "desc": {
+      "ko": "툴루즈의 상징인 제비꽃으로 만든 사탕과 과자",
+      "en": "Candies and treats made with Toulouse’s emblem violet",
+      "ja": "トゥールーズのシンボルのスミレで作ったキャンディーやお菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Violettes_de_Toulouse.jpg/960px-Violettes_de_Toulouse.jpg",
+      "author": "Yummyk",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Violettes_de_Toulouse.jpg"
+    },
+    "nameJa": "スミレキャンディ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Toulouse Tourisme",
+    "recommendUrl": "https://www.toulouse-tourisme.com/manger-boire-un-verre/les-specialites-culinaires-de-toulouse/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

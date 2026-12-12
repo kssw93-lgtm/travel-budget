@@ -1,0 +1,136 @@
+[
+  {
+    "cityId": "singapore",
+    "nameKo": "치킨라이스",
+    "nameEn": "Chicken Rice",
+    "reason": "싱가포르 대표 호커 음식",
+    "reasonEn": "Singapore's signature hawker dish",
+    "desc": {
+      "ko": "부드럽게 삶은 닭고기를 닭 육수로 지은 밥과 칠리소스와 함께 먹는 요리",
+      "en": "Poached chicken with rice cooked in chicken stock and chili sauce",
+      "ja": "ゆでた鶏肉を、鶏のスープで炊いたご飯とチリソースで食べる料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Hainanese_chicken_rice.jpg/960px-Hainanese_chicken_rice.jpg",
+      "author": "Misaochan",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hainanese_chicken_rice.jpg"
+    },
+    "nameJa": "チキンライス",
+    "reasonJa": "シンガポールを代表するホーカー料理",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Singapore",
+    "recommendUrl": "https://www.visitsingapore.com/dining-drinks-singapore/local-dishes/",
+    "note": "호커센터 3곳 표본"
+  },
+  {
+    "cityId": "singapore",
+    "nameKo": "카야토스트",
+    "nameEn": "Kaya Toast",
+    "reason": "대표 아침식사",
+    "reasonEn": "The classic breakfast",
+    "desc": {
+      "ko": "코코넛 잼(카야)과 버터를 바른 토스트. 반숙 달걀과 커피를 곁들이는 아침 메뉴",
+      "en": "Toast with coconut jam (kaya) and butter, served with soft-boiled eggs and coffee",
+      "ja": "ココナッツジャム（カヤ）とバターを塗ったトースト。半熟卵とコーヒーを添える朝食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Dessert_Merlion_Singapore_Cafe_Kaya_Toast.jpg/960px-Dessert_Merlion_Singapore_Cafe_Kaya_Toast.jpg",
+      "author": "Deoma12",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Dessert_Merlion_Singapore_Cafe_Kaya_Toast.jpg"
+    },
+    "nameJa": "カヤトースト",
+    "reasonJa": "代表的な朝食",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "SIN-FD-001"
+    ],
+    "priceStatus": "재검증",
+    "recommendSource": "Visit Singapore",
+    "recommendUrl": "https://www.visitsingapore.com/dining-drinks-singapore/local-dishes/",
+    "note": "브랜드 공식 가격 확인"
+  },
+  {
+    "cityId": "singapore",
+    "nameKo": "락사",
+    "nameEn": "Laksa",
+    "reason": "페라나칸계 대표 면요리",
+    "reasonEn": "A signature Peranakan noodle dish",
+    "desc": {
+      "ko": "코코넛 커리 국물에 쌀국수와 새우·어묵을 넣은 매콤한 국수",
+      "en": "Spicy coconut curry noodle soup with shrimp and fish cake",
+      "ja": "ココナッツカレースープに米麺・えび・さつま揚げを入れた辛い麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Katong_laksa.jpg/960px-Katong_laksa.jpg",
+      "author": "ProjectManhattan",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Katong_laksa.jpg"
+    },
+    "nameJa": "ラクサ",
+    "reasonJa": "プラナカン系を代表する麺料理",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "SIN-FD-002"
+    ],
+    "priceStatus": "재검증",
+    "recommendSource": "Visit Singapore",
+    "recommendUrl": "https://www.visitsingapore.com/dining-drinks-singapore/local-dishes/",
+    "note": "호커/체인 분리"
+  },
+  {
+    "cityId": "singapore",
+    "nameKo": "로티 프라타",
+    "nameEn": "Roti Prata",
+    "reason": "저렴한 현지 식사·간식",
+    "reasonEn": "A cheap local meal or snack",
+    "desc": {
+      "ko": "얇게 늘려 구운 바삭한 빵을 커리에 찍어 먹는 인도계 음식",
+      "en": "Crispy flatbread, stretched thin and grilled, dipped in curry",
+      "ja": "薄くのばして焼いたパリッとしたパンをカレーにつけて食べるインド系の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Prata-in-india-food-court-sg.jpg/960px-Prata-in-india-food-court-sg.jpg",
+      "author": "ZanGun",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Prata-in-india-food-court-sg.jpg"
+    },
+    "nameJa": "ロティ・プラタ",
+    "reasonJa": "手頃な現地の食事・軽食",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Singapore",
+    "recommendUrl": "https://www.visitsingapore.com/dining-drinks-singapore/local-dishes/",
+    "note": "플레인/계란 세트 분리"
+  },
+  {
+    "cityId": "singapore",
+    "nameKo": "호키엔 미",
+    "nameEn": "Hokkien Mee",
+    "reason": "싱가포르식 볶음면",
+    "reasonEn": "Singapore-style stir-fried noodles",
+    "desc": {
+      "ko": "노란 면과 쌀국수를 새우 육수에 볶아 새우·오징어를 넣은 볶음면",
+      "en": "Egg and rice noodles fried in prawn stock with shrimp and squid",
+      "ja": "卵麺と米麺をえびのだしで炒め、えびといかを入れた焼きそば"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Singapore_style_Hokkien_mee.jpg/960px-Singapore_style_Hokkien_mee.jpg",
+      "author": "Jpatokal",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Singapore_style_Hokkien_mee.jpg"
+    },
+    "nameJa": "ホッケン・ミー",
+    "reasonJa": "シンガポール風の炒め麺",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Singapore",
+    "recommendUrl": "https://www.visitsingapore.com/dining-drinks-singapore/local-dishes/",
+    "note": "호커센터 표본 필요"
+  }
+]

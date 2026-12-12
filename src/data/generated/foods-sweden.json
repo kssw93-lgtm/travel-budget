@@ -1,0 +1,231 @@
+[
+  {
+    "cityId": "gothenburg",
+    "nameKo": "새우 샌드위치",
+    "nameEn": "Shrimp Sandwich",
+    "reason": "빵 위에 서해안 새우를 수북이 올린 오픈 샌드위치",
+    "reasonEn": "Open sandwich piled with west-coast shrimp",
+    "desc": {
+      "ko": "빵 위에 서해안 새우를 수북이 올린 오픈 샌드위치",
+      "en": "Open sandwich piled with west-coast shrimp",
+      "ja": "パンの上に西海岸のエビをたっぷりのせたオープンサンド"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/R%C3%A4ksm%C3%B6rg%C3%A5s.jpg/960px-R%C3%A4ksm%C3%B6rg%C3%A5s.jpg",
+      "author": "Sinikka Halme",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Räksmörgås.jpg"
+    },
+    "nameJa": "エビサンドイッチ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Göteborg & Co",
+    "recommendUrl": "https://www.goteborg.com/en/guides/a-city-for-foodies-and-anyone-else",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "gothenburg",
+    "nameKo": "랑구스틴",
+    "nameEn": "Langoustines",
+    "reason": "어선에서 바로 사는 서해안 가재새우",
+    "reasonEn": "West-coast langoustines bought straight off the boats",
+    "desc": {
+      "ko": "어선에서 바로 사는 서해안 가재새우",
+      "en": "West-coast langoustines bought straight off the boats",
+      "ja": "漁船から直接買う西海岸のアカザエビ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Langoustine.JPG/960px-Langoustine.JPG",
+      "author": "Bertil Videt",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Langoustine.JPG"
+    },
+    "nameJa": "ランギュスティーヌ（アカザエビ）",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Göteborg & Co",
+    "recommendUrl": "https://www.goteborg.com/en/guides/a-city-for-foodies-and-anyone-else",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "gothenburg",
+    "nameKo": "하가불레",
+    "nameEn": "Hagabullen",
+    "reason": "하가 지구의 거대한 시나몬롤",
+    "reasonEn": "Giant cinnamon bun from Haga",
+    "desc": {
+      "ko": "하가 지구의 거대한 시나몬롤",
+      "en": "Giant cinnamon bun from Haga",
+      "ja": "ハーガ地区の巨大なシナモンロール"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Hagabullen.jpg/960px-Hagabullen.jpg",
+      "author": "Café Husaren",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hagabullen.jpg"
+    },
+    "nameJa": "ハガブール",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Göteborg & Co",
+    "recommendUrl": "https://www.goteborg.com/en/guides/the-cinnamon-buns-you-cant-miss-in-gothenburg",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "malmo",
+    "nameKo": "팔라펠",
+    "nameEn": "Falafel",
+    "reason": "‘스웨덴 팔라펠의 수도’로 불리는 말뫼의 대표 길거리 음식",
+    "reasonEn": "Malmö’s signature street food — Sweden’s falafel capital",
+    "desc": {
+      "ko": "‘스웨덴 팔라펠의 수도’로 불리는 말뫼의 대표 길거리 음식",
+      "en": "Malmö’s signature street food — Sweden’s falafel capital",
+      "ja": "「スウェーデンのファラフェルの都」と呼ばれるマルメの代表的な屋台料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Falafels_2.jpg/960px-Falafels_2.jpg",
+      "author": "Popo le Chien",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg"
+    },
+    "nameJa": "パラフェル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Skåne",
+    "recommendUrl": "https://visitskane.com/food-drinks/skanes-superb-market-halls",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "malmo",
+    "nameKo": "스페테카카",
+    "nameEn": "Spettekaka",
+    "reason": "꼬챙이에 반죽을 돌려 구운 스코네 지방의 탑 모양 과자",
+    "reasonEn": "Skåne’s tower-shaped spit-baked cake",
+    "desc": {
+      "ko": "꼬챙이에 반죽을 돌려 구운 스코네 지방의 탑 모양 과자",
+      "en": "Skåne’s tower-shaped spit-baked cake",
+      "ja": "串に生地をかけながら焼いたスコーネ地方の塔の形のお菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Spettekaka_cake._Taken_at_70th_birthday_party_in_Osby%2C_Sweden.jpg/960px-Spettekaka_cake._Taken_at_70th_birthday_party_in_Osby%2C_Sweden.jpg",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Spettekaka_cake._Taken_at_70th_birthday_party_in_Osby,_Sweden.jpg"
+    },
+    "nameJa": "スペテカカ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Skåne",
+    "recommendUrl": "https://visitskane.com/food-drinks/traditional-food-and-inns-skane",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "malmo",
+    "nameKo": "에그 케이크",
+    "nameEn": "Äggakaka",
+    "reason": "스코네 지방의 전통 달걀 케이크",
+    "reasonEn": "Thick Skåne pancake with bacon and lingonberries",
+    "desc": {
+      "ko": "스코네 지방의 전통 달걀 케이크",
+      "en": "Traditional Skåne egg cake",
+      "ja": "スコーネ地方の伝統的な卵のケーキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/%C3%84ggakaka.jpg/960px-%C3%84ggakaka.jpg",
+      "author": "Lyalyaha",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Äggakaka.jpg"
+    },
+    "nameJa": "卵ケーキ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Skåne",
+    "recommendUrl": "https://visitskane.com/food-drinks/traditional-food-and-inns-skane",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "stockholm",
+    "nameKo": "스웨덴 미트볼",
+    "nameEn": "Köttbullar",
+    "reason": "크림소스·감자·링곤베리잼과 먹는 미트볼",
+    "reasonEn": "Swedish meatballs",
+    "desc": {
+      "ko": "크림소스·감자·링곤베리잼과 먹는 미트볼",
+      "en": "Meatballs with cream sauce, potatoes and lingonberry",
+      "ja": "クリームソースとじゃがいも、コケモモジャムを添えたミートボール"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Swedish_meatballs_in_Gamla_stan%2C_Stockholm.jpg/960px-Swedish_meatballs_in_Gamla_stan%2C_Stockholm.jpg",
+      "author": "JIP",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Swedish_meatballs_in_Gamla_stan,_Stockholm.jpg"
+    },
+    "nameJa": "スウェーデンのミートボール",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "STO-FD-503"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Stockholm",
+    "recommendUrl": "https://www.visitstockholm.com/eat-drink/restaurants/swedish-classics/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "stockholm",
+    "nameKo": "시나몬번",
+    "nameEn": "Kanelbulle",
+    "reason": "커피 휴식(피카) 때 먹는 계피빵",
+    "reasonEn": "Cinnamon bun",
+    "desc": {
+      "ko": "커피 휴식(피카) 때 먹는 계피빵",
+      "en": "Cinnamon bun for the fika coffee break",
+      "ja": "コーヒー休憩（フィーカ）に食べるシナモンロール"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Kanelbulle_in_Stockholm.jpg/960px-Kanelbulle_in_Stockholm.jpg",
+      "author": "optische_taeuschung",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kanelbulle_in_Stockholm.jpg"
+    },
+    "nameJa": "シナモンバーン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Stockholm",
+    "recommendUrl": "https://www.visitstockholm.com/eat-drink/cafes/fika-in-stockholm/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "stockholm",
+    "nameKo": "스카겐",
+    "nameEn": "Toast Skagen",
+    "reason": "새우 샐러드를 토스트에 올린 요리",
+    "reasonEn": "Shrimp toast",
+    "desc": {
+      "ko": "새우 샐러드를 토스트에 올린 요리",
+      "en": "Shrimp salad on toast",
+      "ja": "エビのサラダをトーストにのせた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Toast_skagen.jpg/960px-Toast_skagen.jpg",
+      "author": "Andreas Ivarsson",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Toast_skagen.jpg"
+    },
+    "nameJa": "スカーゲン",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "STO-FD-502"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Stockholm",
+    "recommendUrl": "https://www.visitstockholm.com/eat-drink/restaurants/my-favorite-spots-to-enjoy-the-classics-of-swedish-cuisine/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  }
+]

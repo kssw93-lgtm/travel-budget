@@ -1,0 +1,269 @@
+[
+  {
+    "cityId": "gdansk",
+    "nameKo": "피에로기(대구 소)",
+    "nameEn": "Cod pierogi",
+    "reason": "폴란드식 만두 피에로기를 발트해 대구로 채운 그단스크식",
+    "reasonEn": "Polish dumplings filled with Baltic cod, Gdańsk-style",
+    "desc": {
+      "ko": "폴란드식 만두 피에로기를 발트해 대구로 채운 그단스크식",
+      "en": "Polish dumplings filled with Baltic cod, Gdańsk-style",
+      "ja": "ポーランドの餃子ピエロギをバルト海のタラで包んだグダニスク風"
+    },
+    "nameJa": "ピエロギ（大邱牛）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "tablejourney.com",
+    "recommendUrl": "https://tablejourney.com/poland/gdansk/signature-dishes/",
+    "note": "Claude 2026-10-17 (공식 관광청·음식 안내 기준)"
+  },
+  {
+    "cityId": "gdansk",
+    "nameKo": "골트바서",
+    "nameEn": "Goldwasser",
+    "reason": "금박이 떠 있는 그단스크 전통 허브 리큐어",
+    "reasonEn": "Gdańsk’s traditional herbal liqueur with flakes of gold leaf",
+    "desc": {
+      "ko": "금박이 떠 있는 그단스크 전통 허브 리큐어",
+      "en": "Gdańsk’s traditional herbal liqueur with flakes of gold leaf",
+      "ja": "金箔が浮かぶグダニスク伝統のハーブリキュール"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Goldwasser_-_The_spirit_of_Gda%C5%84sk.jpg/960px-Goldwasser_-_The_spirit_of_Gda%C5%84sk.jpg",
+      "author": "Goldwasser Gdańsk",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Goldwasser_-_The_spirit_of_Gda%C5%84sk.jpg"
+    },
+    "nameJa": "ゴルトバーサー",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "tablejourney.com",
+    "recommendUrl": "https://tablejourney.com/poland/gdansk/signature-dishes/",
+    "note": "Claude 2026-10-17 (공식 관광청·음식 안내 기준)"
+  },
+  {
+    "cityId": "gdansk",
+    "nameKo": "카슈비아 생선 수프",
+    "nameEn": "Kashubian fish soup",
+    "reason": "그단스크 주변 카슈비아 지방의 생선 수프",
+    "reasonEn": "Fish soup from the Kashubian region around Gdańsk",
+    "desc": {
+      "ko": "그단스크 주변 카슈비아 지방의 생선 수프",
+      "en": "Fish soup from the Kashubian region around Gdańsk",
+      "ja": "グダニスク周辺のカシューブ地方の魚のスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Kashubian_fish_soup.JPG/960px-Kashubian_fish_soup.JPG",
+      "author": "MOs810",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kashubian_fish_soup.JPG"
+    },
+    "nameJa": "カシビア魚スープ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "tablejourney.com",
+    "recommendUrl": "https://tablejourney.com/poland/gdansk/signature-dishes/",
+    "note": "Claude 2026-10-17 (공식 관광청·음식 안내 기준)"
+  },
+  {
+    "cityId": "krakow",
+    "nameKo": "피에로기",
+    "nameEn": "Pierogi",
+    "reason": "감자·치즈 등을 채운 폴란드식 만두",
+    "reasonEn": "Polish dumplings",
+    "desc": {
+      "ko": "감자·치즈 등을 채운 폴란드식 만두",
+      "en": "Polish dumplings filled with potato and cheese",
+      "ja": "じゃがいもとチーズなどを包んだポーランドの餃子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Pierogi_Polish_dumplings_Katowice_Poland_Aug_2024.jpg/960px-Pierogi_Polish_dumplings_Katowice_Poland_Aug_2024.jpg",
+      "author": "Heidi Meudt",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pierogi_Polish_dumplings_Katowice_Poland_Aug_2024.jpg"
+    },
+    "nameJa": "ピエロギ",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "KRK-FD-101"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Kraków City Office (Culinary Kraków)",
+    "recommendUrl": "https://culinary.krakow.pl/culinary_krakow/226262%2C2058%2Ckomunikat%2Cpierogi__steak_tartare_and_zurek___a_handful_of_classics.html",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "krakow",
+    "nameKo": "코틀레트 스하보비",
+    "nameEn": "Kotlet schabowy",
+    "reason": "폴란드식 돼지고기 돈가스",
+    "reasonEn": "Pork cutlet",
+    "desc": {
+      "ko": "폴란드식 돼지고기 돈가스",
+      "en": "Polish breaded pork cutlet",
+      "ja": "ポーランド風の豚カツ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Kotlet_schabowy_z_ziemniakami_i_mizeri%C4%85_-_2025.11.16.jpg/960px-Kotlet_schabowy_z_ziemniakami_i_mizeri%C4%85_-_2025.11.16.jpg",
+      "author": "Aw58",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kotlet_schabowy_z_ziemniakami_i_mizeri%C4%85_-_2025.11.16.jpg"
+    },
+    "nameJa": "コトレット・スハボビー",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "KRK-FD-103"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Kraków City Office (Culinary Kraków)",
+    "recommendUrl": "https://culinary.krakow.pl/culinary_krakow/226262%2C2058%2Ckomunikat%2Cpierogi__steak_tartare_and_zurek___a_handful_of_classics.html",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "krakow",
+    "nameKo": "오브바자네크",
+    "nameEn": "Obwarzanek krakowski",
+    "reason": "14세기 기록에도 남은 크라쿠프의 상징인 고리 모양 빵",
+    "reasonEn": "Kraków ring bread",
+    "desc": {
+      "ko": "14세기 기록에도 남은 크라쿠프의 상징인 고리 모양 빵",
+      "en": "Kraków’s iconic ring bread, recorded since the 14th century",
+      "ja": "14世紀の記録にも残るクラクフ名物の輪のパン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Obwarzanek_krakowski_-_Wikimania_2024.jpg/960px-Obwarzanek_krakowski_-_Wikimania_2024.jpg",
+      "author": "Raflinoer32",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Obwarzanek_krakowski_-_Wikimania_2024.jpg"
+    },
+    "nameJa": "オブバザネク",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Polska Travel",
+    "recommendUrl": "https://www.polska.travel/kuchnia-malopolski/",
+    "note": "관광청 공식 안내 기준(Claude 크롬 2026-10-16)"
+  },
+  {
+    "cityId": "krakow",
+    "nameKo": "마찬카",
+    "nameEn": "Maczanka krakowska",
+    "reason": "소스에 적신 빵에 고기를 끼운 크라쿠프 별미",
+    "reasonEn": "Pork in gravy-soaked bread",
+    "desc": {
+      "ko": "소스에 적신 빵에 고기를 끼운 크라쿠프 별미",
+      "en": "Bread soaked in gravy with sliced pork, a local favorite",
+      "ja": "ソースに浸したパンに肉を挟んだクラクフの名物"
+    },
+    "nameJa": "マチャンカ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Polska Travel",
+    "recommendUrl": "https://www.polska.travel/kuchnia-malopolski/",
+    "note": "관광청 공식 안내 기준(Claude 크롬 2026-10-16)"
+  },
+  {
+    "cityId": "krakow",
+    "nameKo": "크바시니차",
+    "nameEn": "Kwaśnica",
+    "reason": "훈제 고기·갈비로 끓인 사우어크라우트 수프",
+    "reasonEn": "Sauerkraut soup",
+    "desc": {
+      "ko": "훈제 고기·갈비로 끓인 사우어크라우트 수프",
+      "en": "Sauerkraut soup with smoked meat or ribs",
+      "ja": "燻製肉やスペアリブで作るザワークラウトのスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Kwasnica.jpg/960px-Kwasnica.jpg",
+      "author": "Mariuszjbie",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kwasnica.jpg"
+    },
+    "nameJa": "クバシニチャ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Polska Travel",
+    "recommendUrl": "https://www.polska.travel/kuchnia-malopolski/",
+    "note": "관광청 공식 안내 기준(Claude 크롬 2026-10-16)"
+  },
+  {
+    "cityId": "warsaw",
+    "nameKo": "피에로기",
+    "nameEn": "Pierogi",
+    "reason": "고기·양배추·버섯이나 감자·치즈를 채운 폴란드 만두",
+    "reasonEn": "Polish dumplings filled with meat, sauerkraut and mushrooms or potato and cheese",
+    "desc": {
+      "ko": "고기·양배추·버섯이나 감자·치즈를 채운 폴란드 만두",
+      "en": "Polish dumplings filled with meat, sauerkraut and mushrooms or potato and cheese",
+      "ja": "肉やキャベツ・きのこ、じゃがいもとチーズを包んだポーランドの餃子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Pierogi_in_Warsaw%2C_2019.jpg/960px-Pierogi_in_Warsaw%2C_2019.jpg",
+      "author": "Chris Olszewski",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pierogi_in_Warsaw,_2019.jpg"
+    },
+    "nameJa": "ピエロギ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Warsaw Tourist Office",
+    "recommendUrl": "https://go2warsaw.pl/en/whats-for-dinner/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "warsaw",
+    "nameKo": "주레크",
+    "nameEn": "Żurek",
+    "reason": "삶은 달걀과 흰 소시지를 넣은 시큼한 호밀 수프",
+    "reasonEn": "Sour rye soup with egg and white sausage",
+    "desc": {
+      "ko": "삶은 달걀과 흰 소시지를 넣은 시큼한 호밀 수프",
+      "en": "Sour rye soup with egg and white sausage",
+      "ja": "ゆで卵と白ソーセージを入れた酸味のあるライ麦のスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Food_of_Poland_-_%C5%BCurek_soup_served_in_bread.jpg/960px-Food_of_Poland_-_%C5%BCurek_soup_served_in_bread.jpg",
+      "author": "Chris Olszewski",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Food_of_Poland_-_żurek_soup_served_in_bread.jpg"
+    },
+    "nameJa": "ジュレク",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Warsaw Tourist Office",
+    "recommendUrl": "https://go2warsaw.pl/en/whats-for-dinner/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "warsaw",
+    "nameKo": "퉁치키",
+    "nameEn": "Pączki",
+    "reason": "장미잼 등을 채우고 설탕을 입힌 폴란드식 도넛",
+    "reasonEn": "Polish doughnuts filled with rose jam and glazed",
+    "desc": {
+      "ko": "장미잼 등을 채우고 설탕을 입힌 폴란드식 도넛",
+      "en": "Polish doughnuts filled with rose jam and glazed",
+      "ja": "バラのジャムなどを詰めて砂糖をまぶしたポーランド風ドーナツ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Paczki.jpg/960px-Paczki.jpg",
+      "author": "Rmhermen",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Paczki.jpg"
+    },
+    "nameJa": "ツンチキ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Warsaw Tourist Office",
+    "recommendUrl": "https://go2warsaw.pl/en/dessert/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

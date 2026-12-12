@@ -1,0 +1,104 @@
+[
+  {
+    "cityId": "tbilisi",
+    "nameKo": "힌칼리",
+    "nameEn": "Khinkali",
+    "reason": "고기와 육즙을 반죽으로 감싼 주머니 모양 만두",
+    "reasonEn": "Juicy dumplings",
+    "desc": {
+      "ko": "고기와 육즙을 반죽으로 감싼 주머니 모양 만두",
+      "en": "Pleated dumplings holding meat and broth",
+      "ja": "肉と肉汁を生地で包んだ巾着型の餃子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Khinkali.jpg/960px-Khinkali.jpg",
+      "author": "TheMightyQuill",
+      "license": "CC BY-SA 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Khinkali.jpg"
+    },
+    "nameJa": "ヒンカリ",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "TBS-FD-101"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Georgia Travel",
+    "recommendUrl": "https://georgia.travel/khinkali",
+    "note": "관광청 공식 안내 기준(Claude 크롬 확인 2026-10-14)"
+  },
+  {
+    "cityId": "tbilisi",
+    "nameKo": "하차푸리",
+    "nameEn": "Khachapuri",
+    "reason": "잔칫상에 빠지지 않는 치즈빵",
+    "reasonEn": "Cheese-filled bread",
+    "desc": {
+      "ko": "잔칫상에 빠지지 않는 치즈빵",
+      "en": "Cheese bread found on every feast table",
+      "ja": "祝いの席に欠かせないチーズパン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Khachapuri.jpg/960px-Khachapuri.jpg",
+      "author": "Sercut",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Khachapuri.jpg"
+    },
+    "nameJa": "下車プリ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Georgia Travel",
+    "recommendUrl": "https://georgia.travel/georgian-ritual-foods",
+    "note": "관광청 공식 안내 기준(Claude 크롬 확인 2026-10-14)"
+  },
+  {
+    "cityId": "tbilisi",
+    "nameKo": "사치비",
+    "nameEn": "Satsivi",
+    "reason": "호두 소스에 닭고기를 버무린 잔치 요리",
+    "reasonEn": "Chicken in walnut sauce",
+    "desc": {
+      "ko": "호두 소스에 닭고기를 버무린 잔치 요리",
+      "en": "Chicken in walnut sauce, a feast dish",
+      "ja": "くるみソースで和えた鶏肉の祝い料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Satsivi_(2).jpg/960px-Satsivi_(2).jpg",
+      "author": "Lesya Dolyk",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Satsivi_(2).jpg"
+    },
+    "nameJa": "贅沢",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Georgia Travel",
+    "recommendUrl": "https://georgia.travel/georgian-ritual-foods",
+    "note": "관광청 공식 안내 기준(Claude 크롬 확인 2026-10-14)"
+  },
+  {
+    "cityId": "tbilisi",
+    "nameKo": "추르치헬라",
+    "nameEn": "Churchkhela",
+    "reason": "견과를 실에 꿰어 포도즙을 입혀 굳힌 간식",
+    "reasonEn": "Nut and grape candy",
+    "desc": {
+      "ko": "견과를 실에 꿰어 포도즙을 입혀 굳힌 간식",
+      "en": "Nuts threaded on string and coated in grape juice",
+      "ja": "ナッツを糸に通しぶどう果汁で固めたお菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Churchkhela%2C_Tbilisi_(2023).jpg/960px-Churchkhela%2C_Tbilisi_(2023).jpg",
+      "author": "Lessormore",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Churchkhela,_Tbilisi_(2023).jpg"
+    },
+    "nameJa": "チュルチヘラ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Georgia Travel",
+    "recommendUrl": "https://georgia.travel/georgian-ritual-foods",
+    "note": "관광청 공식 안내 기준(Claude 크롬 확인 2026-10-14)"
+  }
+]

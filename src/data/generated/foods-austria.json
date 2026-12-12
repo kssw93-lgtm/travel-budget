@@ -1,0 +1,327 @@
+[
+  {
+    "cityId": "graz",
+    "nameKo": "바크헨들",
+    "nameEn": "Backhendl",
+    "reason": "빵가루를 입혀 튀긴 슈타이어마르크식 닭튀김",
+    "reasonEn": "Styrian breaded fried chicken",
+    "desc": {
+      "ko": "빵가루를 입혀 튀긴 슈타이어마르크식 닭튀김",
+      "en": "Styrian breaded fried chicken",
+      "ja": "パン粉をつけて揚げたシュタイアーマルク風のフライドチキン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Backhendl_1.JPG/960px-Backhendl_1.JPG",
+      "author": "Brücke-Osteuropa",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Backhendl_1.JPG"
+    },
+    "nameJa": "バークヘンドル",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Graz Tourismus",
+    "recommendUrl": "https://www.graztourismus.at/en/food-drinks-shopping/restaurant-guide/styrian-cuisine",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "graz",
+    "nameKo": "호박씨 기름 샐러드",
+    "nameEn": "Pumpkin-Seed Oil Salad",
+    "reason": "호박씨 기름을 뿌린 샐러드와 콩 샐러드",
+    "reasonEn": "Salads dressed with Styrian pumpkin-seed oil",
+    "desc": {
+      "ko": "호박씨 기름을 뿌린 샐러드와 콩 샐러드",
+      "en": "Salads dressed with Styrian pumpkin-seed oil",
+      "ja": "シュタイアーマルクのパンプキンシードオイルをかけたサラダ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/K%C3%A4ferbohnensalat_Graz.jpg/960px-K%C3%A4ferbohnensalat_Graz.jpg",
+      "author": "Benreis",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Käferbohnensalat_Graz.jpg"
+    },
+    "nameJa": "カボチャの種油サラダ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Graz Tourismus",
+    "recommendUrl": "https://www.graztourismus.at/en/food-drinks-shopping/restaurant-guide/styrian-cuisine",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "graz",
+    "nameKo": "브레틀야우제",
+    "nameEn": "Brettljause",
+    "reason": "햄·소시지·치즈를 나무판에 담아 내는 슈타이어마르크식 모둠",
+    "reasonEn": "Styrian platter of cured meats and cheese on a wooden board",
+    "desc": {
+      "ko": "햄·소시지·치즈를 나무판에 담아 내는 슈타이어마르크식 모둠",
+      "en": "Styrian platter of cured meats and cheese on a wooden board",
+      "ja": "ハムやソーセージ、チーズを木の板に盛ったシュタイアーマルク風の盛り合わせ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Brettljause_01.jpg/960px-Brettljause_01.jpg",
+      "author": "Johann Jaritz",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Brettljause_01.jpg"
+    },
+    "nameJa": "ブレトルヤウゼ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Graz Tourismus",
+    "recommendUrl": "https://www.graztourismus.at/en/food-drinks-shopping/restaurant-guide/styrian-cuisine",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "innsbruck",
+    "nameKo": "티롤러 그뢰스틀",
+    "nameEn": "Tiroler Gröstl",
+    "reason": "감자와 양파, 훈제 고기를 함께 볶은 티롤 전통 요리",
+    "reasonEn": "Pan-fried potatoes with onion and smoked meat",
+    "desc": {
+      "ko": "감자와 양파, 훈제 고기를 함께 볶은 티롤 전통 요리",
+      "en": "Pan-fried potatoes with onion and smoked meat",
+      "ja": "じゃがいもと玉ねぎ、燻製肉を一緒に炒めたチロルの伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Tiroler_Gr%C3%B6stl_mit_Spiegelei_(IMG_20260115_121842).jpg/960px-Tiroler_Gr%C3%B6stl_mit_Spiegelei_(IMG_20260115_121842).jpg",
+      "author": "Simon Legner",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiroler_Gr%C3%B6stl_mit_Spiegelei_(IMG_20260115_121842).jpg"
+    },
+    "nameJa": "チロラーグレイストル",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Innsbruck Tourismus",
+    "recommendUrl": "https://www.innsbruck.info/blog/en/food-drink/must-eat-the-5-classics-of-tyrolean-cuisine/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "innsbruck",
+    "nameKo": "카스프레스크뇌델",
+    "nameEn": "Kaspressknödel",
+    "reason": "빵과 티롤 회색치즈를 뭉쳐 구운 치즈 경단으로, 수프나 샐러드와 함께 먹습니다",
+    "reasonEn": "Pressed cheese dumplings of bread and Tyrolean grey cheese, in soup or with salad",
+    "desc": {
+      "ko": "빵과 티롤 회색치즈를 뭉쳐 구운 치즈 경단으로, 수프나 샐러드와 함께 먹습니다",
+      "en": "Pressed cheese dumplings of bread and Tyrolean grey cheese, in soup or with salad",
+      "ja": "パンとチロルのグレーチーズを固めて焼いたチーズ団子で、スープやサラダと食べます"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Kaspresskn%C3%B6del_mit_Salat.jpg/960px-Kaspresskn%C3%B6del_mit_Salat.jpg",
+      "author": "Kritzolina",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kaspresskn%C3%B6del_mit_Salat.jpg"
+    },
+    "nameJa": "カスプレスク脳デル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Innsbruck Tourismus",
+    "recommendUrl": "https://www.innsbruck.info/blog/en/food-drink/must-eat-the-5-classics-of-tyrolean-cuisine/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "innsbruck",
+    "nameKo": "카이저슈마렌",
+    "nameEn": "Kaiserschmarrn",
+    "reason": "찢어서 구운 두툼한 팬케이크에 슈거파우더를 뿌린 디저트",
+    "reasonEn": "Torn, fluffy pancake dusted with icing sugar",
+    "desc": {
+      "ko": "찢어서 구운 두툼한 팬케이크에 슈거파우더를 뿌린 디저트",
+      "en": "Torn, fluffy pancake dusted with icing sugar",
+      "ja": "ちぎって焼いた厚いパンケーキに粉砂糖をかけたデザート"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Kaiserschmarrn%2C_Munich.jpg/960px-Kaiserschmarrn%2C_Munich.jpg",
+      "author": "Gerda Arendt",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kaiserschmarrn,_Munich.jpg"
+    },
+    "nameJa": "カイザーシュマレン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Innsbruck Tourismus",
+    "recommendUrl": "https://www.innsbruck.info/blog/en/food-drink/must-eat-the-5-classics-of-tyrolean-cuisine/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "salzburg",
+    "nameKo": "잘츠부르거 노케를",
+    "nameEn": "Salzburger Nockerl",
+    "reason": "잘츠부르크의 언덕을 본뜬 폭신한 수플레 디저트",
+    "reasonEn": "Soufflé dessert",
+    "desc": {
+      "ko": "잘츠부르크의 언덕을 본뜬 폭신한 수플레 디저트",
+      "en": "A light soufflé dessert shaped like Salzburg’s hills",
+      "ja": "ザルツブルクの丘をかたどったふわふわのスフレ菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Salzburger_Nockerln_in_Wien_7.JPG/960px-Salzburger_Nockerln_in_Wien_7.JPG",
+      "author": "Dr. Bernd Gross",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Salzburger_Nockerln_in_Wien_7.JPG"
+    },
+    "nameJa": "ザルツブルガーノケ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Salzburg Tourismus",
+    "recommendUrl": "https://salzburg.info/en/dining-shopping/salzburg-culinary-classics",
+    "note": ""
+  },
+  {
+    "cityId": "salzburg",
+    "nameKo": "모차르트쿠겔",
+    "nameEn": "Mozartkugel",
+    "reason": "1890년 처음 만들어진 피스타치오 마지팬 초콜릿 과자",
+    "reasonEn": "Marzipan chocolate sweet",
+    "desc": {
+      "ko": "1890년 처음 만들어진 피스타치오 마지팬 초콜릿 과자",
+      "en": "Pistachio-marzipan chocolate sweet first made in 1890",
+      "ja": "1890年に生まれたピスタチオ入りマジパンのチョコ菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Salzburger_Mozartkugel.jpg/960px-Salzburger_Mozartkugel.jpg",
+      "author": "JH1880",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Salzburger_Mozartkugel.jpg"
+    },
+    "nameJa": "モーツァルトクーゲル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Salzburg Tourismus",
+    "recommendUrl": "https://salzburg.info/en/dining-shopping/salzburg-culinary-classics",
+    "note": ""
+  },
+  {
+    "cityId": "salzburg",
+    "nameKo": "보스나",
+    "nameEn": "Bosna",
+    "reason": "카레 가루를 뿌린 소시지 핫도그로 잘츠부르크 길거리 음식",
+    "reasonEn": "Curry sausage hot dog",
+    "desc": {
+      "ko": "카레 가루를 뿌린 소시지 핫도그로 잘츠부르크 길거리 음식",
+      "en": "Curry-spiced sausage hot dog, a Salzburg street snack",
+      "ja": "カレー粉をかけたソーセージのホットドッグ、ザルツブルクの屋台グルメ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/2174_-_Salzburg_-_Bosna.JPG/960px-2174_-_Salzburg_-_Bosna.JPG",
+      "author": "Andrew Bossi",
+      "license": "CC BY-SA 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:2174_-_Salzburg_-_Bosna.JPG"
+    },
+    "nameJa": "ボスナ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Salzburg Tourismus",
+    "recommendUrl": "https://salzburg.info/en/dining-shopping/salzburg-culinary-classics",
+    "note": ""
+  },
+  {
+    "cityId": "vienna",
+    "nameKo": "비너 슈니첼",
+    "nameEn": "Wiener Schnitzel",
+    "reason": "송아지고기를 얇게 펴 빵가루를 입혀 튀긴 빈 대표 요리",
+    "reasonEn": "Vienna's breaded veal cutlet",
+    "desc": {
+      "ko": "송아지고기를 얇게 펴 빵가루를 입혀 튀긴 빈 대표 요리",
+      "en": "Thin breaded and fried veal cutlet, Vienna's signature dish",
+      "ja": "薄くのばした子牛肉にパン粉をつけて揚げたウィーンの代表料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Wiener_Schnitzel_in_Wien.JPG/960px-Wiener_Schnitzel_in_Wien.JPG",
+      "author": "Brücke-Osteuropa",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Wiener_Schnitzel_in_Wien.JPG"
+    },
+    "nameJa": "ビーナーシュニッチェル",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "WienTourismus (vienna.info)",
+    "recommendUrl": "https://www.wien.info/de/essen-trinken/wiener-kueche/rezepte/fleisch-fisch",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "vienna",
+    "nameKo": "타펠슈피츠",
+    "nameEn": "Tafelspitz",
+    "reason": "소고기를 채소와 함께 푹 삶아 사과·홀스래디시 소스와 먹는 요리",
+    "reasonEn": "Boiled beef, Viennese style",
+    "desc": {
+      "ko": "소고기를 채소와 함께 푹 삶아 사과·홀스래디시 소스와 먹는 요리",
+      "en": "Beef boiled with root vegetables, served with apple-horseradish sauce",
+      "ja": "牛肉を野菜と煮込み、リンゴとホースラディッシュのソースで食べる料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tafelspitz_of_veal%2C_Vienna.jpg/960px-Tafelspitz_of_veal%2C_Vienna.jpg",
+      "author": "Gerda Arendt",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tafelspitz_of_veal,_Vienna.jpg"
+    },
+    "nameJa": "ターフェルシュピッツ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "WienTourismus (vienna.info)",
+    "recommendUrl": "https://www.wien.info/de/essen-trinken/wiener-kueche/rezepte/fleisch-fisch",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "vienna",
+    "nameKo": "자프트굴라슈",
+    "nameEn": "Wiener Saftgulasch",
+    "reason": "파프리카와 양파로 진하게 끓인 빈식 소고기 굴라시",
+    "reasonEn": "A rich Viennese beef stew",
+    "desc": {
+      "ko": "파프리카와 양파로 진하게 끓인 빈식 소고기 굴라시",
+      "en": "Rich Viennese beef goulash stewed with paprika and onion",
+      "ja": "パプリカと玉ねぎで濃厚に煮込んだウィーン風牛肉グーラッシュ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Classic_Vienna-style_beef_goulash.jpg/960px-Classic_Vienna-style_beef_goulash.jpg",
+      "author": "Rkolarsky",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Classic_Vienna-style_beef_goulash.jpg"
+    },
+    "nameJa": "ジャフト・グラッシュ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "WienTourismus (vienna.info)",
+    "recommendUrl": "https://www.wien.info/de/essen-trinken/wiener-kueche/rezepte/fleisch-fisch",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "vienna",
+    "nameKo": "아펠슈트루델",
+    "nameEn": "Apfelstrudel",
+    "reason": "얇은 반죽에 사과·건포도·계피를 말아 구운 디저트",
+    "reasonEn": "The classic apple pastry",
+    "desc": {
+      "ko": "얇은 반죽에 사과·건포도·계피를 말아 구운 디저트",
+      "en": "Thin pastry rolled around apple, raisins and cinnamon",
+      "ja": "薄い生地にリンゴ・レーズン・シナモンを巻いて焼いたデザート"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Apfelstrudel.jpg/960px-Apfelstrudel.jpg",
+      "author": "Alex Morley",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Apfelstrudel.jpg"
+    },
+    "nameJa": "アペルシュトゥルデル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "WienTourismus (vienna.info)",
+    "recommendUrl": "https://www.wien.info/de/essen-trinken/wiener-kueche/rezepte",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  }
+]

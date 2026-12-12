@@ -1,0 +1,1323 @@
+[
+  {
+    "cityId": "tokyo",
+    "nameKo": "에도마에 스시",
+    "nameEn": "Edomae Sushi",
+    "reason": "도쿄를 대표하는 전통 스시",
+    "reasonEn": "Tokyo's signature traditional sushi",
+    "desc": {
+      "ko": "식초 밥 위에 도쿄만 해산물을 올린 에도(도쿄) 전통 방식의 스시",
+      "en": "Traditional Tokyo-style sushi: seafood laid over vinegared rice",
+      "ja": "酢飯に魚介をのせた、江戸（東京）伝統のにぎり寿司"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Nigiri_Moriawase_%28Sushi_Sei%29_%2842217840971%29.jpg/960px-Nigiri_Moriawase_%28Sushi_Sei%29_%2842217840971%29.jpg",
+      "author": "Asok5",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nigiri_Moriawase_(Sushi_Sei)_(42217840971).jpg"
+    },
+    "nameJa": "江戸前寿司",
+    "reasonJa": "東京を代表する伝統的な寿司",
+    "budgetBand": "중~고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "GO TOKYO",
+    "recommendUrl": "https://www.gotokyo.org/en/see-and-do/drinking-and-dining/tokyo-local-food/index.html",
+    "note": "저가 회전초밥·중가·오마카세를 분리 조사"
+  },
+  {
+    "cityId": "tokyo",
+    "nameKo": "소바",
+    "nameEn": "Soba",
+    "reason": "에도 시기부터 이어진 대중 음식",
+    "reasonEn": "An everyday noodle dish dating back to the Edo era",
+    "desc": {
+      "ko": "메밀로 만든 면. 차갑게 쯔유에 찍어 먹거나 따뜻한 국물에 먹는다",
+      "en": "Buckwheat noodles, eaten cold with a dipping sauce or in hot broth",
+      "ja": "そば粉の麺。冷たくつゆにつけるか、温かいつゆで食べる"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Zaru_soba_by_spinachdip.jpg/960px-Zaru_soba_by_spinachdip.jpg",
+      "author": "spinachdip",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Zaru_soba_by_spinachdip.jpg"
+    },
+    "nameJa": "そば",
+    "reasonJa": "江戸時代から続く大衆料理",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "TYO-FD-701"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "GO TOKYO",
+    "recommendUrl": "https://www.gotokyo.org/en/see-and-do/drinking-and-dining/tokyo-local-food/index.html",
+    "note": "현지 체인 3개 표본 필요"
+  },
+  {
+    "cityId": "tokyo",
+    "nameKo": "덴푸라",
+    "nameEn": "Tempura",
+    "reason": "도쿄 길거리 음식 역사와 연결",
+    "reasonEn": "Linked to Tokyo's street-food history",
+    "desc": {
+      "ko": "새우·채소 등에 얇은 튀김옷을 입혀 바삭하게 튀긴 요리",
+      "en": "Shrimp and vegetables fried in a light, crisp batter",
+      "ja": "えびや野菜に薄い衣をつけて揚げた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Maitake_Mushroom_Tempura_2021_Grifola_frondosa_%E8%88%9E%E8%8C%B8%E3%81%AE%E5%A4%A9%E3%81%B7%E3%82%89.jpg/960px-Maitake_Mushroom_Tempura_2021_Grifola_frondosa_%E8%88%9E%E8%8C%B8%E3%81%AE%E5%A4%A9%E3%81%B7%E3%82%89.jpg",
+      "author": "ウィキ太郎(WikiTaro)",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Maitake_Mushroom_Tempura_2021_Grifola_frondosa_%E8%88%9E%E8%8C%B8%E3%81%AE%E5%A4%A9%E3%81%B7%E3%82%89.jpg"
+    },
+    "nameJa": "天ぷら",
+    "reasonJa": "東京の屋台料理の歴史と結び付いている",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "TYO-FD-002"
+    ],
+    "priceStatus": "진행",
+    "recommendSource": "GO TOKYO",
+    "recommendUrl": "https://www.gotokyo.org/en/see-and-do/drinking-and-dining/tokyo-local-food/index.html",
+    "note": "관광지 식당 표본 확보"
+  },
+  {
+    "cityId": "tokyo",
+    "nameKo": "라멘",
+    "nameEn": "Ramen",
+    "reason": "세계적으로 알려진 도쿄 식사 옵션",
+    "reasonEn": "A Tokyo meal known worldwide",
+    "desc": {
+      "ko": "간장·소금·돈코츠 등 진한 국물에 꼬들한 면을 넣은 일본식 라면",
+      "en": "Noodles in a rich broth such as soy sauce, salt or tonkotsu",
+      "ja": "醤油・塩・豚骨などのスープに麺を入れた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Niboshi_Shoyu_Ramen%2C_Nishimaki-ryu%2C_Niigata%2C_Niigata%2C_Japan%2C_November_2021.jpg/960px-Niboshi_Shoyu_Ramen%2C_Nishimaki-ryu%2C_Niigata%2C_Niigata%2C_Japan%2C_November_2021.jpg",
+      "author": "Tail furry",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Niboshi_Shoyu_Ramen,_Nishimaki-ryu,_Niigata,_Niigata,_Japan,_November_2021.jpg"
+    },
+    "nameJa": "ラーメン",
+    "reasonJa": "世界的に知られる東京の食事の選択肢",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "TYO-FD-702",
+      "TYO-FD-711"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "GO TOKYO",
+    "recommendUrl": "https://www.gotokyo.org/en/see-and-do/drinking-and-dining/tokyo-local-food/index.html",
+    "note": "체인/개인점 분리"
+  },
+  {
+    "cityId": "tokyo",
+    "nameKo": "규동",
+    "nameEn": "Gyudon",
+    "reason": "빠르고 저렴한 현지 한 끼 기준점",
+    "reasonEn": "A fast, cheap local meal that works as a price baseline",
+    "desc": {
+      "ko": "달콤짭짤하게 조린 얇은 소고기와 양파를 밥에 올린 덮밥",
+      "en": "Rice bowl topped with thin beef and onion simmered in a sweet soy sauce",
+      "ja": "甘辛く煮た牛肉と玉ねぎをご飯にのせた丼"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Gyuu-don_001.jpg/960px-Gyuu-don_001.jpg",
+      "author": "Ocdp",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gyuu-don_001.jpg"
+    },
+    "nameJa": "牛丼",
+    "reasonJa": "手早く安く食べられる現地の一食の目安",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "TYO-FD-001",
+      "TYO-FD-810",
+      "TYO-FD-812"
+    ],
+    "priceStatus": "확보",
+    "recommendSource": "Sukiya",
+    "recommendUrl": "https://www.sukiya.jp/en/",
+    "note": "가격 기준 메뉴로 사용"
+  },
+  {
+    "cityId": "osaka",
+    "nameKo": "타코야키",
+    "nameEn": "Takoyaki",
+    "reason": "오사카 대표 길거리 음식",
+    "reasonEn": "Osaka's signature street food",
+    "desc": {
+      "ko": "문어를 넣은 밀가루 반죽을 동그랗게 구워 소스와 가쓰오부시를 뿌린 간식",
+      "en": "Round batter balls with octopus inside, topped with sauce and bonito flakes",
+      "ja": "たこを入れた生地を丸く焼き、ソースとかつお節をかけたもの"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Takoyaki_by_yomi955.jpg",
+      "author": "heiwa4126",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Takoyaki_by_yomi955.jpg"
+    },
+    "nameJa": "たこ焼き",
+    "reasonJa": "大阪を代表するストリートフード",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "OSA-FD-001"
+    ],
+    "priceStatus": "재검증",
+    "recommendSource": "OSAKA INFO",
+    "recommendUrl": "https://www.osaka-info.jp/en/gourmet/osaka_cuisine/",
+    "note": "공식 메뉴 URL 보강"
+  },
+  {
+    "cityId": "osaka",
+    "nameKo": "오코노미야키",
+    "nameEn": "Okonomiyaki",
+    "reason": "오사카 소울푸드",
+    "reasonEn": "Osaka soul food",
+    "desc": {
+      "ko": "양배추와 고기·해산물을 넣은 반죽을 철판에 부쳐 소스를 바른 요리",
+      "en": "Savory pancake of cabbage with meat or seafood, grilled and brushed with sauce",
+      "ja": "キャベツと肉や魚介を入れた生地を鉄板で焼き、ソースを塗った料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Okonomiyaki_001.jpg/960px-Okonomiyaki_001.jpg",
+      "author": "ume-y",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_001.jpg"
+    },
+    "nameJa": "お好み焼き",
+    "reasonJa": "大阪のソウルフード",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "OSA-FD-703"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "OSAKA INFO",
+    "recommendUrl": "https://www.osaka-info.jp/en/gourmet/osaka_cuisine/",
+    "note": "2개 전문점 메뉴 수집"
+  },
+  {
+    "cityId": "osaka",
+    "nameKo": "쿠시카츠",
+    "nameEn": "Kushikatsu",
+    "reason": "오사카식 꼬치튀김",
+    "reasonEn": "Osaka-style deep-fried skewers",
+    "desc": {
+      "ko": "고기·채소를 꼬치에 꽂아 튀긴 것. 소스는 한 번만 찍는 게 규칙",
+      "en": "Skewered meat and vegetables, breaded and deep-fried; dip in the sauce only once",
+      "ja": "肉や野菜を串に刺して揚げたもの。ソースの二度づけは禁止"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Kushikatsu_%283603151166%29.jpg/960px-Kushikatsu_%283603151166%29.jpg",
+      "author": "chrisada",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kushikatsu_(3603151166).jpg"
+    },
+    "nameJa": "串カツ",
+    "reasonJa": "大阪風の串揚げ",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "OSAKA INFO",
+    "recommendUrl": "https://www.osaka-info.jp/en/gourmet/osaka_cuisine/",
+    "note": "1개 가격 대신 세트/인당액 수집"
+  },
+  {
+    "cityId": "osaka",
+    "nameKo": "우동스키",
+    "nameEn": "Udon Suki",
+    "reason": "오사카 다시 문화를 보여주는 음식",
+    "reasonEn": "A dish that showcases Osaka's dashi culture",
+    "desc": {
+      "ko": "굵은 우동과 해산물·채소를 맑은 국물에 함께 끓여 먹는 전골",
+      "en": "Hot pot of thick udon noodles with seafood and vegetables in clear broth",
+      "ja": "太いうどんと魚介・野菜をだしで煮ながら食べる鍋料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Udonsuki_by_yajico_in_Tokyo.jpg/960px-Udonsuki_by_yajico_in_Tokyo.jpg",
+      "author": "yajico",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Udonsuki_by_yajico_in_Tokyo.jpg"
+    },
+    "nameJa": "うどんすき",
+    "reasonJa": "大阪のだし文化を伝える料理",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "OSAKA INFO",
+    "recommendUrl": "https://www.osaka-info.jp/en/gourmet/osaka_cuisine/",
+    "note": "계절 메뉴 여부 확인"
+  },
+  {
+    "cityId": "osaka",
+    "nameKo": "니쿠만",
+    "nameEn": "Pork Bun",
+    "reason": "오사카 유명 간식·선물",
+    "reasonEn": "A famous Osaka snack and gift",
+    "desc": {
+      "ko": "다진 돼지고기와 양파를 넣어 찐 폭신한 만두빵",
+      "en": "Fluffy steamed bun filled with minced pork and onion",
+      "ja": "豚ひき肉と玉ねぎを包んで蒸した、ふんわりした饅頭"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Hourai_butaman.jpg/960px-Hourai_butaman.jpg",
+      "author": "アイス",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hourai_butaman.jpg"
+    },
+    "nameJa": "豚まん",
+    "reasonJa": "大阪で有名なおやつ・お土産",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "OSA-SV-001"
+    ],
+    "priceStatus": "확보",
+    "recommendSource": "551 HORAI",
+    "recommendUrl": "https://www.551horai.co.jp/menu/butaman/",
+    "note": "식사와 기념품 양쪽 후보"
+  },
+  {
+    "cityId": "fukuoka",
+    "nameKo": "하카타 돈코츠 라멘",
+    "nameEn": "Hakata Tonkotsu Ramen",
+    "reason": "뽀얀 돼지뼈 국물에 가는 면을 넣는 후쿠오카 대표 라멘",
+    "reasonEn": "Fukuoka's signature ramen",
+    "desc": {
+      "ko": "돼지뼈를 오래 끓인 뽀얀 국물에 아주 가는 면을 말아 먹는 후쿠오카 대표 라멘. 면 익힘 정도를 고르고 면만 추가(가에다마)할 수 있습니다",
+      "en": "Fukuoka's signature ramen: thin noodles in creamy pork-bone broth; choose noodle firmness and order a noodle refill (kaedama)",
+      "ja": "豚骨をじっくり炊いた白濁スープに極細麺を合わせた福岡の代表的なラーメン。麺の硬さを選べ、替え玉もできる"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Tonkotsu_ramen_in_Tokyo.jpg",
+      "author": "Syced",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tonkotsu_ramen_in_Tokyo.jpg"
+    },
+    "nameJa": "博多とんこつラーメン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "FUKUOKA CITY Official Tourist Guide",
+    "recommendUrl": "https://gofukuoka.jp/en/articles/detail/5752bfdd-ed6f-41a6-b145-f69e3861692e",
+    "note": "Claude 초안(2026-10-09)"
+  },
+  {
+    "cityId": "fukuoka",
+    "nameKo": "모쓰나베",
+    "nameEn": "Motsunabe",
+    "reason": "소곱창과 부추·양배추를 끓여 먹는 하카타식 곱창 전골",
+    "reasonEn": "Hakata's famous offal hot pot",
+    "desc": {
+      "ko": "소곱창을 부추·양배추와 함께 간장·된장 국물에 끓여 먹는 하카타식 곱창 전골. 마무리로 짬뽕면을 넣어 먹습니다",
+      "en": "Hakata hot pot of beef offal with chives and cabbage in soy or miso broth, finished with champon noodles",
+      "ja": "牛もつをニラ・キャベツと醤油や味噌のスープで煮込む博多の鍋。締めはちゃんぽん麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Motsunabe_-_Japan_-_August_2014.jpg",
+      "author": "nesnad",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Motsunabe_-_Japan_-_August_2014.jpg"
+    },
+    "nameJa": "モツナベ",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "FUK-FD-002"
+    ],
+    "priceStatus": "확정",
+    "recommendSource": "FUKUOKA CITY Official Tourist Guide",
+    "recommendUrl": "https://gofukuoka.jp/ko/articles/detail/c3b1bc9b-d80b-4502-a68d-560213256423",
+    "note": "Claude 초안(2026-10-09)"
+  },
+  {
+    "cityId": "fukuoka",
+    "nameKo": "멘타이코",
+    "nameEn": "Mentaiko",
+    "reason": "고춧가루 양념에 절인 명란젓. 밥반찬·선물로 인기",
+    "reasonEn": "Fukuoka's best-known local delicacy",
+    "desc": {
+      "ko": "명태알을 고춧가루 양념에 절인 후쿠오카 명물. 밥에 올리거나 주먹밥·파스타로 먹고, 선물로도 많이 삽니다",
+      "en": "Fukuoka's famous spicy marinated pollock roe, eaten with rice, in onigiri or pasta, and a popular gift",
+      "ja": "スケトウダラの卵を唐辛子入りの調味液に漬けた福岡名物。ご飯やおにぎり、パスタに。お土産にも人気"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Myeongnanjeot_%28salted_pollock_roe%29.jpg",
+      "author": "hee17670",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Myeongnanjeot_(salted_pollock_roe).jpg"
+    },
+    "nameJa": "メンタイコ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "FUKUOKA CITY Official Tourist Guide",
+    "recommendUrl": "https://gofukuoka.jp/en/articles/detail/5752bfdd-ed6f-41a6-b145-f69e3861692e",
+    "note": "Claude 초안(2026-10-09)"
+  },
+  {
+    "cityId": "fukuoka",
+    "nameKo": "고보텐 우동",
+    "nameEn": "Gobo-ten Udon",
+    "reason": "우엉 튀김을 올린 부드러운 면발의 후쿠오카식 우동",
+    "reasonEn": "Fukuoka-style soft udon with burdock tempura",
+    "desc": {
+      "ko": "얇게 썬 우엉 튀김을 올린 우동. 후쿠오카 우동은 면이 부드럽고 국물이 맑은 것이 특징입니다",
+      "en": "Udon topped with crisp burdock tempura; Fukuoka udon is known for soft noodles and a light, clear broth",
+      "ja": "ごぼうの天ぷらをのせたうどん。福岡のうどんは柔らかい麺と澄んだだしが特徴"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Gobo-ten_Udon_Kyushu.JPG",
+      "author": "NY066",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gobo-ten_Udon_Kyushu.JPG"
+    },
+    "nameJa": "ゴボテンうどん",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "FUK-FD-001"
+    ],
+    "priceStatus": "확정",
+    "recommendSource": "FUKUOKA CITY Official Tourist Guide",
+    "recommendUrl": "https://www.gofukuoka.jp/ko/articles/detail/b5030679-6744-4a4a-9c4e-9887b0b780fc",
+    "note": "Claude 초안(2026-10-09)"
+  },
+  {
+    "cityId": "fukuoka",
+    "nameKo": "미즈타키",
+    "nameEn": "Mizutaki",
+    "reason": "닭을 통째로 고아 낸 뽀얀 국물에 닭고기와 채소를 익혀 먹는 전골",
+    "reasonEn": "Hakata's classic chicken hot pot",
+    "desc": {
+      "ko": "닭을 오래 고아 낸 뽀얀 국물에 닭고기와 채소를 익혀 폰즈에 찍어 먹는 하카타 전골",
+      "en": "Hakata chicken hot pot: chicken and vegetables simmered in a rich, milky chicken broth, dipped in ponzu",
+      "ja": "鶏をじっくり炊いた白濁スープで鶏肉と野菜を煮て、ポン酢でいただく博多の鍋"
+    },
+    "nameJa": "水滝",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "FUKUOKA CITY Official Tourist Guide",
+    "recommendUrl": "https://gofukuoka.jp/ko/articles/detail/c3b1bc9b-d80b-4502-a68d-560213256423",
+    "note": "Claude 초안(2026-10-09)"
+  },
+  {
+    "cityId": "hakodate",
+    "nameKo": "하코다테 시오라멘",
+    "nameEn": "Hakodate Shio Ramen",
+    "reason": "맑은 소금 맛 국물의 하코다테 라멘",
+    "reasonEn": "Clear salt ramen",
+    "desc": {
+      "ko": "맑은 소금 맛 국물의 하코다테 라멘",
+      "en": "Ramen in a clear salt-based broth, Hakodate style",
+      "ja": "透き通った塩味スープの函館ラーメン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Hakodate-Shio-Ramen.png/960px-Hakodate-Shio-Ramen.png",
+      "author": "Hector Martin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hakodate-Shio-Ramen.png"
+    },
+    "nameJa": "函館塩ラーメン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://www.hakodate.travel/en/experience/gourmet/",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "hakodate",
+    "nameKo": "해산물 덮밥",
+    "nameEn": "Seafood Rice Bowl",
+    "reason": "갓 잡은 해산물을 밥 위에 올린 덮밥",
+    "reasonEn": "Fresh seafood bowl",
+    "desc": {
+      "ko": "갓 잡은 해산물을 밥 위에 올린 덮밥",
+      "en": "Fresh seafood piled on rice",
+      "ja": "新鮮な魚介をご飯にのせた丼"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rice_bowl_with_toppings_of_three-colors_sea_food_%289323384%29.jpg/960px-Rice_bowl_with_toppings_of_three-colors_sea_food_%289323384%29.jpg",
+      "author": "pelican from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rice_bowl_with_toppings_of_three-colors_sea_food_(9323384).jpg"
+    },
+    "nameJa": "シーフード丼",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://www.hakodate.travel/en/sightseeing-spots/food-drink/",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "hakodate",
+    "nameKo": "이카메시",
+    "nameEn": "Ikameshi",
+    "reason": "오징어 안에 찹쌀을 채워 달게 조린 음식",
+    "reasonEn": "Stuffed squid",
+    "desc": {
+      "ko": "오징어 안에 찹쌀을 채워 달게 조린 음식",
+      "en": "Squid stuffed with rice and simmered in sweet soy sauce",
+      "ja": "イカにもち米を詰めて甘辛く煮た料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Ikameshi_%28ekiben%29_01.jpg/960px-Ikameshi_%28ekiben%29_01.jpg",
+      "author": "まさＮＡＬＵ",
+      "license": "CC BY-SA 2.1 JP",
+      "page": "https://commons.wikimedia.org/wiki/File:Ikameshi_(ekiben)_01.jpg"
+    },
+    "nameJa": "イカメシ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://www.hakodate.travel/en/what-to-buy/",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "hakodate",
+    "nameKo": "하코다테 오징어",
+    "nameEn": "Hakodate Squid",
+    "reason": "하코다테 대표 수산물인 오징어(여름 제철)",
+    "reasonEn": "Hakodate's squid",
+    "desc": {
+      "ko": "하코다테 대표 수산물인 오징어(여름 제철)",
+      "en": "Hakodate's signature squid, best in summer",
+      "ja": "函館を代表する海産物のイカ（夏が旬）"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Fishing_for_squid%2C_Hakodate_Morning_Market%2C_Hokkaido%2C_Japan.jpg/960px-Fishing_for_squid%2C_Hakodate_Morning_Market%2C_Hokkaido%2C_Japan.jpg",
+      "author": "OKJaguar",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fishing_for_squid,_Hakodate_Morning_Market,_Hokkaido,_Japan.jpg"
+    },
+    "nameJa": "函館イカ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://www.hakodate.travel/en/enjoy-4-seasons/summer/",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "hiroshima",
+    "nameKo": "히로시마 오코노미야키",
+    "nameEn": "Hiroshima Okonomiyaki",
+    "reason": "재료를 섞지 않고 층층이 쌓아 철판에 구운 면 위에 올린 오코노미야키",
+    "reasonEn": "Layered okonomiyaki",
+    "desc": {
+      "ko": "재료를 섞지 않고 층층이 쌓아 철판에 구운 면 위에 올린 오코노미야키",
+      "en": "Layered okonomiyaki cooked on the griddle over noodles",
+      "ja": "具材を混ぜずに重ね、焼いた麺にのせる広島風お好み焼き"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Okonomiyaki_of_Hiroshima.jpg/960px-Okonomiyaki_of_Hiroshima.jpg",
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_of_Hiroshima.jpg"
+    },
+    "nameJa": "広島お好み焼き",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://www.japan.travel/en/destinations/chugoku/hiroshima/",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "hiroshima",
+    "nameKo": "히로시마 굴",
+    "nameEn": "Hiroshima Oysters",
+    "reason": "생으로 먹거나 굽거나 튀겨 먹는 히로시마 특산 굴",
+    "reasonEn": "Hiroshima's famous oysters",
+    "desc": {
+      "ko": "생으로 먹거나 굽거나 튀겨 먹는 히로시마 특산 굴",
+      "en": "Local oysters eaten raw, grilled or fried",
+      "ja": "生や焼き、フライで味わう広島名産のカキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Grilled_oysters_Food_in_Miyajima_-_DSC02189.JPG/960px-Grilled_oysters_Food_in_Miyajima_-_DSC02189.JPG",
+      "author": "Daderot",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilled_oysters_Food_in_Miyajima_-_DSC02189.JPG"
+    },
+    "nameJa": "広島牡蠣",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://www.japan.travel/en/destinations/chugoku/hiroshima/",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "hiroshima",
+    "nameKo": "츠케멘",
+    "nameEn": "Tsukemen",
+    "reason": "면과 고명을 뜨거운 국물에 찍어 먹는 라멘",
+    "reasonEn": "Dipping noodles",
+    "desc": {
+      "ko": "면과 고명을 뜨거운 국물에 찍어 먹는 라멘",
+      "en": "Noodles dipped into a hot, spicy broth",
+      "ja": "麺を辛いつけ汁につけて食べるラーメン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Hiroshima_tsukemen_-_flickr_4868018529_14936dc677_o.jpg/960px-Hiroshima_tsukemen_-_flickr_4868018529_14936dc677_o.jpg",
+      "author": "hirotomo t",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_tsukemen_-_flickr_4868018529_14936dc677_o.jpg"
+    },
+    "nameJa": "ツケメン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://www.japan.travel/en/destinations/chugoku/hiroshima/",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "hiroshima",
+    "nameKo": "모미지 만주",
+    "nameEn": "Momiji Manju",
+    "reason": "단팥을 카스텔라 반죽으로 감싸 단풍잎 모양으로 구운 과자",
+    "reasonEn": "Maple-leaf sweet",
+    "desc": {
+      "ko": "단팥을 카스텔라 반죽으로 감싸 단풍잎 모양으로 구운 과자",
+      "en": "Maple-leaf shaped sponge cake filled with sweet bean paste",
+      "ja": "あんを生地で包み紅葉の形に焼いた和菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Momiji_Manju_Hiroshima.JPG/960px-Momiji_Manju_Hiroshima.JPG",
+      "author": "User: (WT-shared) NY066 at wts wikivoyage",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Momiji_Manju_Hiroshima.JPG"
+    },
+    "nameJa": "もみじ満州",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://www.japan.travel/en/destinations/chugoku/hiroshima/",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "kanazawa",
+    "nameKo": "지부니",
+    "nameEn": "Jibu-ni",
+    "reason": "오리와 제철 채소를 넣고 전분으로 걸쭉하게 끓인 가나자와 전통 요리",
+    "reasonEn": "Kanazawa duck stew",
+    "desc": {
+      "ko": "오리와 제철 채소를 넣고 전분으로 걸쭉하게 끓인 가나자와 전통 요리",
+      "en": "Duck and seasonal vegetables simmered in a thickened broth",
+      "ja": "鴨と季節の野菜をとろみのある汁で煮た金沢の郷土料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Jibuni_01.jpg/960px-Jibuni_01.jpg",
+      "author": "Asacyan",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Jibuni_01.jpg"
+    },
+    "nameJa": "ジブニ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://visitkanazawa.jp/en/trip-ideas/detail_239.html",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "kanazawa",
+    "nameKo": "하스무시",
+    "nameEn": "Hasu-mushi",
+    "reason": "간 연근을 쪄서 걸쭉한 국물을 끼얹은 가나자와 특산 요리",
+    "reasonEn": "Steamed lotus root",
+    "desc": {
+      "ko": "간 연근을 쪄서 걸쭉한 국물을 끼얹은 가나자와 특산 요리",
+      "en": "Steamed grated lotus root topped with thick broth",
+      "ja": "すりおろしたレンコンを蒸して餡をかけた料理"
+    },
+    "nameJa": "はすむし",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://visitkanazawa.jp/en/faq/",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "kanazawa",
+    "nameKo": "한톤라이스",
+    "nameEn": "Hanton Rice",
+    "reason": "오므라이스 위에 생선튀김과 소스를 올린 가나자와 서민 음식",
+    "reasonEn": "Kanazawa's omelette rice",
+    "desc": {
+      "ko": "오므라이스 위에 생선튀김과 소스를 올린 가나자와 서민 음식",
+      "en": "Omelette rice topped with fried fish and sauce, a local comfort dish",
+      "ja": "オムライスにフライとソースをのせた金沢の洋食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Hanton-rice.JPG/960px-Hanton-rice.JPG",
+      "author": "Katamakura",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Hanton-rice.JPG"
+    },
+    "nameJa": "ハントンライス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://visitkanazawa.jp/en/faq/",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "kanazawa",
+    "nameKo": "가나자와 오뎅",
+    "nameEn": "Kanazawa Oden",
+    "reason": "다시 국물에 채소·해산물을 넣어 사계절 먹는 가나자와식 오뎅",
+    "reasonEn": "Year-round oden",
+    "desc": {
+      "ko": "다시 국물에 채소·해산물을 넣어 사계절 먹는 가나자와식 오뎅",
+      "en": "Oden simmered in dashi with local vegetables and seafood, eaten year-round",
+      "ja": "だしで野菜や海産物を煮込む、一年中食べる金沢おでん"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Mitsui_Garden_Hotel_Kanazawa_1F_Noukabanzai_Mantei_breakfast_buffet_20200104-001.jpg/960px-Mitsui_Garden_Hotel_Kanazawa_1F_Noukabanzai_Mantei_breakfast_buffet_20200104-001.jpg",
+      "author": "J o",
+      "license": "CC BY-SA 4.0 / GFDL 1.2+",
+      "page": "https://commons.wikimedia.org/wiki/File:Mitsui_Garden_Hotel_Kanazawa_1F_Noukabanzai_Mantei_breakfast_buffet_20200104-001.jpg"
+    },
+    "nameJa": "金沢おでん",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://visitkanazawa.jp/en/trip-ideas/detail_239.html",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "kobe",
+    "nameKo": "고베규",
+    "nameEn": "Kobe Beef",
+    "reason": "고베 관광 안내가 지역 음식문화 대표로 소개하는 브랜드 소고기",
+    "reasonEn": "Kobe's famous wagyu",
+    "desc": {
+      "ko": "고베 관광 안내가 지역 음식문화 대표로 소개하는 브랜드 소고기",
+      "en": "Premium wagyu brand beef, Kobe's best-known food",
+      "ja": "神戸の食文化を代表するブランド牛"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Kobe_steak_preparation%2C_in_kobe%2C_03.jpg/960px-Kobe_steak_preparation%2C_in_kobe%2C_03.jpg",
+      "author": "Sailko",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kobe_steak_preparation,_in_kobe,_03.jpg"
+    },
+    "nameJa": "神戸牛",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://www.feel-kobe.jp/app/wp-content/uploads/Travel_Guide_KOBE_A5_en.pdf",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "kobe",
+    "nameKo": "소바메시",
+    "nameEn": "Sobameshi",
+    "reason": "잘게 썬 야키소바와 밥을 섞어 볶는 나가타구 유래 음식",
+    "reasonEn": "Fried noodles with rice",
+    "desc": {
+      "ko": "잘게 썬 야키소바와 밥을 섞어 볶는 나가타구 유래 음식",
+      "en": "Chopped yakisoba noodles stir-fried with rice, born in Nagata Ward",
+      "ja": "刻んだ焼きそばとご飯を一緒に炒めた長田区発祥の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Sobameshi_001.jpg/960px-Sobameshi_001.jpg",
+      "author": "Ocdp",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sobameshi_001.jpg"
+    },
+    "nameJa": "そばめし",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://www.feel-kobe.jp/column/nagata-gourmet/",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "kobe",
+    "nameKo": "스지야키",
+    "nameEn": "Sujiyaki",
+    "reason": "달콤하게 조린 소 힘줄·곤약을 넣은 철판 요리",
+    "reasonEn": "Beef tendon griddle cake",
+    "desc": {
+      "ko": "달콤하게 조린 소 힘줄·곤약을 넣은 철판 요리",
+      "en": "Griddle dish with sweet-simmered beef tendon and konjac",
+      "ja": "甘辛く煮た牛すじとこんにゃくを入れた鉄板焼き"
+    },
+    "nameJa": "すじ焼き",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://www.feel-kobe.jp/column/nagata-gourmet/",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "kobe",
+    "nameKo": "일본주",
+    "nameEn": "Japanese Sake",
+    "reason": "고베 관광 안내가 고베규와 함께 지역 식문화로 소개하는 일본 술",
+    "reasonEn": "Local Nada sake",
+    "desc": {
+      "ko": "고베 관광 안내가 고베규와 함께 지역 식문화로 소개하는 일본 술",
+      "en": "Local sake from the Nada brewing district",
+      "ja": "灘の酒蔵で造られる日本酒"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Japanese_sake_bottles_and_glasses.jpg/960px-Japanese_sake_bottles_and_glasses.jpg",
+      "author": "Culture Japon",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_sake_bottles_and_glasses.jpg"
+    },
+    "nameJa": "日本州",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청 공식 안내",
+    "recommendUrl": "https://www.feel-kobe.jp/app/wp-content/uploads/Travel_Guide_KOBE_A5_en.pdf",
+    "note": "GPT 수집(2026-10-12)"
+  },
+  {
+    "cityId": "kyoto",
+    "nameKo": "유도후",
+    "nameEn": "Yudofu",
+    "reason": "다시마 국물에 데운 두부를 양념장에 찍어 먹는 교토 사찰 음식",
+    "reasonEn": "Kyoto's temple-cuisine classic",
+    "desc": {
+      "ko": "다시마 국물에 데운 부드러운 두부를 간장 양념에 찍어 먹는 교토 사찰 요리",
+      "en": "Simmered tofu in kombu broth with a soy dipping sauce, a Kyoto temple-cuisine classic",
+      "ja": "昆布だしで温めた豆腐をつけだれでいただく、京都の精進料理の定番"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Seizansoudou_Yudoufu.jpg/960px-Seizansoudou_Yudoufu.jpg",
+      "author": "Kykk wiki",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seizansoudou_Yudoufu.jpg"
+    },
+    "nameJa": "誘導後",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Kyoto City Official Travel Guide",
+    "recommendUrl": "https://kyoto.travel/en/food-and-drink/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "kyoto",
+    "nameKo": "니신 소바",
+    "nameEn": "Nishin Soba",
+    "reason": "달콤짭짤하게 조린 청어를 올린 교토식 메밀국수",
+    "reasonEn": "A Kyoto noodle specialty",
+    "desc": {
+      "ko": "달콤짭짤하게 조린 청어를 따뜻한 메밀국수 위에 올린 교토 명물",
+      "en": "Hot soba topped with sweet-savory simmered herring, a Kyoto specialty",
+      "ja": "甘辛く炊いた身欠きにしんを温かいそばにのせた京都名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Nishin_soba_by_rhosoi_in_Kyoto.jpg/960px-Nishin_soba_by_rhosoi_in_Kyoto.jpg",
+      "author": "rhosoi",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nishin_soba_by_rhosoi_in_Kyoto.jpg"
+    },
+    "nameJa": "新神そば",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Kyoto City Official Travel Guide",
+    "recommendUrl": "https://kyoto.travel/en/restaurants/39.html",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "kyoto",
+    "nameKo": "말차 디저트",
+    "nameEn": "Matcha Sweets",
+    "reason": "우지 말차로 만든 파르페·아이스크림·화과자",
+    "reasonEn": "Uji matcha in every form",
+    "desc": {
+      "ko": "우지 말차로 만든 파르페·아이스크림·화과자 등 진한 녹차 디저트",
+      "en": "Desserts made with Uji matcha, from parfaits and soft-serve to traditional wagashi",
+      "ja": "宇治抹茶を使ったパフェやソフトクリーム、和菓子などの濃い抹茶スイーツ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Matcha_with_wagashi_by_rhosoi_in_Kyoto.jpg/960px-Matcha_with_wagashi_by_rhosoi_in_Kyoto.jpg",
+      "author": "rhosoi",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Matcha_with_wagashi_by_rhosoi_in_Kyoto.jpg"
+    },
+    "nameJa": "抹茶デザート",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Kyoto City Official Travel Guide",
+    "recommendUrl": "https://kyoto.travel/en/see-and-do/foodculture.html",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "nagoya",
+    "nameKo": "히쓰마부시",
+    "nameEn": "Hitsumabushi",
+    "reason": "구운 장어를 밥 위에 올려 그대로·양념·차를 부어 세 가지로 먹는 나고야 명물",
+    "reasonEn": "Nagoya's signature eel dish",
+    "desc": {
+      "ko": "잘게 썬 장어구이를 밥에 올려 그대로, 양념을 더해, 차를 부어 세 가지로 먹는 나고야 명물",
+      "en": "Grilled eel over rice eaten three ways: plain, with condiments, then with dashi or tea",
+      "ja": "刻んだうなぎの蒲焼をそのまま、薬味で、だしをかけての三通りで味わう名古屋名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Hitsumabushi_by_hirotomo_in_Nagoya.jpg/960px-Hitsumabushi_by_hirotomo_in_Nagoya.jpg",
+      "author": "hirotomo from Nagoya",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hitsumabushi_by_hirotomo_in_Nagoya.jpg"
+    },
+    "nameJa": "ひつまぶし",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Nagoya (Nagoya Convention & Visitors Bureau)",
+    "recommendUrl": "https://www.nagoya-info.jp/en/gourmet/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "nagoya",
+    "nameKo": "미소카쓰",
+    "nameEn": "Miso Katsu",
+    "reason": "돈카쓰에 진한 핫초 된장 소스를 끼얹은 나고야식 돈가스",
+    "reasonEn": "The iconic Nagoya-meshi cutlet",
+    "desc": {
+      "ko": "바삭한 돈카쓰에 진한 핫초 된장 소스를 끼얹은 나고야식 돈가스",
+      "en": "Pork cutlet topped with rich, sweet Hatcho miso sauce, Nagoya style",
+      "ja": "とんかつに濃厚な八丁味噌だれをかけた名古屋めし"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Miso_katsu%2C_tsukemono_and_miso_soup_by_shibainu_in_Nagoya.jpg/960px-Miso_katsu%2C_tsukemono_and_miso_soup_by_shibainu_in_Nagoya.jpg",
+      "author": "shibainu",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Miso_katsu,_tsukemono_and_miso_soup_by_shibainu_in_Nagoya.jpg"
+    },
+    "nameJa": "みそ勝",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Nagoya (Nagoya Convention & Visitors Bureau)",
+    "recommendUrl": "https://www.nagoya-info.jp/en/gourmet/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "nagoya",
+    "nameKo": "데바사키",
+    "nameEn": "Tebasaki",
+    "reason": "달콤짭짤한 양념에 후추를 듬뿍 뿌린 나고야식 닭날개 튀김",
+    "reasonEn": "Nagoya's famous chicken wings",
+    "desc": {
+      "ko": "달콤짭짤한 양념을 바르고 후추를 듬뿍 뿌린 나고야식 닭날개 튀김",
+      "en": "Fried chicken wings glazed sweet-savory and dusted with pepper, a Nagoya izakaya favorite",
+      "ja": "甘辛いたれと胡椒を効かせた名古屋の手羽先唐揚げ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tebasaki_karaage_by_kawanet_in_Kanayama%2C_Nagoya.jpg/960px-Tebasaki_karaage_by_kawanet_in_Kanayama%2C_Nagoya.jpg",
+      "author": "kawanet",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tebasaki_karaage_by_kawanet_in_Kanayama,_Nagoya.jpg"
+    },
+    "nameJa": "茨崎",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Nagoya (Nagoya Convention & Visitors Bureau)",
+    "recommendUrl": "https://www.nagoya-info.jp/en/gourmet/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "nagoya",
+    "nameKo": "미소니코미 우동",
+    "nameEn": "Miso Nikomi Udon",
+    "reason": "단단한 면을 진한 된장 국물에 질그릇째 끓인 우동",
+    "reasonEn": "Hearty red-miso udon",
+    "desc": {
+      "ko": "쫄깃하고 단단한 면을 진한 된장 국물에 질그릇째 끓여 내는 우동",
+      "en": "Firm udon simmered in rich red-miso broth and served in an earthenware pot",
+      "ja": "コシの強い麺を赤味噌のつゆで土鍋ごと煮込んだうどん"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Miso_nikomi_udon_1_naotakem.jpg/960px-Miso_nikomi_udon_1_naotakem.jpg",
+      "author": "naotakem",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Miso_nikomi_udon_1_naotakem.jpg"
+    },
+    "nameJa": "ミソニコミうどん",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Nagoya (Nagoya Convention & Visitors Bureau)",
+    "recommendUrl": "https://www.nagoya-info.jp/en/gourmet/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "nara",
+    "nameKo": "차가유",
+    "nameEn": "Chagayu",
+    "reason": "볶은 차를 우린 물에 밥을 넣고 끓인 차죽",
+    "reasonEn": "Tea porridge",
+    "desc": {
+      "ko": "볶은 차를 우린 물에 밥을 넣고 끓인 차죽",
+      "en": "Rice porridge cooked in roasted tea",
+      "ja": "ほうじ茶で炊いた茶粥"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Cha_Gayu_20141001.jpg/960px-Cha_Gayu_20141001.jpg",
+      "author": "Degueulasse",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cha_Gayu_20141001.jpg"
+    },
+    "nameJa": "冷たい油",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Nara City Tourism Association",
+    "recommendUrl": "https://narashikanko.or.jp/feature/gourmet",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "nara",
+    "nameKo": "감잎초밥",
+    "nameEn": "Kakinoha-zushi",
+    "reason": "절인 생선을 감잎에 싼 누름초밥",
+    "reasonEn": "Persimmon-leaf sushi",
+    "desc": {
+      "ko": "절인 생선을 감잎에 싼 누름초밥",
+      "en": "Pressed sushi wrapped in persimmon leaves",
+      "ja": "柿の葉で包んだ押し寿司"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Kakinoha-zushi_-_2.jpg/960px-Kakinoha-zushi_-_2.jpg",
+      "author": "Kyu3a",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kakinoha-zushi_-_2.jpg"
+    },
+    "nameJa": "柿の葉寿司",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Nara City Tourism Association",
+    "recommendUrl": "https://narashikanko.or.jp/feature/gourmet",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "nara",
+    "nameKo": "미와소면",
+    "nameEn": "Miwa somen",
+    "reason": "탄력 있고 매끄러운 나라의 소면",
+    "reasonEn": "Thin wheat noodles",
+    "desc": {
+      "ko": "탄력 있고 매끄러운 나라의 소면",
+      "en": "Springy, smooth thin noodles from Nara",
+      "ja": "コシがあり滑らかな奈良の素麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Miwa_Somen_ac.jpg/960px-Miwa_Somen_ac.jpg",
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Miwa_Somen_ac.jpg"
+    },
+    "nameJa": "美和焼麺",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Nara City Tourism Association",
+    "recommendUrl": "https://narashikanko.or.jp/feature/gourmet",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "okinawa",
+    "nameKo": "오키나와 소바",
+    "nameEn": "Okinawa Soba",
+    "reason": "돼지고기를 올린 굵은 밀면을 가쓰오·돼지뼈 국물에 말아 낸 오키나와 대표 국수",
+    "reasonEn": "Okinawa's signature noodle",
+    "desc": {
+      "ko": "굵은 밀면에 조린 돼지고기를 올리고 가쓰오·돼지뼈 국물을 부은 오키나와 대표 국수",
+      "en": "Thick wheat noodles in bonito-pork broth topped with braised pork, Okinawa's signature noodle",
+      "ja": "太めの小麦麺にかつおと豚のだし、煮込んだ豚肉をのせた沖縄を代表する麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Okinawa_soba_in_Yamabare_2.jpg/960px-Okinawa_soba_in_Yamabare_2.jpg",
+      "author": "Syced",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Okinawa_soba_in_Yamabare_2.jpg"
+    },
+    "nameJa": "沖縄そば",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Okinawa Tourism Information WEB Site (Okinawa Story)",
+    "recommendUrl": "https://www.okinawastory.jp/feature/food/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "okinawa",
+    "nameKo": "고야 참푸르",
+    "nameEn": "Goya Champuru",
+    "reason": "여주(고야)를 두부·돼지고기·달걀과 볶은 오키나와 가정식",
+    "reasonEn": "Classic Okinawan home cooking",
+    "desc": {
+      "ko": "쌉싸름한 여주(고야)를 두부·돼지고기·달걀과 함께 볶은 오키나와 가정식",
+      "en": "Stir-fried bitter melon with tofu, pork and egg, an Okinawan home-cooking staple",
+      "ja": "ゴーヤーを豆腐・豚肉・卵と炒めた沖縄の家庭料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Goya_Champuru.jpg/960px-Goya_Champuru.jpg",
+      "author": "Banzai Hiroaki",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Goya_Champuru.jpg"
+    },
+    "nameJa": "ゴヤチャンプル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Okinawa Tourism Information WEB Site (Okinawa Story)",
+    "recommendUrl": "https://www.okinawastory.jp/feature/food/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "okinawa",
+    "nameKo": "타코라이스",
+    "nameEn": "Taco Rice",
+    "reason": "타코 속재료를 밥 위에 올린 오키나와식 덮밥",
+    "reasonEn": "An Okinawan fusion favorite",
+    "desc": {
+      "ko": "양념한 다진 고기·치즈·양상추·토마토를 밥 위에 올린 오키나와식 덮밥",
+      "en": "Seasoned ground meat, cheese, lettuce and tomato over rice, an Okinawan invention",
+      "ja": "味付けひき肉・チーズ・レタス・トマトをご飯にのせた沖縄生まれの料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Tacos_in_Okinawa.jpg/960px-Tacos_in_Okinawa.jpg",
+      "author": "KQuhen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tacos_in_Okinawa.jpg"
+    },
+    "nameJa": "タコライス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Okinawa Tourism Information WEB Site (Okinawa Story)",
+    "recommendUrl": "https://www.okinawastory.jp/feature/food/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "sapporo",
+    "nameKo": "미소 라멘",
+    "nameEn": "Sapporo Miso Ramen",
+    "reason": "진한 된장 국물에 꼬불꼬불한 면을 넣는 삿포로 대표 라멘",
+    "reasonEn": "Sapporo's signature ramen",
+    "desc": {
+      "ko": "진한 된장 국물에 쫄깃한 꼬불꼬불 면, 숙주·옥수수·버터를 올리기도 하는 삿포로 대표 라멘",
+      "en": "Sapporo's signature ramen: rich miso broth with curly noodles, often topped with bean sprouts, corn or butter",
+      "ja": "濃厚な味噌スープに縮れ麺。もやしやコーン、バターをのせることも多い札幌の代表的なラーメン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Sapporo_miso_ramen.jpg",
+      "author": "Schellack",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_miso_ramen.jpg"
+    },
+    "nameJa": "笑顔ラーメン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Sapporo (official travel guide)",
+    "recommendUrl": "https://visit.sapporo.travel/itineraries/05/",
+    "note": "Claude 초안(2026-10-09)"
+  },
+  {
+    "cityId": "sapporo",
+    "nameKo": "수프카레",
+    "nameEn": "Soup Curry",
+    "reason": "큼직한 닭다리와 채소를 묽은 카레 국물에 담아 내는 삿포로 명물",
+    "reasonEn": "Sapporo's best-known local dish",
+    "desc": {
+      "ko": "큼직한 닭다리와 구운 채소를 묽은 향신 카레 국물에 담아 밥과 따로 먹는 삿포로 명물. 맵기를 고를 수 있습니다",
+      "en": "Sapporo specialty: chicken leg and roasted vegetables in a thin, spiced curry broth served with rice on the side; choose your spice level",
+      "ja": "大ぶりのチキンレッグと素揚げ野菜をサラッとしたスパイススープで。ライスは別皿、辛さを選べる札幌名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/A_soup_curry_dish_in_Sapporo_-_Flickr_-_odako1.jpg",
+      "author": "Koichi Oda",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:A_soup_curry_dish_in_Sapporo_-_Flickr_-_odako1.jpg"
+    },
+    "nameJa": "スープカレー",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "SPK-FD-001"
+    ],
+    "priceStatus": "확정",
+    "recommendSource": "Visit Sapporo (official travel guide)",
+    "recommendUrl": "https://visit.sapporo.travel/discover/cuisine/soup-curry/",
+    "note": "Claude 초안(2026-10-09)"
+  },
+  {
+    "cityId": "sapporo",
+    "nameKo": "징기스칸",
+    "nameEn": "Jingisukan",
+    "reason": "가운데가 볼록한 철판에 양고기와 채소를 굽는 홋카이도 향토 요리",
+    "reasonEn": "Hokkaido's classic lamb barbecue",
+    "desc": {
+      "ko": "가운데가 볼록한 전용 철판에 양고기를 굽고 흘러내린 기름에 채소를 익혀 먹는 홋카이도 향토 요리",
+      "en": "Hokkaido-style grilled lamb and mutton on a domed iron pan, with vegetables cooked in the drippings",
+      "ja": "中央が盛り上がった専用鍋で羊肉を焼き、流れた脂で野菜を焼く北海道の郷土料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Jingisukan_japanese_mutton_barbecue.jpg",
+      "author": "Jesper Rautell Balle",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Jingisukan_japanese_mutton_barbecue.jpg"
+    },
+    "nameJa": "ジンギスカン",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Sapporo (official travel guide)",
+    "recommendUrl": "https://visit.sapporo.travel/itineraries/05/",
+    "note": "Claude 초안(2026-10-09)"
+  },
+  {
+    "cityId": "sapporo",
+    "nameKo": "해산물 덮밥",
+    "nameEn": "Kaisendon",
+    "reason": "연어알·성게·게살 등 홋카이도 해산물을 밥 위에 올린 덮밥",
+    "reasonEn": "Showcases Hokkaido seafood",
+    "desc": {
+      "ko": "연어알·성게·게살·가리비 등 홋카이도 해산물을 밥 위에 듬뿍 올린 덮밥. 아침 시장에서 많이 먹습니다",
+      "en": "Rice bowl piled with Hokkaido seafood such as salmon roe, sea urchin, crab and scallop; popular at morning markets",
+      "ja": "いくら・うに・カニ・ホタテなど北海道の海の幸をご飯にのせた丼。朝市で人気"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Jumbo_kaisendon.JPG",
+      "author": "Gpx-evo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Jumbo_kaisendon.JPG"
+    },
+    "nameJa": "シーフード丼",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Sapporo (official travel guide)",
+    "recommendUrl": "https://visit.sapporo.travel/itineraries/05/",
+    "note": "Claude 초안(2026-10-09)"
+  },
+  {
+    "cityId": "tsushima",
+    "nameKo": "대주 소바",
+    "nameEn": "Taishu Soba",
+    "reason": "대마도에서 전승된 품종의 메밀로 만든 향토 소바로, 관광협회 등록 식당이 대마산 메밀 100% 사용을 안내합니다.",
+    "reasonEn": "A local soba made with Taishu buckwheat grown on Tsushima.",
+    "desc": {
+      "ko": "대마도에서 이어 온 메밀 품종으로 만든 향토 소바입니다. 관광협회 등록 식당은 대마산 메밀을 100% 사용한다고 안내합니다.",
+      "en": "A local soba made with Tsushima buckwheat. A restaurant listed by the tourism association says it uses 100% locally grown Taishu buckwheat.",
+      "ja": "対馬で受け継がれてきたそばの実で作る郷土そばです。観光協会掲載店は対馬産のそばを100％使用すると案内しています。"
+    },
+    "nameJa": "対州そば",
+    "reasonJa": "対馬で受け継がれてきた品種のそばを使う郷土そばです。観光協会掲載店が対馬産のそばを100％使用すると案内しています。",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "국가 공통 가격 사용",
+    "recommendSource": "대마도관광물산협회",
+    "recommendUrl": "https://www.tsushima-net.org/food/takumi",
+    "note": "공식 등록 식당 안내에서 대주 소바와 지역 재료 사용 확인."
+  },
+  {
+    "cityId": "tsushima",
+    "nameKo": "대마도 붕장어 요리",
+    "nameEn": "Tsushima Conger Eel",
+    "reason": "대마도산 붕장어를 전문으로 하는 지역 식당과 요리를 관광협회가 소개합니다.",
+    "reasonEn": "Tsushima anago is highlighted by a local restaurant specialising in conger eel dishes.",
+    "desc": {
+      "ko": "대마도산 붕장어를 전문으로 다루는 지역 식당이 소개하는 향토 식재료 요리입니다.",
+      "en": "A local speciality featuring conger eel from Tsushima, highlighted by a restaurant specialising in anago.",
+      "ja": "あなごを専門に扱う地元店が紹介する、対馬産あなごの料理です。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/GrilledCongridae.jpg/960px-GrilledCongridae.jpg",
+      "author": "ayustety",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:GrilledCongridae.jpg"
+    },
+    "nameJa": "対馬あなご料理",
+    "reasonJa": "対馬のあなごを専門に扱う地元の飲食店と料理を観光協会が紹介しています。",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "국가 공통 가격 사용",
+    "recommendSource": "대마도관광물산협회",
+    "recommendUrl": "https://www.tsushima-net.org/food/anagotei",
+    "note": "관광협회 등록 전문점 소개."
+  },
+  {
+    "cityId": "tsushima",
+    "nameKo": "이리야키",
+    "nameEn": "Iriyaki",
+    "reason": "대마도 향토요리로, 관광협회 등록 식당의 메뉴에 이리야키 정식과 이리야키 소바가 올라 있습니다.",
+    "reasonEn": "A Tsushima regional dish listed by a local restaurant in both set-meal and soba forms.",
+    "desc": {
+      "ko": "대마도 향토요리로, 지역 식당 메뉴에 이리야키 정식과 소바가 올라 있습니다.",
+      "en": "A Tsushima local dish featured as a set meal and a soba dish at a local restaurant.",
+      "ja": "対馬の郷土料理で、地元店のメニューにいりやき膳やいりやきそばがあります。"
+    },
+    "nameJa": "いりやき",
+    "reasonJa": "対馬の郷土料理で、観光協会掲載店のメニューにいりやき膳やいりやきそばがあります。",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "국가 공통 가격 사용",
+    "recommendSource": "대마도관광물산협회",
+    "recommendUrl": "https://www.tsushima-net.org/food/senryo",
+    "note": "등록 식당의 소개와 메뉴에서 향토요리 및 메뉴명을 확인."
+  },
+  {
+    "cityId": "tsushima",
+    "nameKo": "로쿠베",
+    "nameEn": "Rokube",
+    "reason": "대마도 향토요리로, 관광협회 등록 식당이 로쿠베를 대표 메뉴로 소개합니다.",
+    "reasonEn": "A local Tsushima dish featured among a restaurant’s signature regional menu items.",
+    "desc": {
+      "ko": "대마도 향토요리로, 지역 식당이 대표 메뉴로 소개합니다.",
+      "en": "A Tsushima local dish listed among the signature items at a local restaurant.",
+      "ja": "対馬の郷土料理で、地元店が代表的な料理として紹介しています。"
+    },
+    "nameJa": "ろくべえ",
+    "reasonJa": "対馬の郷土料理で、観光協会掲載店が代表的なメニューとして紹介しています。",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "국가 공통 가격 사용",
+    "recommendSource": "대마도관광물산협회",
+    "recommendUrl": "https://www.tsushima-net.org/food/senryo",
+    "note": "등록 식당이 향토요리와 메뉴명을 명시."
+  },
+  {
+    "cityId": "tsushima",
+    "nameKo": "대마도 돈짱",
+    "nameEn": "Tsushima Tonchan",
+    "reason": "관광협회가 대마도 향토요리 가운데 하나로 소개하는 지역 음식입니다.",
+    "reasonEn": "The island’s tourism association lists tonchan among Tsushima’s local dishes.",
+    "desc": {
+      "ko": "대마도 관광협회가 향토요리 가운데 하나로 소개하는 지역 음식입니다.",
+      "en": "A local dish named among Tsushima’s regional specialities by the island’s tourism association.",
+      "ja": "対馬観光物産協会が郷土料理の一つとして紹介する料理です。"
+    },
+    "nameJa": "対馬とんちゃん",
+    "reasonJa": "観光協会が対馬の郷土料理の一つとして紹介する料理です。",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "국가 공통 가격 사용",
+    "recommendSource": "대마도관광물산협회",
+    "recommendUrl": "https://www.tsushima-net.org/food/senryo",
+    "note": "등록 식당 소개에서 향토요리로 명시."
+  }
+]

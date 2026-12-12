@@ -1,11 +1,12 @@
 import { resolve } from 'node:path';
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
-import { MSG, comparePageMeta, methodPageMeta, guideIndexMeta, guidePageMeta, homeFallbackHtml, type GuideData } from './scripts/guide-pages';
-import { supportedCurrencyCount } from './src/core/rates/static';
+import { MSG, comparePageMeta, currencyPageMeta, methodPageMeta, guideIndexMeta, guidePageMeta, homeFallbackHtml, type GuideData } from './scripts/guide-pages';
+import { STATIC_RATES, supportedCurrencyCount } from './src/core/rates/static';
 import { SITE_PAGES, adsTxt, escapeHtml, notFoundHtml, adsenseMeta, adsenseScript, headTags, infoFallbackHtml, normalizeSite, pageHtml, replaceFallback, robotsTxt, rssXml, sitemapXml, staticFooter, llmsTxt } from './scripts/site-files';
 import { ko } from './src/i18n/ko';
 import { guidePath } from './src/core/guide';
+import { costComparison } from './src/core/compare';
 import { buildHomeReferenceData } from './src/core/home-reference';
 import { cities, dataDate, dataMeta, extras, foods, memos, samples } from './src/data';
 import { PRIVACY_EFFECTIVE, TERMS_EFFECTIVE } from './src/ui/policy';
@@ -38,11 +39,19 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
   return {
     name: 'seo-files',
     resolveId(id) {
-      return id === 'virtual:home-reference' ? '\0virtual:home-reference' : null;
+      return id === 'virtual:home-reference' ? '\0virtual:home-reference' : id === 'virtual:cost-ranks' ? '\0virtual:cost-ranks' : null;
     },
     load(id) {
-      if (id !== '\0virtual:home-reference') return null;
-      return `export const homeReference = ${JSON.stringify(buildHomeReferenceData(cities, samples, extras, guideData.refDate, guideData.updated))};`;
+      if (id === '\0virtual:home-reference') {
+        return `export const homeReference = ${JSON.stringify(buildHomeReferenceData(cities, samples, extras, guideData.refDate, guideData.updated))};`;
+      }
+      // 도시 가이드의 물가 순위는 전체 표본이 필요하다 → 빌드 때 한 번 계산해 작은 표만 넣는다
+      if (id === '\0virtual:cost-ranks') {
+        const rows = costComparison(cities, samples, extras, guideData.refDate);
+        const ranks = Object.fromEntries(rows.filter((row) => row.rankUsd).map((row) => [row.city.id, { rank: row.rankUsd, count: row.countUsd ?? rows.length }]));
+        return `export const costRanks = ${JSON.stringify(ranks)};`;
+      }
+      return null;
     },
     transformIndexHtml(html, ctx) {
       const page = SITE_PAGES.find((p) => ctx.filename.endsWith(p.file)) ?? SITE_PAGES[0]!;
@@ -56,7 +65,7 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
       // 도시 가이드 정적 HTML 은 빌드된 index.html(스크립트·스타일 경로 포함)을 바탕으로 만드므로 마지막에 실행
       order: 'post',
       handler(_, bundle) {
-        const guidePages = [{ file: 'guides.html', path: '/guides' }, { file: 'how-it-works.html', path: '/how-it-works' }, { file: 'compare.html', path: '/compare' }, ...cities.map((c) => ({ file: `guide/${c.id}.html`, path: guidePath(c.id) }))];
+        const guidePages = [{ file: 'guides.html', path: '/guides' }, { file: 'how-it-works.html', path: '/how-it-works' }, { file: 'compare.html', path: '/compare' }, { file: 'guide/currency.html', path: '/guide/currency' }, ...cities.map((c) => ({ file: `guide/${c.id}.html`, path: guidePath(c.id) }))];
         this.emitFile({ type: 'asset', fileName: 'robots.txt', source: robotsTxt(site) });
         // 사이트맵 lastmod: 도시 가이드는 그 도시 표본의 최근 확인일, 나머지 페이지는 가격 자료 기준일
         const lastChecked = new Map<string, string>();
@@ -68,19 +77,20 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
           p.path.startsWith('/guide/') ? (lastChecked.get(p.path.slice('/guide/'.length)) ?? guideData.updated) : guideData.updated;
         if (site) this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemapXml(site, [...SITE_PAGES, ...guidePages], lastmod) });
         if (ads) this.emitFile({ type: 'asset', fileName: 'ads.txt', source: ads });
-        if (site) this.emitFile({ type: 'asset', fileName: 'llms.txt', source: llmsTxt(site, cities.map((c) => ({ path: guidePath(c.id), name: c.nameEn, country: c.countryEn })), guideData.updated) });
+        if (site) this.emitFile({ type: 'asset', fileName: 'llms.txt', source: llmsTxt(site, cities.map((c) => ({ path: guidePath(c.id), name: c.nameEn, country: c.countryEn })), guideData.updated, { asOf: STATIC_RATES.asOf, count: supportedCurrencyCount }) });
         const index = bundle['index.html'];
         if (index?.type !== 'asset' || typeof index.source !== 'string') return;
         const baseIndexHtml = index.source;
         index.source = addPageAdsScript(baseIndexHtml, '/');
         const data = guideData;
         if (site) {
-          const rssItems = [guideIndexMeta(data), methodPageMeta(data), comparePageMeta(data), ...cities.map((c) => guidePageMeta(c, data))].map((m) => ({ title: m.title, path: m.path, description: m.description }));
+          const rssItems = [guideIndexMeta(data), methodPageMeta(data), comparePageMeta(data), currencyPageMeta('ko'), ...cities.map((c) => guidePageMeta(c, data))].map((m) => ({ title: m.title, path: m.path, description: m.description }));
           this.emitFile({ type: 'asset', fileName: 'rss.xml', source: rssXml(site, rssItems, data.updated) });
         }
         this.emitFile({ type: 'asset', fileName: 'guides.html', source: addPageAdsScript(pageHtml(baseIndexHtml, guideIndexMeta(data), site), '/guides') });
         this.emitFile({ type: 'asset', fileName: 'how-it-works.html', source: addPageAdsScript(pageHtml(baseIndexHtml, methodPageMeta(data), site), '/how-it-works') });
         this.emitFile({ type: 'asset', fileName: 'compare.html', source: addPageAdsScript(pageHtml(baseIndexHtml, comparePageMeta(data), site), '/compare') });
+        this.emitFile({ type: 'asset', fileName: 'guide/currency.html', source: addPageAdsScript(pageHtml(baseIndexHtml, currencyPageMeta('ko'), site), '/guide/currency') });
         for (const c of cities) {
           this.emitFile({ type: 'asset', fileName: 'guide/' + c.id + '.html', source: addPageAdsScript(pageHtml(baseIndexHtml, guidePageMeta(c, data), site), guidePath(c.id)) });
         }
@@ -104,6 +114,7 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
           this.emitFile({ type: 'asset', fileName: `_l/${lang}/guides.html`, source: pageHtml(baseIndexHtml, guideIndexMeta(data, lang), site) });
           this.emitFile({ type: 'asset', fileName: '_l/' + lang + '/how-it-works.html', source: addPageAdsScript(pageHtml(baseIndexHtml, methodPageMeta(data, lang), site), '/how-it-works') });
           this.emitFile({ type: 'asset', fileName: '_l/' + lang + '/compare.html', source: addPageAdsScript(pageHtml(baseIndexHtml, comparePageMeta(data, lang), site), '/compare') });
+          this.emitFile({ type: 'asset', fileName: `_l/${lang}/guide/currency.html`, source: addPageAdsScript(pageHtml(baseIndexHtml, currencyPageMeta(lang), site), '/guide/currency') });
           for (const c of cities) {
             this.emitFile({ type: 'asset', fileName: '_l/' + lang + '/guide/' + c.id + '.html', source: addPageAdsScript(pageHtml(baseIndexHtml, guidePageMeta(c, data, lang), site), guidePath(c.id)) });
           }
@@ -123,7 +134,8 @@ const slimData = (): Plugin => ({
   apply: 'build',
   enforce: 'pre',
   transform(code, id) {
-    if (!id.replace(/\\/g, '/').endsWith('/src/data/generated/samples.json')) return null;
+    // samples.json(전체)과 나라별 청크(samples-*.json) 모두 같은 규칙으로 note 를 덜어 낸다
+    if (!/\/src\/data\/generated\/samples(-[a-z0-9-]+)?\.json$/.test(id.replace(/\\/g, '/'))) return null;
     const rows = JSON.parse(code) as Array<{ note?: string; unit?: string }>;
     for (const r of rows) r.note = MODEL_TAX_EXCLUDED.test(`${r.note ?? ''} ${r.unit ?? ''}`) ? '세금·서비스료 별도' : '';
     return { code: JSON.stringify(rows), map: null };

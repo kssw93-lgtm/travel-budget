@@ -1,0 +1,177 @@
+[
+  {
+    "cityId": "athens",
+    "nameKo": "호리아티키 샐러드",
+    "nameEn": "Choriatiki Salad",
+    "reason": "토마토·오이·양파·페타 치즈·올리브를 올리브오일로 버무린 그리스 샐러드",
+    "reasonEn": "Greek salad",
+    "desc": {
+      "ko": "토마토·오이·양파·페타 치즈·올리브를 올리브오일로 버무린 그리스 샐러드",
+      "en": "Tomato, cucumber, onion, feta and olives dressed with olive oil",
+      "ja": "トマト・きゅうり・玉ねぎ・フェタ・オリーブをオリーブ油で和えたサラダ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Horiatiki_salad.jpg/960px-Horiatiki_salad.jpg",
+      "author": "Scudsvlad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Horiatiki_salad.jpg"
+    },
+    "nameJa": "ホリアティキサラダ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://www.visitgreece.gr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "athens",
+    "nameKo": "수블라키",
+    "nameEn": "Souvlaki",
+    "reason": "꼬치구이 고기를 피타에 싸 먹는 그리스 대표 길거리 음식",
+    "reasonEn": "Greek skewers",
+    "desc": {
+      "ko": "꼬치구이 고기를 피타에 싸 먹는 그리스 대표 길거리 음식",
+      "en": "Grilled meat skewers, often wrapped in pita",
+      "ja": "串焼き肉をピタで包んで食べるギリシャの屋台料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Souvlaki_in_Athens.JPG/960px-Souvlaki_in_Athens.JPG",
+      "author": "Miyagawa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Souvlaki_in_Athens.JPG"
+    },
+    "nameJa": "スブラキ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://www.visitgreece.gr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "athens",
+    "nameKo": "무사카",
+    "nameEn": "Moussaka",
+    "reason": "가지·감자·다진 고기·베샤멜 소스를 층층이 쌓아 구운 요리",
+    "reasonEn": "Baked eggplant layers",
+    "desc": {
+      "ko": "가지·감자·다진 고기·베샤멜 소스를 층층이 쌓아 구운 요리",
+      "en": "Layered eggplant, potato, minced meat and béchamel, baked",
+      "ja": "ナス・じゃがいも・ひき肉・ベシャメルを重ねて焼いた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Moussaka.jpg/960px-Moussaka.jpg",
+      "author": "Cifo Buscemi",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Moussaka.jpg"
+    },
+    "nameJa": "ムサカ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://www.visitgreece.gr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "athens",
+    "nameKo": "차지키",
+    "nameEn": "Tzatziki",
+    "reason": "요거트·오이·마늘로 만든 차가운 딥",
+    "reasonEn": "Yogurt-cucumber dip",
+    "desc": {
+      "ko": "요거트·오이·마늘로 만든 차가운 딥",
+      "en": "Cold yogurt, cucumber and garlic dip",
+      "ja": "ヨーグルト・きゅうり・にんにくの冷たいディップ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Tzatziki.jpg/960px-Tzatziki.jpg",
+      "author": "Marieke Kuijjer",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tzatziki.jpg"
+    },
+    "nameJa": "チャジキ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://www.visitgreece.gr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "thessaloniki",
+    "nameKo": "부가차",
+    "nameEn": "Bougatsa",
+    "reason": "필로 반죽에 세몰리나 크림이나 치즈를 넣어 구운 아침 빵",
+    "reasonEn": "Phyllo pastry filled with semolina cream or cheese",
+    "desc": {
+      "ko": "필로 반죽에 세몰리나 크림이나 치즈를 넣어 구운 아침 빵",
+      "en": "Phyllo pastry filled with semolina cream or cheese",
+      "ja": "フィロ生地にセモリナのクリームやチーズを包んで焼いたパイ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Bougatsa.jpg/960px-Bougatsa.jpg",
+      "author": "Konstantinos Stampoulis (Geraki)",
+      "license": "CC BY-SA 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Bougatsa.jpg"
+    },
+    "nameJa": "追加車",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Thessaloniki Tourism",
+    "recommendUrl": "https://blog.thessaloniki.travel/en/experience/food-drink/105-must-try-dishes-in-thessaloniki",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "thessaloniki",
+    "nameKo": "트리고나 파노라마토스",
+    "nameEn": "Trigona Panoramatos",
+    "reason": "크림을 가득 채운 원뿔 모양 페이스트리",
+    "reasonEn": "Cone-shaped pastry filled with rich cream",
+    "desc": {
+      "ko": "크림을 가득 채운 원뿔 모양 페이스트리",
+      "en": "Cone-shaped pastry filled with rich cream",
+      "ja": "クリームをたっぷり詰めた円すい形のパイ菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Trigona_Panoramatos.jpg/960px-Trigona_Panoramatos.jpg",
+      "author": "Catlemur",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Trigona_Panoramatos.jpg"
+    },
+    "nameJa": "トリゴナパノラマトス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Thessaloniki Tourism",
+    "recommendUrl": "https://blog.thessaloniki.travel/en/experience/food-drink/193-gastronomy-and-wines",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "thessaloniki",
+    "nameKo": "홍합 필라프",
+    "nameEn": "Mussel Pilaf",
+    "reason": "테살로니키 바다에서 나는 홍합으로 지은 밥 요리",
+    "reasonEn": "Rice cooked with local mussels",
+    "desc": {
+      "ko": "테살로니키 바다에서 나는 홍합으로 지은 밥 요리",
+      "en": "Rice cooked with local mussels",
+      "ja": "テッサロニキの海でとれたムール貝で炊いたご飯料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Midyeli_pilav%2C_traditional_Turkish_food.jpg/960px-Midyeli_pilav%2C_traditional_Turkish_food.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Midyeli_pilav,_traditional_Turkish_food.jpg"
+    },
+    "nameJa": "ムール貝ピラフ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Thessaloniki Tourism",
+    "recommendUrl": "https://blog.thessaloniki.travel/en/experience/food-drink/105-must-try-dishes-in-thessaloniki",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

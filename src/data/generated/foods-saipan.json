@@ -1,0 +1,52 @@
+[
+  {
+    "cityId": "saipan",
+    "nameKo": "켈라구엔",
+    "nameEn": "Kelaguen",
+    "reason": "닭고기·새우를 레몬즙·코코넛·고추로 버무린 차모로식 무침",
+    "reasonEn": "A tangy Chamorro salad",
+    "desc": {
+      "ko": "닭고기·새우를 레몬즙·코코넛·고추로 버무린 차모로식 무침",
+      "en": "Chicken or shrimp tossed with lemon juice, coconut and chili, Chamorro style",
+      "ja": "鶏肉やエビをレモン汁・ココナッツ・唐辛子で和えたチャモロ料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Pickled_eggs%2C_daigo%2C_%26_chicken_kelaguen_%283915188142%29.jpg/960px-Pickled_eggs%2C_daigo%2C_%26_chicken_kelaguen_%283915188142%29.jpg",
+      "author": "Janine",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pickled_eggs,_daigo,_&_chicken_kelaguen_(3915188142).jpg"
+    },
+    "nameJa": "ケラグエン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Marianas Visitors Authority",
+    "recommendUrl": "https://mva.mymarianas.com/press-release/chicken-kelaguen-cook-off-jpop-at-taste-of-the-marianas/",
+    "note": "Claude 초안(2026-10-12)"
+  },
+  {
+    "cityId": "saipan",
+    "nameKo": "레드라이스",
+    "nameEn": "Red Rice",
+    "reason": "아치오테 씨앗으로 붉게 물들인 차모로식 밥",
+    "reasonEn": "The Chamorro side dish",
+    "desc": {
+      "ko": "아치오테 씨앗으로 붉게 물들인 차모로식 밥",
+      "en": "Chamorro rice colored red with achiote seeds",
+      "ja": "アチョーテの種で赤く色づけたチャモロ風ごはん"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Chamorro_red_rice.png/960px-Chamorro_red_rice.png",
+      "author": "Joyakdol",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chamorro_red_rice.png"
+    },
+    "nameJa": "レッドライス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "사이판 시장실 (Municipality of Saipan)",
+    "recommendUrl": "https://saipanmayor.cnmi.gov/press-releases/saipan-mayors-office-exchange-program-with-kskk-group/",
+    "note": "Claude 초안(2026-10-12)"
+  }
+]

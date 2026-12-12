@@ -1,0 +1,640 @@
+[
+  {
+    "cityId": "adelaide",
+    "nameKo": "프리츠",
+    "nameEn": "Fritz",
+    "reason": "후추와 육두구로 맛을 낸 남호주식 소시지 햄",
+    "reasonEn": "South Australian pork-and-beef deli sausage with pepper and nutmeg",
+    "desc": {
+      "ko": "후추와 육두구로 맛을 낸 남호주식 소시지 햄",
+      "en": "South Australian pork-and-beef deli sausage with pepper and nutmeg",
+      "ja": "コショウとナツメグで味付けした南オーストラリアのソーセージハム"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Smiley_frtiz.jpg/960px-Smiley_frtiz.jpg",
+      "author": "Bilby",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Smiley_frtiz.jpg"
+    },
+    "nameJa": "フリッツ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Adelaide Central Market",
+    "recommendUrl": "https://adelaidecentralmarket.com.au/tour/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "adelaide",
+    "nameKo": "프로그 케이크",
+    "nameEn": "Frog Cake",
+    "reason": "개구리 모양으로 꾸민 애들레이드의 작은 퐁당 케이크",
+    "reasonEn": "Adelaide’s little frog-shaped fondant cake",
+    "desc": {
+      "ko": "개구리 모양으로 꾸민 애들레이드의 작은 퐁당 케이크",
+      "en": "Adelaide’s little frog-shaped fondant cake",
+      "ja": "カエルの形に飾ったアデレードの小さなフォンダンケーキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Frog_cakes.jpg/960px-Frog_cakes.jpg",
+      "author": "Bilby",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Frog_cakes.jpg"
+    },
+    "nameJa": "プログケーキ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Adelaide Central Market",
+    "recommendUrl": "https://adelaidecentralmarket.com.au/tour/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "adelaide",
+    "nameKo": "바로사 패스티",
+    "nameEn": "Barossa Pasty",
+    "reason": "고기와 채소를 채운 바로사 지역 전통 파이",
+    "reasonEn": "Traditional Barossa meat-and-vegetable pasty",
+    "desc": {
+      "ko": "고기와 채소를 채운 바로사 지역 전통 파이",
+      "en": "Traditional Barossa meat-and-vegetable pasty",
+      "ja": "肉と野菜を詰めたバロッサ地方の伝統的なパイ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Australian_pasties.jpg/960px-Australian_pasties.jpg",
+      "author": "Hippietrail",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Australian_pasties.jpg"
+    },
+    "nameJa": "バロッサ・ファスティ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Adelaide Central Market",
+    "recommendUrl": "https://adelaidecentralmarket.com.au/traders/gourmet-to-go/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "brisbane",
+    "nameKo": "모턴 베이 벅",
+    "nameEn": "Moreton Bay Bugs",
+    "reason": "작은 랍스터를 닮은 퀸즐랜드 근해의 갑각류 요리",
+    "reasonEn": "Queensland slipper lobster, like a small lobster",
+    "desc": {
+      "ko": "작은 랍스터를 닮은 퀸즐랜드 근해의 갑각류 요리",
+      "en": "Queensland slipper lobster, like a small lobster",
+      "ja": "小さなロブスターに似たクイーンズランド近海の甲殻類の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Cooked_whole_Moreton_Bay_Bug.JPG/960px-Cooked_whole_Moreton_Bay_Bug.JPG",
+      "author": "Kingturkey",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cooked_whole_Moreton_Bay_Bug.JPG"
+    },
+    "nameJa": "モートンベイバック",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Queensland Tourism",
+    "recommendUrl": "https://www.queensland.com/au/en/things-to-do/food-and-drink/restaurants-and-cafes/best-seafood-brisbane",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "brisbane",
+    "nameKo": "퀸즐랜드 새우",
+    "nameEn": "Queensland Prawns",
+    "reason": "근해에서 잡은 새우를 차갑게 또는 구워 먹는 해산물 요리",
+    "reasonEn": "Local prawns served chilled or grilled",
+    "desc": {
+      "ko": "근해에서 잡은 새우를 차갑게 또는 구워 먹는 해산물 요리",
+      "en": "Local prawns served chilled or grilled",
+      "ja": "近海でとれたエビを冷やして、または焼いて食べる海鮮料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Garlic_prawns_at_Southport_Surf_Life_Saving_Club.jpg/960px-Garlic_prawns_at_Southport_Surf_Life_Saving_Club.jpg",
+      "author": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Garlic_prawns_at_Southport_Surf_Life_Saving_Club.jpg"
+    },
+    "nameJa": "クイーンズランドエビ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Queensland Tourism",
+    "recommendUrl": "https://www.queensland.com/au/en/things-to-do/food-and-drink/restaurants-and-cafes/best-seafood-brisbane",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "brisbane",
+    "nameKo": "머드크랩",
+    "nameEn": "Mud Crab",
+    "reason": "제철에 맛보는 퀸즐랜드의 큰 진흙게 요리",
+    "reasonEn": "Queensland’s big mud crabs, in season",
+    "desc": {
+      "ko": "제철에 맛보는 퀸즐랜드의 큰 진흙게 요리",
+      "en": "Queensland’s big mud crabs, in season",
+      "ja": "旬に味わうクイーンズランドの大きなマッドクラブの料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Boiled_mud_crab_(Scylla_serrata)_on_plate.jpg/960px-Boiled_mud_crab_(Scylla_serrata)_on_plate.jpg",
+      "author": "JaredMcKenzie",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Boiled_mud_crab_(Scylla_serrata)_on_plate.jpg"
+    },
+    "nameJa": "マッドクラップ",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Queensland Tourism",
+    "recommendUrl": "https://www.queensland.com/au/en/things-to-do/food-and-drink/restaurants-and-cafes/best-seafood-brisbane",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "cairns",
+    "nameKo": "바라문디",
+    "nameEn": "Barramundi",
+    "reason": "지역 식당의 ‘오늘의 생선’으로 자주 나오는 열대 흰살생선",
+    "reasonEn": "Tropical white fish, often the local “fish of the day”",
+    "desc": {
+      "ko": "지역 식당의 ‘오늘의 생선’으로 자주 나오는 열대 흰살생선",
+      "en": "Tropical white fish, often the local “fish of the day”",
+      "ja": "地元の店で「本日の魚」としてよく出る熱帯の白身魚"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Barramundi_dish_at_Yeerongpilly_Green_Village_restaurant%2C_2024.jpg/960px-Barramundi_dish_at_Yeerongpilly_Green_Village_restaurant%2C_2024.jpg",
+      "author": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Barramundi_dish_at_Yeerongpilly_Green_Village_restaurant,_2024.jpg"
+    },
+    "nameJa": "バラムンディ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Tropical North Queensland",
+    "recommendUrl": "https://tropicalnorthqueensland.org.au/articles/seafood-guide-to-cairns/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "cairns",
+    "nameKo": "머드크랩",
+    "nameEn": "Mud Crab",
+    "reason": "열대 맹그로브에서 잡히는 큰 게 요리",
+    "reasonEn": "Big tropical mangrove crab",
+    "desc": {
+      "ko": "열대 맹그로브에서 잡히는 큰 게 요리",
+      "en": "Big tropical mangrove crab",
+      "ja": "熱帯のマングローブでとれる大きなカニの料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Boiled_mud_crab_(Scylla_serrata)_on_plate.jpg/960px-Boiled_mud_crab_(Scylla_serrata)_on_plate.jpg",
+      "author": "JaredMcKenzie",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Boiled_mud_crab_(Scylla_serrata)_on_plate.jpg"
+    },
+    "nameJa": "マッドクラップ",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Tropical North Queensland",
+    "recommendUrl": "https://tropicalnorthqueensland.org.au/articles/eating-local-cairns/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "cairns",
+    "nameKo": "열대 과일",
+    "nameEn": "Tropical Fruit",
+    "reason": "망고·람부탄·용과 등 근교 농장에서 나는 열대 과일",
+    "reasonEn": "Mangoes, rambutan, dragon fruit and more from local farms",
+    "desc": {
+      "ko": "망고·람부탄·용과 등 근교 농장에서 나는 열대 과일",
+      "en": "Mangoes, rambutan, dragon fruit and more from local farms",
+      "ja": "マンゴーやランブータン、ドラゴンフルーツなど近郊の農園でとれる熱帯フルーツ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Tropical_North_Queensland_fruit.jpg/960px-Tropical_North_Queensland_fruit.jpg",
+      "author": "Btcpg",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tropical_North_Queensland_fruit.jpg"
+    },
+    "nameJa": "トロピカルフルーツ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Tropical North Queensland",
+    "recommendUrl": "https://tropicalnorthqueensland.org.au/articles/eating-local-cairns/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "canberra",
+    "nameKo": "송로버섯 요리",
+    "nameEn": "Truffle Dishes",
+    "reason": "근교 농장에서 나는 흑송로버섯을 쓴 겨울 요리",
+    "reasonEn": "Winter dishes with local black truffles",
+    "desc": {
+      "ko": "근교 농장에서 나는 흑송로버섯을 쓴 겨울 요리",
+      "en": "Winter dishes with local black truffles",
+      "ja": "近郊の農園でとれる黒トリュフを使った冬の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Tagliatelle_al_tartufo.jpg/960px-Tagliatelle_al_tartufo.jpg",
+      "author": "GastRomagna",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tagliatelle_al_tartufo.jpg"
+    },
+    "nameJa": "松茸料理",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitCanberra",
+    "recommendUrl": "https://visitcanberra.com.au/articles/best-places-to-eat-truffles-in-canberra-this-winter",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "canberra",
+    "nameKo": "송로버섯 브리 치즈",
+    "nameEn": "Truffle Brie",
+    "reason": "근교 송로버섯을 넣은 트리플 크림 치즈",
+    "reasonEn": "Triple-cream brie infused with local truffle",
+    "desc": {
+      "ko": "근교 송로버섯을 넣은 트리플 크림 치즈",
+      "en": "Triple-cream brie infused with local truffle",
+      "ja": "近郊のトリュフを入れたトリプルクリームのチーズ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Three_cheese_plate_in_home.jpg/960px-Three_cheese_plate_in_home.jpg",
+      "author": "Peachyeung316",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Three_cheese_plate_in_home.jpg"
+    },
+    "nameJa": "松茸ブリチーズ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitCanberra",
+    "recommendUrl": "https://visitcanberra.com.au/articles/best-places-to-eat-truffles-in-canberra-this-winter",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "canberra",
+    "nameKo": "훈제 요리",
+    "nameEn": "Smokehouse Fare",
+    "reason": "와이너리 레스토랑에서 맛보는 훈제 고기·생선 요리",
+    "reasonEn": "Smoked meats and fish at winery restaurants",
+    "desc": {
+      "ko": "와이너리 레스토랑에서 맛보는 훈제 고기·생선 요리",
+      "en": "Smoked meats and fish at winery restaurants",
+      "ja": "ワイナリーのレストランで味わう燻製の肉や魚の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Buffet_table_with_smoked_meat_and_cheese_plate%2C_appetizers_and_other_finger_food_-_Flickr_-_Ivan_Radic.jpg/960px-Buffet_table_with_smoked_meat_and_cheese_plate%2C_appetizers_and_other_finger_food_-_Flickr_-_Ivan_Radic.jpg",
+      "author": "Ivan Radic",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Buffet_table_with_smoked_meat_and_cheese_plate,_appetizers_and_other_finger_food_-_Flickr_-_Ivan_Radic.jpg"
+    },
+    "nameJa": "スモークハウスの料理",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitCanberra",
+    "recommendUrl": "https://visitcanberra.com.au/food-and-drink/56b23b06266140594567dd27/poachers-restaurant-cellar-door-and-vineyard",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "gold-coast",
+    "nameKo": "모턴 베이 벅",
+    "nameEn": "Moreton Bay Bugs",
+    "reason": "작은 랍스터를 닮은 퀸즐랜드 근해의 갑각류 요리",
+    "reasonEn": "Queensland slipper lobster, like a small lobster",
+    "desc": {
+      "ko": "작은 랍스터를 닮은 퀸즐랜드 근해의 갑각류 요리",
+      "en": "Queensland slipper lobster, like a small lobster",
+      "ja": "小さなロブスターに似たクイーンズランド近海の甲殻類の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Cooked_whole_Moreton_Bay_Bug.JPG/960px-Cooked_whole_Moreton_Bay_Bug.JPG",
+      "author": "Kingturkey",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cooked_whole_Moreton_Bay_Bug.JPG"
+    },
+    "nameJa": "モートンベイバック",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Queensland Tourism",
+    "recommendUrl": "https://www.queensland.com/au/en/things-to-do/food-and-drink/restaurants-and-cafes/gold-coast-fish-and-chips",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "gold-coast",
+    "nameKo": "피시 앤드 칩스",
+    "nameEn": "Fish and Chips",
+    "reason": "갓 잡은 생선을 튀겨 해변에서 먹는 호주식 피시 앤드 칩스",
+    "reasonEn": "Fresh-caught fish fried and eaten on the beach",
+    "desc": {
+      "ko": "갓 잡은 생선을 튀겨 해변에서 먹는 호주식 피시 앤드 칩스",
+      "en": "Fresh-caught fish fried and eaten on the beach",
+      "ja": "とれたての魚を揚げてビーチで食べるオーストラリア風フィッシュ・アンド・チップス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Fish_and_chips_blackpool.jpg/960px-Fish_and_chips_blackpool.jpg",
+      "author": "Matthias Meckel",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg"
+    },
+    "nameJa": "フィッシュ＆チップス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Queensland Tourism",
+    "recommendUrl": "https://www.queensland.com/au/en/things-to-do/food-and-drink/restaurants-and-cafes/gold-coast-fish-and-chips",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "gold-coast",
+    "nameKo": "생굴",
+    "nameEn": "Fresh Oysters",
+    "reason": "항구 수산시장에서 바로 까 주는 생굴",
+    "reasonEn": "Just-shucked oysters from the harbour fish markets",
+    "desc": {
+      "ko": "항구 수산시장에서 바로 까 주는 생굴",
+      "en": "Just-shucked oysters from the harbour fish markets",
+      "ja": "港の魚市場でその場で剥いてくれる生ガキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Oysters_on_ice.jpg/960px-Oysters_on_ice.jpg",
+      "author": "Angie Garrett",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oysters_on_ice.jpg"
+    },
+    "nameJa": "生牡蠣",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Queensland Tourism",
+    "recommendUrl": "https://www.queensland.com/au/en/things-to-do/food-and-drink/restaurants-and-cafes/gold-coast-fish-and-chips",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "hobart",
+    "nameKo": "브루니섬 굴",
+    "nameEn": "Bruny Island Oysters",
+    "reason": "살라만카 마켓에서 바로 까 주는 태즈메이니아 굴",
+    "reasonEn": "Freshly shucked Tasmanian oysters",
+    "desc": {
+      "ko": "살라만카 마켓에서 바로 까 주는 태즈메이니아 굴",
+      "en": "Freshly shucked Tasmanian oysters",
+      "ja": "その場で殻をむいてくれるタスマニアのカキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Platter_of_oysters.jpg/960px-Platter_of_oysters.jpg",
+      "author": "exilexi",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Platter_of_oysters.jpg"
+    },
+    "nameJa": "ブルニー島の牡蠣",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Discover Tasmania",
+    "recommendUrl": "https://www.discovertasmania.com.au/off-season/plan-your-off-season/your-guide-to-tasmanian-oysters/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "hobart",
+    "nameKo": "태즈메이니아 치즈",
+    "nameEn": "Tasmanian Cheese",
+    "reason": "마켓에서 맛볼 수 있는 지역 수제 치즈",
+    "reasonEn": "Local artisan cheeses from the market",
+    "desc": {
+      "ko": "마켓에서 맛볼 수 있는 지역 수제 치즈",
+      "en": "Local artisan cheeses from the market",
+      "ja": "マーケットで味わえる地元の手作りチーズ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Cheese_platter.jpg/960px-Cheese_platter.jpg",
+      "author": "Dorina Andress (crop: Neutrality)",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cheese_platter.jpg"
+    },
+    "nameJa": "タスマニアチーズ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Discover Tasmania",
+    "recommendUrl": "https://www.discovertasmania.com.au/things-to-do/shopping-and-markets/salamancamarket/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "hobart",
+    "nameKo": "태즈메이니아 소고기",
+    "nameEn": "Tasmanian Beef",
+    "reason": "방목해 기른 태즈메이니아산 소고기 요리",
+    "reasonEn": "Pasture-raised Tasmanian beef",
+    "desc": {
+      "ko": "방목해 기른 태즈메이니아산 소고기 요리",
+      "en": "Pasture-raised Tasmanian beef",
+      "ja": "放牧で育てたタスマニア産牛肉の料理"
+    },
+    "nameJa": "タスマニアの牛肉",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Discover Tasmania",
+    "recommendUrl": "https://www.discovertasmania.com.au/things-to-do/food-and-drink/rockwall-bar-and-grill/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "melbourne",
+    "nameKo": "핫 잼 도넛",
+    "nameEn": "Hot jam doughnuts",
+    "reason": "퀸 빅토리아 마켓에서 1950년대부터 팔아 온 갓 튀긴 잼 도넛",
+    "reasonEn": "Market jam doughnuts",
+    "desc": {
+      "ko": "퀸 빅토리아 마켓에서 1950년대부터 팔아 온 갓 튀긴 잼 도넛",
+      "en": "Fresh jam doughnuts sold at Queen Victoria Market since the 1950s",
+      "ja": "1950年代からクイーン・ヴィクトリア・マーケットで売られる揚げたてジャムドーナツ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Hot_Jam_Doughnuts.jpg/960px-Hot_Jam_Doughnuts.jpg",
+      "author": "Finbar.concaig",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hot_Jam_Doughnuts.jpg"
+    },
+    "nameJa": "ホットジャムドーナツ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Victoria",
+    "recommendUrl": "https://www.visitvictoria.com/regions/melbourne/eat-and-drink/11-must-try-melbourne-dishes-and-drinks",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "melbourne",
+    "nameKo": "매직 커피",
+    "nameEn": "Melbourne Magic coffee",
+    "reason": "더블 리스트레토에 부드러운 우유를 올린 멜버른식 커피",
+    "reasonEn": "Melbourne coffee",
+    "desc": {
+      "ko": "더블 리스트레토에 부드러운 우유를 올린 멜버른식 커피",
+      "en": "Double ristretto with silky steamed milk, Melbourne style",
+      "ja": "ダブルリストレットに滑らかなミルクを注いだメルボルン流コーヒー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Magic_coffee.jpg/960px-Magic_coffee.jpg",
+      "author": "Finbar.concaig",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Magic_coffee.jpg"
+    },
+    "nameJa": "マジックコーヒー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Victoria",
+    "recommendUrl": "https://www.visitvictoria.com/regions/melbourne/eat-and-drink/11-must-try-melbourne-dishes-and-drinks",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "melbourne",
+    "nameKo": "사우스 멜버른 디미스",
+    "nameEn": "South Melbourne dimmies",
+    "reason": "사우스 멜버른 마켓의 큼직한 딤섬, 간장·칠리를 곁들임",
+    "reasonEn": "Market dim sims",
+    "desc": {
+      "ko": "사우스 멜버른 마켓의 큼직한 딤섬, 간장·칠리를 곁들임",
+      "en": "Big dim sims from South Melbourne Market with soy and chilli",
+      "ja": "サウスメルボルン・マーケットの大きな点心"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Fried_and_steamed_dim_sim_(cropped).jpg/960px-Fried_and_steamed_dim_sim_(cropped).jpg",
+      "author": "Finbar.concaig",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fried_and_steamed_dim_sim_(cropped).jpg"
+    },
+    "nameJa": "サウス・メルボルンのディミー（蒸し餃子）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Victoria",
+    "recommendUrl": "https://www.visitvictoria.com/regions/melbourne/eat-and-drink/11-must-try-melbourne-dishes-and-drinks",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "perth",
+    "nameKo": "피시 앤드 칩스",
+    "nameEn": "Fish and Chips",
+    "reason": "프리맨틀 어항에서 맛보는 서호주식 생선 튀김과 감자튀김",
+    "reasonEn": "Fish and chips at the Fremantle Fishing Boat Harbour",
+    "desc": {
+      "ko": "프리맨틀 어항에서 맛보는 서호주식 생선 튀김과 감자튀김",
+      "en": "Fish and chips at the Fremantle Fishing Boat Harbour",
+      "ja": "フリーマントルの漁港で味わう西オーストラリアのフィッシュ・アンド・チップス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Deluxe_Fish_%26_Chips%2C_Cicerello's_Fremantle%2C_2026_(01).jpg/960px-Deluxe_Fish_%26_Chips%2C_Cicerello's_Fremantle%2C_2026_(01).jpg",
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Deluxe_Fish_%26_Chips,_Cicerello%27s_Fremantle,_2026_(01).jpg"
+    },
+    "nameJa": "フィッシュ＆チップス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Western Australia",
+    "recommendUrl": "https://www.westernaustralia.com/us/plan-my-trip/planning-tools/travel-stories/matt-morans-top-10-food-and-drink-experiences-in-western-australia",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "perth",
+    "nameKo": "서호주 록 랍스터",
+    "nameEn": "Western Rock Lobster",
+    "reason": "서호주 해안에서 잡히는 가시닭새우 요리",
+    "reasonEn": "Western rock lobster from the WA coast",
+    "desc": {
+      "ko": "서호주 해안에서 잡히는 가시닭새우 요리",
+      "en": "Western rock lobster from the WA coast",
+      "ja": "西オーストラリアの沿岸でとれるイセエビの料理"
+    },
+    "nameJa": "西オーストラリアロックロブスター",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Western Australia",
+    "recommendUrl": "https://www.westernaustralia.com/us/things-to-do/food-and-drink/unique-food-experiences",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "perth",
+    "nameKo": "마론",
+    "nameEn": "Marron",
+    "reason": "서호주 민물에 사는 큰 가재로, 레스토랑에서 맛볼 수 있습니다",
+    "reasonEn": "Western Australia’s freshwater crayfish, served in restaurants",
+    "desc": {
+      "ko": "서호주 민물에 사는 큰 가재로, 레스토랑에서 맛볼 수 있습니다",
+      "en": "Western Australia’s freshwater crayfish, served in restaurants",
+      "ja": "西オーストラリアの淡水に住む大きなザリガニで、レストランで味わえます"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Marron_at_Quay.jpg/960px-Marron_at_Quay.jpg",
+      "author": "Charles Haynes",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Marron_at_Quay.jpg"
+    },
+    "nameJa": "マロン",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Western Australia",
+    "recommendUrl": "https://www.westernaustralia.com/us/plan-my-trip/planning-tools/travel-stories/matt-morans-top-10-food-and-drink-experiences-in-western-australia",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "sydney",
+    "nameKo": "미트파이",
+    "nameEn": "Meat Pie",
+    "reason": "다진 고기와 그레이비를 바삭한 파이에 넣은 호주 국민 간식",
+    "reasonEn": "Australia's classic hand-held pie",
+    "desc": {
+      "ko": "다진 고기와 그레이비를 바삭한 파이에 넣은 호주 국민 간식",
+      "en": "Flaky pie filled with minced meat and gravy, Australia's everyday snack",
+      "ja": "ひき肉とグレイビーをサクサクのパイに包んだオーストラリアの定番軽食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Pie_and_peas.jpg/960px-Pie_and_peas.jpg",
+      "author": "Stomme",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pie_and_peas.jpg"
+    },
+    "nameJa": "ミートパイ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Sydney.com (Destination NSW)",
+    "recommendUrl": "https://www.sydney.com/things-to-do/tours/local-sauce-tours-sydney/ultimate-aussie-food-tour-semi-private-tour",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "sydney",
+    "nameKo": "플랫화이트",
+    "nameEn": "Flat White",
+    "reason": "에스프레소에 얇은 우유 거품을 올린 호주식 커피",
+    "reasonEn": "The Australian café coffee",
+    "desc": {
+      "ko": "에스프레소에 얇은 우유 거품을 올린 호주식 커피",
+      "en": "Espresso topped with thin, velvety steamed milk, an Australian café staple",
+      "ja": "エスプレッソに薄くなめらかなミルクをのせたオーストラリア式コーヒー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Flat_white.jpg/960px-Flat_white.jpg",
+      "author": "Ashley Van Haeften",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Flat_white.jpg"
+    },
+    "nameJa": "フラットホワイト",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Sydney.com (Destination NSW)",
+    "recommendUrl": "https://www.sydney.com/things-to-do/tours/local-sauce-tours-sydney/ultimate-aussie-food-tour-semi-private-tour",
+    "note": "Claude 초안(2026-10-11)"
+  }
+]

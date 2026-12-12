@@ -1,0 +1,221 @@
+[
+  {
+    "cityId": "cape-town",
+    "nameKo": "개츠비 샌드위치",
+    "nameEn": "Gatsby Sandwich",
+    "reason": "케이프타운 관광청이 이 도시의 대표적인 푸짐한 샌드위치로 소개합니다.",
+    "reasonEn": "A generous Cape Town sandwich highlighted by the city’s official tourism board.",
+    "desc": {
+      "ko": "긴 빵에 고기나 생선, 감자튀김과 여러 재료를 채워 함께 나누어 먹기도 하는 케이프타운식 샌드위치입니다.",
+      "en": "A Cape Town sandwich made in a long roll and packed with fillings such as meat or fish and chips.",
+      "ja": "細長いパンに肉や魚、フライドポテトなどをたっぷり挟んだ、ケープタウンのサンドイッチです。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Cape_Town_-_Vegan_Lekker_Nuggy_Gatsby_in_restaurant_Lekker_Vegan.jpg/960px-Cape_Town_-_Vegan_Lekker_Nuggy_Gatsby_in_restaurant_Lekker_Vegan.jpg",
+      "author": "Romaine",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cape_Town_-_Vegan_Lekker_Nuggy_Gatsby_in_restaurant_Lekker_Vegan.jpg"
+    },
+    "nameJa": "ギャツビーサンドイッチ",
+    "budgetBand": "",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Cape Town Tourism",
+    "recommendUrl": "https://www.capetown.travel/5-reasons-to-visit-cape-town/",
+    "note": "가격 표본과 자유 라이선스 사진은 미조사"
+  },
+  {
+    "cityId": "cape-town",
+    "nameKo": "케이프 말레이 보보티",
+    "nameEn": "Cape Malay Bobotie",
+    "reason": "케이프타운 관광청이 소개한 케이프 말레이 요리로, 도시의 이주·문화 역사가 담긴 향신료 음식입니다.",
+    "reasonEn": "A spiced Cape Malay dish that reflects Cape Town’s layered cultural history.",
+    "desc": {
+      "ko": "향신료를 넣은 다진 고기 위에 달걀 커스터드 층을 얹어 구운 케이프 말레이 요리입니다.",
+      "en": "A Cape Malay dish of spiced minced meat baked under an egg-custard topping.",
+      "ja": "スパイスを加えたひき肉に卵のカスタードをのせて焼く、ケープ・マレー料理です。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Bobotie_South_Africa.jpg/960px-Bobotie_South_Africa.jpg",
+      "author": "Olivier Lemoine",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bobotie_South_Africa.jpg"
+    },
+    "nameJa": "ケープマレーボボッティ",
+    "budgetBand": "",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Cape Town Tourism",
+    "recommendUrl": "https://www.capetown.travel/celebrate-heritage-day-in-cape-town-with-traditional-south-african-food-delights/",
+    "note": "가격 표본과 자유 라이선스 사진은 미조사"
+  },
+  {
+    "cityId": "cape-town",
+    "nameKo": "코에스터",
+    "nameEn": "Koesister",
+    "reason": "케이프타운 관광청이 케이프 말레이 전통 간식으로 소개하는 시럽을 입힌 달콤한 튀김 과자입니다.",
+    "reasonEn": "A syrup-coated sweet fritter associated with Cape Malay food in Cape Town.",
+    "desc": {
+      "ko": "향신료를 넣어 튀긴 뒤 시럽에 적시고 코코넛을 입히는 달콤한 과자입니다.",
+      "en": "A spiced fried dough treat dipped in syrup and often coated with coconut.",
+      "ja": "スパイス入りの生地を揚げてシロップに浸し、ココナッツをまぶす甘い菓子です。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Koesisters_Cape_Malay_South_Africa.jpg/960px-Koesisters_Cape_Malay_South_Africa.jpg",
+      "author": "Tasneem J",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Koesisters_Cape_Malay_South_Africa.jpg"
+    },
+    "nameJa": "コエステル",
+    "budgetBand": "",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Cape Town Tourism",
+    "recommendUrl": "https://www.capetown.travel/celebrate-heritage-day-in-cape-town-with-traditional-south-african-food-delights/",
+    "note": "가격 표본과 자유 라이선스 사진은 미조사"
+  },
+  {
+    "cityId": "marrakech",
+    "nameKo": "탄지아",
+    "nameEn": "Tanjia",
+    "reason": "모로코 국가관광청이 마라케시의 대표 음식으로 직접 소개합니다. 항아리에서 오래 익힌 양고기 또는 송아지고기 요리입니다.",
+    "reasonEn": "A slow-cooked lamb or veal dish named by Morocco’s tourism board as a staple of Marrakech.",
+    "desc": {
+      "ko": "양고기나 송아지고기를 항아리에 담아 향신료와 함께 천천히 익히는 마라케시의 대표 음식입니다.",
+      "en": "Marrakech’s signature dish of lamb or veal slow-cooked with spices in a clay jar.",
+      "ja": "羊肉または仔牛肉をスパイスとともに陶器の壺でじっくり煮込む、マラケシュを代表する料理です。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Tanjia.jpg/960px-Tanjia.jpg",
+      "author": "Marokistorique",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tanjia.jpg"
+    },
+    "nameJa": "タンジア",
+    "budgetBand": "",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Moroccan National Tourist Office",
+    "recommendUrl": "https://www.visitmorocco.com/en/travel-info/food-drinks",
+    "note": "가격 표본과 자유 라이선스 사진은 미조사"
+  },
+  {
+    "cityId": "marrakech",
+    "nameKo": "쿠스쿠스",
+    "nameEn": "Couscous",
+    "reason": "모로코 국가관광청이 대표 음식으로 소개하는 아마지그 전통 음식으로, 지역에 따라 고기·채소·생선 등을 곁들입니다.",
+    "reasonEn": "An Amazigh-origin staple served with regional variations across Morocco.",
+    "desc": {
+      "ko": "찐 세몰리나에 고기·채소나 생선 등을 곁들여 먹는 모로코의 주식입니다.",
+      "en": "Steamed semolina served with meat and vegetables, fish or other regional accompaniments.",
+      "ja": "蒸したセモリナに肉や野菜、魚などを添えて食べるモロッコの主食です。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Moroccan_cuisine-Couscous_with_vegetables.jpg/960px-Moroccan_cuisine-Couscous_with_vegetables.jpg",
+      "author": "gatos.rojos",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Moroccan_cuisine-Couscous_with_vegetables.jpg"
+    },
+    "nameJa": "クスクス",
+    "budgetBand": "",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Moroccan National Tourist Office",
+    "recommendUrl": "https://www.visitmorocco.com/en/travel-info/food-drinks",
+    "note": "가격 표본과 자유 라이선스 사진은 미조사"
+  },
+  {
+    "cityId": "marrakech",
+    "nameKo": "민트차",
+    "nameEn": "Mint Tea",
+    "reason": "모로코 국가관광청이 소개하는 민트차는 손님을 맞이할 때 내는 전통 음료입니다.",
+    "reasonEn": "A traditional Moroccan welcome drink made with green tea and mint.",
+    "desc": {
+      "ko": "녹차에 민트를 넣어 끓여 손님에게 대접하는 모로코 전통 음료입니다.",
+      "en": "A traditional Moroccan drink of green tea and mint, served to welcome guests.",
+      "ja": "緑茶にミントを加え、客人を迎えるときに出すモロッコの伝統的な飲み物です。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Moroccan_mint_tea_on_a_traditional_tray.jpg/960px-Moroccan_mint_tea_on_a_traditional_tray.jpg",
+      "author": "Munfarid1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Moroccan_mint_tea_on_a_traditional_tray.jpg"
+    },
+    "nameJa": "ミントティー",
+    "budgetBand": "",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Moroccan National Tourist Office",
+    "recommendUrl": "https://www.visitmorocco.com/en/travel-info/food-drinks",
+    "note": "가격 표본과 자유 라이선스 사진은 미조사"
+  },
+  {
+    "cityId": "oslo",
+    "nameKo": "브루노스트를 올린 노르웨이 와플",
+    "nameEn": "Norwegian Waffle with Brunost",
+    "reason": "오슬로 관광청이 여행 중 맛볼 음식으로 추천하며, 브루노스트나 잼·사워크림을 곁들인 와플을 소개합니다.",
+    "reasonEn": "A local waffle recommended by Oslo’s tourism board, often served with brown cheese, jam or sour cream.",
+    "desc": {
+      "ko": "노르웨이식 와플에 달콤하고 캐러멜 같은 맛의 브루노스트나 잼·사워크림을 곁들입니다.",
+      "en": "Norwegian waffles are often served with sweet, caramel-like brown cheese (brunost), jam or sour cream.",
+      "ja": "ノルウェー風ワッフルに、甘くキャラメルのような味のブラウンチーズ（ブルノスト）やジャム、サワークリームを添えます。"
+    },
+    "nameJa": "ブルーノストを上げたノルウェーワッフル",
+    "budgetBand": "",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitOSLO",
+    "recommendUrl": "https://www.visitoslo.com/articles/norwegian-restaurants",
+    "note": "가격 표본과 자유 라이선스 사진은 미조사"
+  },
+  {
+    "cityId": "oslo",
+    "nameKo": "뢴메그뢰트",
+    "nameEn": "Rømmegrøt",
+    "reason": "오슬로 관광청이 전통 음식으로 소개하는 사워크림 죽으로, 버터·설탕·시나몬과 함께 먹습니다.",
+    "reasonEn": "Traditional Norwegian sour cream porridge served with butter, sugar and cinnamon.",
+    "desc": {
+      "ko": "사워크림으로 만든 노르웨이식 죽으로, 버터·설탕·시나몬을 얹어 먹습니다.",
+      "en": "Norwegian sour cream porridge, commonly topped with butter, sugar and cinnamon.",
+      "ja": "サワークリームで作るノルウェーの粥で、バター、砂糖、シナモンを添えて食べます。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/R%C3%B6mmegr%C3%B6t.jpg/960px-R%C3%B6mmegr%C3%B6t.jpg",
+      "author": "Tomas Eklund",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:R%C3%B6mmegr%C3%B6t.jpg"
+    },
+    "nameJa": "レイム・グレイト",
+    "budgetBand": "",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitOSLO",
+    "recommendUrl": "https://www.visitoslo.com/articles/norwegian-restaurants",
+    "note": "가격 표본과 자유 라이선스 사진은 미조사"
+  },
+  {
+    "cityId": "oslo",
+    "nameKo": "루테피스크",
+    "nameEn": "Lutefisk",
+    "reason": "오슬로 관광청이 노르웨이 전통 음식으로 소개하는 염기 처리 건어물 요리로, 크리스마스 시기에 특히 자주 먹습니다.",
+    "reasonEn": "Traditional Norwegian dried fish prepared with lye, especially associated with Christmas.",
+    "desc": {
+      "ko": "말린 대구 등을 잿물로 처리한 노르웨이 전통 생선 요리입니다.",
+      "en": "A traditional Norwegian fish dish made from dried cod or similar fish treated with lye.",
+      "ja": "干しタラなどを灰汁で処理して作る、ノルウェーの伝統的な魚料理です。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Lutefisk.jpg/960px-Lutefisk.jpg",
+      "author": "Ennorehling",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Lutefisk.jpg"
+    },
+    "nameJa": "ルテピスク",
+    "budgetBand": "",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VisitOSLO",
+    "recommendUrl": "https://www.visitoslo.com/articles/norwegian-restaurants",
+    "note": "계절 음식. 가격 표본과 자유 라이선스 사진은 미조사"
+  }
+]

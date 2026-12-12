@@ -1,0 +1,76 @@
+{
+  "chunks": {
+    "그리스": "greece",
+    "네덜란드": "netherlands",
+    "뉴질랜드": "new-zealand",
+    "대만": "taiwan",
+    "한국": "south-korea",
+    "대한민국": "south-korea-2",
+    "덴마크": "denmark",
+    "독일": "germany",
+    "라오스": "laos",
+    "라트비아": "latvia",
+    "말레이시아": "malaysia",
+    "멕시코": "mexico",
+    "몽골": "mongolia",
+    "미국": "united-states",
+    "미국 괌": "guam",
+    "미국 사이판": "saipan",
+    "미국 하와이": "hawaii",
+    "이탈리아": "italy",
+    "바티칸 시국": "italy-2",
+    "베트남": "vietnam",
+    "벨기에": "belgium",
+    "브라질": "brazil",
+    "스웨덴": "sweden",
+    "스위스": "switzerland",
+    "스페인": "spain",
+    "싱가포르": "singapore",
+    "아랍에미리트": "united-arab-emirates",
+    "아이슬란드": "iceland",
+    "아일랜드": "ireland",
+    "에스토니아": "estonia",
+    "영국": "united-kingdom",
+    "오스트리아": "austria",
+    "우즈베키스탄": "uzbekistan",
+    "이집트": "egypt",
+    "인도네시아": "indonesia",
+    "일본": "japan",
+    "조지아": "georgia",
+    "중국": "china",
+    "중국 마카오": "macau",
+    "중국 홍콩": "hong-kong",
+    "홍콩": "hong-kong-2",
+    "체코": "czechia",
+    "카자흐스탄": "kazakhstan",
+    "캄보디아": "cambodia",
+    "캐나다": "canada",
+    "크로아티아": "croatia",
+    "태국": "thailand",
+    "튀르키예": "turkiye",
+    "포르투갈": "portugal",
+    "폴란드": "poland",
+    "프랑스": "france",
+    "핀란드": "finland",
+    "필리핀": "philippines",
+    "헝가리": "hungary",
+    "호주": "australia"
+  },
+  "extra": {
+    "saipan": [
+      "united-states"
+    ],
+    "seoul": [
+      "south-korea-2"
+    ],
+    "rome": [
+      "italy-2"
+    ],
+    "hong-kong": [
+      "hong-kong-2"
+    ],
+    "busan": [
+      "south-korea-2"
+    ]
+  }
+}

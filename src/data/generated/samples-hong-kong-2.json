@@ -1,0 +1,27 @@
+[
+  {
+    "id": "HKG-TR-006",
+    "cityId": "hong-kong",
+    "country": "홍콩",
+    "city": "홍콩",
+    "category": "transport",
+    "subtype": "택시",
+    "nameKo": "홍콩 도시택시 기본요금(첫 2km)",
+    "nameEn": "Hong Kong urban taxi initial fare (first 2 km)",
+    "min": 29,
+    "max": 29,
+    "currency": "HKD",
+    "unit": "첫 2km 또는 일부 구간 1회",
+    "priceType": "정가",
+    "target": "홍콩 Urban Taxi",
+    "grade": "A",
+    "modelUse": "yes",
+    "status": "확정 1차 재검증(교차 확인 전)",
+    "checkedAt": "2026-11-09",
+    "applied": "2024-07-14 시행; 운수서 요금표 현재 게시",
+    "sourceName": "Hong Kong Transport Department",
+    "sourceUrl": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/taxi/taxi_fare_of_hong_kong/?print=1",
+    "note": "홍콩섬·구룡 등 Urban Taxi 기준. 신계·란타우 택시는 별도 요금이며 이후 거리·대기요금 및 상황별 추가요금이 붙음. 공식 페이지를 두 차례 열어 확인. · 원문: First 2 kilometres or any part thereof | $ 29 · 수집: prices-gpt-taxi-basics-2026-11-09.csv",
+    "nameJa": "香港 市街タクシー 基本運賃（最初の2km）"
+  }
+]

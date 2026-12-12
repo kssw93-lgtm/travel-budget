@@ -1,0 +1,152 @@
+[
+  {
+    "cityId": "cancun",
+    "nameKo": "코치니타 피빌",
+    "nameEn": "Cochinita Pibil",
+    "reason": "아치오테로 양념해 천천히 익힌 대표 마야 돼지고기 요리",
+    "reasonEn": "Maya slow-cooked pork",
+    "desc": {
+      "ko": "아치오테로 양념해 천천히 익힌 대표 마야 돼지고기 요리",
+      "en": "The best-known Maya dish: pork slow-cooked with achiote",
+      "ja": "アチョーテで味付けしじっくり蒸し焼きにした代表的なマヤの豚肉料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Tacos_cochinita.jpg/960px-Tacos_cochinita.jpg",
+      "author": "PABLO215",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tacos_cochinita.jpg"
+    },
+    "nameJa": "コチニータ・フィビル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Caribe Mexicano",
+    "recommendUrl": "https://caribemexicano.travel/noticias/degustando-la-tradicion-la-cocina-maya-en-la-riviera-maya",
+    "note": "관광청 공식 안내 기준(Claude 크롬 확인 2026-10-14)"
+  },
+  {
+    "cityId": "cancun",
+    "nameKo": "파파드술레스",
+    "nameEn": "Papadzules",
+    "reason": "삶은 달걀을 넣은 토르티야에 호박씨 소스와 토마토 소스를 얹은 요리",
+    "reasonEn": "Egg tortillas in pumpkin-seed sauce",
+    "desc": {
+      "ko": "삶은 달걀을 넣은 토르티야에 호박씨 소스와 토마토 소스를 얹은 요리",
+      "en": "Egg-filled tortillas with pumpkin-seed and tomato sauces",
+      "ja": "ゆで卵入りトルティーヤにカボチャの種とトマトのソースをかけた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Papadzules_(86823909).jpg/960px-Papadzules_(86823909).jpg",
+      "author": "Gideon",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Papadzules_(86823909).jpg"
+    },
+    "nameJa": "パパドスレス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Caribe Mexicano",
+    "recommendUrl": "https://caribemexicano.travel/noticias/degustando-la-tradicion-la-cocina-maya-en-la-riviera-maya",
+    "note": "관광청 공식 안내 기준(Claude 크롬 확인 2026-10-14)"
+  },
+  {
+    "cityId": "cancun",
+    "nameKo": "소파 데 리마",
+    "nameEn": "Sopa de Lima",
+    "reason": "지역 감귤즙을 넣은 닭고기 국물에 튀긴 토르티야를 올린 수프",
+    "reasonEn": "Lime chicken soup",
+    "desc": {
+      "ko": "지역 감귤즙을 넣은 닭고기 국물에 튀긴 토르티야를 올린 수프",
+      "en": "Chicken broth with local lime and fried tortilla strips",
+      "ja": "地元の柑橘を加えた鶏スープに揚げトルティーヤをのせたスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Sopa_de_lima.jpg/960px-Sopa_de_lima.jpg",
+      "author": "Aome7937",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sopa_de_lima.jpg"
+    },
+    "nameJa": "ソファデリマ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Caribe Mexicano",
+    "recommendUrl": "https://caribemexicano.travel/noticias/degustando-la-tradicion-la-cocina-maya-en-la-riviera-maya",
+    "note": "관광청 공식 안내 기준(Claude 크롬 확인 2026-10-14)"
+  },
+  {
+    "cityId": "mexico-city",
+    "nameKo": "타코 알 파스토르",
+    "nameEn": "Tacos al Pastor",
+    "reason": "회전 꼬치에 구운 양념 돼지고기를 토르티야에 얹은 타코",
+    "reasonEn": "Spit-roasted marinated pork on tortillas",
+    "desc": {
+      "ko": "회전 꼬치에 구운 양념 돼지고기를 토르티야에 얹은 타코",
+      "en": "Spit-roasted marinated pork on tortillas",
+      "ja": "回転串で焼いた味付け豚肉をトルティーヤにのせたタコス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Tacosalpastor.JPG/960px-Tacosalpastor.JPG",
+      "author": "Invisible hurricane",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Tacosalpastor.JPG"
+    },
+    "nameJa": "タコ・アル・パストル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Mexico City Tourism",
+    "recommendUrl": "https://mexicocity.cdmx.gob.mx/e/food-basics/street-food/?lang=en",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "mexico-city",
+    "nameKo": "타코 데 기사도",
+    "nameEn": "Tacos de Guisado",
+    "reason": "미리 만든 스튜 요리를 토르티야에 얹은 타코",
+    "reasonEn": "Tacos filled with ready-made stews",
+    "desc": {
+      "ko": "미리 만든 스튜 요리를 토르티야에 얹은 타코",
+      "en": "Tacos filled with ready-made stews",
+      "ja": "作り置きの煮込み料理をトルティーヤにのせたタコス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Tacos_de_guisado.jpg/960px-Tacos_de_guisado.jpg",
+      "author": "ProtoplasmaKid",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tacos_de_guisado.jpg"
+    },
+    "nameJa": "タコデ騎士道",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Mexico City Tourism",
+    "recommendUrl": "https://mexicocity.cdmx.gob.mx/e/food-basics/street-food/?lang=en",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "mexico-city",
+    "nameKo": "포솔레",
+    "nameEn": "Pozole",
+    "reason": "옥수수 알갱이와 고기를 넣고 끓인 멕시코 전통 수프",
+    "reasonEn": "Traditional hominy and meat soup",
+    "desc": {
+      "ko": "옥수수 알갱이와 고기를 넣고 끓인 멕시코 전통 수프",
+      "en": "Traditional hominy and meat soup",
+      "ja": "とうもろこしの粒と肉を煮込んだメキシコの伝統的なスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Pozole_(2).jpg/960px-Pozole_(2).jpg",
+      "author": "jeffreyw",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pozole_(2).jpg"
+    },
+    "nameJa": "ポソレ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Mexico City Tourism",
+    "recommendUrl": "https://mexicocity.cdmx.gob.mx/e/delicias-chilangas/?lang=en",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

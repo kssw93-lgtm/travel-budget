@@ -13,7 +13,7 @@ function createNonce(): string {
   return btoa(String.fromCharCode(...bytes));
 }
 
-const PAGE_PATHS = new Set(['/', '/en', '/ja', '/guides', '/how-it-works', '/compare', '/about', '/privacy', '/terms']);
+const PAGE_PATHS = new Set(['/', '/en', '/ja', '/guides', '/how-it-works', '/compare', '/about', '/privacy', '/terms', '/guide/currency']);
 const isPage = (p: string) => PAGE_PATHS.has(p) || /^\/guide\/[a-z0-9-]+$/.test(p);
 const homeAliasLang = (pathname: string): 'en' | 'ja' | null =>
   pathname === '/en' ? 'en' : pathname === '/ja' ? 'ja' : null;

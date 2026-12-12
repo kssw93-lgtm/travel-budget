@@ -1,0 +1,387 @@
+[
+  {
+    "cityId": "bangkok",
+    "nameKo": "팟타이",
+    "nameEn": "Pad Thai",
+    "reason": "태국 대표 볶음면",
+    "reasonEn": "Thailand's signature stir-fried noodles",
+    "desc": {
+      "ko": "쌀국수를 새우·두부·숙주와 함께 새콤달콤하게 볶은 태국 대표 볶음면",
+      "en": "Stir-fried rice noodles with shrimp, tofu and bean sprouts in a sweet-sour sauce",
+      "ja": "米麺をえび・豆腐・もやしと甘酸っぱく炒めたタイの焼きそば"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Pad_Thai_with_Pork_-_Unithai.jpg/960px-Pad_Thai_with_Pork_-_Unithai.jpg",
+      "author": "Andy Li",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pad_Thai_with_Pork_-_Unithai.jpg"
+    },
+    "nameJa": "パッタイ",
+    "reasonJa": "タイを代表する炒め麺",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "BKK-FD-003"
+    ],
+    "priceStatus": "확보",
+    "recommendSource": "Tourism Authority of Thailand",
+    "recommendUrl": "https://www.tourismthailand.org/Articles/10-thai-dishes-you-must-try",
+    "note": "저가 전문점 표본 추가"
+  },
+  {
+    "cityId": "bangkok",
+    "nameKo": "똠얌꿍",
+    "nameEn": "Tom Yum Goong",
+    "reason": "태국 대표 새우 수프",
+    "reasonEn": "Thailand's signature spicy prawn soup",
+    "desc": {
+      "ko": "레몬그라스·라임·고추로 맛을 낸 맵고 새콤한 새우 수프",
+      "en": "Hot and sour shrimp soup flavored with lemongrass, lime and chili",
+      "ja": "レモングラス・ライム・唐辛子で味付けした辛くて酸っぱいえびのスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Tom_Yum_Goong_Noodle_Soup_-_Nok_Nok_Kitchen_at_The_Cow_2024-03-28.jpg/960px-Tom_Yum_Goong_Noodle_Soup_-_Nok_Nok_Kitchen_at_The_Cow_2024-03-28.jpg",
+      "author": "Andy Li",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tom_Yum_Goong_Noodle_Soup_-_Nok_Nok_Kitchen_at_The_Cow_2024-03-28.jpg"
+    },
+    "nameJa": "トムヤムクン",
+    "reasonJa": "タイを代表するエビのスープ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Authority of Thailand",
+    "recommendUrl": "https://www.tourismthailand.org/Articles/10-thai-dishes-you-must-try",
+    "note": "해산물 크기에 따른 변동 조사"
+  },
+  {
+    "cityId": "bangkok",
+    "nameKo": "쏨땀",
+    "nameEn": "Som Tum",
+    "reason": "대표 매운 파파야 샐러드",
+    "reasonEn": "The classic spicy papaya salad",
+    "desc": {
+      "ko": "채 썬 그린 파파야를 라임·피시소스·고추와 찧어 만든 샐러드",
+      "en": "Shredded green papaya pounded with lime, fish sauce and chili",
+      "ja": "青パパイヤの千切りをライム・ナンプラー・唐辛子とあえたサラダ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Som_Tam_green_papaya_salad%2C_Bangkok%2C_Thailand.jpg/960px-Som_Tam_green_papaya_salad%2C_Bangkok%2C_Thailand.jpg",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Som_Tam_green_papaya_salad,_Bangkok,_Thailand.jpg"
+    },
+    "nameJa": "ソムタム",
+    "reasonJa": "代表的な辛いパパイヤサラダ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Authority of Thailand",
+    "recommendUrl": "https://www.tourismthailand.org/Articles/10-thai-dishes-you-must-try",
+    "note": "시장/식당 가격 분리"
+  },
+  {
+    "cityId": "bangkok",
+    "nameKo": "카오팟",
+    "nameEn": "Khao Pad",
+    "reason": "현지 대중 식사 기준점",
+    "reasonEn": "A local everyday meal that works as a price baseline",
+    "desc": {
+      "ko": "달걀·고기·채소를 넣고 피시소스로 간한 태국식 볶음밥",
+      "en": "Thai fried rice with egg, meat and vegetables, seasoned with fish sauce",
+      "ja": "卵・肉・野菜を入れ、ナンプラーで味付けしたタイのチャーハン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Khao_Pad_%28Rosa%27s_Fried_Rice%29_with_Chicken_-_Rosa%27s_Thai_2025-07-22.jpg",
+      "author": "Andy Li",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Khao_Pad_(Rosa's_Fried_Rice)_with_Chicken_-_Rosa's_Thai_2025-07-22.jpg"
+    },
+    "nameJa": "カオポット",
+    "reasonJa": "現地の大衆的な食事の目安",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "BKK-FD-001"
+    ],
+    "priceStatus": "확보",
+    "recommendSource": "Bully's Bangkok",
+    "recommendUrl": "https://bullys-bangkok.com/menu/thaidishes/",
+    "note": "재료별 범위 확보"
+  },
+  {
+    "cityId": "bangkok",
+    "nameKo": "망고 찹쌀밥",
+    "nameEn": "Mango Sticky Rice",
+    "reason": "인기 태국 디저트",
+    "reasonEn": "A popular Thai dessert",
+    "desc": {
+      "ko": "코코넛 밀크를 부은 찹쌀밥에 잘 익은 망고를 곁들인 디저트",
+      "en": "Sweet sticky rice with coconut milk and ripe mango",
+      "ja": "ココナッツミルクをかけたもち米に完熟マンゴーを添えたデザート"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Mango_sticy_rice_%283859549574%29.jpg/960px-Mango_sticy_rice_%283859549574%29.jpg",
+      "author": "Dennis Wong",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_(3859549574).jpg"
+    },
+    "nameJa": "カオニャオ・マムアン",
+    "reasonJa": "人気のタイのデザート",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Authority of Thailand",
+    "recommendUrl": "https://www.tourismthailand.org/",
+    "note": "망고 계절성 확인"
+  },
+  {
+    "cityId": "chiang-mai",
+    "nameKo": "카오소이",
+    "nameEn": "Khao Soi",
+    "reason": "코코넛 카레 국물에 삶은 면과 튀긴 면을 함께 올린 치앙마이 대표 국수",
+    "reasonEn": "Chiang Mai's signature curry noodle",
+    "desc": {
+      "ko": "코코넛 카레 국물에 삶은 면과 튀긴 면을 함께 올린 치앙마이 대표 국수",
+      "en": "Egg noodles in coconut curry broth topped with crispy noodles, Chiang Mai's signature dish",
+      "ja": "ココナッツカレースープに茹で麺と揚げ麺をのせたチェンマイ名物の麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Khao_soi_Chiang_Mai.jpg/960px-Khao_soi_Chiang_Mai.jpg",
+      "author": "Takeaway",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Khao_soi_Chiang_Mai.jpg"
+    },
+    "nameJa": "カオソイ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Authority of Thailand (TAT)",
+    "recommendUrl": "https://www.tatnews.org/2018/01/discover-thai-cuisine-famous-four-regions/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "chiang-mai",
+    "nameKo": "사이우아",
+    "nameEn": "Sai Ua",
+    "reason": "레몬그라스·고추·허브를 듬뿍 넣어 구운 북부식 소시지",
+    "reasonEn": "A Northern Thai grilled sausage",
+    "desc": {
+      "ko": "레몬그라스·고추·허브를 듬뿍 넣어 구운 북부식 소시지",
+      "en": "Northern Thai grilled sausage packed with lemongrass, chili and herbs",
+      "ja": "レモングラスや唐辛子、ハーブをたっぷり入れて焼いた北タイのソーセージ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Sai_ua.JPG/960px-Sai_ua.JPG",
+      "author": "Takeaway",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sai_ua.JPG"
+    },
+    "nameJa": "サイウア",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Authority of Thailand (TAT)",
+    "recommendUrl": "https://www.tatnews.org/2018/01/discover-thai-cuisine-famous-four-regions/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "chiang-mai",
+    "nameKo": "깽항레",
+    "nameEn": "Gaeng Hang Le",
+    "reason": "돼지고기를 생강·타마린드로 달콤새콤하게 조린 북부식 카레",
+    "reasonEn": "A rich Northern Thai pork curry",
+    "desc": {
+      "ko": "돼지고기를 생강·타마린드로 달콤새콤하게 조린 북부식 카레",
+      "en": "Northern-style pork curry simmered with ginger and tamarind",
+      "ja": "豚肉を生姜とタマリンドで甘酸っぱく煮込んだ北タイのカレー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/%E0%B9%81%E0%B8%81%E0%B8%87%E0%B8%AE%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A5_%E0%B8%97%E0%B8%B5%E0%B9%88_%E0%B8%AB%E0%B8%A5%E0%B8%B9%E0%B9%89%E0%B8%A5%E0%B8%B3.jpg/960px-%E0%B9%81%E0%B8%81%E0%B8%87%E0%B8%AE%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A5_%E0%B8%97%E0%B8%B5%E0%B9%88_%E0%B8%AB%E0%B8%A5%E0%B8%B9%E0%B9%89%E0%B8%A5%E0%B8%B3.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:แกงฮังเล_ที่_หลู้ลำ.jpg"
+    },
+    "nameJa": "カンハンレ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Authority of Thailand (TAT)",
+    "recommendUrl": "https://www.tatnews.org/2018/01/discover-thai-cuisine-famous-four-regions/",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "pattaya",
+    "nameKo": "호목",
+    "nameEn": "Ho Mok",
+    "reason": "생선을 커리 페이스트·코코넛밀크와 쪄 낸 태국식 생선 커리",
+    "reasonEn": "Steamed fish curry",
+    "desc": {
+      "ko": "생선을 커리 페이스트·코코넛밀크와 쪄 낸 태국식 생선 커리",
+      "en": "Fish steamed with curry paste and coconut milk",
+      "ja": "魚をカレーペーストとココナッツミルクで蒸した料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Ho_mok_pla.JPG/960px-Ho_mok_pla.JPG",
+      "author": "Takeaway",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ho_mok_pla.JPG"
+    },
+    "nameJa": "湖木",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://www.tourismthailand.org/Destinations/Provinces/Chon-Buri/464",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "pattaya",
+    "nameKo": "카오람",
+    "nameEn": "Khao Lam",
+    "reason": "대나무통에 찹쌀과 코코넛밀크를 넣어 구운 간식",
+    "reasonEn": "Sticky rice in bamboo",
+    "desc": {
+      "ko": "대나무통에 찹쌀과 코코넛밀크를 넣어 구운 간식",
+      "en": "Sweet sticky rice with coconut milk roasted in bamboo",
+      "ja": "竹筒にもち米とココナッツミルクを入れて焼いたおやつ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Khao_lam87.jpg/960px-Khao_lam87.jpg",
+      "author": "Xufanc",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Khao_lam87.jpg"
+    },
+    "nameJa": "カオラム",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://www.tourismthailand.org/Destinations/Provinces/Chon-Buri/464",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "pattaya",
+    "nameKo": "바나나칩",
+    "nameEn": "Banana Chips",
+    "reason": "얇게 썰어 튀긴 달콤한 바나나 과자",
+    "reasonEn": "Sweet banana chips",
+    "desc": {
+      "ko": "얇게 썰어 튀긴 달콤한 바나나 과자",
+      "en": "Thin, sweet fried banana slices",
+      "ja": "薄切りにして揚げた甘いバナナチップス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Sweet_banana_crisps.jpg/960px-Sweet_banana_crisps.jpg",
+      "author": "Boonlert",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sweet_banana_crisps.jpg"
+    },
+    "nameJa": "バナナチップ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://www.tourismthailand.org/Destinations/Provinces/Chon-Buri/464",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "pattaya",
+    "nameKo": "설탕절임 과일",
+    "nameEn": "Candied Fruits",
+    "reason": "과일을 설탕에 졸여 말린 시장 간식",
+    "reasonEn": "Candied fruit",
+    "desc": {
+      "ko": "과일을 설탕에 졸여 말린 시장 간식",
+      "en": "Fruit preserved in sugar, a market snack",
+      "ja": "果物を砂糖で煮て乾かした市場のおやつ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/DFC_4431_Colorful_candied_fruit_skewers_glisten_under_the_night_market_lights.jpg/960px-DFC_4431_Colorful_candied_fruit_skewers_glisten_under_the_night_market_lights.jpg",
+      "author": "PattayaPatrol",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:DFC_4431_Colorful_candied_fruit_skewers_glisten_under_the_night_market_lights.jpg"
+    },
+    "nameJa": "砂糖漬けの果物",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://www.tourismthailand.org/Destinations/Provinces/Chon-Buri/464",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "phuket",
+    "nameKo": "무홍",
+    "nameEn": "Moo Hong",
+    "reason": "돼지고기를 간장·후추로 달게 조린 푸껫 페라나칸 요리",
+    "reasonEn": "Phuket braised pork",
+    "desc": {
+      "ko": "돼지고기를 간장·후추로 달게 조린 푸껫 페라나칸 요리",
+      "en": "Pork belly braised in soy sauce and black pepper, Phuket Peranakan style",
+      "ja": "豚バラを醤油と黒胡椒で甘く煮込んだプーケットのプラナカン料理"
+    },
+    "nameJa": "ムーホン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://thai.tourismthailand.org/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "phuket",
+    "nameKo": "남프릭 꿍시압",
+    "nameEn": "Nam Phrik Kung Siap",
+    "reason": "훈제 건새우로 만든 매운 소스에 채소를 찍어 먹는 요리",
+    "reasonEn": "Smoked shrimp chili dip",
+    "desc": {
+      "ko": "훈제 건새우로 만든 매운 소스에 채소를 찍어 먹는 요리",
+      "en": "Spicy dip made with smoked dried shrimp, eaten with vegetables",
+      "ja": "燻製した干しエビの辛いディップを野菜につけて食べる料理"
+    },
+    "nameJa": "ナムフリッククンシアプ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://thai.tourismthailand.org/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "phuket",
+    "nameKo": "깽 느아 바이 차플루",
+    "nameEn": "Kaeng Nuea Bai Chaphlu",
+    "reason": "차플루 잎을 넣은 소고기 커리에 쌀국수를 곁들인 요리",
+    "reasonEn": "Beef curry with betel leaves",
+    "desc": {
+      "ko": "차플루 잎을 넣은 소고기 커리에 쌀국수를 곁들인 요리",
+      "en": "Beef curry with wild betel leaves, served with rice noodles",
+      "ja": "チャプルーの葉を入れた牛肉カレーを米麺と食べる料理"
+    },
+    "nameJa": "カンヌ バイ チャプル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://thai.tourismthailand.org/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "phuket",
+    "nameKo": "팟 팍 미앙",
+    "nameEn": "Phat Phak Miang",
+    "reason": "멜린조 잎을 당면·새우 페이스트와 볶은 푸껫 향토 요리",
+    "reasonEn": "Stir-fried melinjo leaves",
+    "desc": {
+      "ko": "멜린조 잎을 당면·새우 페이스트와 볶은 푸껫 향토 요리",
+      "en": "Melinjo leaves stir-fried with glass noodles and shrimp paste",
+      "ja": "メリンジョの葉を春雨とエビ味噌で炒めた郷土料理"
+    },
+    "nameJa": "パットパックミアン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광청·정부 공식 안내",
+    "recommendUrl": "https://thai.tourismthailand.org/",
+    "note": "GPT 수집"
+  }
+]

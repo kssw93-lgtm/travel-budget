@@ -1,0 +1,934 @@
+[
+  {
+    "cityId": "daegu",
+    "nameKo": "따로국밥",
+    "nameEn": "Ttaro-gukbap",
+    "reason": "밥과 매콤한 소고기 국을 따로 내는 대구식 국밥",
+    "reasonEn": "Daegu beef soup",
+    "desc": {
+      "ko": "밥과 매콤한 소고기 국을 따로 내는 대구식 국밥",
+      "en": "Spicy beef soup served with rice on the side",
+      "ja": "ご飯と辛い牛肉スープを別々に出す大邱式クッパ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Ttaro_gukbap_2.JPG/960px-Ttaro_gukbap_2.JPG",
+      "author": "hyolee2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ttaro_gukbap_2.JPG"
+    },
+    "nameJa": "別にクッパ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://korean.visitkorea.or.kr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "daegu",
+    "nameKo": "막창구이",
+    "nameEn": "Grilled Makchang",
+    "reason": "소 막창을 숯불에 구워 된장 소스에 찍어 먹는 대구 명물",
+    "reasonEn": "Grilled beef tripe",
+    "desc": {
+      "ko": "소 막창을 숯불에 구워 된장 소스에 찍어 먹는 대구 명물",
+      "en": "Charcoal-grilled beef intestines with soybean dipping sauce",
+      "ja": "牛の第4胃を炭火で焼き味噌だれで食べる大邱名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Makchang.jpg/960px-Makchang.jpg",
+      "author": "채지형",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Makchang.jpg"
+    },
+    "nameJa": "幕屋焼き",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://korean.visitkorea.or.kr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "daegu",
+    "nameKo": "동인동 찜갈비",
+    "nameEn": "Dongin-dong Jjimgalbi",
+    "reason": "마늘·고춧가루로 매콤하게 찐 대구식 소갈비찜",
+    "reasonEn": "Spicy braised ribs",
+    "desc": {
+      "ko": "마늘·고춧가루로 매콤하게 찐 대구식 소갈비찜",
+      "en": "Spicy braised beef short ribs with garlic and chili",
+      "ja": "にんにくと唐辛子で辛く蒸した大邱式カルビ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/4%EB%AF%B8-%EB%8F%99%EC%9D%B8%EB%8F%99%EC%B0%9C%EA%B0%88%EB%B9%84.jpg/960px-4%EB%AF%B8-%EB%8F%99%EC%9D%B8%EB%8F%99%EC%B0%9C%EA%B0%88%EB%B9%84.jpg",
+      "author": "대구광역시",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:4미-동인동찜갈비.jpg"
+    },
+    "nameJa": "東仁洞蒸しカルビ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://korean.visitkorea.or.kr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "daegu",
+    "nameKo": "납작만두",
+    "nameEn": "Napjak-mandu",
+    "reason": "얇게 부친 납작한 만두에 양념을 얹어 먹는 대구 간식",
+    "reasonEn": "Flat dumplings",
+    "desc": {
+      "ko": "얇게 부친 납작한 만두에 양념을 얹어 먹는 대구 간식",
+      "en": "Thin flat dumplings pan-fried and topped with seasoning",
+      "ja": "薄く平たく焼いた餃子にたれをかけて食べる大邱のおやつ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Napjak_mandu_at_Miseongdang_Napjak_Mandu.jpg/960px-Napjak_mandu_at_Miseongdang_Napjak_Mandu.jpg",
+      "author": "Arumdaum",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Napjak_mandu_at_Miseongdang_Napjak_Mandu.jpg"
+    },
+    "nameJa": "納豆餃子",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://korean.visitkorea.or.kr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "gangneung",
+    "nameKo": "초당 순두부",
+    "nameEn": "Chodang Sundubu",
+    "reason": "바닷물 간수로 굳힌 부드러운 초당두부를 순두부로 끓인 강릉 명물",
+    "reasonEn": "Gangneung's famous soft tofu",
+    "desc": {
+      "ko": "바닷물 간수로 굳힌 부드러운 초당두부를 순두부로 끓인 강릉 명물",
+      "en": "Soft tofu made with seawater brine in Chodang village, Gangneung's best-known dish",
+      "ja": "海水をにがりに使った草堂豆腐を使う江陵名物のおぼろ豆腐"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Jjamppong_Sundubu_20220502_001.jpg/960px-Jjamppong_Sundubu_20220502_001.jpg",
+      "author": "Mobius6",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Jjamppong_Sundubu_20220502_001.jpg"
+    },
+    "nameJa": "1秒あたりの純豆腐",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "한국관광공사 VISITKOREA",
+    "recommendUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=219&vcontsId=1591437",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "gangneung",
+    "nameKo": "감자옹심이",
+    "nameEn": "Gamja Ongsimi",
+    "reason": "감자를 갈아 빚은 쫄깃한 새알을 맑은 국물에 끓인 강원도 향토 음식",
+    "reasonEn": "A hearty Gangwon potato dish",
+    "desc": {
+      "ko": "감자를 갈아 빚은 쫄깃한 새알을 맑은 국물에 끓인 강원도 향토 음식",
+      "en": "Chewy grated-potato dumplings in clear broth, a Gangwon-do classic",
+      "ja": "すりおろしたじゃがいもの団子を澄んだスープで煮た江原道の郷土料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Kalguksu_with_Gamja-Ongsimi_20220430_001.jpg/960px-Kalguksu_with_Gamja-Ongsimi_20220430_001.jpg",
+      "author": "Mobius6",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kalguksu_with_Gamja-Ongsimi_20220430_001.jpg"
+    },
+    "nameJa": "じゃがいも",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "한국관광공사 VISITKOREA",
+    "recommendUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=219&vcontsId=1591437",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "gangneung",
+    "nameKo": "커피거리 커피",
+    "nameEn": "Anmok Coffee Street Coffee",
+    "reason": "바다를 보며 마시는 강릉 안목해변 커피거리의 핸드드립 커피",
+    "reasonEn": "Korea's coffee city by the sea",
+    "desc": {
+      "ko": "바다를 보며 마시는 강릉 안목해변 커피거리의 핸드드립 커피",
+      "en": "Hand-drip coffee by the sea on Anmok Beach Coffee Street",
+      "ja": "海を眺めながら飲む江陵・安木海辺コーヒー通りのハンドドリップコーヒー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Gangneung_coffee_street.jpg/960px-Gangneung_coffee_street.jpg",
+      "author": "Altostratus",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gangneung_coffee_street.jpg"
+    },
+    "nameJa": "コーヒーストリートコーヒー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "한국관광공사 VISITKOREA",
+    "recommendUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=66485",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "gyeongju",
+    "nameKo": "교리김밥",
+    "nameEn": "Gyori Gimbap",
+    "reason": "달걀지단을 듬뿍 넣어 두툼하게 만 경주 교촌마을 명물 김밥",
+    "reasonEn": "Gyeongju's famous egg gimbap",
+    "desc": {
+      "ko": "달걀지단을 듬뿍 넣어 두툼하게 만 경주 교촌마을 명물 김밥",
+      "en": "Thick gimbap packed with shredded egg, a Gyochon Village specialty",
+      "ja": "錦糸卵をたっぷり巻いた慶州・校村村名物のキンパ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Gyori_Gimbap_Gyeongju.jpg/960px-Gyori_Gimbap_Gyeongju.jpg",
+      "author": "Fred Cherrygarden",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gyori_Gimbap_Gyeongju.jpg"
+    },
+    "nameJa": "教義キンバップ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "경주문화관광(경주시)",
+    "recommendUrl": "https://www.gyeongju.go.kr/tour/page.do?cmd=2&con_uid=1717&listType=list&mnu_uid=2501&pageNo=4&sortKwd=name&srchKwd=",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "gyeongju",
+    "nameKo": "황남빵",
+    "nameEn": "Hwangnam-ppang",
+    "reason": "얇은 반죽에 팥소를 가득 채워 구운 경주 대표 빵",
+    "reasonEn": "The classic Gyeongju souvenir bun",
+    "desc": {
+      "ko": "얇은 반죽에 팥소를 가득 채워 구운 경주 대표 빵",
+      "en": "Thin-crusted bun filled with sweet red bean paste, Gyeongju's signature treat",
+      "ja": "薄い生地にあんこをたっぷり詰めて焼いた慶州名物のパン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Hwangnam_bread_%28cropped%29.JPG/960px-Hwangnam_bread_%28cropped%29.JPG",
+      "author": "ProjectManhattan",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hwangnam_bread_(cropped).JPG"
+    },
+    "nameJa": "黄南パン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "VISIT GYEONGJU (경주 관광 공식 사이트)",
+    "recommendUrl": "https://visitgyeongju.or.kr/kr/tema/view/535f414907010a450b420143425145404f",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "incheon",
+    "nameKo": "짜장면",
+    "nameEn": "Jajangmyeon",
+    "reason": "인천 차이나타운에서 시작된 춘장 소스 비빔면",
+    "reasonEn": "Jajangmyeon from Chinatown",
+    "desc": {
+      "ko": "인천 차이나타운에서 시작된 춘장 소스 비빔면",
+      "en": "Black bean sauce noodles that began in Incheon Chinatown",
+      "ja": "仁川チャイナタウン発祥のジャージャー麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Jajangmyeon.jpg/960px-Jajangmyeon.jpg",
+      "author": "국립국어원",
+      "license": "CC BY-SA 2.0 KR",
+      "page": "https://commons.wikimedia.org/wiki/File:Jajangmyeon.jpg"
+    },
+    "nameJa": "ジャックシーン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "인천투어 (인천관광공사)",
+    "recommendUrl": "https://itour.incheon.go.kr/thmtour/rcmdtour/detail.do?cotId=ITA21122411073034700",
+    "note": "Claude 초안(2026-10-14)"
+  },
+  {
+    "cityId": "incheon",
+    "nameKo": "쫄면",
+    "nameEn": "Jjolmyeon",
+    "reason": "인천에서 처음 만들어진 쫄깃한 면을 매콤새콤하게 비빈 국수",
+    "reasonEn": "Chewy spicy noodles",
+    "desc": {
+      "ko": "인천에서 처음 만들어진 쫄깃한 면을 매콤새콤하게 비빈 국수",
+      "en": "Chewy noodles in a sweet-spicy sauce, first made in Incheon",
+      "ja": "仁川生まれの弾力ある麺を甘辛く和えた麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Jjolmyeon.jpg/960px-Jjolmyeon.jpg",
+      "author": "국립국어원",
+      "license": "CC BY-SA 2.0 KR",
+      "page": "https://commons.wikimedia.org/wiki/File:Jjolmyeon.jpg"
+    },
+    "nameJa": "ちょっと",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "인천투어 (인천관광공사)",
+    "recommendUrl": "https://itour.incheon.go.kr/thmtour/rcmdtour/detail.do?cotId=ITA21122411073034700",
+    "note": "Claude 초안(2026-10-14)"
+  },
+  {
+    "cityId": "incheon",
+    "nameKo": "닭강정",
+    "nameEn": "Dakgangjeong",
+    "reason": "바삭하게 튀긴 닭에 달콤매콤한 양념을 입힌 신포시장 명물",
+    "reasonEn": "Sweet-spicy fried chicken",
+    "desc": {
+      "ko": "바삭하게 튀긴 닭에 달콤매콤한 양념을 입힌 신포시장 명물",
+      "en": "Crispy fried chicken glazed in sweet-spicy sauce, a Sinpo Market favorite",
+      "ja": "甘辛いタレを絡めたカリカリの揚げ鶏、新浦市場の名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Dak-gangjeong_4.jpg/960px-Dak-gangjeong_4.jpg",
+      "author": "Hyeon-Jeong Suk",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Dak-gangjeong_4.jpg"
+    },
+    "nameJa": "チキンカンジョン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "인천광역시 보도자료",
+    "recommendUrl": "https://press.incheon.go.kr/citynet/jsp/sap/SAPNewsBizProcess.do?command=searchDetailSvp&flag=&matOfYmd=20190917&matSno=6&sido=&viFlag=in",
+    "note": "Claude 초안(2026-10-14)"
+  },
+  {
+    "cityId": "jeonju",
+    "nameKo": "전주비빔밥",
+    "nameEn": "Jeonju Bibimbap",
+    "reason": "고슬고슬한 밥에 나물·육회·고추장을 올려 비벼 먹는 전주 대표 음식",
+    "reasonEn": "Korea's most famous bibimbap",
+    "desc": {
+      "ko": "고슬고슬한 밥에 나물·육회·고추장을 올려 비벼 먹는 전주 대표 음식",
+      "en": "Rice with seasoned vegetables, beef and gochujang, Jeonju's signature dish",
+      "ja": "ご飯にナムルやユッケ、コチュジャンをのせて混ぜる全州名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Bibimbap_in_Jeonju.jpg/960px-Bibimbap_in_Jeonju.jpg",
+      "author": "Douglas Paul Perkins",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_in_Jeonju.jpg"
+    },
+    "nameJa": "全州ビビンバ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "전주시 관광 공식 사이트",
+    "recommendUrl": "https://tour.jeonju.go.kr/eng/board/view.jeonju?boardId=BBS_0000025&dataSid=16441&menuCd=DOM_000000209001000000&paging=ok&startPage=1",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "jeonju",
+    "nameKo": "콩나물국밥",
+    "nameEn": "Kongnamul Gukbap",
+    "reason": "콩나물을 듬뿍 넣은 시원한 국물에 밥을 말아 먹는 전주식 해장국",
+    "reasonEn": "The Jeonju breakfast soup",
+    "desc": {
+      "ko": "콩나물을 듬뿍 넣은 시원한 국물에 밥을 말아 먹는 전주식 해장국",
+      "en": "Rice in clear bean-sprout soup, Jeonju's classic morning meal",
+      "ja": "もやしたっぷりのさっぱりスープにご飯を入れた全州式クッパ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Kongnamul_gukbap_20230408_002.jpg/960px-Kongnamul_gukbap_20230408_002.jpg",
+      "author": "Mobius6",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kongnamul_gukbap_20230408_002.jpg"
+    },
+    "nameJa": "もやしクッパ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "전주시 관광 공식 사이트",
+    "recommendUrl": "https://tour.jeonju.go.kr/eng/board/view.jeonju?boardId=BBS_0000025&dataSid=16441&menuCd=DOM_000000209001000000&paging=ok&startPage=1",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "jeonju",
+    "nameKo": "초코파이·길거리 간식",
+    "nameEn": "Jeonju Choco Pie",
+    "reason": "한옥마을에서 파는 수제 초코파이 등 길거리 간식",
+    "reasonEn": "Hanok Village street snacks",
+    "desc": {
+      "ko": "한옥마을에서 파는 수제 초코파이 등 길거리 간식",
+      "en": "Handmade choco pies and street snacks in Jeonju Hanok Village",
+      "ja": "全州韓屋村で売られる手作りチョコパイなどの食べ歩きおやつ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Korean_Chocopie.jpg/960px-Korean_Chocopie.jpg",
+      "author": "ProjectManhattan",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_Chocopie.jpg"
+    },
+    "nameJa": "チョコパイ・ストリートスナック",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "전주시 관광 공식 사이트",
+    "recommendUrl": "https://tour.jeonju.go.kr/eng/board/view.jeonju?boardId=BBS_0000025&dataSid=16441&menuCd=DOM_000000209001000000&paging=ok&startPage=1",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "seoul",
+    "nameKo": "설렁탕",
+    "nameEn": "Seolleongtang",
+    "reason": "사골을 오랜 시간 푹 고아 뽀얗고 깊은 국물에 밥과 소면을 말아 먹는 서울의 대표적인 전통 뚝배기 음식이다.",
+    "reasonEn": "A Seoul classic: milky, deep ox-bone broth simmered for hours, eaten with rice and thin noodles.",
+    "desc": {
+      "ko": "소뼈와 고기를 오래 고아 낸 뽀얀 국물에 밥을 말아 먹는 국밥",
+      "en": "Milky beef bone soup simmered for hours, eaten with rice",
+      "ja": "牛骨と肉を長時間煮込んだ白濁スープにご飯を入れて食べる料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Seolleongtang.jpg/960px-Seolleongtang.jpg",
+      "author": "이동원",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seolleongtang.jpg"
+    },
+    "nameJa": "ソルロンタン（牛骨スープ）",
+    "nameJaSourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=178348",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "한국관광공사 대한민국 구석구석",
+    "recommendUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=befc472b-f62c-4ea9-a0e7-a77863f4326d",
+    "note": ""
+  },
+  {
+    "cityId": "seoul",
+    "nameKo": "서울식 추탕",
+    "nameEn": "Seoul-style Chueotang",
+    "reason": "소고기 육수에 미꾸라지와 두부 등을 푸짐하게 넣어 끓여내는 서울 전통 방식의 얼큰한 보양식이다.",
+    "reasonEn": "Traditional Seoul-style spicy stew of loach, tofu and vegetables in beef broth, valued as a restorative dish.",
+    "desc": {
+      "ko": "미꾸라지를 통째로 넣어 얼큰하게 끓인 서울식 추어탕",
+      "en": "Seoul-style spicy loach soup with the fish left whole",
+      "ja": "ドジョウを丸ごと入れてピリ辛に煮込んだソウル式のスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Chueotang.JPG/960px-Chueotang.JPG",
+      "author": "Dalgial",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chueotang.JPG"
+    },
+    "nameJa": "チュオタン（どじょうスープ）",
+    "nameJaSourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=178405",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "한국관광공사 대한민국 구석구석",
+    "recommendUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=ead7865b-4325-4840-ad7d-8530c549b88f",
+    "note": ""
+  },
+  {
+    "cityId": "seoul",
+    "nameKo": "녹두빈대떡",
+    "nameEn": "Mung Bean Pancake",
+    "reason": "녹두를 곱게 갈아 돼지고기와 채소를 곁들여 기름에 바삭하고 고소하게 부쳐낸 전통시장 명물 부침개이다.",
+    "reasonEn": "Ground mung bean batter with pork and vegetables, pan-fried until crisp — a traditional market favourite.",
+    "desc": {
+      "ko": "녹두를 갈아 돼지고기·숙주를 넣고 기름에 바삭하게 부친 전",
+      "en": "Ground mung bean pancake with pork and bean sprouts, fried crisp",
+      "ja": "緑豆をすりつぶし、豚肉ともやしを入れてカリッと焼いたチヂミ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Korean_pancake-Bindaetteok-04.jpg/960px-Korean_pancake-Bindaetteok-04.jpg",
+      "author": "Tales of an LA Addict (Abby)",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_pancake-Bindaetteok-04.jpg"
+    },
+    "nameJa": "ピンデトク",
+    "nameJaSourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=189704",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "한국관광공사 대한민국 구석구석",
+    "recommendUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=aeaa8f41-62c8-4c20-9854-a9193721ea93",
+    "note": ""
+  },
+  {
+    "cityId": "seoul",
+    "nameKo": "신당동 즉석떡볶이",
+    "nameEn": "Sindang-dong Tteokbokki",
+    "reason": "춘장과 고추장 양념 베이스에 라면·쫄면·어묵 등 다양한 사리를 즉석에서 보글보글 끓여 먹는 소울푸드이다.",
+    "reasonEn": "Rice cakes cooked at the table in a sweet-spicy sauce with ramen, noodles and fish cake — Seoul comfort food.",
+    "desc": {
+      "ko": "떡·어묵·라면을 고추장 양념에 즉석에서 끓여 먹는 떡볶이 전골",
+      "en": "Rice cakes, fish cakes and noodles cooked at the table in spicy gochujang sauce",
+      "ja": "餅・おでん・ラーメンをコチュジャンのたれでその場で煮て食べるトッポッキ鍋"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Korean.snacks-Tteokbokki-08.jpg/960px-Korean.snacks-Tteokbokki-08.jpg",
+      "author": "jetalone",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean.snacks-Tteokbokki-08.jpg"
+    },
+    "nameJa": "新堂洞トッポッキ",
+    "nameJaSourceUrl": "https://japanese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=79010",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "서울관광재단 비짓서울",
+    "recommendUrl": "https://korean.visitseoul.net/",
+    "note": ""
+  },
+  {
+    "cityId": "busan",
+    "nameKo": "돼지국밥",
+    "nameEn": "Dwaeji Gukbap",
+    "reason": "진하게 우려낸 돼지 사골 육수에 야들야들한 돼지고기와 부추무침을 곁들여 든든하게 즐기는 부산 1위 향토음식이다.",
+    "reasonEn": "Busan's best-known local dish: rich pork-bone soup with tender pork, served with seasoned chives.",
+    "desc": {
+      "ko": "돼지 뼈 육수에 수육과 밥을 말아 부추·새우젓으로 간해 먹는 부산 국밥",
+      "en": "Busan pork-bone soup with sliced pork and rice, seasoned with chives and salted shrimp",
+      "ja": "豚骨スープに豚肉とご飯を入れ、ニラとアミの塩辛で味を調える釜山のクッパ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5.jpg/960px-%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5.jpg",
+      "author": "Leefect",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5.jpg"
+    },
+    "nameJa": "テジグッパプ（豚肉クッパ）",
+    "nameJaSourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593857",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "PUS-FD-764",
+      "PUS-FD-765"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "비짓부산(부산관광공사)",
+    "recommendUrl": "https://www.visitbusan.net/index.do?menuCd=DOM_000000202003001000&uc_seq=1005&lang_cd=ko",
+    "note": ""
+  },
+  {
+    "cityId": "busan",
+    "nameKo": "밀면",
+    "nameEn": "Milmyeon",
+    "reason": "한국전쟁 피란 시절 구호물자인 밀가루로 냉면을 재현해 탄생한 살얼음 동동 뜬 새콤달콤한 부산 고유의 국수이다.",
+    "reasonEn": "Busan's own cold wheat noodles in an icy sweet-and-sour broth, born from wartime flour rations.",
+    "desc": {
+      "ko": "밀가루를 섞은 쫄깃한 면을 차가운 육수나 매운 양념에 먹는 부산식 냉면",
+      "en": "Busan cold noodles made with wheat flour, in chilled broth or spicy sauce",
+      "ja": "小麦粉を混ぜたもちもちの麺を冷たいスープや辛いたれで食べる釜山式冷麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Busan_Milmyeon_20200522_001.jpg/960px-Busan_Milmyeon_20200522_001.jpg",
+      "author": "Mobius6",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Busan_Milmyeon_20200522_001.jpg"
+    },
+    "nameJa": "プサンミルミョン（釜山ミル麺）",
+    "nameJaSourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=178843",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "한국관광공사 대한민국 구석구석",
+    "recommendUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=08f2354e-c8be-430d-9719-be4259272db2",
+    "note": ""
+  },
+  {
+    "cityId": "busan",
+    "nameKo": "씨앗호떡",
+    "nameEn": "Ssiat Hotteok",
+    "reason": "쫄깃하고 달콤한 흑설탕 호떡 사이에 해바라기씨와 땅콩 등 고소한 견과류를 듬뿍 채워 넣은 대표 길거리 간식이다.",
+    "reasonEn": "Chewy brown-sugar pancake stuffed with sunflower seeds and peanuts — Busan's signature street snack.",
+    "desc": {
+      "ko": "튀기듯 구운 호떡을 갈라 해바라기씨·견과류를 듬뿍 넣은 부산 길거리 간식",
+      "en": "Fried sweet pancake split open and filled with sunflower seeds and nuts",
+      "ja": "揚げ焼きしたホットクに切れ目を入れ、ひまわりの種やナッツを詰めた屋台のおやつ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/%EC%94%A8%EC%95%97%ED%98%B8%EB%96%A1.jpg/960px-%EC%94%A8%EC%95%97%ED%98%B8%EB%96%A1.jpg",
+      "author": "Tmannya",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%EC%94%A8%EC%95%97%ED%98%B8%EB%96%A1.jpg"
+    },
+    "nameJa": "シアッホットク",
+    "nameJaSourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593310",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "PUS-SN-776"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "비짓부산(부산관광공사)",
+    "recommendUrl": "https://www.visitbusan.net/index.do?menuCd=DOM_000000202003001000&uc_seq=1005&lang_cd=ko",
+    "note": ""
+  },
+  {
+    "cityId": "busan",
+    "nameKo": "부산어묵",
+    "nameEn": "Busan Fish Cake",
+    "reason": "신선한 생선살 함량이 높아 탱글탱글하고 쫄깃한 식감을 자랑하는 부산을 대표하는 특산 명물이다.",
+    "reasonEn": "Springy, chewy fish cake with a high fish content — a famous Busan specialty.",
+    "desc": {
+      "ko": "생선살로 만든 어묵. 꼬치나 따끈한 국물로 먹는다",
+      "en": "Fish cakes made from minced fish, eaten on skewers or in hot broth",
+      "ja": "魚のすり身で作ったおでん。串や温かいスープで食べる"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Busan-eomuk.jpg/960px-Busan-eomuk.jpg",
+      "author": "Ryan Bodenstein",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Busan-eomuk.jpg"
+    },
+    "nameJa": "釜山おでん",
+    "nameJaSourceUrl": "https://japanese.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=349125",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "PUS-SN-779"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "한국관광공사 대한민국 구석구석",
+    "recommendUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=08f2354e-c8be-430d-9719-be4259272db2",
+    "note": ""
+  },
+  {
+    "cityId": "jeju",
+    "nameKo": "고기국수",
+    "nameEn": "Gogi Guksu",
+    "reason": "돼지 뼈를 진하게 고아낸 뽀얀 육수에 두툼한 돔베고기 수육과 중면을 얹어내는 제주 잔칫날 전통 국수이다.",
+    "reasonEn": "Jeju's festive noodle soup: thick pork-bone broth topped with slices of boiled pork.",
+    "desc": {
+      "ko": "돼지 뼈 육수에 중면을 말고 두툼한 돼지고기 수육을 올린 제주 국수",
+      "en": "Jeju noodles in pork-bone broth topped with thick slices of boiled pork",
+      "ja": "豚骨スープに中麺を入れ、厚切りのゆで豚をのせた済州の麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Gogi-guksu_2024.jpg/960px-Gogi-guksu_2024.jpg",
+      "author": "Seefooddiet",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gogi-guksu_2024.jpg"
+    },
+    "nameJa": "コギククス（肉にゅうめん）",
+    "nameJaSourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140929",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "비짓제주(제주관광공사)",
+    "recommendUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000013389",
+    "note": ""
+  },
+  {
+    "cityId": "jeju",
+    "nameKo": "옥돔구이",
+    "nameEn": "Grilled Tilefish",
+    "reason": "담백하고 기름진 제주 특산 옥돔을 해풍에 꾸덕하게 말려 노릇하게 구워낸 왕실 진상 명품 요리이다.",
+    "reasonEn": "Jeju tilefish, sea-air dried and grilled golden — once offered to the royal court.",
+    "desc": {
+      "ko": "꾸덕하게 말린 제주 옥돔을 노릇하게 구운 생선구이",
+      "en": "Semi-dried Jeju tilefish grilled until golden",
+      "ja": "半干しにした済州のアカアマダイをこんがり焼いた焼き魚"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Korean_cuisine-Jeju_Island-Okdom_gui-Grilled_Tilefish-01.jpg/960px-Korean_cuisine-Jeju_Island-Okdom_gui-Grilled_Tilefish-01.jpg",
+      "author": "아침꿀물",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Jeju_Island-Okdom_gui-Grilled_Tilefish-01.jpg"
+    },
+    "nameJa": "オクトムグイ（アマダイ焼き）",
+    "nameJaSourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=607&vcontsId=222180",
+    "budgetBand": "중~고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "비짓제주(제주관광공사)",
+    "recommendUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000013389",
+    "note": ""
+  },
+  {
+    "cityId": "jeju",
+    "nameKo": "갈치국",
+    "nameEn": "Galchi-guk",
+    "reason": "싱싱한 제주 은갈치와 달큰한 늙은 호박 및 청양고추를 넣어 비리지 않고 칼칼하고 시원하게 끓여낸 7대 향토음식이다.",
+    "reasonEn": "Clear, spicy-fresh soup of Jeju hairtail with pumpkin and green chilli, one of the island's seven local dishes.",
+    "desc": {
+      "ko": "싱싱한 갈치를 호박·배추와 함께 맑게 끓인 제주 국",
+      "en": "Clear Jeju soup of fresh hairtail fish with squash and cabbage",
+      "ja": "新鮮なタチウオをかぼちゃや白菜とあっさり煮た済州のスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Korean_cutlass_fish_soup-Galchiguk-01.jpg/960px-Korean_cutlass_fish_soup-Galchiguk-01.jpg",
+      "author": "SEEMS to be",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_cutlass_fish_soup-Galchiguk-01.jpg"
+    },
+    "nameJa": "カルチグク（太刀魚スープ）",
+    "nameJaSourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=607&vcontsId=222180",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "비짓제주(제주관광공사)",
+    "recommendUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000013389",
+    "note": ""
+  },
+  {
+    "cityId": "jeju",
+    "nameKo": "빙떡",
+    "nameEn": "Bingtteok",
+    "reason": "메밀가루 반죽 전병에 삼삼하게 양념한 무채를 소로 넣고 돌돌 말아 담백하고 시원한 맛으로 먹는 전통 별미이다.",
+    "reasonEn": "Thin buckwheat crepe rolled around lightly seasoned radish — a mild, refreshing Jeju specialty.",
+    "desc": {
+      "ko": "메밀 반죽을 얇게 부쳐 양념한 무채를 넣고 말아 낸 제주 전통 떡",
+      "en": "Thin buckwheat crepe rolled around seasoned radish",
+      "ja": "そば粉の生地を薄く焼き、味付けした大根の千切りを巻いた済州の伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Korean_cuisine-Jeju_Island-Bingtteok-01.jpg/960px-Korean_cuisine-Jeju_Island-Bingtteok-01.jpg",
+      "author": "Tong-Seob Kim",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Jeju_Island-Bingtteok-01.jpg"
+    },
+    "nameJa": "ピントク（千切り蒸し大根のそば粉の薄皮巻き）",
+    "nameJaSourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=179858",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "비짓제주(제주관광공사)",
+    "recommendUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000013389",
+    "note": ""
+  },
+  {
+    "cityId": "sokcho",
+    "nameKo": "오징어순대",
+    "nameEn": "Ojingeo Sundae",
+    "reason": "오징어 몸통에 당면·채소·두부를 채워 쪄 낸 속초 향토 음식",
+    "reasonEn": "Stuffed squid",
+    "desc": {
+      "ko": "오징어 몸통에 당면·채소·두부를 채워 쪄 낸 속초 향토 음식",
+      "en": "Squid stuffed with glass noodles, vegetables and tofu, then steamed",
+      "ja": "イカの胴に春雨・野菜・豆腐を詰めて蒸した束草の郷土料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Ojingeo_Sundae.jpg/960px-Ojingeo_Sundae.jpg",
+      "author": "BBA97",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ojingeo_Sundae.jpg"
+    },
+    "nameJa": "イカの順番",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://korean.visitkorea.or.kr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "sokcho",
+    "nameKo": "아바이순대",
+    "nameEn": "Abai Sundae",
+    "reason": "실향민 음식문화가 이어진 아바이마을의 순대",
+    "reasonEn": "Abai Village sausage",
+    "desc": {
+      "ko": "실향민 음식문화가 이어진 아바이마을의 순대",
+      "en": "Sausage from Abai Village, carried on by North Korean refugees",
+      "ja": "失郷民の食文化が受け継がれたアバイ村のスンデ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Abai-sundae.jpg/960px-Abai-sundae.jpg",
+      "author": "lazy fri13th",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Abai-sundae.jpg"
+    },
+    "nameJa": "アバイスンデ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://korean.visitkorea.or.kr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "sokcho",
+    "nameKo": "가자미식해",
+    "nameEn": "Gajami Sikhae",
+    "reason": "가자미를 조밥·고춧가루와 삭힌 함경도식 젓갈",
+    "reasonEn": "Fermented flounder",
+    "desc": {
+      "ko": "가자미를 조밥·고춧가루와 삭힌 함경도식 젓갈",
+      "en": "Flounder fermented with millet and chili, a Hamgyeong-style dish",
+      "ja": "カレイを粟飯と唐辛子で発酵させた咸鏡道式の塩辛"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Gajamisikhae_%28fermented_righteye_flounders%29.jpg/960px-Gajamisikhae_%28fermented_righteye_flounders%29.jpg",
+      "author": "kyungeun",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gajamisikhae_(fermented_righteye_flounders).jpg"
+    },
+    "nameJa": "風味",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://korean.visitkorea.or.kr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "sokcho",
+    "nameKo": "명태회무침",
+    "nameEn": "Pollock Hoe Muchim",
+    "reason": "명태를 매콤새콤하게 무친 북녘식 회무침",
+    "reasonEn": "Spicy pollock salad",
+    "desc": {
+      "ko": "명태를 매콤새콤하게 무친 북녘식 회무침",
+      "en": "Spicy and tangy seasoned raw pollock",
+      "ja": "スケトウダラを甘辛酸っぱく和えた料理"
+    },
+    "nameJa": "明太会無針",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://korean.visitkorea.or.kr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "tongyeong",
+    "nameKo": "충무김밥",
+    "nameEn": "Chungmu Gimbap",
+    "reason": "맨밥 김밥에 오징어무침·석박지를 곁들인 통영 대표 음식",
+    "reasonEn": "Tongyeong rice rolls",
+    "desc": {
+      "ko": "맨밥 김밥에 오징어무침·석박지를 곁들인 통영 대표 음식",
+      "en": "Plain rice rolls served with spicy squid and radish kimchi",
+      "ja": "具なしの海苔巻きにイカの和え物とカクテギを添えた統営名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Chungmu_gimbab.jpg/960px-Chungmu_gimbab.jpg",
+      "author": "Tmannya",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chungmu_gimbab.jpg"
+    },
+    "nameJa": "忠武キムバプ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://korean.visitkorea.or.kr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "tongyeong",
+    "nameKo": "꿀빵",
+    "nameEn": "Kkulppang",
+    "reason": "팥소를 넣어 튀긴 뒤 꿀물을 입힌 통영 주전부리",
+    "reasonEn": "Honey-glazed bun",
+    "desc": {
+      "ko": "팥소를 넣어 튀긴 뒤 꿀물을 입힌 통영 주전부리",
+      "en": "Fried bean-paste bun glazed with honey syrup",
+      "ja": "あんを包んで揚げ、蜜をからめた統営のおやつ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Tongyeong-kkulppang_3.jpg/960px-Tongyeong-kkulppang_3.jpg",
+      "author": "쬬미뉘",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tongyeong-kkulppang_3.jpg"
+    },
+    "nameJa": "蜂蜜",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://korean.visitkorea.or.kr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "tongyeong",
+    "nameKo": "빼떼기죽",
+    "nameEn": "Ppaettegi-juk",
+    "reason": "말린 고구마로 쑨 달콤한 통영 전통 죽",
+    "reasonEn": "Sweet potato porridge",
+    "desc": {
+      "ko": "말린 고구마로 쑨 달콤한 통영 전통 죽",
+      "en": "Sweet porridge made from dried sweet potato",
+      "ja": "干しさつまいもで作る甘いお粥"
+    },
+    "nameJa": "ぬいぐるみ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://korean.visitkorea.or.kr/",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "yeosu",
+    "nameKo": "게장 백반",
+    "nameEn": "Gejang Baekban",
+    "reason": "간장·양념에 재운 게장을 반찬 가득한 백반과 먹는 여수 대표 밥상",
+    "reasonEn": "Yeosu's famous crab meal",
+    "desc": {
+      "ko": "간장·양념에 재운 게장을 반찬 가득한 백반과 먹는 여수 대표 밥상",
+      "en": "Soy- or spicy-marinated raw crab with rice and side dishes, Yeosu's signature meal",
+      "ja": "醤油や薬味だれに漬けたワタリガニをご飯と食べる麗水の定食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Rotary_Korean_Traditional_Set_Menu.jpg/960px-Rotary_Korean_Traditional_Set_Menu.jpg",
+      "author": "Ina Woo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rotary_Korean_Traditional_Set_Menu.jpg"
+    },
+    "nameJa": "ケジャン定食",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Yeosu City Tourism — Yeosu 10 Tastes",
+    "recommendUrl": "https://www.yeosu.go.kr/tour/lodge_food/10tastes/gejang",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "yeosu",
+    "nameKo": "갓김치",
+    "nameEn": "Gat Kimchi",
+    "reason": "여수 돌산 갓으로 담가 알싸한 맛이 나는 김치",
+    "reasonEn": "A peppery local kimchi",
+    "desc": {
+      "ko": "여수 돌산 갓으로 담가 알싸한 맛이 나는 김치",
+      "en": "Pungent mustard-leaf kimchi made with Dolsan greens",
+      "ja": "麗水・突山産からし菜で漬けたピリッとしたキムチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Gat-gimchi.jpg/960px-Gat-gimchi.jpg",
+      "author": "kimsco",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gat-gimchi.jpg"
+    },
+    "nameJa": "新鮮なキムチ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Yeosu City Tourism — Yeosu 10 Tastes",
+    "recommendUrl": "https://www.yeosu.go.kr/tour/lodge_food/10tastes/dolsan_gatkimchi",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "yeosu",
+    "nameKo": "서대회",
+    "nameEn": "Seodae-hoe",
+    "reason": "서대 생선회를 새콤달콤한 초무침으로 버무린 여수 향토 음식",
+    "reasonEn": "A tangy local seafood salad",
+    "desc": {
+      "ko": "서대 생선회를 새콤달콤한 초무침으로 버무린 여수 향토 음식",
+      "en": "Sole sashimi tossed in sweet-sour chili dressing, a Yeosu local dish",
+      "ja": "シタビラメの刺身を甘酸っぱいたれで和えた麗水の郷土料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Korean_cuisine-_flat_fish_hoe%28sashimi%29_Yeosu_2015-08-13.jpg/960px-Korean_cuisine-_flat_fish_hoe%28sashimi%29_Yeosu_2015-08-13.jpg",
+      "author": "Mar del Este",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-_flat_fish_hoe(sashimi)_Yeosu_2015-08-13.jpg"
+    },
+    "nameJa": "西大会",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Yeosu City Tourism — Yeosu 10 Tastes",
+    "recommendUrl": "https://www.yeosu.go.kr/tour/lodge_food/10tastes/seodaehoe",
+    "note": "Claude 초안(2026-10-11)"
+  }
+]

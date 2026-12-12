@@ -1,0 +1,354 @@
+[
+  {
+    "cityId": "antwerp",
+    "nameKo": "안트베르펜 손 과자",
+    "nameEn": "Antwerpse Handjes",
+    "reason": "안트베르펜 전설에 나오는 손 모양의 초콜릿·비스킷",
+    "reasonEn": "Hand-shaped chocolates or biscuits from Antwerp legend",
+    "desc": {
+      "ko": "안트베르펜 전설에 나오는 손 모양의 초콜릿·비스킷",
+      "en": "Hand-shaped chocolates or biscuits from Antwerp legend",
+      "ja": "アントワープの伝説にちなんだ手の形のチョコレートやビスケット"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Antwerpse_handjes.jpg/960px-Antwerpse_handjes.jpg",
+      "author": "TheGoodEndedHappily",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Antwerpse_handjes.jpg"
+    },
+    "nameJa": "アントウェルペンの手のお菓子",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Antwerpen",
+    "recommendUrl": "https://visit.antwerpen.be/en/regional-products",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "antwerp",
+    "nameKo": "벨기에 감자튀김",
+    "nameEn": "Belgian Fries",
+    "reason": "두 번 튀겨 소스를 곁들이는 벨기에식 감자튀김",
+    "reasonEn": "Twice-fried Belgian fries with a choice of sauces",
+    "desc": {
+      "ko": "두 번 튀겨 소스를 곁들이는 벨기에식 감자튀김",
+      "en": "Twice-fried Belgian fries with a choice of sauces",
+      "ja": "二度揚げしてソースを添えるベルギー風フライドポテト"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Belgian_fries_with_sauce_andalouse_in_Brussels.jpg/960px-Belgian_fries_with_sauce_andalouse_in_Brussels.jpg",
+      "author": "CCPictureHunters WikipediaShare",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Belgian_fries_with_sauce_andalouse_in_Brussels.jpg"
+    },
+    "nameJa": "ベルギーフライドポテト",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Antwerpen",
+    "recommendUrl": "https://visit.antwerpen.be/en/chipshops-in-antwerp",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "antwerp",
+    "nameKo": "볼레케(데 코닝크 맥주)",
+    "nameEn": "Bolleke (De Koninck)",
+    "reason": "둥근 잔에 내는 안트베르펜 대표 맥주",
+    "reasonEn": "Antwerp’s signature amber beer served in a round glass",
+    "desc": {
+      "ko": "둥근 잔에 내는 안트베르펜 대표 맥주",
+      "en": "Antwerp’s signature amber beer served in a round glass",
+      "ja": "丸いグラスで出すアントワープを代表するビール"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/De_Koninck_Bolleke.jpg/960px-De_Koninck_Bolleke.jpg",
+      "author": "Mitsjol",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:De_Koninck_Bolleke.jpg"
+    },
+    "nameJa": "ボレケ（デコニンクビール）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Antwerpen",
+    "recommendUrl": "https://visit.antwerpen.be/en/have-fun-with-belgian-beer",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "bruges",
+    "nameKo": "벨기에 초콜릿",
+    "nameEn": "Belgian chocolate",
+    "reason": "「초콜릿의 도시」로 불릴 만큼 수제 초콜릿 가게가 많은 브뤼헤의 상징",
+    "reasonEn": "Bruges’ emblem — the city is packed with artisan chocolate shops",
+    "desc": {
+      "ko": "「초콜릿의 도시」로 불릴 만큼 수제 초콜릿 가게가 많은 브뤼헤의 상징",
+      "en": "Bruges’ emblem — the city is packed with artisan chocolate shops",
+      "ja": "「チョコレートの街」と呼ばれるほど手作りチョコレート店が多い、ブルージュの象徴"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Belgian_chocolates_assortment.JPG/960px-Belgian_chocolates_assortment.JPG",
+      "author": "BrokenSphere",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Belgian_chocolates_assortment.JPG"
+    },
+    "nameJa": "ベルギーチョコレート",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "visitbruges.be",
+    "recommendUrl": "https://acc.visitbruges.be/nl/tempting-traditional-delicacies-from-bruges",
+    "note": "공식 관광청 안내 기준(Claude 2026-10-17)"
+  },
+  {
+    "cityId": "bruges",
+    "nameKo": "벨기에 와플",
+    "nameEn": "Belgian waffles",
+    "reason": "거리 가게에서 갓 구워 파는 벨기에 대표 간식",
+    "reasonEn": "Belgium’s classic snack, freshly baked at street stalls",
+    "desc": {
+      "ko": "거리 가게에서 갓 구워 파는 벨기에 대표 간식",
+      "en": "Belgium’s classic snack, freshly baked at street stalls",
+      "ja": "街の店で焼きたてを売るベルギー定番のおやつ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Belgian_Waffle_served_at_Brasserie_Resto_Sandwiches%2C_Bruges%2C_Belgium.jpg/960px-Belgian_Waffle_served_at_Brasserie_Resto_Sandwiches%2C_Bruges%2C_Belgium.jpg",
+      "author": "Stck w",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Belgian_Waffle_served_at_Brasserie_Resto_Sandwiches,_Bruges,_Belgium.jpg"
+    },
+    "nameJa": "ベルギーワッフル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "visitbruges.be",
+    "recommendUrl": "https://acc.visitbruges.be/nl/tempting-traditional-delicacies-from-bruges",
+    "note": "공식 관광청 안내 기준(Claude 2026-10-17)"
+  },
+  {
+    "cityId": "bruges",
+    "nameKo": "감자튀김(프리트)",
+    "nameEn": "Belgian fries",
+    "reason": "두 번 튀겨 바삭한 벨기에식 감자튀김으로, 마르크트 광장 노점이 유명합니다",
+    "reasonEn": "Twice-fried Belgian fries; the stalls on the Markt are famous",
+    "desc": {
+      "ko": "두 번 튀겨 바삭한 벨기에식 감자튀김으로, 마르크트 광장 노점이 유명합니다",
+      "en": "Twice-fried Belgian fries; the stalls on the Markt are famous",
+      "ja": "二度揚げでカリッとしたベルギー式フライドポテトで、マルクト広場の屋台が有名"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Belgian_frites_with_andalouse_sauce.jpg/960px-Belgian_frites_with_andalouse_sauce.jpg",
+      "author": "anders pearson",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Belgian_frites_with_andalouse_sauce.jpg"
+    },
+    "nameJa": "フライドポテト（フリート）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "visitbruges.be",
+    "recommendUrl": "https://acc.visitbruges.be/nl/tempting-traditional-delicacies-from-bruges",
+    "note": "공식 관광청 안내 기준(Claude 2026-10-17)"
+  },
+  {
+    "cityId": "bruges",
+    "nameKo": "벨기에 맥주",
+    "nameEn": "Belgian beer",
+    "reason": "시내 양조장에서 만든 맥주를 맛볼 수 있는 맥주의 도시",
+    "reasonEn": "A beer city where you can taste brews made right in town",
+    "desc": {
+      "ko": "시내 양조장에서 만든 맥주를 맛볼 수 있는 맥주의 도시",
+      "en": "A beer city where you can taste brews made right in town",
+      "ja": "街中の醸造所で造られたビールが味わえるビールの街"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Belgian_beer_glass.jpg/960px-Belgian_beer_glass.jpg",
+      "author": "Egien (Arthur Maniet)",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Belgian_beer_glass.jpg"
+    },
+    "nameJa": "ベルギービール",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "visitbruges.be",
+    "recommendUrl": "https://acc.visitbruges.be/nl/tempting-traditional-delicacies-from-bruges",
+    "note": "공식 관광청 안내 기준(Claude 2026-10-17)"
+  },
+  {
+    "cityId": "brussels",
+    "nameKo": "브뤼셀 와플",
+    "nameEn": "Brussels waffles",
+    "reason": "바삭하고 가벼운 직사각형 브뤼셀식 와플",
+    "reasonEn": "Brussels waffle",
+    "desc": {
+      "ko": "바삭하고 가벼운 직사각형 브뤼셀식 와플",
+      "en": "Light, crisp rectangular Brussels waffle",
+      "ja": "軽くてサクサクした長方形のブリュッセルワッフル"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Brusselse_waffel.jpg/960px-Brusselse_waffel.jpg",
+      "author": "Hortensja Bukietowa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Brusselse_waffel.jpg"
+    },
+    "nameJa": "ブリュッセルワッフル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "visit.brussels",
+    "recommendUrl": "https://www.visit.brussels/en/visitors/where-to-eat/brussels-culinary-specialities",
+    "note": "관광청 공식 안내 기준(Claude 크롬 2026-10-15)"
+  },
+  {
+    "cityId": "brussels",
+    "nameKo": "스툼프",
+    "nameEn": "Stoemp",
+    "reason": "으깬 감자에 채소를 섞은 벨기에 가정식",
+    "reasonEn": "Potato and vegetable mash",
+    "desc": {
+      "ko": "으깬 감자에 채소를 섞은 벨기에 가정식",
+      "en": "Mashed potatoes mixed with vegetables",
+      "ja": "野菜を混ぜたマッシュポテト"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Stoemp.001_-_Brugge.jpg/960px-Stoemp.001_-_Brugge.jpg",
+      "author": "Fernando Losada Rodríguez",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Stoemp.001_-_Brugge.jpg"
+    },
+    "nameJa": "スタンプ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "visit.brussels",
+    "recommendUrl": "https://www.visit.brussels/en/visitors/where-to-eat/gastronomie-belge-plaisir-hivernal-",
+    "note": "관광청 공식 안내 기준(Claude 크롬 2026-10-15)"
+  },
+  {
+    "cityId": "brussels",
+    "nameKo": "와테르조이",
+    "nameEn": "Waterzooi",
+    "reason": "크림으로 부드럽게 끓인 닭고기·생선 스튜",
+    "reasonEn": "Creamy stew",
+    "desc": {
+      "ko": "크림으로 부드럽게 끓인 닭고기·생선 스튜",
+      "en": "Creamy chicken or fish stew",
+      "ja": "鶏肉や魚をクリームで煮込んだシチュー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Waterzooi_(543041596).jpg/960px-Waterzooi_(543041596).jpg",
+      "author": "Masaaki Komori",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Waterzooi_(543041596).jpg"
+    },
+    "nameJa": "ワッテルジョイ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "visit.brussels",
+    "recommendUrl": "https://www.visit.brussels/en/visitors/where-to-eat/brussels-culinary-specialities",
+    "note": "관광청 공식 안내 기준(Claude 크롬 2026-10-15)"
+  },
+  {
+    "cityId": "brussels",
+    "nameKo": "카르보나드",
+    "nameEn": "Carbonnade flamande",
+    "reason": "맥주로 푹 끓인 소고기 스튜",
+    "reasonEn": "Beef and beer stew",
+    "desc": {
+      "ko": "맥주로 푹 끓인 소고기 스튜",
+      "en": "Beef stew slow-cooked in beer",
+      "ja": "ビールでじっくり煮込んだ牛肉シチュー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Carbonnade_flamande_accompagn%C3%A9e_de_stoemp.jpg/960px-Carbonnade_flamande_accompagn%C3%A9e_de_stoemp.jpg",
+      "author": "avlxyz",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Carbonnade_flamande_accompagn%C3%A9e_de_stoemp.jpg"
+    },
+    "nameJa": "カルボナード",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "BRU-FD-101"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Brussels",
+    "recommendUrl": "https://www.visit.brussels/fr/visiteurs/boire-et-manger/bruxelles-et-ses-specialites-culinaires",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "ghent",
+    "nameKo": "겐트식 바테르조이",
+    "nameEn": "Gentse Waterzooi",
+    "reason": "닭이나 생선을 채소와 함께 크림 육수에 끓인 겐트 전통 스튜",
+    "reasonEn": "Creamy stew of chicken or fish with vegetables",
+    "desc": {
+      "ko": "닭이나 생선을 채소와 함께 크림 육수에 끓인 겐트 전통 스튜",
+      "en": "Creamy stew of chicken or fish with vegetables",
+      "ja": "鶏肉か魚を野菜とクリーム仕立てのスープで煮込んだヘント伝統の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Waterzooi%2C_2010.jpg/960px-Waterzooi%2C_2010.jpg",
+      "author": "Smabs Sputzer",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Waterzooi,_2010.jpg"
+    },
+    "nameJa": "ゲント式バーテルジョイ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Gent",
+    "recommendUrl": "https://visit.gent.be/en/good-know/practical-information/inspiration/ghent-specialties-and-sweets",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "ghent",
+    "nameKo": "퀴베르동",
+    "nameEn": "Cuberdons",
+    "reason": "코 모양의 라즈베리 맛 젤리 사탕으로, 겐트의 상징 같은 과자",
+    "reasonEn": "Nose-shaped raspberry gum sweets, a Ghent icon",
+    "desc": {
+      "ko": "코 모양의 라즈베리 맛 젤리 사탕으로, 겐트의 상징 같은 과자",
+      "en": "Nose-shaped raspberry gum sweets, a Ghent icon",
+      "ja": "鼻の形をしたラズベリー味のゼリー菓子で、ヘントの象徴のようなお菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Cuberdons.jpg/960px-Cuberdons.jpg",
+      "author": "Arouet",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cuberdons.jpg"
+    },
+    "nameJa": "クイベルドン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Gent",
+    "recommendUrl": "https://visit.gent.be/en/good-know/practical-information/inspiration/ghent-specialties-and-sweets",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "ghent",
+    "nameKo": "겐트식 스토베레이",
+    "nameEn": "Ghent-style Stoverij",
+    "reason": "맥주로 소고기를 푹 끓인 벨기에식 스튜",
+    "reasonEn": "Belgian beef stew slow-cooked in beer",
+    "desc": {
+      "ko": "맥주로 소고기를 푹 끓인 벨기에식 스튜",
+      "en": "Belgian beef stew slow-cooked in beer",
+      "ja": "牛肉をビールでじっくり煮込んだベルギー風シチュー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Vlaamse_stoverij01.jpg/960px-Vlaamse_stoverij01.jpg",
+      "author": "Hortensja Bukietowa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Vlaamse_stoverij01.jpg"
+    },
+    "nameJa": "ゲント式ストーベレイ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Gent",
+    "recommendUrl": "https://visit.gent.be/en/good-know/practical-information/inspiration/ghent-specialties-and-sweets",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

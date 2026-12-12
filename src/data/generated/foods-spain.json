@@ -1,0 +1,644 @@
+[
+  {
+    "cityId": "barcelona",
+    "nameKo": "파에야",
+    "nameEn": "Paella",
+    "reason": "발렌시아에서 시작된 쌀 요리로 바르셀로나 해안가 식당에서 해산물 파에야로 많이 먹는다",
+    "reasonEn": "A rice dish from Valencia, enjoyed in Barcelona mainly as seafood paella at seaside restaurants.",
+    "desc": {
+      "ko": "넓은 팬에 쌀을 해산물이나 고기와 함께 사프란 육수로 익힌 스페인 요리",
+      "en": "Rice cooked in a wide pan with seafood or meat and saffron stock",
+      "ja": "平たい鍋で米を魚介や肉とサフランのスープで炊いたスペイン料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Paella_kamilo.jpg/960px-Paella_kamilo.jpg",
+      "author": "2020 kamilo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Paella_kamilo.jpg"
+    },
+    "nameJa": "パエリア",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "BCN-FD-740"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Barcelona Tourism guide",
+    "recommendUrl": "https://www.barcelonatourism.org/2026/07/26/family-restaurants/",
+    "note": "추천 출처가 시청 공식 관광 사이트가 아님(재확인 필요)"
+  },
+  {
+    "cityId": "barcelona",
+    "nameKo": "타파스",
+    "nameEn": "Tapas",
+    "reason": "작은 접시 요리 여러 개를 시켜 나눠 먹는 스페인 전통 식사 방식",
+    "reasonEn": "Order several small plates and share them — the classic Spanish way of eating.",
+    "desc": {
+      "ko": "작은 접시에 담겨 나오는 안주. 여러 개를 시켜 나눠 먹는다",
+      "en": "Small plates ordered several at a time and shared",
+      "ja": "小皿で出てくるつまみ。いくつか頼んで分け合う"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Tapas_in_Barcelona_02.jpg/960px-Tapas_in_Barcelona_02.jpg",
+      "author": "Kritzolina",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tapas_in_Barcelona_02.jpg"
+    },
+    "nameJa": "タパス",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Barcelona Tourism guide",
+    "recommendUrl": "https://www.barcelonatourism.org/2026/07/08/breakfast-brunch/",
+    "note": "추천 출처가 시청 공식 관광 사이트가 아님(재확인 필요)"
+  },
+  {
+    "cityId": "barcelona",
+    "nameKo": "메누 델 디아",
+    "nameEn": "Menu del dia",
+    "reason": "평일 점심에 전채·메인·디저트·음료를 정해진 가격에 주는 세트 메뉴",
+    "reasonEn": "Weekday lunch set with starter, main, dessert and a drink at a fixed price.",
+    "desc": {
+      "ko": "평일 점심에 전채·메인·디저트(또는 음료)를 정해진 가격에 내는 오늘의 메뉴",
+      "en": "Weekday set lunch: starter, main and dessert or drink at a fixed price",
+      "ja": "平日の昼に前菜・メイン・デザート（または飲み物）を決まった値段で出す日替わりセット"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Segundo_plato_del_men%C3%BA_del_d%C3%ADa_%28Espa%C3%B1a%29.jpg/960px-Segundo_plato_del_men%C3%BA_del_d%C3%ADa_%28Espa%C3%B1a%29.jpg",
+      "author": "Juan Emilio Prades Bel",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Segundo_plato_del_men%C3%BA_del_d%C3%ADa_(Espa%C3%B1a).jpg"
+    },
+    "nameJa": "メヌ・デル・ディア",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Barcelona Tourism guide",
+    "recommendUrl": "https://www.barcelonatourism.org/2026/07/26/family-restaurants/",
+    "note": "추천 출처가 시청 공식 관광 사이트가 아님(재확인 필요)"
+  },
+  {
+    "cityId": "barcelona",
+    "nameKo": "상그리아",
+    "nameEn": "Sangria",
+    "reason": "레드 와인에 과일을 넣어 만든 스페인 전통 음료로 여름에 특히 인기",
+    "reasonEn": "Spanish red wine punch with fruit, especially popular in summer.",
+    "desc": {
+      "ko": "레드와인에 과일과 탄산수를 넣어 시원하게 마시는 음료",
+      "en": "Red wine mixed with fruit and soda, served chilled",
+      "ja": "赤ワインに果物と炭酸水を入れて冷やした飲み物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Sangria_001.jpg/960px-Sangria_001.jpg",
+      "author": "Arnaud 25",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sangria_001.jpg"
+    },
+    "nameJa": "サングリア",
+    "budgetBand": "저~중",
+    "linkedPriceIds": [
+      "BCN-FD-009"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Barcelona Tourism guide",
+    "recommendUrl": "https://www.barcelonatourism.org/2026/07/08/breakfast-brunch/",
+    "note": "추천 출처가 시청 공식 관광 사이트가 아님(재확인 필요)"
+  },
+  {
+    "cityId": "bilbao",
+    "nameKo": "바칼라오 알 필필",
+    "nameEn": "Bacalao al Pil-Pil",
+    "reason": "올리브유와 마늘로 대구의 젤라틴을 끌어내 소스를 만든 바스크 대표 요리",
+    "reasonEn": "Salt cod in an emulsified olive-oil and garlic sauce",
+    "desc": {
+      "ko": "올리브유와 마늘로 대구의 젤라틴을 끌어내 소스를 만든 바스크 대표 요리",
+      "en": "Salt cod in an emulsified olive-oil and garlic sauce",
+      "ja": "オリーブオイルとにんにくでタラのゼラチンを乳化させたソースで仕上げるバスク料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/BacalaoalPilpil.jpg/960px-BacalaoalPilpil.jpg",
+      "author": "Boca Dorada",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:BacalaoalPilpil.jpg"
+    },
+    "nameJa": "バカラオ・アル・フィルフィル",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Bilbao Turismo",
+    "recommendUrl": "https://www.bilbaoturismo.net/BilbaoTurismo/es/los-clasicos-de-la-gastronomia",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "bilbao",
+    "nameKo": "치피로네스 엔 수 틴타",
+    "nameEn": "Txipirones en su Tinta",
+    "reason": "작은 오징어를 먹물 소스로 조린 요리",
+    "reasonEn": "Baby squid stewed in their own ink",
+    "desc": {
+      "ko": "작은 오징어를 먹물 소스로 조린 요리",
+      "en": "Baby squid stewed in their own ink",
+      "ja": "小さなイカをイカ墨のソースで煮込んだ料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Tintenfisch_in_eigener_Tinte_2014.JPG/960px-Tintenfisch_in_eigener_Tinte_2014.JPG",
+      "author": "Gordito1869",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tintenfisch_in_eigener_Tinte_2014.JPG"
+    },
+    "nameJa": "チピロネス・エン・スティンタ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Bilbao Turismo",
+    "recommendUrl": "https://www.bilbaoturismo.net/BilbaoTurismo/es/buscador-de-pintxos/saibigain",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "bilbao",
+    "nameKo": "핀초",
+    "nameEn": "Pintxos",
+    "reason": "빵 위에 다양한 재료를 얹은 바스크식 한입 요리",
+    "reasonEn": "Basque bite-sized snacks, often on bread",
+    "desc": {
+      "ko": "빵 위에 다양한 재료를 얹은 바스크식 한입 요리",
+      "en": "Basque bite-sized snacks, often on bread",
+      "ja": "パンの上にさまざまな具をのせたバスクの一口料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Pintxos_de_Bilbao.jpg/960px-Pintxos_de_Bilbao.jpg",
+      "author": "Coralma*",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pintxos_de_Bilbao.jpg"
+    },
+    "nameJa": "ピンチョ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Bilbao Turismo",
+    "recommendUrl": "https://www.bilbaoturismo.net/BilbaoTurismo/es/buscador-de-pintxos/gure-toki",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "cordoba",
+    "nameKo": "살모레호",
+    "nameEn": "Salmorejo",
+    "reason": "토마토·빵·마늘·올리브유로 만든 차가운 크림 수프",
+    "reasonEn": "Chilled cream of tomato, bread, garlic and olive oil",
+    "desc": {
+      "ko": "토마토·빵·마늘·올리브유로 만든 차가운 크림 수프",
+      "en": "Chilled cream of tomato, bread, garlic and olive oil",
+      "ja": "トマト・パン・にんにく・オリーブオイルで作る冷たいクリームスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Salmorejo.jpg/960px-Salmorejo.jpg",
+      "author": "Juan Emilio Prades Bel",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Salmorejo.jpg"
+    },
+    "nameJa": "サルモレホ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo de Córdoba",
+    "recommendUrl": "https://www.turismodecordoba.org/the-gastronomy-of-cordoba",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "cordoba",
+    "nameKo": "플라멩킨",
+    "nameEn": "Flamenquín",
+    "reason": "하몬을 채워 돌돌 만 돼지고기를 튀긴 요리",
+    "reasonEn": "Rolled pork filled with ham, breaded and fried",
+    "desc": {
+      "ko": "하몬을 채워 돌돌 만 돼지고기를 튀긴 요리",
+      "en": "Rolled pork filled with ham, breaded and fried",
+      "ja": "生ハムを巻いた豚肉に衣をつけて揚げた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flamenqu%C3%ADn%2C_C%C3%B3rdoba%2C_2016.jpg/960px-Flamenqu%C3%ADn%2C_C%C3%B3rdoba%2C_2016.jpg",
+      "author": "Draceane",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Flamenquín,_Córdoba,_2016.jpg"
+    },
+    "nameJa": "フラメンキン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo de Córdoba",
+    "recommendUrl": "https://www.turismodecordoba.org/the-gastronomy-of-cordoba",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "cordoba",
+    "nameKo": "소꼬리 찜",
+    "nameEn": "Rabo de Toro",
+    "reason": "소꼬리를 오래 끓인 코르도바 전통 찜",
+    "reasonEn": "Slow-braised oxtail stew",
+    "desc": {
+      "ko": "소꼬리를 오래 끓인 코르도바 전통 찜",
+      "en": "Slow-braised oxtail stew",
+      "ja": "牛テールをじっくり煮込んだコルドバの伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Rabo_de_toro%2C_C%C3%B3rdoba%2C_2016.jpg/960px-Rabo_de_toro%2C_C%C3%B3rdoba%2C_2016.jpg",
+      "author": "Draceane",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rabo_de_toro,_Córdoba,_2016.jpg"
+    },
+    "nameJa": "小尻蒸し",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo de Córdoba",
+    "recommendUrl": "https://www.turismodecordoba.org/the-gastronomy-of-cordoba",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "granada",
+    "nameKo": "하바스 콘 하몬",
+    "nameEn": "Habas con Jamón",
+    "reason": "잠두콩을 트레벨레스 하몬과 함께 볶은 그라나다 대표 요리",
+    "reasonEn": "Broad beans sautéed with Trevélez ham",
+    "desc": {
+      "ko": "잠두콩을 트레벨레스 하몬과 함께 볶은 그라나다 대표 요리",
+      "en": "Broad beans sautéed with Trevélez ham",
+      "ja": "そら豆をトレベレスの生ハムと炒めたグラナダの代表料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Habitas_con_Jam%C3%B3n-Granada.jpg/960px-Habitas_con_Jam%C3%B3n-Granada.jpg",
+      "author": "Tamorlan",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Habitas_con_Jam%C3%B3n-Granada.jpg"
+    },
+    "nameJa": "ハーバスコーンハーモン",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Andalucía Tourism",
+    "recommendUrl": "https://andalucia.org/es/habas-con-jamon",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "granada",
+    "nameKo": "사크로몬테 토르티야",
+    "nameEn": "Tortilla del Sacromonte",
+    "reason": "사크로몬테 동굴 마을에서 유래한 내장·햄을 넣은 오믈렛",
+    "reasonEn": "Omelette with offal and ham from the Sacromonte cave quarter",
+    "desc": {
+      "ko": "사크로몬테 동굴 마을에서 유래한 내장·햄을 넣은 오믈렛",
+      "en": "Omelette with offal and ham from the Sacromonte cave quarter",
+      "ja": "サクロモンテの洞窟の街に由来する、内臓やハムを入れたオムレツ"
+    },
+    "nameJa": "サクロモンテトルティーヤ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo de Granada",
+    "recommendUrl": "https://turismo.granada.org/en/carta-gastronomica-granadina",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "granada",
+    "nameKo": "피오노노",
+    "nameEn": "Piononos",
+    "reason": "크림을 얹은 작은 롤케이크로, 그라나다 근교 산타페의 명물 과자",
+    "reasonEn": "Small cream-topped sponge rolls from nearby Santa Fe",
+    "desc": {
+      "ko": "크림을 얹은 작은 롤케이크로, 그라나다 근교 산타페의 명물 과자",
+      "en": "Small cream-topped sponge rolls from nearby Santa Fe",
+      "ja": "クリームをのせた小さなロールケーキで、グラナダ近郊サンタ・フェの名物菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Granada_-_Piononos_de_Santa_Fe.jpg/960px-Granada_-_Piononos_de_Santa_Fe.jpg",
+      "author": "Zarateman",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Granada_-_Piononos_de_Santa_Fe.jpg"
+    },
+    "nameJa": "ピオノノ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Turismo de Granada",
+    "recommendUrl": "https://turismo.granada.org/en/carta-gastronomica-granadina",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "madrid",
+    "nameKo": "마드리드식 코시도",
+    "nameEn": "Cocido madrileño",
+    "reason": "병아리콩과 고기·채소를 넣어 끓인 마드리드식 냄비 요리",
+    "reasonEn": "Chickpea stew",
+    "desc": {
+      "ko": "병아리콩과 고기·채소를 넣어 끓인 마드리드식 냄비 요리",
+      "en": "Madrid stew of chickpeas, meats and vegetables",
+      "ja": "ひよこ豆と肉・野菜を煮込んだマドリード風煮込み"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Cocido.jpg/960px-Cocido.jpg",
+      "author": "Rubendene",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cocido.jpg"
+    },
+    "nameJa": "マドリード式コシド",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "esMadrid",
+    "recommendUrl": "https://www.esmadrid.com/gastronomia-madrid",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "madrid",
+    "nameKo": "오징어 샌드위치",
+    "nameEn": "Bocata de calamares",
+    "reason": "튀긴 오징어를 빵에 끼운 마드리드 명물 샌드위치",
+    "reasonEn": "Fried squid sandwich",
+    "desc": {
+      "ko": "튀긴 오징어를 빵에 끼운 마드리드 명물 샌드위치",
+      "en": "Fried squid sandwich, a Madrid classic",
+      "ja": "揚げたイカをパンに挟んだマドリード名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Bocata_de_calamares_con_salsa_brava_(Madrid).jpg/960px-Bocata_de_calamares_con_salsa_brava_(Madrid).jpg",
+      "author": "Cecilia",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bocata_de_calamares_con_salsa_brava_(Madrid).jpg"
+    },
+    "nameJa": "イカサンドイッチ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "esMadrid",
+    "recommendUrl": "https://www.esmadrid.com/gastronomia-madrid",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "madrid",
+    "nameKo": "마드리드식 칼요스",
+    "nameEn": "Cazuela de callos",
+    "reason": "소 내장을 진하게 끓인 타파스 요리",
+    "reasonEn": "Tripe stew",
+    "desc": {
+      "ko": "소 내장을 진하게 끓인 타파스 요리",
+      "en": "Rich tripe stew served as tapas",
+      "ja": "牛の胃を濃厚に煮込んだタパス料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Callos_a_la_Madrile%C3%B1a_(Lhardy)-2009.jpg/960px-Callos_a_la_Madrile%C3%B1a_(Lhardy)-2009.jpg",
+      "author": "Tamorlan",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Callos_a_la_Madrile%C3%B1a_(Lhardy)-2009.jpg"
+    },
+    "nameJa": "マドリード式カルヨス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "esMadrid",
+    "recommendUrl": "https://www.esmadrid.com/gastronomia-madrid",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "madrid",
+    "nameKo": "파비아 병정",
+    "nameEn": "Soldaditos de Pavía",
+    "reason": "붉은 피망을 곁들인 대구 튀김",
+    "reasonEn": "Fried cod strips",
+    "desc": {
+      "ko": "붉은 피망을 곁들인 대구 튀김",
+      "en": "Fried salt cod strips with red pepper",
+      "ja": "赤ピーマンを添えたタラのフリット"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Soldaditos_de_Pavia-Bacalao.jpg/960px-Soldaditos_de_Pavia-Bacalao.jpg",
+      "author": "Tamorlan",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Soldaditos_de_Pavia-Bacalao.jpg"
+    },
+    "nameJa": "ファビア病棟",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "esMadrid",
+    "recommendUrl": "https://www.esmadrid.com/gastronomia-madrid",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "san-sebastian",
+    "nameKo": "핀초",
+    "nameEn": "Pintxos",
+    "reason": "빵 위에 다양한 재료를 얹은 바스크식 한입 요리",
+    "reasonEn": "Basque bite-sized snacks on bread",
+    "desc": {
+      "ko": "빵 위에 다양한 재료를 얹은 바스크식 한입 요리",
+      "en": "Basque bite-sized snacks on bread",
+      "ja": "パンの上にさまざまな具をのせたバスクの一口料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Pintxos_Donostia_2014_9_6.JPG/960px-Pintxos_Donostia_2014_9_6.JPG",
+      "author": "Gordito1869",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pintxos_Donostia_2014_9_6.JPG"
+    },
+    "nameJa": "ピンチョ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "San Sebastián Turismo",
+    "recommendUrl": "https://sansebastianturismoa.eus/en/gastronomy/going-for-pintxos/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "san-sebastian",
+    "nameKo": "힐다",
+    "nameEn": "Gilda",
+    "reason": "고추·멸치·올리브를 꼬치에 꽂은 매콤한 핀초",
+    "reasonEn": "Spicy skewer of pepper, anchovy and olives",
+    "desc": {
+      "ko": "고추·멸치·올리브를 꼬치에 꽂은 매콤한 핀초",
+      "en": "Spicy skewer of pepper, anchovy and olives",
+      "ja": "唐辛子・アンチョビ・オリーブを串に刺したピリ辛のピンチョス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Gildas_en_Donostia.jpg/960px-Gildas_en_Donostia.jpg",
+      "author": "Biskuit",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gildas_en_Donostia.jpg"
+    },
+    "nameJa": "ヒルダ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "San Sebastián Turismo",
+    "recommendUrl": "https://sansebastianturismoa.eus/en/food-drink/4094-top-5-pintxos-in-the-historical-quarter/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "san-sebastian",
+    "nameKo": "대구 필필 튀김",
+    "nameEn": "Battered Cod with Pil-Pil",
+    "reason": "필필 소스를 곁들인 대구 튀김 핀초",
+    "reasonEn": "Battered cod with pil-pil emulsion",
+    "desc": {
+      "ko": "필필 소스를 곁들인 대구 튀김 핀초",
+      "en": "Battered cod with pil-pil emulsion",
+      "ja": "ピルピルソースを添えたタラのフリット"
+    },
+    "nameJa": "タラフィルフライ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "San Sebastián Turismo",
+    "recommendUrl": "https://sansebastianturismoa.eus/en/food-drink/4094-top-5-pintxos-in-the-historical-quarter/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "seville",
+    "nameKo": "시금치 병아리콩 볶음",
+    "nameEn": "Espinacas con Garbanzos",
+    "reason": "시금치와 병아리콩을 쿠민·파프리카로 볶은 세비야 대표 타파스",
+    "reasonEn": "Spinach and chickpeas with cumin and paprika, a classic Seville tapa",
+    "desc": {
+      "ko": "시금치와 병아리콩을 쿠민·파프리카로 볶은 세비야 대표 타파스",
+      "en": "Spinach and chickpeas with cumin and paprika, a classic Seville tapa",
+      "ja": "ほうれん草とひよこ豆をクミンとパプリカで炒めたセビリアの代表的なタパス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/GarbanzosConEspinacas.jpg/960px-GarbanzosConEspinacas.jpg",
+      "author": "Tubamirum",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:GarbanzosConEspinacas.jpg"
+    },
+    "nameJa": "ほうれん草のひよこ豆炒め",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visita Sevilla",
+    "recommendUrl": "https://legacy.visitasevilla.es/en/tapas/spinach-chickpeas",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "seville",
+    "nameKo": "살모레호",
+    "nameEn": "Salmorejo",
+    "reason": "토마토와 빵을 갈아 만든 걸쭉한 차가운 수프",
+    "reasonEn": "Thick cold soup of blended tomato and bread",
+    "desc": {
+      "ko": "토마토와 빵을 갈아 만든 걸쭉한 차가운 수프",
+      "en": "Thick cold soup of blended tomato and bread",
+      "ja": "トマトとパンをすりつぶして作るとろりとした冷製スープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Salmorejo_served_in_Seville%2C_Spain.png/960px-Salmorejo_served_in_Seville%2C_Spain.png",
+      "author": "Funknendai",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Salmorejo_served_in_Seville,_Spain.png"
+    },
+    "nameJa": "サルモレホ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visita Sevilla",
+    "recommendUrl": "https://visitasevilla.es/en/discover-seville-through-its-tapas/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "seville",
+    "nameKo": "병아리콩 대구 스튜",
+    "nameEn": "Potaje de Garbanzos y Bacalao",
+    "reason": "병아리콩과 염장 대구를 끓인 사순절 시기의 세비야 음식",
+    "reasonEn": "Chickpea and salt-cod stew eaten in Lent",
+    "desc": {
+      "ko": "병아리콩과 염장 대구를 끓인 사순절 시기의 세비야 음식",
+      "en": "Chickpea and salt-cod stew eaten in Lent",
+      "ja": "ひよこ豆と塩漬けタラを煮込んだ四旬節の時期の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/POTAJE_DE_GARBANZOS_CON_BACALAO.jpg/960px-POTAJE_DE_GARBANZOS_CON_BACALAO.jpg",
+      "author": "PEPE GADEIRAS",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:POTAJE_DE_GARBANZOS_CON_BACALAO.jpg"
+    },
+    "nameJa": "ひよこ大邱シチュー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visita Sevilla",
+    "recommendUrl": "https://visitasevilla.es/en/sabores-de-cuaresma-una-ruta-por-los-bares-cofrades-de-la-ciudad/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "valencia",
+    "nameKo": "발렌시아 파에야",
+    "nameEn": "Paella Valenciana",
+    "reason": "닭·토끼·콩을 넣어 넓은 팬에 지은 발렌시아 원조 파에야",
+    "reasonEn": "The original paella with chicken, rabbit and beans",
+    "desc": {
+      "ko": "닭·토끼·콩을 넣어 넓은 팬에 지은 발렌시아 원조 파에야",
+      "en": "The original paella with chicken, rabbit and beans",
+      "ja": "鶏・ウサギ・豆を入れて平鍋で炊いたバレンシア元祖のパエリア"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Paella_valenciana_02.jpg/960px-Paella_valenciana_02.jpg",
+      "author": "Dorieo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Paella_valenciana_02.jpg"
+    },
+    "nameJa": "バレンシア・パエリア",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit València",
+    "recommendUrl": "https://www.visitvalencia.com/en/what-to-do-valencia/gastronomy/essentials-of-valencian-cuisine",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "valencia",
+    "nameKo": "오르차타",
+    "nameEn": "Horchata",
+    "reason": "추파(타이거너트)로 만든 달콤하고 시원한 음료",
+    "reasonEn": "Sweet chilled drink made from tiger nuts",
+    "desc": {
+      "ko": "추파(타이거너트)로 만든 달콤하고 시원한 음료",
+      "en": "Sweet chilled drink made from tiger nuts",
+      "ja": "カヤツリグサの塊茎（タイガーナッツ）で作る甘く冷たい飲み物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Vaso_de_horchata.png/960px-Vaso_de_horchata.png",
+      "author": "Photocapy / Lobo",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Vaso_de_horchata.png"
+    },
+    "nameJa": "オルチャタ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit València",
+    "recommendUrl": "https://www.visitvalencia.com/en/what-to-do-valencia/gastronomy/spaces-gastronomic-valencia/horchateria-daniel",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "valencia",
+    "nameKo": "파르톤",
+    "nameEn": "Fartons",
+    "reason": "오르차타에 찍어 먹는 길쭉한 단 빵",
+    "reasonEn": "Long sweet buns for dunking in horchata",
+    "desc": {
+      "ko": "오르차타에 찍어 먹는 길쭉한 단 빵",
+      "en": "Long sweet buns for dunking in horchata",
+      "ja": "オルチャータに浸して食べる細長い甘いパン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Fartons_a_go-go._(10115304746).jpg/960px-Fartons_a_go-go._(10115304746).jpg",
+      "author": "Alejandro Castella",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fartons_a_go-go._(10115304746).jpg"
+    },
+    "nameJa": "パルトン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit València",
+    "recommendUrl": "https://www.visitvalencia.com/en/what-to-do-valencia/gastronomy/spaces-gastronomic-valencia/horchateria-daniel",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

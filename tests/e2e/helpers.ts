@@ -1,38 +1,16 @@
 import { test as base, expect, type Page } from '@playwright/test';
 
-export const RATES = {
-  base: 'USD',
-  rates: { USD: 1, KRW: 1400, JPY: 150, TWD: 32, EUR: 0.9, GBP: 0.8, SGD: 1.3, THB: 35, VND: 25000 },
-  asOf: '2026-10-02',
-  fetchedAt: '2026-10-02T00:00:00Z',
-  source: { id: 'test', name: 'Test Rates', url: 'https://example.com/rates' },
-  stale: false,
-};
-
 /** 브라우저가 직접 부르는 공개 환율 API(서버 장애 시 대체). 테스트는 외부 네트워크에 기대지 않도록 모두 가로챈다 */
 export const PUBLIC_RATE_HOSTS = ['open.er-api.com', 'api.frankfurter.dev', 'cdn.jsdelivr.net'];
 
 /**
- * /api/rates 를 흉내 낸다. 공개 환율 API 는 기본으로 실패시키고(browser='fail'),
- * browser='ok' 이면 ExchangeRate-API 형식으로 성공 응답을 준다.
+ * 외부 공개 환율 API(open.er-api.com 등)를 막는다. 페이지는 환율을 서버에서 받지 않고 빌드된 고정표를 쓰므로,
+ * 브라우저가 실수로 외부 환율 API 를 부르는 회귀가 나면 이 차단이 콘솔 오류로 드러난다.
  */
-export async function mockRates(page: Page, override: Record<string, unknown> | 'fail' = {}, delayMs = 0, browser: 'ok' | 'fail' = 'fail') {
+export async function mockRates(page: Page) {
   await page.route(/open\.er-api\.com|api\.frankfurter\.dev|cdn\.jsdelivr\.net\/npm\/@fawazahmed0/, (route) =>
-    browser === 'ok' && route.request().url().includes('open.er-api.com')
-      ? route.fulfill({
-          status: 200,
-          contentType: 'application/json',
-          headers: { 'access-control-allow-origin': '*' },
-          body: JSON.stringify({ result: 'success', time_last_update_unix: 1791072000, rates: { ...RATES.rates, KRW: 1500 } }),
-        })
-      : route.fulfill({ status: 503, headers: { 'access-control-allow-origin': '*' }, body: '' }),
+    route.fulfill({ status: 503, headers: { 'access-control-allow-origin': '*' }, body: '' }),
   );
-  await page.route('**/api/rates', async (route) => {
-    if (delayMs) await new Promise((r) => setTimeout(r, delayMs));
-    return override === 'fail'
-      ? route.fulfill({ status: 503, contentType: 'application/json', body: '{"error":"rates_unavailable"}' })
-      : route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ ...RATES, ...override }) });
-  });
 }
 
 export async function fillTrip(page: Page, o: { city?: string; date?: string; nights?: string; adults?: string; children?: string } = {}) {

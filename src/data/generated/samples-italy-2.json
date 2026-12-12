@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ROM-AT-202",
+    "cityId": "rome",
+    "country": "바티칸 시국",
+    "city": "로마",
+    "category": "attraction",
+    "subtype": "박물관",
+    "nameKo": "바티칸 박물관 7~12세 아동 입장권",
+    "nameEn": "Vatican Museums Sistine Chapel Entry Ticket (Child 7-12)",
+    "min": 10,
+    "max": 10,
+    "currency": "EUR",
+    "unit": "아동 1인",
+    "priceType": "고정형",
+    "target": "공식 아동 감면 구간 만 7~18세 중 계산기 아동 범위 7~12세 (현장 정가)",
+    "grade": "A",
+    "modelUse": "yes",
+    "status": "확정 1차 재검증(교차 확인 전)",
+    "checkedAt": "2026-10-08",
+    "applied": "현재 입장 요금",
+    "sourceName": "Vatican Museums",
+    "sourceUrl": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/tariffe-e-biglietti.html",
+    "note": "성인 표본 ROM-AT-102와 같은 가격 페이지. 그 페이지의 공식 ‘Reduced entry ticket’ 금액을 썼고, 연결된 공식 요건 페이지에서 대상이 Children between the ages of 7 and 18 years임을 확인. 초등학생 범위 중 7~12세를 기록했으며 온라인 예약료는 포함하지 않음. · 원문: € 10.00 (without online booking) · 수집: prices-gpt-child-2-2026-10-08.csv",
+    "nameJa": "バチカン美術館 システィーナ礼拝堂 子ども入場券（7〜12歳）"
+  }
+]

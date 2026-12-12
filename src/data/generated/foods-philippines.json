@@ -1,0 +1,152 @@
+[
+  {
+    "cityId": "boracay",
+    "nameKo": "레촌",
+    "nameEn": "Lechon",
+    "reason": "통째로 구운 돼지고기",
+    "reasonEn": "Roast pig",
+    "desc": {
+      "ko": "통째로 구운 돼지고기",
+      "en": "Whole roast pig",
+      "ja": "豚の丸焼き"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Lechon_Cebu_2.jpg/960px-Lechon_Cebu_2.jpg",
+      "author": "Bim24",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lechon_Cebu_2.jpg"
+    },
+    "nameJa": "レチョン",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "필리핀 정부(주제네바 대표부) 관광·문화 안내",
+    "recommendUrl": "https://genevapm.dfa.gov.ph/resources/visit-the-philippines",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "boracay",
+    "nameKo": "아도보",
+    "nameEn": "Adobo",
+    "reason": "식초·간장에 졸인 필리핀 대표 고기 요리",
+    "reasonEn": "Vinegar-braised meat",
+    "desc": {
+      "ko": "식초·간장에 졸인 필리핀 대표 고기 요리",
+      "en": "Meat braised in vinegar and soy, a Filipino staple",
+      "ja": "酢と醤油で煮込んだフィリピンの定番料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/PORK_ADOBO.jpg/960px-PORK_ADOBO.jpg",
+      "author": "whologwhy",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:PORK_ADOBO.jpg"
+    },
+    "nameJa": "アドボ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "필리핀 정부(주제네바 대표부) 관광·문화 안내",
+    "recommendUrl": "https://genevapm.dfa.gov.ph/resources/visit-the-philippines",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "boracay",
+    "nameKo": "할로할로",
+    "nameEn": "Halo-halo",
+    "reason": "빙수에 과일·콩·우베를 섞은 디저트",
+    "reasonEn": "Mixed shaved ice",
+    "desc": {
+      "ko": "빙수에 과일·콩·우베를 섞은 디저트",
+      "en": "Shaved ice with fruit, beans and ube",
+      "ja": "かき氷に果物・豆・紫芋を混ぜたデザート"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Halo-Halo.jpg/960px-Halo-Halo.jpg",
+      "author": "Herbertkikoy",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Halo-Halo.jpg"
+    },
+    "nameJa": "ハロハロ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "필리핀 정부(주제네바 대표부) 관광·문화 안내",
+    "recommendUrl": "https://genevapm.dfa.gov.ph/resources/visit-the-philippines",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "cebu",
+    "nameKo": "레촌",
+    "nameEn": "Lechon",
+    "reason": "통돼지를 숯불에 구운 세부 대표 음식",
+    "reasonEn": "Cebu's signature charcoal-roasted whole pig",
+    "desc": {
+      "ko": "통돼지를 숯불에 천천히 돌려 구워 껍질은 바삭하고 속은 촉촉한 세부 대표 요리",
+      "en": "Whole pig roasted slowly over charcoal: crisp skin, juicy meat; Cebu's signature dish",
+      "ja": "豚を丸ごと炭火でじっくり焼いた、皮はパリッと中はジューシーなセブ名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Lechon_Cebu_2.jpg/960px-Lechon_Cebu_2.jpg",
+      "author": "Bim24",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lechon_Cebu_2.jpg"
+    },
+    "nameJa": "レチョン",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Cebu Provincial Tourism Office",
+    "recommendUrl": "https://tourism.cebu.gov.ph/",
+    "note": "추천 출처 미확인(초안)"
+  },
+  {
+    "cityId": "cebu",
+    "nameKo": "수투킬(키닐라우)",
+    "nameEn": "Sutukil (Kinilaw)",
+    "reason": "해산물을 구이·탕·식초 회무침으로 내는 세부식 해산물 상차림",
+    "reasonEn": "Cebu-style seafood served grilled, in soup or as vinegar-cured kinilaw",
+    "desc": {
+      "ko": "해산물을 구이(수)·탕(투)·식초 회무침(킬)으로 내는 상차림. 사진은 식초로 버무린 회 키닐라우",
+      "en": "Seafood served three ways: grilled, in soup and kinilaw (raw fish cured in vinegar, shown)",
+      "ja": "魚介を焼く・スープ・酢じめ（キニラウ、写真）の3通りで出すセブ式の海鮮料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/KINILAW_%28Carcar%2C_Cebu%29.jpg/960px-KINILAW_%28Carcar%2C_Cebu%29.jpg",
+      "author": "whologwhy",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:KINILAW_(Carcar,_Cebu).jpg"
+    },
+    "nameJa": "スツキル（キニラウ）",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "세부주 정부 관광·음식 안내",
+    "recommendUrl": "https://www.cebu.gov.ph/about/",
+    "note": "추천 출처 미확인(초안)"
+  },
+  {
+    "cityId": "cebu",
+    "nameKo": "푸소",
+    "nameEn": "Puso",
+    "reason": "야자 잎에 싸서 찐 밥",
+    "reasonEn": "Rice steamed in woven palm leaves",
+    "desc": {
+      "ko": "야자 잎을 엮은 주머니에 쌀을 넣어 찐 밥. 레촌·꼬치구이에 곁들인다",
+      "en": "Rice cooked in a pouch of woven palm leaves, eaten with lechon or grilled skewers",
+      "ja": "ヤシの葉で編んだ袋に米を入れて炊いたご飯。レチョンや串焼きと一緒に食べる"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Puso_or_Hanging_Rice.jpg/960px-Puso_or_Hanging_Rice.jpg",
+      "author": "LadyPinayForever",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Puso_or_Hanging_Rice.jpg"
+    },
+    "nameJa": "プソ（ココナッツ葉で包んで蒸したご飯）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Promotions Board Philippines",
+    "recommendUrl": "https://tpb.gov.ph/wp-content/uploads/2024/08/SPOTLIGHT-24-Q2_final.pdf",
+    "note": "추천 출처 미확인(초안)"
+  }
+]

@@ -1,13 +1,14 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 
 import { estimateTrip } from '../core/estimate';
-import type { Range, TravelStyle } from '../core/types';
+import type { ExtraSample, PriceSample, Range, TravelStyle } from '../core/types';
 import { currencyLabel, currencyOptions } from './currencies';
 import { convertRange, RangeText } from './money';
 import { COMPARE_TRIP, convertAmount, costComparison, formatCompareMoney, type CompareRow } from '../core/compare';
 import { guidePath } from '../core/guide';
 import { STATIC_RATES } from '../core/rates/static';
-import { cities, dataDate, extras, samples } from '../data';
+import { cities, dataDate } from '../data/catalog';
+import { loadAllSamples } from '../data/samples';
 import { LOCALES, fmt, useI18n } from '../i18n';
 import { InternalLink, type Go } from './App';
 import { displayCurrency, guideRefDate } from './guide-utils';
@@ -18,7 +19,25 @@ export function CostComparePage({ go }: { go: Go }) {
   const { t, lang } = useI18n();
   const m = t.compare;
   const [query, setQuery] = useState('');
-  const rows = useMemo(() => costComparison(cities, samples, extras, guideRefDate), []);
+  // 비교표는 모든 도시가 필요하므로 나라별 청크를 모두 받는다(이 화면에서만).
+  const [samples, setSamples] = useState<PriceSample[] | null>(null);
+  const [extras, setExtras] = useState<ExtraSample[] | null>(null);
+  useEffect(() => {
+    let active = true;
+    Promise.all([loadAllSamples(), import('../data/shared')])
+      .then(([all, shared]) => {
+        if (!active) return;
+        setExtras(shared.extras);
+        setSamples(all);
+      })
+      .catch(() => {
+        if (active) setSamples([]);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+  const rows = useMemo(() => (samples && extras ? costComparison(cities, samples, extras, guideRefDate) : []), [samples, extras]);
   const display = displayCurrency(lang);
   const rates = STATIC_RATES.rates;
   const money = (n: number, cur: string) => formatCompareMoney(n, cur, LOCALES[lang]);
@@ -36,7 +55,7 @@ export function CostComparePage({ go }: { go: Go }) {
     <article className="card prose" data-testid="compare">
       <h1 tabIndex={-1}>{m.title}</h1>
       <p className="lead">{fmt(m.lead, { n: rows.length, date: dataDate, rate: STATIC_RATES.asOf })}</p>
-      <CityPair rows={rows} />
+      {samples && extras && <CityPair rows={rows} samples={samples} extras={extras} />}
       <div className="field guide-search">
         <label htmlFor="compare-search">{m.filterLabel}</label>
         <input id="compare-search" type="search" value={query} placeholder={m.filterPlaceholder} onChange={(e) => setQuery(e.target.value)} />
@@ -110,7 +129,7 @@ export function CostComparePage({ go }: { go: Go }) {
 
 const styles: TravelStyle[] = ['budget', 'standard', 'comfort'];
 
-function CityPair({ rows }: { rows: CompareRow[] }) {
+function CityPair({ rows, samples, extras }: { rows: CompareRow[]; samples: PriceSample[]; extras: ExtraSample[] }) {
   const { t, lang, locale } = useI18n();
   const m = t.compare.pair;
   const [aId, setA] = useState(rows[0]?.city.id ?? '');

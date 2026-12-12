@@ -1,0 +1,77 @@
+[
+  {
+    "cityId": "bali",
+    "nameKo": "바비굴링",
+    "nameEn": "Babi Guling",
+    "reason": "향신료를 채워 통째로 구운 돼지고기를 밥과 곁들이는 발리 전통 요리",
+    "reasonEn": "Bali's famous roast pork",
+    "desc": {
+      "ko": "향신료를 채워 통째로 구운 돼지고기를 밥과 곁들이는 발리 전통 요리",
+      "en": "Spice-stuffed spit-roasted pig served with rice, a Balinese feast dish",
+      "ja": "香辛料を詰めて丸焼きにした豚をご飯と食べるバリの伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Babi_guling.jpg/960px-Babi_guling.jpg",
+      "author": "Rollan Budi",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Babi_guling.jpg"
+    },
+    "nameJa": "バービーグルリング",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Indonesia Travel (인도네시아 관광부)",
+    "recommendUrl": "https://www.indonesia.travel/id/id/travel-ideas/gastronomy/10-iconic-cuisine-s-that-you-must-try-on-your-next-visit-to-bali",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "bali",
+    "nameKo": "나시참푸르",
+    "nameEn": "Nasi Campur",
+    "reason": "밥 한 접시에 여러 반찬을 조금씩 올려 먹는 발리식 한 끼",
+    "reasonEn": "The everyday Balinese plate",
+    "desc": {
+      "ko": "밥 한 접시에 여러 반찬을 조금씩 올려 먹는 발리식 한 끼",
+      "en": "A plate of rice with small portions of several dishes",
+      "ja": "ご飯にいろいろなおかずを少しずつ盛り合わせたバリ式の一皿"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Nasi_Campur_Bali.jpg/960px-Nasi_Campur_Bali.jpg",
+      "author": "Gunawan Kartapranata",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nasi_Campur_Bali.jpg"
+    },
+    "nameJa": "ナシチャンプル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Indonesia Travel (인도네시아 관광부)",
+    "recommendUrl": "https://www.indonesia.travel/id/id/travel-ideas/gastronomy/10-iconic-cuisine-s-that-you-must-try-on-your-next-visit-to-bali",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "bali",
+    "nameKo": "사테 릴릿",
+    "nameEn": "Sate Lilit",
+    "reason": "다진 생선·고기에 코코넛과 향신료를 섞어 레몬그라스 줄기에 감아 구운 꼬치",
+    "reasonEn": "Bali-style lemongrass satay",
+    "desc": {
+      "ko": "다진 생선·고기에 코코넛과 향신료를 섞어 레몬그라스 줄기에 감아 구운 꼬치",
+      "en": "Minced fish or meat with coconut and spices grilled on lemongrass sticks",
+      "ja": "ひき肉や魚にココナッツと香辛料を混ぜ、レモングラスに巻いて焼く串"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Sate_Lilit.jpg/960px-Sate_Lilit.jpg",
+      "author": "Kresnanta",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sate_Lilit.jpg"
+    },
+    "nameJa": "サテリレット",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Indonesia Travel (인도네시아 관광부)",
+    "recommendUrl": "https://www.indonesia.travel/id/id/travel-ideas/gastronomy/10-iconic-cuisine-s-that-you-must-try-on-your-next-visit-to-bali",
+    "note": "Claude 초안(2026-10-11)"
+  }
+]

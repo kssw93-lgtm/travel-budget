@@ -1,0 +1,321 @@
+[
+  {
+    "cityId": "auckland",
+    "nameKo": "피시 앤 칩스",
+    "nameEn": "Fish and Chips",
+    "reason": "흰살생선 튀김과 감자튀김으로 된 뉴질랜드 바닷가의 대표 한 끼",
+    "reasonEn": "A Kiwi seaside classic",
+    "desc": {
+      "ko": "흰살생선 튀김과 감자튀김으로 된 뉴질랜드 바닷가의 대표 한 끼",
+      "en": "Battered white fish with chips, a Kiwi seaside classic",
+      "ja": "白身魚のフライとフライドポテト、ニュージーランドの定番"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Fish_and_chips_u_Aucklandu.jpg/960px-Fish_and_chips_u_Aucklandu.jpg",
+      "author": "August Dominus",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_u_Aucklandu.jpg"
+    },
+    "nameJa": "フィッシュアンドチップス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "100% Pure New Zealand (Tourism New Zealand)",
+    "recommendUrl": "https://www.newzealand.com/uk/feature/favourite-new-zealand-foods/",
+    "note": "Claude 초안(2026-10-13)"
+  },
+  {
+    "cityId": "auckland",
+    "nameKo": "미트 파이",
+    "nameEn": "Meat Pie",
+    "reason": "다진 고기와 그레이비를 넣은 파이",
+    "reasonEn": "The Kiwi meat pie",
+    "desc": {
+      "ko": "다진 고기와 그레이비를 넣은 파이",
+      "en": "Pie filled with minced meat and gravy",
+      "ja": "ひき肉とグレイビーを詰めたパイ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Aussie_meat_pie_%28cropped%29.jpg/960px-Aussie_meat_pie_%28cropped%29.jpg",
+      "author": "Finbar.concaig",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aussie_meat_pie_(cropped).jpg"
+    },
+    "nameJa": "ミートパイ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "100% Pure New Zealand (Tourism New Zealand)",
+    "recommendUrl": "https://www.newzealand.com/uk/feature/favourite-new-zealand-foods/",
+    "note": "Claude 초안(2026-10-13)"
+  },
+  {
+    "cityId": "auckland",
+    "nameKo": "파블로바",
+    "nameEn": "Pavlova",
+    "reason": "머랭 위에 생크림과 과일을 올린 디저트",
+    "reasonEn": "Meringue and fruit dessert",
+    "desc": {
+      "ko": "머랭 위에 생크림과 과일을 올린 디저트",
+      "en": "Meringue dessert topped with cream and fruit",
+      "ja": "メレンゲに生クリームとフルーツをのせたデザート"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Pavlova.png/960px-Pavlova.png",
+      "author": "Glen Stollery",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pavlova.png"
+    },
+    "nameJa": "パブロワ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "100% Pure New Zealand (Tourism New Zealand)",
+    "recommendUrl": "https://www.newzealand.com/uk/feature/favourite-new-zealand-foods/",
+    "note": "Claude 초안(2026-10-13)"
+  },
+  {
+    "cityId": "auckland",
+    "nameKo": "항이",
+    "nameEn": "Hāngī",
+    "reason": "땅속 화덕에서 찐 마오리 전통 고기·채소 요리",
+    "reasonEn": "Māori earth-oven feast",
+    "desc": {
+      "ko": "땅속 화덕에서 찐 마오리 전통 고기·채소 요리",
+      "en": "Meat and vegetables slow-cooked in an earth oven, a Māori tradition",
+      "ja": "地中のかまどで蒸し焼きにするマオリの伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/H%C4%81ngi_dinner.jpg/960px-H%C4%81ngi_dinner.jpg",
+      "author": "einalem",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hāngi_dinner.jpg"
+    },
+    "nameJa": "港",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "100% Pure New Zealand (Tourism New Zealand)",
+    "recommendUrl": "https://www.newzealand.com/uk/feature/favourite-new-zealand-foods/",
+    "note": "Claude 초안(2026-10-13)"
+  },
+  {
+    "cityId": "christchurch",
+    "nameKo": "캔터베리 양고기",
+    "nameEn": "Canterbury Lamb",
+    "reason": "캔터베리 평원에서 기른 양고기 요리",
+    "reasonEn": "Lamb raised on the Canterbury Plains",
+    "desc": {
+      "ko": "캔터베리 평원에서 기른 양고기 요리",
+      "en": "Lamb raised on the Canterbury Plains",
+      "ja": "カンタベリー平野で育ったラム肉の料理"
+    },
+    "nameJa": "カンタベリー子羊",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "ChristchurchNZ",
+    "recommendUrl": "https://www.christchurchnz.com/visit/eat-and-drink/Canterburys-food-and-wine-scene",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "christchurch",
+    "nameKo": "아카로아 연어",
+    "nameEn": "Akaroa Salmon",
+    "reason": "근교 아카로아 항구에서 기른 연어",
+    "reasonEn": "Salmon from nearby Akaroa Harbour",
+    "desc": {
+      "ko": "근교 아카로아 항구에서 기른 연어",
+      "en": "Salmon from nearby Akaroa Harbour",
+      "ja": "近郊のアカロア湾で育てられたサーモン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Salmon%2C_French_fries%2C_and_salad_-_Akaroa%2C_New_Zealand.jpg/960px-Salmon%2C_French_fries%2C_and_salad_-_Akaroa%2C_New_Zealand.jpg",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Salmon,_French_fries,_and_salad_-_Akaroa,_New_Zealand.jpg"
+    },
+    "nameJa": "アカロア・サーモン",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "ChristchurchNZ",
+    "recommendUrl": "https://www.christchurchnz.com/visit/eat-and-drink/Canterburys-food-and-wine-scene",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "christchurch",
+    "nameKo": "굴",
+    "nameEn": "Oysters",
+    "reason": "캔터베리 바다에서 나는 신선한 굴",
+    "reasonEn": "Fresh local oysters",
+    "desc": {
+      "ko": "캔터베리 바다에서 나는 신선한 굴",
+      "en": "Fresh local oysters",
+      "ja": "カンタベリーの海でとれる新鮮なカキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Marlborough_oysters_-_Picton%2C_New_Zealand.jpg/960px-Marlborough_oysters_-_Picton%2C_New_Zealand.jpg",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Marlborough_oysters_-_Picton,_New_Zealand.jpg"
+    },
+    "nameJa": "牡蠣",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism New Zealand",
+    "recommendUrl": "https://www.newzealand.com/us/feature/food-and-wine-in-christchurch-and-canterbury/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "queenstown",
+    "nameKo": "센트럴 오타고 피노 누아",
+    "nameEn": "Central Otago Pinot Noir",
+    "reason": "퀸스타운 근교 와이너리에서 나는 대표 레드 와인",
+    "reasonEn": "The signature red wine of the wineries around Queenstown",
+    "desc": {
+      "ko": "퀸스타운 근교 와이너리에서 나는 대표 레드 와인",
+      "en": "The signature red wine of the wineries around Queenstown",
+      "ja": "クイーンズタウン近郊のワイナリーで造られる代表的な赤ワイン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Hinton_central_otago_Pinot.jpg/960px-Hinton_central_otago_Pinot.jpg",
+      "author": "Agne27",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hinton_central_otago_Pinot.jpg"
+    },
+    "nameJa": "セントラル・オタゴ・ピノ・ノワール",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination Queenstown",
+    "recommendUrl": "https://www.queenstownnz.co.nz/things-to-do/wineries-and-breweries/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "queenstown",
+    "nameKo": "뉴질랜드 양고기",
+    "nameEn": "New Zealand Lamb",
+    "reason": "근교 목장에서 기른 양고기를 쓴 요리로, 퀸스타운 식당에서 많이 냅니다",
+    "reasonEn": "Lamb from nearby high-country stations, on many local menus",
+    "desc": {
+      "ko": "근교 목장에서 기른 양고기를 쓴 요리로, 퀸스타운 식당에서 많이 냅니다",
+      "en": "Lamb from nearby high-country stations, on many local menus",
+      "ja": "近郊の牧場で育った羊肉を使った料理で、クイーンズタウンの多くの店で出されます"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Roast_lamb_leg.jpg/960px-Roast_lamb_leg.jpg",
+      "author": "Beck",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Roast_lamb_leg.jpg"
+    },
+    "nameJa": "ニュージーランドの子羊",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination Queenstown",
+    "recommendUrl": "https://www.queenstownnz.co.nz/stories/post/fine-dining-in-queenstown/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "queenstown",
+    "nameKo": "사슴고기 파이",
+    "nameEn": "Venison Pie",
+    "reason": "사슴고기를 넣어 구운 뉴질랜드식 파이",
+    "reasonEn": "New Zealand-style pie filled with venison",
+    "desc": {
+      "ko": "사슴고기를 넣어 구운 뉴질랜드식 파이",
+      "en": "New Zealand-style pie filled with venison",
+      "ja": "鹿肉を入れて焼いたニュージーランド風のパイ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Peregrine_Pie.jpg/960px-Peregrine_Pie.jpg",
+      "author": "Ossewa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Peregrine_Pie.jpg"
+    },
+    "nameJa": "鹿肉パイ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination Queenstown",
+    "recommendUrl": "https://www.queenstownnz.co.nz/stories/post/72-food-filled-hours-in-queenstown/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "wellington",
+    "nameKo": "플랫 화이트",
+    "nameEn": "Flat White",
+    "reason": "웰링턴 카페 문화를 대표하는 우유 커피",
+    "reasonEn": "The milky espresso at the heart of Wellington café culture",
+    "desc": {
+      "ko": "웰링턴 카페 문화를 대표하는 우유 커피",
+      "en": "The milky espresso at the heart of Wellington café culture",
+      "ja": "ウェリントンのカフェ文化を代表するミルクコーヒー"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Flat_white.jpg/960px-Flat_white.jpg",
+      "author": "Ashley Van Haeften",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Flat_white.jpg"
+    },
+    "nameJa": "フラットホワイト",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "WellingtonNZ",
+    "recommendUrl": "https://www.wellingtonnz.com/visit/plan-your-trip/24-hours-in-wellington",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "wellington",
+    "nameKo": "치즈 스콘",
+    "nameEn": "Cheese Scones",
+    "reason": "카페에서 즐겨 먹는 체다 치즈 스콘",
+    "reasonEn": "Cheddar cheese scones, a café favourite",
+    "desc": {
+      "ko": "카페에서 즐겨 먹는 체다 치즈 스콘",
+      "en": "Cheddar cheese scones, a café favourite",
+      "ja": "カフェで定番のチェダーチーズのスコーン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Cheese_scones.jpg/960px-Cheese_scones.jpg",
+      "author": "jemsweb",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cheese_scones.jpg"
+    },
+    "nameJa": "チーズスコーン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "WellingtonNZ",
+    "recommendUrl": "https://www.wellingtonnz.com/visit/plan-your-trip/72-hours-in-wellington",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "wellington",
+    "nameKo": "피시 앤드 칩스",
+    "nameEn": "Fish and Chips",
+    "reason": "바닷가 마을에서 맛보는 생선 튀김과 감자튀김",
+    "reasonEn": "Fish and chips by the sea",
+    "desc": {
+      "ko": "바닷가 마을에서 맛보는 생선 튀김과 감자튀김",
+      "en": "Fish and chips by the sea",
+      "ja": "海辺の町で味わうフィッシュ・アンド・チップス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Fish_and_chips_-_Wellington%2C_New_Zealand.jpg/960px-Fish_and_chips_-_Wellington%2C_New_Zealand.jpg",
+      "author": "Daderot",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_-_Wellington,_New_Zealand.jpg"
+    },
+    "nameJa": "フィッシュ＆チップス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "WellingtonNZ",
+    "recommendUrl": "https://www.wellingtonnz.com/visit/plan-your-trip/your-guide-to-miramar-peninsula",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

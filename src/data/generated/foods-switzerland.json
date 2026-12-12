@@ -1,0 +1,477 @@
+[
+  {
+    "cityId": "basel",
+    "nameKo": "바슬러 레커리",
+    "nameEn": "Basler Läckerli",
+    "reason": "꿀·견과·설탕 절임 껍질을 넣은 바젤 전통 향신료 과자",
+    "reasonEn": "Basel’s traditional spiced biscuit with honey, nuts and candied peel",
+    "desc": {
+      "ko": "꿀·견과·설탕 절임 껍질을 넣은 바젤 전통 향신료 과자",
+      "en": "Basel’s traditional spiced biscuit with honey, nuts and candied peel",
+      "ja": "はちみつ・ナッツ・柑橘ピールを入れたバーゼル伝統のスパイス菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Basler_L%C3%A4ckerli_01.jpeg/960px-Basler_L%C3%A4ckerli_01.jpeg",
+      "author": "Manuel Schneider",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Basler_L%C3%A4ckerli_01.jpeg"
+    },
+    "nameJa": "バスラー・レカリー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "basel.com",
+    "recommendUrl": "https://www.basel.com/de/attraktionen/laeckerli-huus-3ee80510ac",
+    "note": "공식 관광청 안내 기준(Claude 2026-10-17)"
+  },
+  {
+    "cityId": "basel",
+    "nameKo": "바슬러 멜주페",
+    "nameEn": "Basler Mehlsuppe",
+    "reason": "볶은 밀가루로 끓인 갈색 수프로, 파스나흐트 축제 새벽에 먹는 바젤 전통 음식",
+    "reasonEn": "A brown soup of toasted flour, eaten in the small hours of the Fasnacht carnival",
+    "desc": {
+      "ko": "볶은 밀가루로 끓인 갈색 수프로, 파스나흐트 축제 새벽에 먹는 바젤 전통 음식",
+      "en": "A brown soup of toasted flour, eaten in the small hours of the Fasnacht carnival",
+      "ja": "炒った小麦粉で作る茶色のスープで、ファスナハトの早朝に食べるバーゼルの伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Basler-Mehlsuppe_2020-01-10_01.jpg/960px-Basler-Mehlsuppe_2020-01-10_01.jpg",
+      "author": "Luguriollum Basiliense",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Basler-Mehlsuppe_2020-01-10_01.jpg"
+    },
+    "nameJa": "バスラーメルジュフェ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "basel.com",
+    "recommendUrl": "https://www.basel.com/de/attraktionen/laeckerli-huus-3ee80510ac",
+    "note": "공식 관광청 안내 기준(Claude 2026-10-17)"
+  },
+  {
+    "cityId": "basel",
+    "nameKo": "양파 타르트(츠비벨베에)",
+    "nameEn": "Zwiebelwähe",
+    "reason": "양파와 크림을 듬뿍 넣어 구운 스위스식 짭짤한 타르트",
+    "reasonEn": "A savoury Swiss tart filled with onions and cream",
+    "desc": {
+      "ko": "양파와 크림을 듬뿍 넣어 구운 스위스식 짭짤한 타르트",
+      "en": "A savoury Swiss tart filled with onions and cream",
+      "ja": "玉ねぎとクリームをたっぷり入れて焼いたスイス風の塩味タルト"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Zwiebelkuchen_1.JPG/960px-Zwiebelkuchen_1.JPG",
+      "author": "Biezl",
+      "license": "Public domain (PD-self)",
+      "page": "https://commons.wikimedia.org/wiki/File:Zwiebelkuchen_1.JPG"
+    },
+    "nameJa": "玉ねぎタルト（ツビベルベエ）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "basel.com",
+    "recommendUrl": "https://www.basel.com/de/attraktionen/laeckerli-huus-3ee80510ac",
+    "note": "공식 관광청 안내 기준(Claude 2026-10-17)"
+  },
+  {
+    "cityId": "geneva",
+    "nameKo": "퐁뒤",
+    "nameEn": "Fondue",
+    "reason": "녹인 치즈에 빵을 찍어 먹는 스위스 대표 요리",
+    "reasonEn": "Bread dipped in melted cheese, Switzerland’s classic",
+    "desc": {
+      "ko": "녹인 치즈에 빵을 찍어 먹는 스위스 대표 요리",
+      "en": "Bread dipped in melted cheese, Switzerland’s classic",
+      "ja": "溶かしたチーズにパンをつけて食べるスイスの代表料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Swiss_cheese_fondue.JPG/960px-Swiss_cheese_fondue.JPG",
+      "author": "Brücke-Osteuropa",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Swiss_cheese_fondue.JPG"
+    },
+    "nameJa": "ポン・デュ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Geneva Tourism",
+    "recommendUrl": "https://www.geneve.com/en/eat-drink/restaurants/where-to-eat-fondue",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "geneva",
+    "nameKo": "롱졸",
+    "nameEn": "Longeole",
+    "reason": "회향 씨를 넣은 제네바 지역의 돼지고기 소시지(IGP)",
+    "reasonEn": "Geneva’s fennel-seed pork sausage (IGP)",
+    "desc": {
+      "ko": "회향 씨를 넣은 제네바 지역의 돼지고기 소시지(IGP)",
+      "en": "Geneva’s fennel-seed pork sausage (IGP)",
+      "ja": "フェンネルシードを入れたジュネーブ地方の豚肉ソーセージ（IGP）"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Sausages_from_Switzerland.jpg/960px-Sausages_from_Switzerland.jpg",
+      "author": "Salon Suisse des Goûts et Terroirs",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sausages_from_Switzerland.jpg"
+    },
+    "nameJa": "ロングゾル",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Geneva Tourism",
+    "recommendUrl": "https://www.geneve.com/en/eat-drink/restaurants/local-food",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "geneva",
+    "nameKo": "호수 농어 필레",
+    "nameEn": "Perch Fillets",
+    "reason": "레만 호수의 농어를 버터에 구워 감자튀김과 내는 요리",
+    "reasonEn": "Lake perch fillets pan-fried in butter, served with fries",
+    "desc": {
+      "ko": "레만 호수의 농어를 버터에 구워 감자튀김과 내는 요리",
+      "en": "Lake perch fillets pan-fried in butter, served with fries",
+      "ja": "レマン湖のパーチをバターで焼き、フライドポテトと出す料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Filet_de_perche_meuniere_nov_2020.jpg/960px-Filet_de_perche_meuniere_nov_2020.jpg",
+      "author": "PetOtools",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Filet_de_perche_meuniere_nov_2020.jpg"
+    },
+    "nameJa": "湖のパーチのフィレ",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Geneva Tourism",
+    "recommendUrl": "https://www.geneve.com/en/eat-drink/restaurants/perche-fillets-restaurant-in-geneva",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "interlaken",
+    "nameKo": "치즈 퐁뒤",
+    "nameEn": "Cheese fondue",
+    "reason": "녹인 치즈에 빵을 찍어 먹는 스위스 대표 요리",
+    "reasonEn": "Swiss melted cheese pot",
+    "desc": {
+      "ko": "녹인 치즈에 빵을 찍어 먹는 스위스 대표 요리",
+      "en": "Bread dipped in melted cheese, Switzerland's signature dish",
+      "ja": "溶かしたチーズにパンをつけて食べるスイスの代表料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Swiss_cheese_fondue.JPG/960px-Swiss_cheese_fondue.JPG",
+      "author": "Brücke-Osteuropa",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Swiss_cheese_fondue.JPG"
+    },
+    "nameJa": "チーズフォンデュ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Switzerland Tourism",
+    "recommendUrl": "https://www.myswitzerland.com/en-gb/planning/about-switzerland/custom-and-tradition/typical-food/",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "interlaken",
+    "nameKo": "라클렛",
+    "nameEn": "Raclette",
+    "reason": "녹인 치즈를 감자·피클에 긁어 얹어 먹는 요리",
+    "reasonEn": "Melted cheese over potatoes",
+    "desc": {
+      "ko": "녹인 치즈를 감자·피클에 긁어 얹어 먹는 요리",
+      "en": "Melted cheese scraped over potatoes and pickles",
+      "ja": "溶かしたチーズをじゃがいもやピクルスにかけて食べる料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Raclette_20040817_140816.jpg/960px-Raclette_20040817_140816.jpg",
+      "author": "Ka23 13",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Raclette_20040817_140816.jpg"
+    },
+    "nameJa": "ラクレット",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Switzerland Tourism",
+    "recommendUrl": "https://www.myswitzerland.com/en-gb/planning/about-switzerland/custom-and-tradition/typical-food/",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "interlaken",
+    "nameKo": "뢰스티",
+    "nameEn": "Rösti",
+    "reason": "감자를 채 썰어 노릇하게 부친 스위스식 감자전",
+    "reasonEn": "A crispy potato cake",
+    "desc": {
+      "ko": "감자를 채 썰어 노릇하게 부친 스위스식 감자전",
+      "en": "Crispy Swiss grated potato cake",
+      "ja": "じゃがいもを細切りにしてこんがり焼いたスイス風ポテトパンケーキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Roesti.jpg/960px-Roesti.jpg",
+      "author": "Benutzer:Mussklprozz",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Roesti.jpg"
+    },
+    "nameJa": "ロスティ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Switzerland Tourism",
+    "recommendUrl": "https://www.myswitzerland.com/en-gb/planning/about-switzerland/custom-and-tradition/typical-food/",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "interlaken",
+    "nameKo": "앨플러마그로넨",
+    "nameEn": "Älplermagronen",
+    "reason": "파스타·감자·치즈·양파에 사과 소스를 곁들인 알프스 요리",
+    "reasonEn": "Alpine macaroni",
+    "desc": {
+      "ko": "파스타·감자·치즈·양파에 사과 소스를 곁들인 알프스 요리",
+      "en": "Alpine pasta with potatoes, cheese and onions, served with apple sauce",
+      "ja": "パスタ・じゃがいも・チーズ・玉ねぎにリンゴソースを添えたアルプス料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/%C3%84lplermagronen.JPG/960px-%C3%84lplermagronen.JPG",
+      "author": "Pakeha",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Älplermagronen.JPG"
+    },
+    "nameJa": "アルプラマグロネン",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Switzerland Tourism",
+    "recommendUrl": "https://www.myswitzerland.com/en-gb/planning/about-switzerland/custom-and-tradition/typical-food/",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "lausanne",
+    "nameKo": "파페 보두아",
+    "nameEn": "Papet Vaudois",
+    "reason": "대파·감자 요리에 양배추 소시지를 곁들인 보 지방 전통 음식",
+    "reasonEn": "Leek and potato stew with cabbage sausage",
+    "desc": {
+      "ko": "대파·감자 요리에 양배추 소시지를 곁들인 보 지방 전통 음식",
+      "en": "Leek and potato stew with cabbage sausage",
+      "ja": "ネギとじゃがいもの煮込みにキャベツ入りソーセージを添えた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Papet_vaudois.jpg/960px-Papet_vaudois.jpg",
+      "author": "Popo le Chien",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Papet_vaudois.jpg"
+    },
+    "nameJa": "パペ・ボドゥア",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Lausanne Tourisme",
+    "recommendUrl": "https://www.lausanne-tourisme.ch/en/the-lausanner/articles/vaudois-roots/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "lausanne",
+    "nameKo": "치즈 퐁뒤",
+    "nameEn": "Cheese Fondue",
+    "reason": "두 가지 치즈를 섞어 녹인 퐁뒤",
+    "reasonEn": "Melted cheese fondue, often half-and-half",
+    "desc": {
+      "ko": "두 가지 치즈를 섞어 녹인 퐁뒤",
+      "en": "Melted cheese fondue, often half-and-half",
+      "ja": "2種類のチーズを溶かしたフォンデュ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Cheese_fondue_in_front_of_the_Matterhorn.jpg/960px-Cheese_fondue_in_front_of_the_Matterhorn.jpg",
+      "author": "Jeremy Blatti",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cheese_fondue_in_front_of_the_Matterhorn.jpg"
+    },
+    "nameJa": "チーズフォンデュ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Lausanne Tourisme",
+    "recommendUrl": "https://www.lausanne-tourisme.ch/en/explore/cafe-du-grutli/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "lausanne",
+    "nameKo": "카락",
+    "nameEn": "Carac",
+    "reason": "보주 색인 초록색 아이싱을 올린 작은 타르트",
+    "reasonEn": "Small tart with green icing in the canton’s colours",
+    "desc": {
+      "ko": "보주 색인 초록색 아이싱을 올린 작은 타르트",
+      "en": "Small tart with green icing in the canton’s colours",
+      "ja": "州の色である緑のアイシングをのせた小さなタルト"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Carac_2.JPG/960px-Carac_2.JPG",
+      "author": "Popo le Chien",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Carac_2.JPG"
+    },
+    "nameJa": "カラック",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Lausanne Tourisme",
+    "recommendUrl": "https://www.lausanne-tourisme.ch/en/the-lausanner/articles/vaud-specialities/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "lucerne",
+    "nameKo": "루체른 퀴겔리파스테테",
+    "nameEn": "Chügelipastete",
+    "reason": "고기 완자와 크림 소스를 파이 반죽에 채운 루체른 전통 요리",
+    "reasonEn": "Puff-pastry pie of meatballs in cream sauce, a Lucerne tradition",
+    "desc": {
+      "ko": "고기 완자와 크림 소스를 파이 반죽에 채운 루체른 전통 요리",
+      "en": "Puff-pastry pie of meatballs in cream sauce, a Lucerne tradition",
+      "ja": "肉団子とクリームソースをパイ生地に詰めたルツェルンの伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Luzerner_Ch%C3%BCgelipastete.jpg/960px-Luzerner_Ch%C3%BCgelipastete.jpg",
+      "author": "WiseTea",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Luzerner_Ch%C3%BCgelipastete.jpg"
+    },
+    "nameJa": "ヒュゲリパステーテ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "MySwitzerland",
+    "recommendUrl": "https://www.myswitzerland.com/en/experiences/food-wine/recipe/chuegelipastete-meat-pie/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "lucerne",
+    "nameKo": "알플러마그로넨",
+    "nameEn": "Älplermagronen",
+    "reason": "마카로니·감자·치즈를 함께 익혀 사과 소스를 곁들이는 스위스 산골 요리",
+    "reasonEn": "Alpine macaroni with potatoes and cheese, served with apple sauce",
+    "desc": {
+      "ko": "마카로니·감자·치즈를 함께 익혀 사과 소스를 곁들이는 스위스 산골 요리",
+      "en": "Alpine macaroni with potatoes and cheese, served with apple sauce",
+      "ja": "マカロニ・じゃがいも・チーズを一緒に煮て、りんごソースを添えるスイスの山の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/%C3%84lplermagronen%2C_2010.jpg/960px-%C3%84lplermagronen%2C_2010.jpg",
+      "author": "Katrin Gilger",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Älplermagronen,_2010.jpg"
+    },
+    "nameJa": "アルプラマグロネン",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "MySwitzerland",
+    "recommendUrl": "https://www.myswitzerland.com/en-us/planning/about-switzerland/custom-and-tradition/typical-food/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "lucerne",
+    "nameKo": "비르네벡겐",
+    "nameEn": "Birnenweggen",
+    "reason": "말린 배·무화과·견과류를 채워 구운 루체른식 빵",
+    "reasonEn": "Pastry roll filled with dried pears, figs and nuts",
+    "desc": {
+      "ko": "말린 배·무화과·견과류를 채워 구운 루체른식 빵",
+      "en": "Pastry roll filled with dried pears, figs and nuts",
+      "ja": "干し梨・いちじく・ナッツを詰めて焼いたパン菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Birnweggen.jpg/960px-Birnweggen.jpg",
+      "author": "Adrian Michael",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Birnweggen.jpg"
+    },
+    "nameJa": "ビルネベクゲン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "MySwitzerland",
+    "recommendUrl": "https://www.myswitzerland.com/en-us/planning/about-switzerland/custom-and-tradition/typical-food/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "zurich",
+    "nameKo": "취리히식 송아지고기 크림 볶음",
+    "nameEn": "Zürcher Geschnetzeltes",
+    "reason": "얇게 썬 송아지고기를 버섯·크림 소스에 볶아 뢰스티와 곁들이는 취리히 대표 요리",
+    "reasonEn": "Zurich’s signature dish of sliced veal in a mushroom cream sauce, served with rösti",
+    "desc": {
+      "ko": "얇게 썬 송아지고기를 버섯·크림 소스에 볶아 뢰스티와 곁들이는 취리히 대표 요리",
+      "en": "Zurich’s signature dish of sliced veal in a mushroom cream sauce, served with rösti",
+      "ja": "細切りの子牛肉をマッシュルームとクリームのソースで煮込み、レシュティを添えるチューリッヒ名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Z%C3%BCrcher_Geschnetzeltes_at_Zur_rote_Buech.jpg/960px-Z%C3%BCrcher_Geschnetzeltes_at_Zur_rote_Buech.jpg",
+      "author": "Jpatokal",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrcher_Geschnetzeltes_at_Zur_rote_Buech.jpg"
+    },
+    "nameJa": "チューリッヒ式子牛のクリーム炒め",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "zuerich.com",
+    "recommendUrl": "https://www.zuerich.com/en/visit/regional-specialties",
+    "note": "공식 관광청 안내 기준(Claude 2026-10-17)"
+  },
+  {
+    "cityId": "zurich",
+    "nameKo": "비르허 뮤즐리",
+    "nameEn": "Bircher muesli",
+    "reason": "취리히 의사 비르허베너가 만든 귀리·과일·요거트 아침 식사",
+    "reasonEn": "Oats, fruit and yogurt — the breakfast created by a Zurich doctor, Bircher-Benner",
+    "desc": {
+      "ko": "취리히 의사 비르허베너가 만든 귀리·과일·요거트 아침 식사",
+      "en": "Oats, fruit and yogurt — the breakfast created by a Zurich doctor, Bircher-Benner",
+      "ja": "チューリッヒの医師ビルヒャー＝ベンナーが考案した、オーツ麦・果物・ヨーグルトの朝食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Birchermuesli_TLodico.jpg/960px-Birchermuesli_TLodico.jpg",
+      "author": "Bricetofly",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Birchermuesli_TLodico.jpg"
+    },
+    "nameJa": "ビルハームズリー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "zuerich.com",
+    "recommendUrl": "https://www.zuerich.com/en/visit/regional-specialties",
+    "note": "공식 관광청 안내 기준(Claude 2026-10-17)"
+  },
+  {
+    "cityId": "zurich",
+    "nameKo": "룩셈부르게를리",
+    "nameEn": "Luxemburgerli",
+    "reason": "한입 크기의 작은 마카롱으로, 취리히의 대표 선물 과자",
+    "reasonEn": "Bite-sized macarons and a classic Zurich gift",
+    "desc": {
+      "ko": "한입 크기의 작은 마카롱으로, 취리히의 대표 선물 과자",
+      "en": "Bite-sized macarons and a classic Zurich gift",
+      "ja": "一口サイズの小さなマカロンで、チューリッヒ定番のお土産菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Luxemburgerli_zurich_Sprungli.JPG/960px-Luxemburgerli_zurich_Sprungli.JPG",
+      "author": "Orever",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Luxemburgerli_zurich_Sprungli.JPG"
+    },
+    "nameJa": "ルクセンブルゲルリ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "zuerich.com",
+    "recommendUrl": "https://www.zuerich.com/en/visit/regional-specialties",
+    "note": "공식 관광청 안내 기준(Claude 2026-10-17)"
+  }
+]

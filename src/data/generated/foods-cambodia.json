@@ -1,0 +1,77 @@
+[
+  {
+    "cityId": "siem-reap",
+    "nameKo": "아목",
+    "nameEn": "Amok",
+    "reason": "코코넛 커리 양념으로 쪄 낸 캄보디아 대표 생선 요리",
+    "reasonEn": "Coconut fish curry",
+    "desc": {
+      "ko": "코코넛 커리 양념으로 쪄 낸 캄보디아 대표 생선 요리",
+      "en": "Fish steamed in coconut curry, Cambodia’s signature dish",
+      "ja": "ココナッツカレーで蒸したカンボジアを代表する魚料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Amok_with_fish_(8259154034).jpg/960px-Amok_with_fish_(8259154034).jpg",
+      "author": "eric yeargan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Amok_with_fish_(8259154034).jpg"
+    },
+    "nameJa": "アモック",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Royal Embassy of Cambodia in London",
+    "recommendUrl": "https://www.cambodiaembassyuk.org/10-best-cambodian-foods-every-visitor-should-eat/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "siem-reap",
+    "nameKo": "록락",
+    "nameEn": "Lok Lak",
+    "reason": "후추 라임 소스를 곁들인 볶은 소고기",
+    "reasonEn": "Pepper-lime beef",
+    "desc": {
+      "ko": "후추 라임 소스를 곁들인 볶은 소고기",
+      "en": "Stir-fried beef with pepper-lime dip",
+      "ja": "胡椒とライムのたれを添えた牛肉炒め"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Beef_Lok_Lak.jpg/960px-Beef_Lok_Lak.jpg",
+      "author": "James Antrobus",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_Lok_Lak.jpg"
+    },
+    "nameJa": "ロックロック",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Royal Embassy of Cambodia in London",
+    "recommendUrl": "https://www.cambodiaembassyuk.org/10-best-cambodian-foods-every-visitor-should-eat/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "siem-reap",
+    "nameKo": "놈반촉",
+    "nameEn": "Num Banh Chok",
+    "reason": "쌀국수에 생선 카레 국물을 부은 아침 국수",
+    "reasonEn": "Breakfast rice noodles",
+    "desc": {
+      "ko": "쌀국수에 생선 카레 국물을 부은 아침 국수",
+      "en": "Rice noodles with fish curry broth, a breakfast staple",
+      "ja": "米麺に魚カレースープをかけた朝ごはんの麺"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Num_Banh_Chok.jpg/960px-Num_Banh_Chok.jpg",
+      "author": "Thomas Wanhoff",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Num_Banh_Chok.jpg"
+    },
+    "nameJa": "奴隷",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Royal Embassy of Cambodia in London",
+    "recommendUrl": "https://www.cambodiaembassyuk.org/10-best-cambodian-foods-every-visitor-should-eat/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  }
+]

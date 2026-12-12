@@ -96,8 +96,8 @@ test.describe('URL 입력 상태 보존', () => {
 });
 
 test.describe('광고 자리 CLS', () => {
-  test('환율이 늦게 와도 레이아웃 이동(CLS)이 0.1 미만이고 빈 광고 자리는 숨긴다', async ({ page }) => {
-    await mockRates(page, {}, 800);
+  test('가격 표본을 따로 받아도 레이아웃 이동(CLS)이 0.1 미만이고 빈 광고 자리는 숨긴다', async ({ page }) => {
+    await mockRates(page);
     await page.addInitScript(() => {
       (window as unknown as { __cls: number }).__cls = 0;
       new PerformanceObserver((list) => {

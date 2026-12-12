@@ -17,7 +17,7 @@
 ```bash
 npm install
 npm run dev            # 화면 개발 서버 (http://localhost:5173)
-npm run dev:worker     # /api/rates 용 Worker (8787, dev 서버가 /api 를 여기로 프록시)
+npm run dev:worker     # Worker(정적 자산 + 페이지 가공) 미리보기 (8787)
 ```
 
 검증 · 빌드:
@@ -25,9 +25,9 @@ npm run dev:worker     # /api/rates 용 Worker (8787, dev 서버가 /api 를 여
 ```bash
 npm run lint
 npm run typecheck
-npm test               # 계산식·환율 Worker·입력 검증·데이터 무결성 단위 테스트
+npm test               # 계산식·환율표·입력 검증·데이터 무결성 단위 테스트
 npm run build
-npm run test:e2e       # Playwright: 데스크톱+모바일 핵심 흐름 (환율은 모킹)
+npm run test:e2e       # Playwright: 데스크톱+모바일 핵심 흐름
 npm run verify         # CI 와 같은 순서: data:convert → lint → typecheck → test → build → e2e → wrangler dry-run
 npm run deploy:check   # 빌드 + wrangler deploy --dry-run (실제 배포 안 함)
 ```
@@ -63,7 +63,7 @@ GitHub Actions(`.github/workflows/ci.yml`)가 push·PR 마다 같은 순서로 �
 | `scripts/convert-xlsx.ts` | 엑셀 → JSON 변환 |
 | `src/i18n/` | 한/영 문구 (`ko.ts` 가 기준, `en.ts` 는 타입으로 구조 강제) |
 | `src/ui/` | 계산기·결과·대표 음식·소개/개인정보처리방침 페이지·광고 자리 |
-| `worker/` | `/api/rates` — `src/core/rates/` 의 환율 제공자·캐시 규칙을 Worker 저장소로 실행, 장애 시 마지막 정상값(stale) |
+| `worker/` | 정적 자산 서빙, 언어별 HTML 선택, 공유 카드 메타, 보안 헤더 |
 | `tests/` | 단위 테스트, Worker 테스트, e2e |
 
 ## 계산 요약
@@ -92,10 +92,9 @@ GitHub Actions(`.github/workflows/ci.yml`)가 push·PR 마다 같은 순서로 �
 
 ## 환율
 
-화면은 외부 환율 API 를 부르지 않고 **조사한 고정 환율표**(`data/rates/`, 현재 2026-10-02 기준)를 씁니다(운영자 결정, 2026-10-04).
-유럽중앙은행 기준환율 25개 통화 + 대만 달러(대만 중앙은행)·베트남 동(Vietcombank 매입·매도 중간값)·디르함·리얄(공식 달러 고정환율).
-출처·교차 확인·갱신 방법은 `data/rates/README.md`. 계산은 `src/core/rates/static.ts`.
-`worker/` 의 `/api/rates`(무료 API 자동 갱신)는 코드만 남아 있고 화면에서는 쓰지 않습니다.
+화면과 도시 가이드는 외부 환율 API 를 부르지 않고 **공식 출처로 만든 환율표**(`data/rates/rates-current.json`)를 씁니다.
+표는 **매일 08:30 KST 자동 갱신**됩니다(`.github/workflows/rates.yml` → `scripts/rates-update.mjs`): ECB 일일 기준환율 29개 + ECB 미고시 12개 통화(시장 환율, 출처 구분 표기) = 42개.
+기준일이 14일을 넘으면 화면에 낡은 환율 경고가 뜹니다. 출처·검증·갱신 방법은 `data/rates/README.md`, 계산은 `src/core/rates/static.ts`.
 
 ## URL·SEO
 

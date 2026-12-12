@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { estimateTrip } from '../core/estimate';
-import type { calculatorData } from '../data/calculator';
+import type { CityMemo, ExtraSample, FoodRecommendation, PriceSample } from '../core/types';
 import { cityById, cities, upcomingCities } from '../data/catalog';
+import { loadCityFoods, loadCitySamples } from '../data/samples';
 import { DEFAULT_CURRENCY, fmt, useI18n } from '../i18n';
 import { supportedCurrencyCount } from '../core/rates/static';
 import { AttractionPicker } from './AttractionPicker';
@@ -62,19 +63,23 @@ export function Calculator() {
       drinkPicks: fromUrl.drinkPicks ?? [],
     };
   });
-  const [priceData, setPriceData] = useState<typeof calculatorData | null>(null);
+  // 첫 화면에는 무거운 가격 표본을 받지 않고, 사용자가 도시를 고른 뒤 그 도시(와 같은 나라) 청크만 불러온다.
+  const [samples, setSamples] = useState<PriceSample[] | null>(null);
+  const [foods, setFoods] = useState<FoodRecommendation[]>([]);
+  const [shared, setShared] = useState<{ extras: ExtraSample[]; memos: CityMemo[] } | null>(null);
   const [priceDataError, setPriceDataError] = useState(false);
-
-  // 첫 화면에는 무거운 가격 JSON을 받지 않고, 사용자가 도시를 고른 뒤 한 번 불러온다.
   useEffect(() => {
-    if (!form.cityId || priceData) return;
+    const picked = cityById(form.cityId);
+    setSamples(null);
+    setPriceDataError(false);
+    if (!picked) return;
     let active = true;
-    import('../data/calculator')
-      .then(({ calculatorData }) => {
-        if (active) {
-          setPriceData(calculatorData);
-          setPriceDataError(false);
-        }
+    Promise.all([loadCitySamples(picked), loadCityFoods(picked).catch(() => [] as FoodRecommendation[]), import('../data/shared')])
+      .then(([rows, foodRows, module]) => {
+        if (!active) return;
+        setFoods(foodRows);
+        setShared(module);
+        setSamples(rows);
       })
       .catch(() => {
         if (active) setPriceDataError(true);
@@ -82,7 +87,7 @@ export function Calculator() {
     return () => {
       active = false;
     };
-  }, [form.cityId, priceData]);
+  }, [form.cityId]);
   // 도시를 바꾸면 이전 도시의 관광지·공항 이동·렌터카 선택은 의미가 없으므로 비운다
   const patch = (p: Partial<FormState>) =>
     setForm((f) => ({
@@ -119,8 +124,8 @@ export function Calculator() {
   const parsed = useMemo(() => parseForm(form), [form]);
   const city = cityById(form.cityId);
   const estimate = useMemo(
-    () => (parsed.trip && city && priceData ? estimateTrip(parsed.trip, city, priceData.samples, priceData.extras) : null),
-    [parsed.trip, city, priceData],
+    () => (parsed.trip && city && samples && shared ? estimateTrip(parsed.trip, city, samples, shared.extras) : null),
+    [parsed.trip, city, samples, shared],
   );
 
   return (
@@ -130,22 +135,22 @@ export function Calculator() {
         <p>{t.home.lead} {fmt(t.home.currencySupport, { currencies: supportedCurrencyCount })}</p>
       </section>
       <TripForm form={form} onChange={patch} errors={parsed.errors} cities={cities} upcoming={upcomingCities} rates={rates.status === 'ok' ? rates.data : null} />
-      {city && !priceData && !priceDataError && <p className="card" role="status">{t.home.loadingData}</p>}
+      {city && (!samples || !shared) && !priceDataError && <p className="card" role="status">{t.home.loadingData}</p>}
       {city && priceDataError && <p className="card" role="alert">{t.home.dataLoadError}</p>}
-      {city && priceData && (
+      {city && samples && shared && (
         <PlanOptions
           city={city}
-          samples={priceData.samples}
+          samples={samples}
           form={form}
           onChange={patch}
           errors={parsed.errors}
           days={parsed.trip ? parsed.trip.nights + 1 : (Number(form.nights) || 0) + 1}
         />
       )}
-      {city && priceData && (
+      {city && samples && shared && (
         <AttractionPicker
           city={city}
-          samples={priceData.samples}
+          samples={samples}
           selected={form.attractions}
           onChange={(attractions) => patch({ attractions })}
           display={form.currency}
@@ -154,10 +159,10 @@ export function Calculator() {
           children={parsed.trip?.children ?? 0}
         />
       )}
-      {city && priceData && (
+      {city && samples && shared && (
         <ExtrasPicker
           city={city}
-          extras={priceData.extras}
+          extras={shared.extras}
           form={form}
           onChange={patch}
           display={form.currency}
@@ -166,7 +171,7 @@ export function Calculator() {
           errors={parsed.errors}
         />
       )}
-      {estimate && parsed.trip && city && priceData ? (
+      {estimate && parsed.trip && city && samples && shared ? (
         <>
           <ResultView
             estimate={estimate}
@@ -174,13 +179,13 @@ export function Calculator() {
             city={city}
             display={form.currency}
             rates={rates}
-            samples={priceData.samples}
-            extras={priceData.extras}
-            memos={priceData.memos}
+            samples={samples}
+            extras={shared.extras}
+            memos={shared.memos}
             direct={{ ...parsed.direct, currency: form.directCurrency }}
             shopping={parsed.shopping}
           />
-          <FoodSection city={city} foods={priceData.foods} />
+          <FoodSection city={city} foods={foods} />
           <PartnerBanner cityId={city.id} />
         </>
       ) : (

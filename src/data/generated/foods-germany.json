@@ -1,0 +1,977 @@
+[
+  {
+    "cityId": "berlin",
+    "nameKo": "커리부어스트",
+    "nameEn": "Currywurst",
+    "reason": "소시지에 커리 케첩을 뿌린 베를린의 가장 인기 있는 길거리 음식",
+    "reasonEn": "Sausage with curry ketchup — Berlin’s favourite street food",
+    "desc": {
+      "ko": "소시지에 커리 케첩을 뿌린 베를린의 가장 인기 있는 길거리 음식",
+      "en": "Sausage with curry ketchup — Berlin’s favourite street food",
+      "ja": "ソーセージにカレーケチャップをかけた、ベルリンで一番人気の屋台料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Original_Berliner_Currywurst.jpg/960px-Original_Berliner_Currywurst.jpg",
+      "author": "Richard Mischau; Britta Mischau",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Original_Berliner_Currywurst.jpg"
+    },
+    "nameJa": "カリーブースト",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "berlin.de",
+    "recommendUrl": "https://www.berlin.de/en/tourism/insider-tips/5150899-5766508-berlin-specialties-must-try.en.html",
+    "note": "Claude 2026-10-17 (공식 관광청·음식 안내 기준)"
+  },
+  {
+    "cityId": "berlin",
+    "nameKo": "되너 케밥",
+    "nameEn": "Döner kebab",
+    "reason": "베를린의 튀르키예계 이민 문화에서 자리 잡은 독일식 되너",
+    "reasonEn": "A German-Turkish fusion classic rooted in Berlin’s Turkish community",
+    "desc": {
+      "ko": "베를린의 튀르키예계 이민 문화에서 자리 잡은 독일식 되너",
+      "en": "A German-Turkish fusion classic rooted in Berlin’s Turkish community",
+      "ja": "ベルリンのトルコ系移民文化から根付いたドイツ風ドネル"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/D%C3%B6ner_kebap.jpg/960px-D%C3%B6ner_kebap.jpg",
+      "author": "FrugalGlutton.com",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:D%C3%B6ner_kebap.jpg"
+    },
+    "nameJa": "ケナブ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "berlin.de",
+    "recommendUrl": "https://www.berlin.de/en/tourism/insider-tips/5150899-5766508-berlin-specialties-must-try.en.html",
+    "note": "Claude 2026-10-17 (공식 관광청·음식 안내 기준)"
+  },
+  {
+    "cityId": "berlin",
+    "nameKo": "베를리너 판쿠헨",
+    "nameEn": "Berliner Pfannkuchen",
+    "reason": "잼을 채운 동그란 도넛으로, 베를린 빵집마다 다양한 맛이 있습니다",
+    "reasonEn": "Jam-filled doughnuts sold in many varieties at Berlin bakeries",
+    "desc": {
+      "ko": "잼을 채운 동그란 도넛으로, 베를린 빵집마다 다양한 맛이 있습니다",
+      "en": "Jam-filled doughnuts sold in many varieties at Berlin bakeries",
+      "ja": "ジャム入りの丸いドーナツで、ベルリンのパン屋ごとにいろいろな味があります"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/BerlinerPfannkuchenVarianten.jpg/960px-BerlinerPfannkuchenVarianten.jpg",
+      "author": "Lear 21",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:BerlinerPfannkuchenVarianten.jpg"
+    },
+    "nameJa": "ベルリナー・パンクーヘン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "berlin.de",
+    "recommendUrl": "https://www.berlin.de/en/tourism/insider-tips/5150899-5766508-berlin-specialties-must-try.en.html",
+    "note": "Claude 2026-10-17 (공식 관광청·음식 안내 기준)"
+  },
+  {
+    "cityId": "berlin",
+    "nameKo": "아이스바인",
+    "nameEn": "Eisbein",
+    "reason": "소금에 절여 삶은 돼지 족발로, 사워크라우트와 함께 먹는 베를린 전통 요리",
+    "reasonEn": "Cured, boiled pork knuckle served with sauerkraut, a Berlin classic",
+    "desc": {
+      "ko": "소금에 절여 삶은 돼지 족발로, 사워크라우트와 함께 먹는 베를린 전통 요리",
+      "en": "Cured, boiled pork knuckle served with sauerkraut, a Berlin classic",
+      "ja": "塩漬けにして茹でた豚すね肉で、ザワークラウトと食べるベルリンの伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/240612_Eisbein_mit_Sauerkraut_und_Bratkartoffeln_Restaurant_St%C3%A4ndige_Vertretung_Berlin_anagoria.jpg/960px-240612_Eisbein_mit_Sauerkraut_und_Bratkartoffeln_Restaurant_St%C3%A4ndige_Vertretung_Berlin_anagoria.jpg",
+      "author": "Anagoria",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:240612_Eisbein_mit_Sauerkraut_und_Bratkartoffeln_Restaurant_St%C3%A4ndige_Vertretung_Berlin_anagoria.jpg"
+    },
+    "nameJa": "アイスバイン",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "berlin.de",
+    "recommendUrl": "https://www.berlin.de/en/tourism/insider-tips/5150899-5766508-berlin-specialties-must-try.en.html",
+    "note": "Claude 2026-10-17 (공식 관광청·음식 안내 기준)"
+  },
+  {
+    "cityId": "bremen",
+    "nameKo": "콜 운트 핀켈",
+    "nameEn": "Kohl und Pinkel",
+    "reason": "케일을 핀켈 소시지와 함께 오래 끓인 브레멘 겨울 요리",
+    "reasonEn": "Kale stewed with Pinkel grain sausage, a Bremen winter dish",
+    "desc": {
+      "ko": "케일을 핀켈 소시지와 함께 오래 끓인 브레멘 겨울 요리",
+      "en": "Kale stewed with Pinkel grain sausage, a Bremen winter dish",
+      "ja": "ケールをピンケル・ソーセージと煮込んだブレーメンの冬の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Braunkohl_und_Pinkel%2C_2017.jpg/960px-Braunkohl_und_Pinkel%2C_2017.jpg",
+      "author": "Jocian",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Braunkohl_und_Pinkel,_2017.jpg"
+    },
+    "nameJa": "コールウントフィンケル",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Stadt Bremen",
+    "recommendUrl": "https://www.bremen.de/leben-in-bremen/gruenkohl-in-bremen",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "bremen",
+    "nameKo": "크니프",
+    "nameEn": "Knipp",
+    "reason": "곡물을 넣은 소시지를 바삭하게 구워 감자볶음과 먹는 요리",
+    "reasonEn": "Crisp-fried grain sausage with fried potatoes",
+    "desc": {
+      "ko": "곡물을 넣은 소시지를 바삭하게 구워 감자볶음과 먹는 요리",
+      "en": "Crisp-fried grain sausage with fried potatoes",
+      "ja": "穀物入りソーセージをカリッと焼き、炒めたじゃがいもと食べる料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bremer_Knipp_Domshof.jpg/960px-Bremer_Knipp_Domshof.jpg",
+      "author": "Benreis",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bremer_Knipp_Domshof.jpg"
+    },
+    "nameJa": "クニフ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Stadt Bremen",
+    "recommendUrl": "https://www.bremen.de/leben-in-bremen/kulinarisch/bremisch-geniessen",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "bremen",
+    "nameKo": "랍스카우스",
+    "nameEn": "Labskaus",
+    "reason": "뱃사람들이 먹던 고기·감자 요리로, 달걀프라이와 청어 절임을 곁들입니다",
+    "reasonEn": "Sailors’ corned-beef hash with fried egg and rollmops",
+    "desc": {
+      "ko": "뱃사람들이 먹던 고기·감자 요리로, 달걀프라이와 청어 절임을 곁들입니다",
+      "en": "Sailors’ corned-beef hash with fried egg and rollmops",
+      "ja": "船乗りが食べた肉とじゃがいもの料理で、目玉焼きやニシンの酢漬けを添えます"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Labskaus_in_Bremen_1.JPG/960px-Labskaus_in_Bremen_1.JPG",
+      "author": "Dr. Bernd Gross",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Labskaus_in_Bremen_1.JPG"
+    },
+    "nameJa": "ロブスカウス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Stadt Bremen",
+    "recommendUrl": "https://www.bremen.de/leben-in-bremen/kulinarisch/bremisch-geniessen",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "cologne",
+    "nameKo": "할버 한",
+    "nameEn": "Halve Hahn",
+    "reason": "호밀빵에 숙성 고다 치즈·양파·겨자를 곁들인 쾰른식 간단 요리(닭고기 아님)",
+    "reasonEn": "Rye roll with aged Gouda",
+    "desc": {
+      "ko": "호밀빵에 숙성 고다 치즈·양파·겨자를 곁들인 쾰른식 간단 요리(닭고기 아님)",
+      "en": "Rye roll with aged Gouda, onion and mustard (no chicken despite the name)",
+      "ja": "ライ麦パンに熟成ゴーダ・玉ねぎ・マスタードを添えたケルンの軽食（鶏肉ではない）"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/2018-10-28-Halve_Hahn-9087.jpg/960px-2018-10-28-Halve_Hahn-9087.jpg",
+      "author": "Superbass",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2018-10-28-Halve_Hahn-9087.jpg"
+    },
+    "nameJa": "ハルバーハン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "KölnTourismus",
+    "recommendUrl": "https://blog.koelntourismus.de/?p=15590",
+    "note": ""
+  },
+  {
+    "cityId": "cologne",
+    "nameKo": "힘멜 운 에트",
+    "nameEn": "Himmel un Ääd",
+    "reason": "으깬 감자와 사과 소스에 블러드 소시지·볶은 양파를 올린 요리",
+    "reasonEn": "Potato, apple and black pudding",
+    "desc": {
+      "ko": "으깬 감자와 사과 소스에 블러드 소시지·볶은 양파를 올린 요리",
+      "en": "Mashed potato and apple sauce with black pudding and fried onions",
+      "ja": "マッシュポテトとアップルソースにブラッドソーセージと炒め玉ねぎをのせた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Himmel_un_%C3%84%C3%A4d.JPG/960px-Himmel_un_%C3%84%C3%A4d.JPG",
+      "author": "AlexOk",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Himmel_un_%C3%84%C3%A4d.JPG"
+    },
+    "nameJa": "ヒムメル・ウンエット",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "KölnTourismus",
+    "recommendUrl": "https://blog.koelntourismus.de/?p=15590",
+    "note": ""
+  },
+  {
+    "cityId": "cologne",
+    "nameKo": "라이베쿠헨",
+    "nameEn": "Reibekuchen",
+    "reason": "감자를 갈아 바삭하게 부친 전으로 사과 소스와 먹음",
+    "reasonEn": "Potato pancakes",
+    "desc": {
+      "ko": "감자를 갈아 바삭하게 부친 전으로 사과 소스와 먹음",
+      "en": "Crisp grated-potato pancakes served with apple sauce",
+      "ja": "すりおろしたじゃがいもをカリッと焼いたパンケーキ、アップルソース添え"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Reibekuchen_mit_Apfelmus.jpg/960px-Reibekuchen_mit_Apfelmus.jpg",
+      "author": "Martin van Baal",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Reibekuchen_mit_Apfelmus.jpg"
+    },
+    "nameJa": "ライベクーヘン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "KölnTourismus",
+    "recommendUrl": "https://blog.koelntourismus.de/?p=15590",
+    "note": ""
+  },
+  {
+    "cityId": "dresden",
+    "nameKo": "드레스드너 슈톨렌",
+    "nameEn": "Dresdner Christstollen",
+    "reason": "건과일과 버터를 넣고 슈거파우더를 뿌린 크리스마스 빵",
+    "reasonEn": "Christmas fruit loaf",
+    "desc": {
+      "ko": "건과일과 버터를 넣고 슈거파우더를 뿌린 크리스마스 빵",
+      "en": "Fruit-and-butter Christmas loaf dusted with icing sugar",
+      "ja": "ドライフルーツとバターを入れ粉糖をまぶしたクリスマスのパン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Dresdner_Stollen.jpg/960px-Dresdner_Stollen.jpg",
+      "author": "RalfUllrich",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Dresdner_Stollen.jpg"
+    },
+    "nameJa": "ドレスドナーシュトレン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Landeshauptstadt Dresden",
+    "recommendUrl": "https://dresden.de/en/tourism/attractions/events/christmas-season/stollenmarkt.php",
+    "note": ""
+  },
+  {
+    "cityId": "dresden",
+    "nameKo": "아이어셰케",
+    "nameEn": "Eierschecke",
+    "reason": "쿼크 치즈와 달걀 크림을 층층이 구운 작센 지방 케이크",
+    "reasonEn": "Saxon quark-custard cake",
+    "desc": {
+      "ko": "쿼크 치즈와 달걀 크림을 층층이 구운 작센 지방 케이크",
+      "en": "Saxon layered bake of quark and egg custard",
+      "ja": "クワルクと卵クリームを重ねて焼いたザクセン地方のケーキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Eierschecke.jpg/960px-Eierschecke.jpg",
+      "author": "Sven Rost",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Eierschecke.jpg"
+    },
+    "nameJa": "アイアシェケ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Dresden Information",
+    "recommendUrl": "https://www.dresden.de/media/tourismus/pdf/printprodukte/Saechsische_Kueche_web.pdf",
+    "note": ""
+  },
+  {
+    "cityId": "dresden",
+    "nameKo": "크바르크쾨일헨",
+    "nameEn": "Quarkkeulchen",
+    "reason": "쿼크 치즈 반죽을 구워 설탕을 뿌린 작은 팬케이크",
+    "reasonEn": "Sweet quark fritters",
+    "desc": {
+      "ko": "쿼크 치즈 반죽을 구워 설탕을 뿌린 작은 팬케이크",
+      "en": "Small fried quark pancakes dusted with sugar",
+      "ja": "クワルクの生地を焼いて砂糖をまぶした小さなパンケーキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Quarkk%C3%A4ulchen_mit_Apfelmus.JPG/960px-Quarkk%C3%A4ulchen_mit_Apfelmus.JPG",
+      "author": "Dr. Bernd Gross",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Quarkk%C3%A4ulchen_mit_Apfelmus.JPG"
+    },
+    "nameJa": "クバルク・ケルイルヘン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Dresden Information",
+    "recommendUrl": "https://www.dresden.de/media/tourismus/pdf/printprodukte/Saechsische_Kueche_web.pdf",
+    "note": ""
+  },
+  {
+    "cityId": "dusseldorf",
+    "nameKo": "알트비어",
+    "nameEn": "Altbier",
+    "reason": "구시가지 양조장에서 작은 잔에 내는 쌉쌀한 갈색 맥주",
+    "reasonEn": "Bitter-spicy top-fermented dark beer in small glasses",
+    "desc": {
+      "ko": "구시가지 양조장에서 작은 잔에 내는 쌉쌀한 갈색 맥주",
+      "en": "Bitter-spicy top-fermented dark beer in small glasses",
+      "ja": "旧市街の醸造所で小さなグラスに注ぐほろ苦い褐色のビール"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Diebels_Altbier.jpg/960px-Diebels_Altbier.jpg",
+      "author": "User:Ich",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Diebels_Altbier.jpg"
+    },
+    "nameJa": "アルトビア",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Düsseldorf Tourismus",
+    "recommendUrl": "https://www.visitduesseldorf.de/storys/2026/01/29/6-hotspots-brauhaus-duesseldorf-altbier/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "dusseldorf",
+    "nameKo": "할베 한",
+    "nameEn": "Halve Hahn",
+    "reason": "호밀빵 반쪽에 고다 치즈와 겨자를 곁들인 간식",
+    "reasonEn": "Half a rye roll with Gouda and mustard",
+    "desc": {
+      "ko": "호밀빵 반쪽에 고다 치즈와 겨자를 곁들인 간식",
+      "en": "Half a rye roll with Gouda and mustard",
+      "ja": "ライ麦パン半分にゴーダチーズとマスタードを添えた軽食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Halver_Hahn_in_bakery_in_Cologne%2C_Germany_Cheese_on_rye_bread_roll.jpg/960px-Halver_Hahn_in_bakery_in_Cologne%2C_Germany_Cheese_on_rye_bread_roll.jpg",
+      "author": "Markbenecke",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Halver_Hahn_in_bakery_in_Cologne,_Germany_Cheese_on_rye_bread_roll.jpg"
+    },
+    "nameJa": "ハルベハン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Düsseldorf Tourismus",
+    "recommendUrl": "https://www.visitduesseldorf.de/storys/2023/02/06/sechs-stadtbekannte-spezialitaeten-die-ihr-unbedingt-probieren-solltet/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "dusseldorf",
+    "nameKo": "라인식 자우어브라텐",
+    "nameEn": "Rheinischer Sauerbraten",
+    "reason": "식초에 재운 소고기 찜에 감자 경단과 사과 소스를 곁들인 요리",
+    "reasonEn": "Marinated pot roast with dumplings and apple sauce",
+    "desc": {
+      "ko": "식초에 재운 소고기 찜에 감자 경단과 사과 소스를 곁들인 요리",
+      "en": "Marinated pot roast with dumplings and apple sauce",
+      "ja": "酢に漬けた牛肉の煮込みにじゃがいも団子とリンゴソースを添えた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Sauerbraten.jpg/960px-Sauerbraten.jpg",
+      "author": "Johann H. Addicks",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sauerbraten.jpg"
+    },
+    "nameJa": "ライン式ザウアブラテン",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Düsseldorf Tourismus",
+    "recommendUrl": "https://www.visitduesseldorf.de/storys/2026/01/29/6-hotspots-brauhaus-duesseldorf-altbier/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "frankfurt",
+    "nameKo": "그뤼네 조세(초록 소스)",
+    "nameEn": "Frankfurt green sauce",
+    "reason": "일곱 가지 허브로 만든 차가운 초록 소스로, 삶은 달걀·감자와 먹는 프랑크푸르트 대표 음식",
+    "reasonEn": "Frankfurt’s signature cold sauce of seven herbs, eaten with boiled eggs and potatoes",
+    "desc": {
+      "ko": "일곱 가지 허브로 만든 차가운 초록 소스로, 삶은 달걀·감자와 먹는 프랑크푸르트 대표 음식",
+      "en": "Frankfurt’s signature cold sauce of seven herbs, eaten with boiled eggs and potatoes",
+      "ja": "7種類のハーブで作る冷たい緑のソースで、ゆで卵やじゃがいもと食べるフランクフルト名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Frankfurter_Gr%C3%BCne_So%C3%9Fe.jpg/960px-Frankfurter_Gr%C3%BCne_So%C3%9Fe.jpg",
+      "author": "Kai Oesterreich / Codc",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Frankfurter_Gr%C3%BCne_So%C3%9Fe.jpg"
+    },
+    "nameJa": "グリーネ租税（緑ソース）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "visitfrankfurt.travel",
+    "recommendUrl": "https://www.visitfrankfurt.travel/en/experience/cuisine/frankfurt-specialities",
+    "note": "Claude 2026-10-17 (공식 관광청·음식 안내 기준)"
+  },
+  {
+    "cityId": "frankfurt",
+    "nameKo": "사과 와인(아펠바인)",
+    "nameEn": "Apfelwein",
+    "reason": "회색 도기 주전자 「벰벨」에 담아 마시는 새콤한 사과 와인",
+    "reasonEn": "Tart apple wine poured from the grey stoneware “Bembel” jug",
+    "desc": {
+      "ko": "회색 도기 주전자 「벰벨」에 담아 마시는 새콤한 사과 와인",
+      "en": "Tart apple wine poured from the grey stoneware “Bembel” jug",
+      "ja": "灰色の陶器の水差し「ベンベル」で注ぐ酸味のあるアップルワイン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Apfelwein_Geripptes_Bembel.jpg/960px-Apfelwein_Geripptes_Bembel.jpg",
+      "author": "Eva Kröcher",
+      "license": "CC BY-SA 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Apfelwein_Geripptes_Bembel.jpg"
+    },
+    "nameJa": "リンゴワイン（アペルバイン）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "visitfrankfurt.travel",
+    "recommendUrl": "https://www.visitfrankfurt.travel/en/experience/cuisine/frankfurt-specialities",
+    "note": "Claude 2026-10-17 (공식 관광청·음식 안내 기준)"
+  },
+  {
+    "cityId": "frankfurt",
+    "nameKo": "한트케제 미트 무지크",
+    "nameEn": "Handkäs mit Musik",
+    "reason": "양파 식초 소스에 재운 시큼한 치즈로, 사과 와인 주점의 단골 안주",
+    "reasonEn": "Sour-milk cheese marinated in an onion vinaigrette, a staple of apple-wine taverns",
+    "desc": {
+      "ko": "양파 식초 소스에 재운 시큼한 치즈로, 사과 와인 주점의 단골 안주",
+      "en": "Sour-milk cheese marinated in an onion vinaigrette, a staple of apple-wine taverns",
+      "ja": "玉ねぎ入りの酢のソースに漬けた酸味のあるチーズで、アップルワイン酒場の定番"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Handk%C3%A4se_mit_Musik.jpg/960px-Handk%C3%A4se_mit_Musik.jpg",
+      "author": "Stefan Weil",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Handk%C3%A4se_mit_Musik.jpg"
+    },
+    "nameJa": "ハントケーゼ・ミット・ムジーク（ハーブチーズ）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "visitfrankfurt.travel",
+    "recommendUrl": "https://www.visitfrankfurt.travel/en/experience/cuisine/frankfurt-specialities",
+    "note": "Claude 2026-10-17 (공식 관광청·음식 안내 기준)"
+  },
+  {
+    "cityId": "frankfurt",
+    "nameKo": "프랑크푸르터 소시지",
+    "nameEn": "Frankfurter Würstchen",
+    "reason": "훈연 향이 살짝 나는 가늘고 긴 소시지로, 빵·머스터드와 함께 먹습니다",
+    "reasonEn": "Slim, lightly smoked sausages eaten with bread and mustard",
+    "desc": {
+      "ko": "훈연 향이 살짝 나는 가늘고 긴 소시지로, 빵·머스터드와 함께 먹습니다",
+      "en": "Slim, lightly smoked sausages eaten with bread and mustard",
+      "ja": "ほのかに燻製の香りがする細長いソーセージで、パンやマスタードと一緒に食べます"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Frankfurter_wuerstchen.jpg/960px-Frankfurter_wuerstchen.jpg",
+      "author": "WordRidden / Jessica Spengler",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Frankfurter_wuerstchen.jpg"
+    },
+    "nameJa": "フランクフルトソーセージ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "visitfrankfurt.travel",
+    "recommendUrl": "https://www.visitfrankfurt.travel/en/experience/cuisine/frankfurt-specialities",
+    "note": "Claude 2026-10-17 (공식 관광청·음식 안내 기준)"
+  },
+  {
+    "cityId": "hamburg",
+    "nameKo": "피시브뢰트헨",
+    "nameEn": "Fischbrötchen",
+    "reason": "청어·훈제연어 등을 양파·피클과 함께 빵에 끼운 함부르크 대표 간식",
+    "reasonEn": "Bread roll filled with herring or smoked salmon, onions and pickles",
+    "desc": {
+      "ko": "청어·훈제연어 등을 양파·피클과 함께 빵에 끼운 함부르크 대표 간식",
+      "en": "Bread roll filled with herring or smoked salmon, onions and pickles",
+      "ja": "ニシンやスモークサーモンを玉ねぎ・ピクルスとパンに挟んだハンブルク名物の軽食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Fischbr%C3%B6tchen_mit_Bismarckhering.jpg/960px-Fischbr%C3%B6tchen_mit_Bismarckhering.jpg",
+      "author": "Benreis",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fischbr%C3%B6tchen_mit_Bismarckhering.jpg"
+    },
+    "nameJa": "フィッシュブレートヘン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Hamburg Tourismus",
+    "recommendUrl": "https://www.hamburg.com/visitors/dine-and-drink/fischbroetchen-1022232",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "hamburg",
+    "nameKo": "랍스카우스",
+    "nameEn": "Labskaus",
+    "reason": "소금에 절인 고기와 감자를 으깨 비트·달걀프라이를 곁들인 뱃사람 음식",
+    "reasonEn": "Sailors’ mash of salted meat and potato with beetroot and a fried egg",
+    "desc": {
+      "ko": "소금에 절인 고기와 감자를 으깨 비트·달걀프라이를 곁들인 뱃사람 음식",
+      "en": "Sailors’ mash of salted meat and potato with beetroot and a fried egg",
+      "ja": "塩漬け肉とじゃがいもをつぶし、ビーツや目玉焼きを添えた船乗りの料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Hamburger_Labskaus_1.jpg/960px-Hamburger_Labskaus_1.jpg",
+      "author": "GeoTrinity",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hamburger_Labskaus_1.jpg"
+    },
+    "nameJa": "ロブスカウス",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Hamburg Tourismus",
+    "recommendUrl": "https://www.hamburg.com/visitors/dine-and-drink/labskaus-1022236",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "hamburg",
+    "nameKo": "프란츠브뢰트헨",
+    "nameEn": "Franzbrötchen",
+    "reason": "계피와 설탕을 넣어 구운 함부르크식 빵",
+    "reasonEn": "Cinnamon-sugar pastry typical of Hamburg",
+    "desc": {
+      "ko": "계피와 설탕을 넣어 구운 함부르크식 빵",
+      "en": "Cinnamon-sugar pastry typical of Hamburg",
+      "ja": "シナモンと砂糖を入れて焼いたハンブルク風の菓子パン"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Franzbr%C3%B6tchen_mit_Capuccino_in_Hamburg_2023.jpg/960px-Franzbr%C3%B6tchen_mit_Capuccino_in_Hamburg_2023.jpg",
+      "author": "Wikiolo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Franzbrötchen_mit_Capuccino_in_Hamburg_2023.jpg"
+    },
+    "nameJa": "フランツブルトヘン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Hamburg Tourismus",
+    "recommendUrl": "https://www.hamburg-travel.com/blog/hamburg-cuisine-dishes-you-should-definitely-try/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "heidelberg",
+    "nameKo": "자우어브라텐과 슈페츨레",
+    "nameEn": "Sauerbraten with Spätzle",
+    "reason": "식초에 재워 익힌 소고기 찜에 독일식 수제 면을 곁들인 바덴 요리",
+    "reasonEn": "Baden-style marinated pot roast with Spätzle noodles",
+    "desc": {
+      "ko": "식초와 향신료에 재운 고기를 오래 익혀 만든 독일식 로스트 요리입니다.",
+      "en": "German pot roast made from meat marinated in vinegar and spices, then slowly braised.",
+      "ja": "肉を酢と香辛料に漬け込み、じっくり煮込んだドイツのロースト料理です。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Sauerbraten_with_potato_dumplings.jpg",
+      "author": "Jameres",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Sauerbraten_with_potato_dumplings.jpg"
+    },
+    "nameJa": "ザウアーブラテンとシュペーツレ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Heidelberg Marketing",
+    "recommendUrl": "https://www.heidelberg-marketing.de/en/discover/culinary-heidelberg",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "heidelberg",
+    "nameKo": "마울타셴",
+    "nameEn": "Maultaschen",
+    "reason": "고기와 시금치를 채운 큰 독일식 만두",
+    "reasonEn": "Large pasta pockets filled with meat and spinach",
+    "desc": {
+      "ko": "고기와 시금치를 채운 큰 독일식 만두",
+      "en": "Large pasta pockets filled with meat and spinach",
+      "ja": "肉とほうれん草を詰めた大きなドイツ風の餃子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Maultaschen_mit_Zwiebelschmelze_in_Stuttgart.jpg/960px-Maultaschen_mit_Zwiebelschmelze_in_Stuttgart.jpg",
+      "author": "Dr. Bernd Gross",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Maultaschen_mit_Zwiebelschmelze_in_Stuttgart.jpg"
+    },
+    "nameJa": "マウルタシェン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Baden-Württemberg",
+    "recommendUrl": "https://tourism-bw.com/things-to-do/wine-dine/typical-dishes",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "heidelberg",
+    "nameKo": "하이델베르크 학생의 키스",
+    "nameEn": "Heidelberger Studentenkuss",
+    "reason": "누가 트뤼플을 채운 하이델베르크 명물 초콜릿",
+    "reasonEn": "Heidelberg’s signature nougat-truffle chocolate",
+    "desc": {
+      "ko": "누가 트뤼플을 채운 하이델베르크 명물 초콜릿",
+      "en": "Heidelberg’s signature nougat-truffle chocolate",
+      "ja": "ヌガー・トリュフを詰めたハイデルベルク名物のチョコレート"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Heidelberger_Studentenkuss.JPG/960px-Heidelberger_Studentenkuss.JPG",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Heidelberger_Studentenkuss.JPG"
+    },
+    "nameJa": "ハイデルベルクの学生のキス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Stadt Heidelberg",
+    "recommendUrl": "https://www.vielmehr.heidelberg.de/dankstelle/chocolaterie-knoesel-heidelberger-studentenkuss/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "leipzig",
+    "nameKo": "라이프치히 레르헤",
+    "nameEn": "Leipziger Lerche",
+    "reason": "마지팬과 딸기잼을 채운 종다리 모양 과자",
+    "reasonEn": "Shortcrust pastry with marzipan and jam, shaped like a lark",
+    "desc": {
+      "ko": "마지팬과 딸기잼을 채운 종다리 모양 과자",
+      "en": "Shortcrust pastry with marzipan and jam, shaped like a lark",
+      "ja": "マジパンとイチゴジャムを詰めたヒバリの形のお菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Leipzig_Lerchen_pastry.jpg/960px-Leipzig_Lerchen_pastry.jpg",
+      "author": "Sven Türpe",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Leipzig_Lerchen_pastry.jpg"
+    },
+    "nameJa": "ライプツィヒ・レルヘ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Leipzig Travel",
+    "recommendUrl": "https://www.leipzig.travel/en/research-text/Leipzig-specialties",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "leipzig",
+    "nameKo": "라이프치히 알러라이",
+    "nameEn": "Leipziger Allerlei",
+    "reason": "어린 채소와 모렐 버섯, 가재 꼬리를 곁들인 채소 요리",
+    "reasonEn": "Young vegetables with morels and crayfish tails",
+    "desc": {
+      "ko": "어린 채소와 모렐 버섯, 가재 꼬리를 곁들인 채소 요리",
+      "en": "Young vegetables with morels and crayfish tails",
+      "ja": "若い野菜とアミガサタケ、ザリガニの身を合わせた野菜料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Leipziger_Allerlei_mit_Morchel-Kresse-Hollandaise_%26_Kartoffeln.jpg/960px-Leipziger_Allerlei_mit_Morchel-Kresse-Hollandaise_%26_Kartoffeln.jpg",
+      "author": "Kemfar",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Leipziger_Allerlei_mit_Morchel-Kresse-Hollandaise_%26_Kartoffeln.jpg"
+    },
+    "nameJa": "ライプツィヒアラライ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Leipzig Travel",
+    "recommendUrl": "https://www.leipzig.travel/en/research-text/Leipzig-specialties",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "leipzig",
+    "nameKo": "라이프치히 레브헨",
+    "nameEn": "Leipziger Räbchen",
+    "reason": "마지팬을 채운 자두를 반죽에 묻혀 튀긴 과자",
+    "reasonEn": "Marzipan-filled plums fried in pancake batter",
+    "desc": {
+      "ko": "마지팬을 채운 자두를 반죽에 묻혀 튀긴 과자",
+      "en": "Marzipan-filled plums fried in pancake batter",
+      "ja": "マジパンを詰めたプラムを生地につけて揚げたお菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Leipziger_raebchen.jpg/960px-Leipziger_raebchen.jpg",
+      "author": "Cölestina Römer",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Leipziger_raebchen.jpg"
+    },
+    "nameJa": "ライプツィヒ・レブヘン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Leipzig Travel",
+    "recommendUrl": "https://www.leipzig.travel/en/experience/regional-specialities-from-leipzig",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "munich",
+    "nameKo": "바이스부르스트",
+    "nameEn": "Weißwurst",
+    "reason": "송아지고기로 만든 흰 소시지를 단 겨자·프레첼과 먹는 뮌헨 아침 요리",
+    "reasonEn": "Munich's white sausage",
+    "desc": {
+      "ko": "송아지고기로 만든 흰 소시지를 단 겨자·프레첼과 먹는 뮌헨 아침 요리",
+      "en": "White veal sausage eaten with sweet mustard and a pretzel",
+      "ja": "子牛肉の白ソーセージを甘いマスタードとプレッツェルで食べるミュンヘンの朝食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Wei%C3%9Fwurst%2C_Munich.jpg/960px-Wei%C3%9Fwurst%2C_Munich.jpg",
+      "author": "Gerda Arendt",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Weißwurst,_Munich.jpg"
+    },
+    "nameJa": "ヴァイスブルスト",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Munich Tourism (einfach München)",
+    "recommendUrl": "https://www.munich.travel/artikel/essen-trinken/bayrisch-essen",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "munich",
+    "nameKo": "슈바인스브라텐",
+    "nameEn": "Schweinebraten",
+    "reason": "돼지고기를 오븐에 구워 그레이비·크뇌델과 먹는 바이에른 요리",
+    "reasonEn": "Bavarian roast pork",
+    "desc": {
+      "ko": "돼지고기를 오븐에 구워 그레이비·크뇌델과 먹는 바이에른 요리",
+      "en": "Bavarian roast pork with gravy and dumplings",
+      "ja": "豚肉をオーブンで焼き、グレイビーとクネーデルで食べるバイエルン料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/GER_%E2%80%94_BY_%E2%80%94_Oberbayern_%E2%80%94_M%C3%BCnchen_%28Schweinsbraten_mit_So%C3%9Fe%2C_Knedln_und_Rotkraut%3B_Alu-Beh%C3%A4lter%29_2021.jpg/960px-GER_%E2%80%94_BY_%E2%80%94_Oberbayern_%E2%80%94_M%C3%BCnchen_%28Schweinsbraten_mit_So%C3%9Fe%2C_Knedln_und_Rotkraut%3B_Alu-Beh%C3%A4lter%29_2021.jpg",
+      "author": "Mateus2019",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:GER_—_BY_—_Oberbayern_—_München_(Schweinsbraten_mit_Soße,_Knedln_und_Rotkraut;_Alu-Behälter)_2021.jpg"
+    },
+    "nameJa": "シュヴァインスブラテン",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Munich Tourism (einfach München)",
+    "recommendUrl": "https://www.munich.travel/artikel/essen-trinken/bayrisch-essen",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "munich",
+    "nameKo": "레버케제젬멜",
+    "nameEn": "Leberkässemmel",
+    "reason": "두툼한 미트로프를 빵에 끼운 간단한 한 끼",
+    "reasonEn": "A Bavarian meatloaf roll",
+    "desc": {
+      "ko": "두툼한 미트로프를 빵에 끼운 간단한 한 끼",
+      "en": "Thick slice of Bavarian meatloaf in a bread roll",
+      "ja": "厚切りのミートローフをパンに挟んだ手軽な一品"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Leberk%C3%A4sesemmel.jpg/960px-Leberk%C3%A4sesemmel.jpg",
+      "author": "Kobako",
+      "license": "CC BY-SA 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Leberkäsesemmel.jpg"
+    },
+    "nameJa": "レバーケジェムメル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Munich Tourism (einfach München)",
+    "recommendUrl": "https://www.munich.travel/artikel/stadt-viertel/viertelliebe-muenchen/altstadt-auf-die-hand",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "munich",
+    "nameKo": "케제슈페츨레",
+    "nameEn": "Käsespätzle",
+    "reason": "짧은 생면에 치즈와 튀긴 양파를 올린 요리",
+    "reasonEn": "Cheesy egg noodles",
+    "desc": {
+      "ko": "짧은 생면에 치즈와 튀긴 양파를 올린 요리",
+      "en": "Soft egg noodles with melted cheese and fried onions",
+      "ja": "短い卵麺にチーズと揚げ玉ねぎをのせた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%A4sesp%C3%A4tzle_mit_Rostzwiebeln.jpg/960px-K%C3%A4sesp%C3%A4tzle_mit_Rostzwiebeln.jpg",
+      "author": "FakirNL",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Käsespätzle_mit_Rostzwiebeln.jpg"
+    },
+    "nameJa": "ケジェシュペツンレ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Munich Tourism (einfach München)",
+    "recommendUrl": "https://www.munich.travel/artikel/essen-trinken/bayrisch-essen",
+    "note": "GPT 공식 관광청 안내 기반(2026-10-12)"
+  },
+  {
+    "cityId": "nuremberg",
+    "nameKo": "뉘른베르거 로스트브라트부르스트",
+    "nameEn": "Nürnberger Rostbratwurst",
+    "reason": "손가락만 한 뉘른베르크 구운 소시지로 사우어크라우트와 곁들임",
+    "reasonEn": "Small grilled sausages",
+    "desc": {
+      "ko": "손가락만 한 뉘른베르크 구운 소시지로 사우어크라우트와 곁들임",
+      "en": "Finger-sized grilled Nuremberg sausages with sauerkraut",
+      "ja": "指ほどの大きさのニュルンベルク焼きソーセージ、ザワークラウト添え"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/N%C3%BCrnberger_Rostbratw%C3%BCrste.JPG/960px-N%C3%BCrnberger_Rostbratw%C3%BCrste.JPG",
+      "author": "Schlurcher",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Rostbratw%C3%BCrste.JPG"
+    },
+    "nameJa": "ニュルンベルガーローストブラットブルスト",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourismus Nürnberg",
+    "recommendUrl": "https://tourismus.nuernberg.de/geniessen/spezialitaeten/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "nuremberg",
+    "nameKo": "렙쿠헨",
+    "nameEn": "Lebkuchen",
+    "reason": "향신료와 꿀을 넣은 뉘른베르크 전통 과자",
+    "reasonEn": "Spiced gingerbread",
+    "desc": {
+      "ko": "향신료와 꿀을 넣은 뉘른베르크 전통 과자",
+      "en": "Nuremberg’s spiced honey gingerbread",
+      "ja": "スパイスと蜂蜜を使ったニュルンベルク伝統の焼き菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/N%C3%BCrnberger_Lebkuchen.jpg/960px-N%C3%BCrnberger_Lebkuchen.jpg",
+      "author": "Leon Brocard",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Lebkuchen.jpg"
+    },
+    "nameJa": "レプクーヘン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourismus Nürnberg",
+    "recommendUrl": "https://tourismus.nuernberg.de/geniessen/spezialitaeten/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "nuremberg",
+    "nameKo": "쇼이펠레",
+    "nameEn": "Schäufele",
+    "reason": "껍질이 바삭하게 구운 돼지 어깨살 요리",
+    "reasonEn": "Roast pork shoulder",
+    "desc": {
+      "ko": "껍질이 바삭하게 구운 돼지 어깨살 요리",
+      "en": "Roast pork shoulder with crackling skin",
+      "ja": "皮をパリッと焼いた豚肩肉のロースト"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Sch%C3%A4ufele_with_crispy_crust_and_dumpling.jpg/960px-Sch%C3%A4ufele_with_crispy_crust_and_dumpling.jpg",
+      "author": "Burkhard Mücke",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sch%C3%A4ufele_with_crispy_crust_and_dumpling.jpg"
+    },
+    "nameJa": "ショーイペレ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourismus Nürnberg",
+    "recommendUrl": "https://tourismus.nuernberg.de/geniessen/spezialitaeten/fraenkische-spezialitaeten/ofenfrisches-schaeufele/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "stuttgart",
+    "nameKo": "마울타셴",
+    "nameEn": "Maultaschen",
+    "reason": "고기와 시금치를 채운 슈바벤식 큰 만두",
+    "reasonEn": "Swabian pasta pockets filled with meat and spinach",
+    "desc": {
+      "ko": "고기와 시금치를 채운 슈바벤식 큰 만두",
+      "en": "Swabian pasta pockets filled with meat and spinach",
+      "ja": "肉とほうれん草を詰めたシュヴァーベン風の大きな餃子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Maultaschen_mit_Zwiebelschmelze_in_Stuttgart.jpg/960px-Maultaschen_mit_Zwiebelschmelze_in_Stuttgart.jpg",
+      "author": "Dr. Bernd Gross",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Maultaschen_mit_Zwiebelschmelze_in_Stuttgart.jpg"
+    },
+    "nameJa": "マウルタシェン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Stuttgart-Marketing",
+    "recommendUrl": "https://www.stuttgart-tourist.de/en/eat-and-drink/glossary-for-swabian-cuisine",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "stuttgart",
+    "nameKo": "케제슈페츨레",
+    "nameEn": "Käsespätzle",
+    "reason": "달걀 면에 치즈와 볶은 양파를 얹은 요리",
+    "reasonEn": "Egg noodles with grated cheese and fried onions",
+    "desc": {
+      "ko": "달걀 면에 치즈와 볶은 양파를 얹은 요리",
+      "en": "Egg noodles with grated cheese and fried onions",
+      "ja": "卵の麺にチーズと炒めた玉ねぎをのせた料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/K%C3%A4sesp%C3%A4tzle.jpg/960px-K%C3%A4sesp%C3%A4tzle.jpg",
+      "author": "Wiki der Wikinger",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:K%C3%A4sesp%C3%A4tzle.jpg"
+    },
+    "nameJa": "ケジェシュペツンレ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Stuttgart-Marketing",
+    "recommendUrl": "https://www.stuttgart-tourist.de/en/eat-and-drink/glossary-for-swabian-cuisine",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "stuttgart",
+    "nameKo": "라우겐브레첼",
+    "nameEn": "Laugenbrezel",
+    "reason": "잿물에 담갔다 구운 슈바벤식 프레첼",
+    "reasonEn": "Lye-dipped Swabian pretzel",
+    "desc": {
+      "ko": "잿물에 담갔다 구운 슈바벤식 프레첼",
+      "en": "Lye-dipped Swabian pretzel",
+      "ja": "アルカリ液にくぐらせて焼いたシュヴァーベン風プレッツェル"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Laugenbrezel_(fcm).jpg/960px-Laugenbrezel_(fcm).jpg",
+      "author": "Frank C. Müller",
+      "license": "CC BY-SA 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Laugenbrezel_(fcm).jpg"
+    },
+    "nameJa": "ラウゲンブレッチェル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Stuttgart-Marketing",
+    "recommendUrl": "https://www.stuttgart-tourist.de/en/eat-and-drink/glossary-for-swabian-cuisine",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

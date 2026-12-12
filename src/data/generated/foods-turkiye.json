@@ -1,0 +1,134 @@
+[
+  {
+    "cityId": "istanbul",
+    "nameKo": "되네르 케밥",
+    "nameEn": "Döner kebab",
+    "reason": "이스탄불의 대표적인 길거리 음식으로 소개되며, 고기와 채소를 빵이나 라바시에 담아 먹는다.",
+    "reasonEn": "Meat roasted on a vertical spit and sliced thin — Türkiye's best-known street food.",
+    "desc": {
+      "ko": "꼬치에 겹겹이 쌓아 돌려 구운 고기를 얇게 썰어 빵이나 밥과 먹는 요리",
+      "en": "Meat roasted on a rotating spit, sliced and served in bread or with rice",
+      "ja": "回転させながら焼いた肉を薄く削ぎ、パンやご飯と食べる料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/D%C3%B6ner_Kebab%2C_Berlin%2C_2010_%2801%29.jpg/960px-D%C3%B6ner_Kebab%2C_Berlin%2C_2010_%2801%29.jpg",
+      "author": "AleGranholm",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:D%C3%B6ner_Kebab,_Berlin,_2010_(01).jpg"
+    },
+    "nameJa": "ドネル・ケバブ",
+    "reasonJa": "イスタンブールの代表的なストリートフードとして紹介され、肉と野菜をパンやラヴァシュに挟んで食べる。",
+    "budgetBand": "미조사",
+    "linkedPriceIds": [
+      "IST-FD-742"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "GoTürkiye",
+    "recommendUrl": "https://goturkiye.com/branding/the-10-most-popular-street-foods-of-istanbul",
+    "note": "관광청 음식 추천만 기록. 공식 판매 가격 표본은 별도로 확인하지 않아 가격대는 입력하지 않음."
+  },
+  {
+    "cityId": "istanbul",
+    "nameKo": "시미트",
+    "nameEn": "Simit",
+    "reason": "참깨를 얹은 고리 모양 빵으로, 이스탄불의 아침 식사와 길거리 간식으로 소개된다.",
+    "reasonEn": "Sesame-crusted bread ring sold from street carts all over Istanbul, a classic breakfast or snack.",
+    "desc": {
+      "ko": "깨를 듬뿍 묻혀 구운 고리 모양 빵. 길거리 수레에서 판다",
+      "en": "Sesame-crusted bread ring sold from street carts",
+      "ja": "ごまをたっぷりまぶして焼いた輪の形のパン。屋台で売られている"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Simits_on_a_street_stand_in_Istanbul.jpg/960px-Simits_on_a_street_stand_in_Istanbul.jpg",
+      "author": "Miomir Magdevski",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Simits_on_a_street_stand_in_Istanbul.jpg"
+    },
+    "nameJa": "スィミット",
+    "reasonJa": "ゴマをまぶした輪形のパンで、イスタンブールの朝食やストリートスナックとして紹介される。",
+    "budgetBand": "미조사",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "GoTürkiye",
+    "recommendUrl": "https://goturkiye.com/branding/the-10-most-popular-street-foods-of-istanbul",
+    "note": "관광청 음식 추천만 기록. 공식 판매 가격 표본은 별도로 확인하지 않아 가격대는 입력하지 않음."
+  },
+  {
+    "cityId": "istanbul",
+    "nameKo": "코코레치",
+    "nameEn": "Kokoreç",
+    "reason": "양 내장을 향신료와 함께 구운 뒤 샌드위치 형태로 먹는 이스탄불 길거리 음식으로 소개된다.",
+    "reasonEn": "Grilled seasoned lamb intestines chopped and served in bread — a beloved Istanbul street snack.",
+    "desc": {
+      "ko": "양 내장을 꼬치에 감아 숯불에 구운 뒤 잘게 썰어 빵에 넣은 길거리 음식",
+      "en": "Lamb intestines grilled on a skewer, chopped and served in bread",
+      "ja": "羊の腸を串に巻いて炭火で焼き、刻んでパンに挟んだ屋台料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Kokore%C3%A7_%286377124455%29.jpg/960px-Kokore%C3%A7_%286377124455%29.jpg",
+      "author": "William Neuheisel",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kokore%C3%A7_(6377124455).jpg"
+    },
+    "nameJa": "ココレチ",
+    "reasonJa": "羊の腸を香辛料とともに焼き、サンドイッチにして食べるイスタンブールのストリートフードとして紹介される。",
+    "budgetBand": "미조사",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "GoTürkiye",
+    "recommendUrl": "https://goturkiye.com/branding/the-10-most-popular-street-foods-of-istanbul",
+    "note": "관광청 음식 추천만 기록. 공식 판매 가격 표본은 별도로 확인하지 않아 가격대는 입력하지 않음."
+  },
+  {
+    "cityId": "istanbul",
+    "nameKo": "바클라바",
+    "nameEn": "Baklava",
+    "reason": "얇은 반죽층에 시럽과 견과류를 더한 이스탄불 대표 디저트로 소개된다.",
+    "reasonEn": "Layers of thin pastry with nuts and syrup, Türkiye's signature dessert.",
+    "desc": {
+      "ko": "얇은 반죽을 겹겹이 쌓고 견과류를 넣어 구운 뒤 시럽을 부은 디저트",
+      "en": "Layers of thin pastry with nuts, baked and soaked in syrup",
+      "ja": "薄い生地を重ねてナッツを挟んで焼き、シロップを染み込ませた菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/2018-04-28_Turkish_baklava_in_Australian_turkish_cafe.jpg/960px-2018-04-28_Turkish_baklava_in_Australian_turkish_cafe.jpg",
+      "author": "Maksym Kozlenko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2018-04-28_Turkish_baklava_in_Australian_turkish_cafe.jpg"
+    },
+    "nameJa": "バクラバ",
+    "reasonJa": "薄い生地の層にシロップとナッツを加えた、イスタンブールを代表するデザートとして紹介される。",
+    "budgetBand": "미조사",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "GoTürkiye",
+    "recommendUrl": "https://goturkiye.com/istanbul/the-sweet-happy-ever-after",
+    "note": "관광청 음식 추천만 기록. 공식 판매 가격 표본은 별도로 확인하지 않아 가격대는 입력하지 않음."
+  },
+  {
+    "cityId": "istanbul",
+    "nameKo": "퀴네페",
+    "nameEn": "Künefe",
+    "reason": "따뜻하게 먹으며 안에 치즈를 넣는 튀르키예 디저트로 소개된다.",
+    "reasonEn": "Warm shredded-pastry dessert with melted cheese and syrup, often topped with pistachio.",
+    "desc": {
+      "ko": "가는 면 모양 반죽 사이에 치즈를 넣고 구워 시럽을 뿌린 따뜻한 디저트",
+      "en": "Shredded pastry with cheese inside, baked and topped with syrup, served warm",
+      "ja": "細い麺状の生地でチーズを挟んで焼き、シロップをかけた温かいデザート"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/K%C3%BCnefe_20230904.jpg/960px-K%C3%BCnefe_20230904.jpg",
+      "author": "Basak",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:K%C3%BCnefe_20230904.jpg"
+    },
+    "nameJa": "キュネフェ",
+    "reasonJa": "温かい状態で食べ、中にチーズが入ったトルコのデザートとして紹介される。",
+    "budgetBand": "미조사",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "GoTürkiye",
+    "recommendUrl": "https://goturkiye.com/istanbul/the-sweet-happy-ever-after",
+    "note": "관광청 음식 추천만 기록. 공식 판매 가격 표본은 별도로 확인하지 않아 가격대는 입력하지 않음."
+  }
+]

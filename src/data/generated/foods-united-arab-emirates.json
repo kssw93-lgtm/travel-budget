@@ -1,0 +1,171 @@
+[
+  {
+    "cityId": "abu-dhabi",
+    "nameKo": "하리스",
+    "nameEn": "Harees",
+    "reason": "밀과 고기를 천천히 익혀 죽처럼 만든 에미리트 전통 음식",
+    "reasonEn": "An Emirati staple of wheat and meat slow-cooked to a porridge-like consistency.",
+    "desc": {
+      "ko": "밀과 고기를 천천히 익혀 죽처럼 만든 에미리트 전통 요리입니다.",
+      "en": "An Emirati dish of wheat and meat slow-cooked to a porridge-like consistency.",
+      "ja": "小麦と肉をじっくり煮込み、おかゆ状に仕上げるエミラティ料理です。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Harees.JPG/960px-Harees.JPG",
+      "author": "Miansari66",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Harees.JPG"
+    },
+    "nameJa": "ハリース（羊肉と小麦のおかゆ）",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Experience Abu Dhabi",
+    "recommendUrl": "https://visitabudhabi.ae/en/things-to-do/culture/emirati-culture/food-and-coffee/",
+    "note": ""
+  },
+  {
+    "cityId": "abu-dhabi",
+    "nameKo": "마크부스",
+    "nameEn": "Machboos",
+    "reason": "향신료를 넣은 밥에 닭고기·양고기 또는 생선을 곁들여 먹는 대표 음식",
+    "reasonEn": "A spiced-rice dish traditionally served with chicken, lamb or fish.",
+    "desc": {
+      "ko": "향신료를 넣은 밥에 닭고기·양고기 또는 생선을 곁들이는 에미리트 음식입니다.",
+      "en": "An Emirati staple of spiced rice served with chicken, lamb or fish.",
+      "ja": "スパイスで炊いたご飯に鶏肉、羊肉、または魚を添えるエミラティの定番料理です。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Machboos.JPG/960px-Machboos.JPG",
+      "author": "Miansari66",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Machboos.JPG"
+    },
+    "nameJa": "マークブース",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Experience Abu Dhabi",
+    "recommendUrl": "https://visitabudhabi.ae/en/things-to-do/culture/emirati-culture/food-and-coffee/",
+    "note": ""
+  },
+  {
+    "cityId": "abu-dhabi",
+    "nameKo": "루카이마트",
+    "nameEn": "Luqaimat",
+    "reason": "대추 시럽을 곁들인 바삭한 튀김 반죽으로 에미리트 대표 디저트",
+    "reasonEn": "Crisp fried dough balls served with date syrup, a classic Emirati sweet.",
+    "desc": {
+      "ko": "바삭하게 튀긴 반죽 공에 대추 시럽을 곁들인 에미리트 디저트입니다.",
+      "en": "Crisp fried dough balls drizzled with date syrup, a popular Emirati dessert.",
+      "ja": "カリッと揚げた生地にデーツシロップをかけた、人気のエミラティデザートです。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Lugainat.jpg/960px-Lugainat.jpg",
+      "author": "Jasmine57",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lugainat.jpg"
+    },
+    "nameJa": "ルカイマート",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Experience Abu Dhabi",
+    "recommendUrl": "https://visitabudhabi.ae/en/things-to-do/culture/emirati-culture/food-and-coffee/",
+    "note": ""
+  },
+  {
+    "cityId": "abu-dhabi",
+    "nameKo": "체밥",
+    "nameEn": "Chebab",
+    "reason": "대추 당밀과 함께 먹는 에미리트식 팬케이크",
+    "reasonEn": "Emirati pancakes commonly served with date molasses.",
+    "desc": {
+      "ko": "대추 당밀과 함께 먹는 에미리트식 팬케이크입니다.",
+      "en": "Emirati pancakes served with date molasses.",
+      "ja": "デーツの糖蜜と一緒に食べるエミラティ風パンケーキです。"
+    },
+    "nameJa": "チェバブ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Experience Abu Dhabi",
+    "recommendUrl": "https://visitabudhabi.ae/en/things-to-do/culture/emirati-culture/food-and-coffee/",
+    "note": ""
+  },
+  {
+    "cityId": "dubai",
+    "nameKo": "샤와르마",
+    "nameEn": "Shawarma",
+    "reason": "얇게 썬 구운 고기를 빵에 채소·소스와 말아 먹는 중동식 랩",
+    "reasonEn": "The go-to Middle Eastern street wrap",
+    "desc": {
+      "ko": "얇게 썬 구운 고기를 빵에 채소·소스와 말아 먹는 중동식 랩",
+      "en": "Spit-roasted meat sliced and wrapped in flatbread with vegetables and sauce",
+      "ja": "回転焼きの肉を薄く切り、野菜やソースと一緒にパンで巻いた中東のラップ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Sharwama_should_be_included_in_a_struggling_man%E2%80%99s_Meal.jpg/960px-Sharwama_should_be_included_in_a_struggling_man%E2%80%99s_Meal.jpg",
+      "author": "John the bouncer",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sharwama_should_be_included_in_a_struggling_man’s_Meal.jpg"
+    },
+    "nameJa": "シャワルマ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Dubai",
+    "recommendUrl": "https://www.visitdubai.com/en/articles/top-arabic-food-to-try-in-dubai",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "dubai",
+    "nameKo": "알 마크부스",
+    "nameEn": "Al Machboos",
+    "reason": "향신료로 지은 밥에 닭고기나 양고기를 올린 아랍에미리트 전통 요리",
+    "reasonEn": "A classic Emirati rice dish",
+    "desc": {
+      "ko": "향신료로 지은 밥에 닭고기나 양고기를 올린 아랍에미리트 전통 요리",
+      "en": "Spiced rice with chicken or lamb, an Emirati home-style classic",
+      "ja": "香辛料で炊いたご飯に鶏肉や羊肉をのせたUAEの伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Machboos.JPG/960px-Machboos.JPG",
+      "author": "Miansari66",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Machboos.JPG"
+    },
+    "nameJa": "アルマークブース",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Dubai",
+    "recommendUrl": "https://www.visitdubai.com/en/articles/cultural-and-traditional-festivals-in-dubai",
+    "note": "Claude 초안(2026-10-11)"
+  },
+  {
+    "cityId": "dubai",
+    "nameKo": "루카이마트",
+    "nameEn": "Luqaimat",
+    "reason": "바삭하게 튀긴 작은 반죽 공에 대추야자 시럽을 뿌린 디저트",
+    "reasonEn": "Emirati sweet dumplings",
+    "desc": {
+      "ko": "바삭하게 튀긴 작은 반죽 공에 대추야자 시럽을 뿌린 디저트",
+      "en": "Crisp fried dough balls drizzled with date syrup",
+      "ja": "揚げた小さな生地にデーツシロップをかけたデザート"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Luqaimat_an_arabic_dessert.jpg/960px-Luqaimat_an_arabic_dessert.jpg",
+      "author": "Pshahma",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Luqaimat_an_arabic_dessert.jpg"
+    },
+    "nameJa": "ルカイマート",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Dubai",
+    "recommendUrl": "https://www.visitdubai.com/en/articles/top-arabic-food-to-try-in-dubai",
+    "note": "Claude 초안(2026-10-11)"
+  }
+]

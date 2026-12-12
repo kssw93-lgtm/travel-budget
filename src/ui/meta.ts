@@ -3,6 +3,7 @@ import { localizedPageUrl } from '../core/site-url';
 import { cities } from '../data/catalog';
 import { citySeoCopy } from '../data/city-seo';
 import { fmt, LOCALES, messages, type Lang } from '../i18n';
+import { CURRENCY_GUIDE } from '../content/currency-guide';
 import { cityName } from './TripForm';
 import { routePath, type Route } from './pages';
 
@@ -27,7 +28,7 @@ export function applyMeta(lang: Lang, route: Route, city?: City) {
   const t = messages[lang];
   const name = city ? cityName(city, lang) : '';
   const page = route.page;
-  const pageTitle = page === 'guide' ? '' : ({
+  const pageTitle = page === 'guide' ? '' : page === 'currency' ? CURRENCY_GUIDE[lang].title : ({
     calculator: '',
     about: t.about.title,
     privacy: t.privacy.title,
@@ -35,11 +36,11 @@ export function applyMeta(lang: Lang, route: Route, city?: City) {
     guides: t.cityGuide.indexTitle,
     method: t.method.title,
     compare: t.compare.title,
-  }[page]);
+  }[page as Exclude<typeof page, 'guide' | 'currency'>]);
   const guideSeo = page === 'guide' && city ? citySeoCopy(city.id, lang) : undefined;
   const titleText = guideSeo?.title ? fmt(guideSeo.title, { city: name }) : page === 'guide' ? fmt(t.cityGuide.metaTitle, { city: name }) : pageTitle;
-  const title = titleText ? `${titleText} — ${t.meta.brand}` : t.meta.title;
-  const description = guideSeo?.description
+  const title = page === 'currency' ? `${CURRENCY_GUIDE[lang].title} — ${t.meta.brand}` : titleText ? `${titleText} — ${t.meta.brand}` : t.meta.title;
+  const description = page === 'currency' ? CURRENCY_GUIDE[lang].description : guideSeo?.description
     ? fmt(guideSeo.description, { city: name })
     : {
     calculator: t.meta.description,
@@ -50,7 +51,7 @@ export function applyMeta(lang: Lang, route: Route, city?: City) {
     method: t.method.description,
     compare: fmt(t.compare.description, { n: cities.length }),
     guide: fmt(t.cityGuide.metaDescription, { city: name }),
-  }[page];
+  }[page as Exclude<typeof page, 'currency'>]!;
   document.documentElement.lang = lang;
   document.title = title;
   setMeta('name', 'description', description);

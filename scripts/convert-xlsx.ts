@@ -14,6 +14,7 @@ import * as XLSX from 'xlsx';
 import { classify } from '../src/core/classify';
 import { cityStatus } from '../src/core/estimate';
 import { BASKET_RULES, MODEL, minSamples } from '../src/core/model-config';
+import { writeSampleChunks } from './sample-chunks';
 
 /** data/overlays/food-info.json 의 한 음식 */
 interface FoodInfo {
@@ -534,6 +535,8 @@ function main() {
   const write = (name: string, data: unknown) => writeFileSync(`${outDir}/${name}.json`, JSON.stringify(data, null, 2) + '\n');
   write('cities', cities);
   write('samples', samples);
+  // 화면은 도시(와 같은 나라) 표본만 동적 청크로 받는다(scripts/sample-chunks.ts)
+  writeSampleChunks(samples, foods, cities, outDir);
   write('extras', extras);
   write('memos', memos);
   write('foods', foods);

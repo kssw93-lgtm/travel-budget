@@ -1,0 +1,171 @@
+[
+  {
+    "cityId": "rio-de-janeiro",
+    "nameKo": "페이조아다",
+    "nameEn": "Feijoada",
+    "reason": "리우 관광청 안내서가 카리오카 생활을 대표하는 음식으로 소개합니다.",
+    "reasonEn": "Riotur’s visitor guide names feijoada among the dishes visitors should try.",
+    "desc": {
+      "ko": "검은콩과 돼지고기를 함께 끓여 밥과 파로파 등을 곁들여 먹는 브라질식 스튜",
+      "en": "A Brazilian black-bean and pork stew served with rice and farofa",
+      "ja": "黒豆と豚肉を煮込み、ご飯やファロファなどを添えて食べるブラジル料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/FeijoadaBrasileira.jpg/960px-FeijoadaBrasileira.jpg",
+      "author": "Operoxido",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:FeijoadaBrasileira.jpg"
+    },
+    "nameJa": "ペイゾアダ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Riotur (리우 시 관광청)",
+    "recommendUrl": "https://riotur.rio/wp-content/uploads/2024/08/Riotur_LivretoPublico_Visit_2023_200x200mm_ING.pdf",
+    "note": "관광청 Pocket Guide에서 관광객이 놓치지 말아야 할 음식으로 소개."
+  },
+  {
+    "cityId": "rio-de-janeiro",
+    "nameKo": "카이피리냐",
+    "nameEn": "Caipirinha",
+    "reason": "리우 관광청 안내서가 카리오카 생활을 대표하는 음료로 소개합니다.",
+    "reasonEn": "Riotur’s visitor guide names caipirinha among the drinks visitors should try.",
+    "desc": {
+      "ko": "카샤사에 라임, 설탕, 얼음을 넣어 만드는 브라질 칵테일",
+      "en": "A Brazilian cocktail made with cachaça, lime, sugar and ice",
+      "ja": "カシャッサにライム、砂糖、氷を加えて作るブラジルのカクテル"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Caipirinha_picture.jpg/960px-Caipirinha_picture.jpg",
+      "author": "Ralf Roletschek",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Caipirinha_picture.jpg"
+    },
+    "nameJa": "カイピリニャ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Riotur (리우 시 관광청)",
+    "recommendUrl": "https://riotur.rio/wp-content/uploads/2024/08/Riotur_LivretoPublico_Visit_2023_200x200mm_ING.pdf",
+    "note": "관광청 Pocket Guide에서 관광객이 놓치지 말아야 할 음료로 소개."
+  },
+  {
+    "cityId": "rio-de-janeiro",
+    "nameKo": "브라질식 슈하스쿠 호디지오",
+    "nameEn": "Churrasco Rodízio",
+    "reason": "리우 관광청 안내서가 카리오카 생활을 대표하는 식사 방식으로 소개합니다.",
+    "reasonEn": "Riotur’s visitor guide names barbecue rodízio among the meals visitors should try.",
+    "desc": {
+      "ko": "구운 고기를 테이블에 차례로 내어 주는 브라질식 슈하스쿠 식사 방식",
+      "en": "A Brazilian barbecue meal served in rotating rounds of grilled meat",
+      "ja": "焼いた肉を順番にテーブルへ運ぶブラジル式シュハスコの食事スタイル"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Brazilian_churrasco.jpg/960px-Brazilian_churrasco.jpg",
+      "author": "Lucas Pescador Barcelos",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Brazilian_churrasco.jpg"
+    },
+    "nameJa": "ブラジル式シュハスクホディジオ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Riotur (리우 시 관광청)",
+    "recommendUrl": "https://riotur.rio/wp-content/uploads/2024/08/Riotur_LivretoPublico_Visit_2023_200x200mm_ING.pdf",
+    "note": "관광청 Pocket Guide가 barbecue rodizio라고 표기."
+  },
+  {
+    "cityId": "sao-paulo",
+    "nameKo": "비라도 아 파울리스타",
+    "nameEn": "Virado à Paulista",
+    "reason": "쌀·콩·돼지고기와 곁들임을 한 접시에 담는 상파울루 대표 요리",
+    "reasonEn": "A classic São Paulo dish, traditionally served with rice, beans and accompaniments.",
+    "desc": {
+      "ko": "쌀과 콩에 돼지고기, 달걀, 콜라드그린 등을 곁들이는 상파울루 대표 요리입니다.",
+      "en": "A São Paulo classic served with rice, beans and accompaniments such as pork, egg and collard greens.",
+      "ja": "米と豆に豚肉、卵、コウラードなどを添えるサンパウロの郷土料理です。"
+    },
+    "nameJa": "ヴィラド・ア・パウリスタ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visite São Paulo",
+    "recommendUrl": "https://visitesaopaulo.com/comida-paulista-confira-onde-comer-os-classicos-de-sp/",
+    "note": ""
+  },
+  {
+    "cityId": "sao-paulo",
+    "nameKo": "바우루 샌드위치",
+    "nameEn": "Bauru sandwich",
+    "reason": "로스트비프·치즈·토마토·피클을 프랑스빵에 넣은 상파울루의 전통 샌드위치",
+    "reasonEn": "A traditional sandwich from São Paulo with roast beef, melted cheese, tomato and pickles.",
+    "desc": {
+      "ko": "로스트비프와 녹인 치즈, 토마토, 피클을 넣는 상파울루식 샌드위치입니다.",
+      "en": "A São Paulo sandwich filled with roast beef, melted cheese, tomato and pickles.",
+      "ja": "ローストビーフ、溶かしたチーズ、トマト、ピクルスを挟むサンパウロ発祥のサンドイッチです。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Sandu%C3%ADche_Bauru.jpg/960px-Sandu%C3%ADche_Bauru.jpg",
+      "author": "Rodrigoalves11",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sanduíche_Bauru.jpg"
+    },
+    "nameJa": "バウルサンドイッチ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visite São Paulo",
+    "recommendUrl": "https://visitesaopaulo.com/comida-paulista-confira-onde-comer-os-classicos-de-sp/",
+    "note": ""
+  },
+  {
+    "cityId": "sao-paulo",
+    "nameKo": "상파울루식 쿠스쿠스",
+    "nameEn": "Cuscuz Paulista",
+    "reason": "옥수수 가루를 기본으로 여러 재료를 넣어 굳혀 내는 상파울루식 요리",
+    "reasonEn": "A savoury São Paulo-style corn couscous prepared with assorted ingredients.",
+    "desc": {
+      "ko": "옥수수 가루를 기본으로 여러 재료를 넣어 굳혀 내는 상파울루식 쿠스쿠스입니다.",
+      "en": "A São Paulo-style savoury couscous made with cornmeal and set with assorted ingredients.",
+      "ja": "コーンミールをベースに具材を加えて型に詰めて仕上げる、サンパウロ風クスクスです。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Cuscuz_paulista.jpg/960px-Cuscuz_paulista.jpg",
+      "author": "Everton137",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cuscuz_paulista.jpg"
+    },
+    "nameJa": "サンパウロ式クスクス",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visite São Paulo",
+    "recommendUrl": "https://visitesaopaulo.com/comida-paulista-confira-onde-comer-os-classicos-de-sp/",
+    "note": ""
+  },
+  {
+    "cityId": "sao-paulo",
+    "nameKo": "모르타델라 샌드위치",
+    "nameEn": "Mortadella sandwich",
+    "reason": "상파울루 시립 시장 바 두 마네의 대표 음식으로 소개되는 샌드위치",
+    "reasonEn": "A well-known sandwich served at Bar do Mané in São Paulo’s Municipal Market.",
+    "desc": {
+      "ko": "시립 시장 메르카당의 바 두 마네가 대표 메뉴로 소개하는 모르타델라 샌드위치입니다.",
+      "en": "A mortadella sandwich highlighted as a signature item at Bar do Mané in the city market, Mercadão.",
+      "ja": "市営市場メルカドンのバール・ド・マネーが名物として紹介するモルタデッラサンドイッチです。"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Sandu%C3%ADche_de_Mortadela_(Mercado_Municipal_de_S%C3%A3o_Paulo).jpg/960px-Sandu%C3%ADche_de_Mortadela_(Mercado_Municipal_de_S%C3%A3o_Paulo).jpg",
+      "author": "Eugenio Hansen, OFS",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sanduíche_de_Mortadela_(Mercado_Municipal_de_São_Paulo).jpg"
+    },
+    "nameJa": "モルタデラサンドイッチ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visite São Paulo",
+    "recommendUrl": "https://visitesaopaulo.com/comida-paulista-confira-onde-comer-os-classicos-de-sp/",
+    "note": ""
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "cityId": "reykjavik",
+    "nameKo": "아이슬란드 양고기",
+    "nameEn": "Icelandic lamb",
+    "reason": "방목해 키운 아이슬란드 양고기, 수프로도 많이 먹음",
+    "reasonEn": "Icelandic lamb",
+    "desc": {
+      "ko": "방목해 키운 아이슬란드 양고기, 수프로도 많이 먹음",
+      "en": "Free-range Icelandic lamb, often served as soup",
+      "ja": "放牧で育てたアイスランドの羊肉、スープでもよく食べる"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Kj%C3%B6ts%C3%BApa.JPG/960px-Kj%C3%B6ts%C3%BApa.JPG",
+      "author": "Ypsilon from Finland",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kj%C3%B6ts%C3%BApa.JPG"
+    },
+    "nameJa": "アイスランド子羊",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "REK-FD-103"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Iceland",
+    "recommendUrl": "https://www.visiticeland.com/enjoy-icelandic-food/",
+    "note": "관광청 공식 안내 기준(Claude 크롬 2026-10-15)"
+  },
+  {
+    "cityId": "reykjavik",
+    "nameKo": "북극 곤들매기",
+    "nameEn": "Arctic char",
+    "reason": "연어와 비슷한 담백한 북쪽 민물고기",
+    "reasonEn": "Arctic char",
+    "desc": {
+      "ko": "연어와 비슷한 담백한 북쪽 민물고기",
+      "en": "Mild northern fish similar to salmon",
+      "ja": "サーモンに似たあっさりした北の魚"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Arctic_charr_smoked_fillet.jpg/960px-Arctic_charr_smoked_fillet.jpg",
+      "author": "Yozh",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Arctic_charr_smoked_fillet.jpg"
+    },
+    "nameJa": "北極のゴンドリング",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Iceland",
+    "recommendUrl": "https://www.visiticeland.com/enjoy-icelandic-food/",
+    "note": "관광청 공식 안내 기준(Claude 크롬 2026-10-15)"
+  },
+  {
+    "cityId": "reykjavik",
+    "nameKo": "스키르",
+    "nameEn": "Skyr",
+    "reason": "꾸덕한 아이슬란드식 발효 유제품",
+    "reasonEn": "Icelandic skyr",
+    "desc": {
+      "ko": "꾸덕한 아이슬란드식 발효 유제품",
+      "en": "Thick Icelandic cultured dairy",
+      "ja": "濃厚なアイスランドの発酵乳製品"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Icelandic_Skyr.jpg/960px-Icelandic_Skyr.jpg",
+      "author": "IcelandicProvisions",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Icelandic_Skyr.jpg"
+    },
+    "nameJa": "スキル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Iceland",
+    "recommendUrl": "https://www.visiticeland.com/enjoy-icelandic-food/",
+    "note": "관광청 공식 안내 기준(Claude 크롬 2026-10-15)"
+  },
+  {
+    "cityId": "reykjavik",
+    "nameKo": "하르드피스퀴르",
+    "nameEn": "Harðfiskur",
+    "reason": "버터를 발라 먹는 말린 생선",
+    "reasonEn": "Dried fish",
+    "desc": {
+      "ko": "버터를 발라 먹는 말린 생선",
+      "en": "Dried fish eaten with butter",
+      "ja": "バターを塗って食べる干し魚"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Har%C3%B0fiskur.jpg/960px-Har%C3%B0fiskur.jpg",
+      "author": "Richard Eriksson",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Har%C3%B0fiskur.jpg"
+    },
+    "nameJa": "ハルドピースキル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Visit Iceland",
+    "recommendUrl": "https://www.visiticeland.com/enjoy-icelandic-food/",
+    "note": "관광청 공식 안내 기준(Claude 크롬 2026-10-15)"
+  }
+]

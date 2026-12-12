@@ -1,0 +1,104 @@
+[
+  {
+    "cityId": "almaty",
+    "nameKo": "베시바르마크",
+    "nameEn": "Beshbarmak",
+    "reason": "삶은 고기를 넓은 면 위에 올린 카자흐 대표 요리",
+    "reasonEn": "Boiled meat on flat noodles",
+    "desc": {
+      "ko": "삶은 고기를 넓은 면 위에 올린 카자흐 대표 요리",
+      "en": "Boiled meat served over wide flat noodles",
+      "ja": "茹でた肉を平たい麺にのせたカザフの代表料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Kazakh_beshbarmak.jpg/960px-Kazakh_beshbarmak.jpg",
+      "author": "Igors Jefimovs",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kazakh_beshbarmak.jpg"
+    },
+    "nameJa": "ベシバルマーク",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Kazakhstan Travel",
+    "recommendUrl": "https://kazakhstan.travel/en/publications/gastronomy",
+    "note": "관광청 공식 안내 기준(Claude 크롬 확인 2026-10-14)"
+  },
+  {
+    "cityId": "almaty",
+    "nameKo": "카지",
+    "nameEn": "Kazy",
+    "reason": "지방이 고르게 박힌 말고기 소시지",
+    "reasonEn": "Horse-meat sausage",
+    "desc": {
+      "ko": "지방이 고르게 박힌 말고기 소시지",
+      "en": "Horse-meat sausage marbled with soft fat",
+      "ja": "脂が均一に入った馬肉ソーセージ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Kazakh_national_food.jpg/960px-Kazakh_national_food.jpg",
+      "author": "Symbat Bolatova",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kazakh_national_food.jpg"
+    },
+    "nameJa": "カジ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Kazakhstan Travel",
+    "recommendUrl": "https://kazakhstan.travel/en/publications/gastronomy",
+    "note": "관광청 공식 안내 기준(Claude 크롬 확인 2026-10-14)"
+  },
+  {
+    "cityId": "almaty",
+    "nameKo": "쿠이르다크",
+    "nameEn": "Kuyrdak",
+    "reason": "여러 부위 고기를 함께 볶은 유목민식 요리",
+    "reasonEn": "Nomad meat stir-fry",
+    "desc": {
+      "ko": "여러 부위 고기를 함께 볶은 유목민식 요리",
+      "en": "Nomad-style stir-fry of several kinds of meat",
+      "ja": "数種類の肉を炒めた遊牧民の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Kazakh_quwyrdaq.jpg/960px-Kazakh_quwyrdaq.jpg",
+      "author": "Rio Murr",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kazakh_quwyrdaq.jpg"
+    },
+    "nameJa": "クイルダーク",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Kazakhstan Travel",
+    "recommendUrl": "https://kazakhstan.travel/en/publications/gastronomy",
+    "note": "관광청 공식 안내 기준(Claude 크롬 확인 2026-10-14)"
+  },
+  {
+    "cityId": "almaty",
+    "nameKo": "플로브",
+    "nameEn": "Plov",
+    "reason": "고기·당근·쌀을 큰 솥에 함께 지은 볶음밥",
+    "reasonEn": "Central Asian pilaf",
+    "desc": {
+      "ko": "고기·당근·쌀을 큰 솥에 함께 지은 볶음밥",
+      "en": "Rice cooked in a cauldron with meat and carrots",
+      "ja": "肉と人参を大鍋で炊き込んだピラフ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Uzbek_pilaf.jpg/960px-Uzbek_pilaf.jpg",
+      "author": "Ekaterina Kvelidze",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Uzbek_pilaf.jpg"
+    },
+    "nameJa": "フローブ",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "ALA-FD-101"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "알마티시 관광부 (gov.kz)",
+    "recommendUrl": "https://www.gov.kz/memleket/entities/almaty/press/news/details/1257357?lang=ru",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  }
+]

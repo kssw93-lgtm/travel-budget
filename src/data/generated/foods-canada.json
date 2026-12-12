@@ -1,0 +1,771 @@
+[
+  {
+    "cityId": "calgary",
+    "nameKo": "진저 비프",
+    "nameEn": "Ginger Beef",
+    "reason": "바삭하게 튀긴 소고기에 달콤 매콤한 생강 소스를 버무린 캘거리 발상 요리",
+    "reasonEn": "Crispy beef in a sweet-spicy ginger sauce, invented in Calgary",
+    "desc": {
+      "ko": "바삭하게 튀긴 소고기에 달콤 매콤한 생강 소스를 버무린 캘거리 발상 요리",
+      "en": "Crispy beef in a sweet-spicy ginger sauce, invented in Calgary",
+      "ja": "カリッと揚げた牛肉に甘辛い生姜ソースを絡めたカルガリー発祥の料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Ginger_Beef.jpg/960px-Ginger_Beef.jpg",
+      "author": "Mack Male",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ginger_Beef.jpg"
+    },
+    "nameJa": "ジンジャービーフ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Travel Alberta",
+    "recommendUrl": "https://www.travelalberta.com/articles/you-need-to-try-these-three-iconic-foods-in-calgary",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "calgary",
+    "nameKo": "앨버타 소고기 스테이크",
+    "nameEn": "Alberta Beef Steak",
+    "reason": "캐나다 소고기의 절반을 생산하는 앨버타산 소고기 스테이크",
+    "reasonEn": "Steak from Alberta, source of half of Canada’s beef",
+    "desc": {
+      "ko": "캐나다 소고기의 절반을 생산하는 앨버타산 소고기 스테이크",
+      "en": "Steak from Alberta, source of half of Canada’s beef",
+      "ja": "カナダの牛肉の半分を生産するアルバータ産牛肉のステーキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Beef_steak.jpg/960px-Beef_steak.jpg",
+      "author": "Chammy17",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_steak.jpg"
+    },
+    "nameJa": "アルバータ牛のステーキ",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Calgary",
+    "recommendUrl": "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/best-steakhouses-in-calgary",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "calgary",
+    "nameKo": "시저 칵테일",
+    "nameEn": "Caesar",
+    "reason": "1969년 캘거리에서 탄생한 토마토·조개 주스 칵테일",
+    "reasonEn": "Tomato-clam cocktail invented in Calgary in 1969",
+    "desc": {
+      "ko": "1969년 캘거리에서 탄생한 토마토·조개 주스 칵테일",
+      "en": "Tomato-clam cocktail invented in Calgary in 1969",
+      "ja": "1969年にカルガリーで生まれたトマトとクラムのジュースのカクテル"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Caesar_cocktail.jpg/960px-Caesar_cocktail.jpg",
+      "author": "R. Love",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Caesar_cocktail.jpg"
+    },
+    "nameJa": "シーザーカクテル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Travel Alberta",
+    "recommendUrl": "https://www.travelalberta.com/articles/you-need-to-try-these-three-iconic-foods-in-calgary",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "edmonton",
+    "nameKo": "그린 어니언 케이크",
+    "nameEn": "Green Onion Cake",
+    "reason": "파를 넣어 바삭하게 부친 에드먼턴 명물 전",
+    "reasonEn": "Crispy pan-fried scallion cake, an Edmonton favourite",
+    "desc": {
+      "ko": "파를 넣어 바삭하게 부친 에드먼턴 명물 전",
+      "en": "Crispy pan-fried scallion cake, an Edmonton favourite",
+      "ja": "ネギを入れてカリッと焼いたエドモントン名物の餅"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Green%20onion%20cakes%20in%20Edmonton.jpg/960px-Green%20onion%20cakes%20in%20Edmonton.jpg",
+      "author": "Sdkb",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Green_onion_cakes_in_Edmonton.jpg"
+    },
+    "nameJa": "グリーンオニオンケーキ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Travel Alberta",
+    "recommendUrl": "https://www.travelalberta.com/articles/signature-foods-in-edmonton",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "edmonton",
+    "nameKo": "피로기",
+    "nameEn": "Perogies",
+    "reason": "감자·치즈 등을 채운 우크라이나식 만두",
+    "reasonEn": "Ukrainian dumplings filled with potato and cheese",
+    "desc": {
+      "ko": "감자·치즈 등을 채운 우크라이나식 만두",
+      "en": "Ukrainian dumplings filled with potato and cheese",
+      "ja": "じゃがいもやチーズを詰めたウクライナ風の餃子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/20240218_140626_Pierogi.jpg/960px-20240218_140626_Pierogi.jpg",
+      "author": "Rakoon",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20240218_140626_Pierogi.jpg"
+    },
+    "nameJa": "疲労",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Travel Alberta",
+    "recommendUrl": "https://www.travelalberta.com/articles/signature-foods-in-edmonton",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "edmonton",
+    "nameKo": "우크라이나 소시지",
+    "nameEn": "Ukrainian Sausage",
+    "reason": "우크라이나계 정육점에서 만드는 훈제 소시지",
+    "reasonEn": "Smoked sausage from Ukrainian-style butchers",
+    "desc": {
+      "ko": "우크라이나계 정육점에서 만드는 훈제 소시지",
+      "en": "Smoked sausage from Ukrainian-style butchers",
+      "ja": "ウクライナ系の精肉店で作る燻製ソーセージ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/MundareSausageRing.JPG/960px-MundareSausageRing.JPG",
+      "author": "ChrisStubbs",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:MundareSausageRing.JPG"
+    },
+    "nameJa": "ウクライナソーセージ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Travel Alberta",
+    "recommendUrl": "https://www.travelalberta.com/articles/signature-foods-in-edmonton",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "halifax",
+    "nameKo": "도네어",
+    "nameEn": "Halifax Donair",
+    "reason": "양념 고기를 피타에 싸고 달콤한 도네어 소스를 뿌린 길거리 음식",
+    "reasonEn": "Spiced meat in pita with sweet donair sauce",
+    "desc": {
+      "ko": "양념 고기를 피타에 싸고 달콤한 도네어 소스를 뿌린 길거리 음식",
+      "en": "Spiced meat in pita with sweet donair sauce",
+      "ja": "味付け肉をピタで包み甘いドネアソースをかけた屋台料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Donair_(7357854402).jpg/960px-Donair_(7357854402).jpg",
+      "author": "Nicole Bratt",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Donair_(7357854402).jpg"
+    },
+    "nameJa": "ドネア",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Nova Scotia",
+    "recommendUrl": "https://www.novascotia.com/trip-ideas/stories/where-to-eat-lobster-downtown-halifax",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "halifax",
+    "nameKo": "랍스터 롤",
+    "nameEn": "Lobster Roll",
+    "reason": "마요네즈로 버무린 차가운 랍스터를 버터 바른 빵에 채운 샌드위치",
+    "reasonEn": "Cold lobster in mayo in a buttered, toasted roll",
+    "desc": {
+      "ko": "마요네즈로 버무린 차가운 랍스터를 버터 바른 빵에 채운 샌드위치",
+      "en": "Cold lobster in mayo in a buttered, toasted roll",
+      "ja": "マヨネーズで和えた冷たいロブスターをバターを塗ったパンに挟んだサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Nova_Scotia_Lobster_Roll_%2823216849815%29.jpg/960px-Nova_Scotia_Lobster_Roll_%2823216849815%29.jpg",
+      "author": "Scottb211",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nova_Scotia_Lobster_Roll_(23216849815).jpg"
+    },
+    "nameJa": "ロブスターロール",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Discover Halifax",
+    "recommendUrl": "https://discoverhalifaxns.com/food-drink/top-5-places-to-get-lobster-rolls/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "halifax",
+    "nameKo": "시푸드 차우더",
+    "nameEn": "Seafood Chowder",
+    "reason": "해덕·가리비·랍스터·홍합 등을 넣은 크림 수프",
+    "reasonEn": "Creamy chowder of haddock, scallops, lobster and mussels",
+    "desc": {
+      "ko": "해덕·가리비·랍스터·홍합 등을 넣은 크림 수프",
+      "en": "Creamy chowder of haddock, scallops, lobster and mussels",
+      "ja": "ハドック・ホタテ・ロブスター・ムール貝などを入れたクリームスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Seafood_chowder_with_bread_-_Taupo%2C_New_Zealand.jpg/960px-Seafood_chowder_with_bread_-_Taupo%2C_New_Zealand.jpg",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seafood_chowder_with_bread_-_Taupo,_New_Zealand.jpg"
+    },
+    "nameJa": "シーフードチャウダー",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Discover Halifax",
+    "recommendUrl": "https://discoverhalifaxns.com/events/food-and-drink/halifax-nova-scotia-seafood-guide/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "montreal",
+    "nameKo": "몬트리올 베이글",
+    "nameEn": "Montréal Bagel",
+    "reason": "꿀물에 데쳐 장작 화덕에 구운 작고 달콤한 베이글",
+    "reasonEn": "Small, sweet bagel boiled in honey water and wood-fired",
+    "desc": {
+      "ko": "꿀물에 데쳐 장작 화덕에 구운 작고 달콤한 베이글",
+      "en": "Small, sweet bagel boiled in honey water and wood-fired",
+      "ja": "はちみつ入りの湯でゆでて薪窯で焼いた小ぶりで甘いベーグル"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Montr%C3%A9al_bagel_with_lox.jpg/960px-Montr%C3%A9al_bagel_with_lox.jpg",
+      "author": "Newmila",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Montréal_bagel_with_lox.jpg"
+    },
+    "nameJa": "モントリオールベーグル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourisme Montréal",
+    "recommendUrl": "https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "montreal",
+    "nameKo": "스모크드 미트 샌드위치",
+    "nameEn": "Smoked Meat Sandwich",
+    "reason": "향신료에 재워 훈제한 소고기를 호밀빵에 듬뿍 끼운 샌드위치",
+    "reasonEn": "Spice-cured smoked beef piled on rye bread",
+    "desc": {
+      "ko": "향신료에 재워 훈제한 소고기를 호밀빵에 듬뿍 끼운 샌드위치",
+      "en": "Spice-cured smoked beef piled on rye bread",
+      "ja": "スパイスに漬けて燻製した牛肉をライ麦パンにたっぷり挟んだサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Montreal_Style_Smoked_Meat_Sandwich.jpg/960px-Montreal_Style_Smoked_Meat_Sandwich.jpg",
+      "author": "Mixwell",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Montreal_Style_Smoked_Meat_Sandwich.jpg"
+    },
+    "nameJa": "スモークミートサンドイッチ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourisme Montréal",
+    "recommendUrl": "https://www.mtl.org/en/experience/where-eat-smoked-meat",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "montreal",
+    "nameKo": "푸틴",
+    "nameEn": "Poutine",
+    "reason": "감자튀김에 치즈 커드와 그레이비 소스를 얹은 퀘벡 음식",
+    "reasonEn": "Fries with cheese curds and gravy, a Québec classic",
+    "desc": {
+      "ko": "감자튀김에 치즈 커드와 그레이비 소스를 얹은 퀘벡 음식",
+      "en": "Fries with cheese curds and gravy, a Québec classic",
+      "ja": "フライドポテトにチーズカードとグレイビーソースをかけたケベック料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/MontrealPoutine.jpg/960px-MontrealPoutine.jpg",
+      "author": "Mike Schiraldi",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:MontrealPoutine.jpg"
+    },
+    "nameJa": "プーチン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourisme Montréal",
+    "recommendUrl": "https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "ottawa",
+    "nameKo": "비버테일",
+    "nameEn": "BeaverTails",
+    "reason": "비버 꼬리 모양으로 길게 늘여 튀긴 빵에 설탕·초콜릿 등을 얹은 간식",
+    "reasonEn": "Stretched fried pastry topped with cinnamon sugar or chocolate",
+    "desc": {
+      "ko": "비버 꼬리 모양으로 길게 늘여 튀긴 빵에 설탕·초콜릿 등을 얹은 간식",
+      "en": "Stretched fried pastry topped with cinnamon sugar or chocolate",
+      "ja": "ビーバーの尾の形に伸ばして揚げたパンに砂糖やチョコをのせたおやつ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/BeavertailOttawa.jpg/960px-BeavertailOttawa.jpg",
+      "author": "Shawn.cozart@gmail.com",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:BeavertailOttawa.jpg"
+    },
+    "nameJa": "ビーバーテール",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Ottawa Tourism",
+    "recommendUrl": "https://ottawatourism.ca/en/see-and-do/beavertails",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "ottawa",
+    "nameKo": "푸틴",
+    "nameEn": "Poutine",
+    "reason": "감자튀김에 치즈 커드와 그레이비를 얹은 캐나다 음식",
+    "reasonEn": "Fries with cheese curds and gravy",
+    "desc": {
+      "ko": "감자튀김에 치즈 커드와 그레이비를 얹은 캐나다 음식",
+      "en": "Fries with cheese curds and gravy",
+      "ja": "フライドポテトにチーズカードとグレイビーをかけたカナダ料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Ottawa_-_poutine_..._(2088775486).jpg/960px-Ottawa_-_poutine_..._(2088775486).jpg",
+      "author": "abdallahh from Montréal, Canada",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ottawa_-_poutine_..._(2088775486).jpg"
+    },
+    "nameJa": "プーチン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Ottawa Tourism",
+    "recommendUrl": "https://ottawatourism.ca/en/ottawa-insider/ottawas-best-late-night-bites",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "ottawa",
+    "nameKo": "스모크드 미트 푸틴",
+    "nameEn": "Smoked Meat Poutine",
+    "reason": "몬트리올식 훈제 소고기를 얹은 푸틴",
+    "reasonEn": "Poutine topped with Montréal-style smoked meat",
+    "desc": {
+      "ko": "몬트리올식 훈제 소고기를 얹은 푸틴",
+      "en": "Poutine topped with Montréal-style smoked meat",
+      "ja": "モントリオール風スモークミートをのせたプーティン"
+    },
+    "nameJa": "スモークミートプーチン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Ottawa Tourism",
+    "recommendUrl": "https://ottawatourism.ca/en/ottawa-insider/ottawas-best-late-night-bites",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "quebec-city",
+    "nameKo": "푸틴",
+    "nameEn": "Poutine",
+    "reason": "감자튀김에 치즈 커드와 그레이비 소스를 얹은 퀘벡 대표 음식",
+    "reasonEn": "Fries topped with cheese curds and gravy",
+    "desc": {
+      "ko": "감자튀김에 치즈 커드와 그레이비 소스를 얹은 퀘벡 대표 음식",
+      "en": "Fries topped with cheese curds and gravy",
+      "ja": "フライドポテトにチーズカードとグレイビーソースをかけたケベックの名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Poutine_classique.jpg/960px-Poutine_classique.jpg",
+      "author": "IsabelleDuf",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Poutine_classique.jpg"
+    },
+    "nameJa": "プーチン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Québec City Tourism",
+    "recommendUrl": "https://www.quebec-cite.com/en/restaurants-quebec-city/unforgettable-foodie-experience",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "quebec-city",
+    "nameKo": "투르티에르",
+    "nameEn": "Tourtière",
+    "reason": "다진 고기로 속을 채운 퀘벡 전통 미트파이",
+    "reasonEn": "Traditional Québec meat pie",
+    "desc": {
+      "ko": "다진 고기로 속을 채운 퀘벡 전통 미트파이",
+      "en": "Traditional Québec meat pie",
+      "ja": "ひき肉を詰めたケベック伝統のミートパイ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Tourti%C3%A8re_Xmas_dinner_2012.JPG/960px-Tourti%C3%A8re_Xmas_dinner_2012.JPG",
+      "author": "Victoriaedwards",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tourtière_Xmas_dinner_2012.JPG"
+    },
+    "nameJa": "トルティエール",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Québec City Tourism",
+    "recommendUrl": "https://www.quebec-cite.com/en/restaurants-quebec-city/unforgettable-foodie-experience",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "quebec-city",
+    "nameKo": "메이플 타피",
+    "nameEn": "Maple Taffy",
+    "reason": "뜨거운 메이플 시럽을 눈 위에 부어 막대로 말아 먹는 간식",
+    "reasonEn": "Hot maple syrup poured on snow and rolled onto a stick",
+    "desc": {
+      "ko": "뜨거운 메이플 시럽을 눈 위에 부어 막대로 말아 먹는 간식",
+      "en": "Hot maple syrup poured on snow and rolled onto a stick",
+      "ja": "熱いメープルシロップを雪の上に流し、棒に巻き取って食べるお菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Tire_d'%C3%A9rable.jpg/960px-Tire_d'%C3%A9rable.jpg",
+      "author": "Gachepi",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tire_d'%C3%A9rable.jpg"
+    },
+    "nameJa": "メープルタフィー",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Québec City Tourism",
+    "recommendUrl": "https://www.quebec-cite.com/en/businesses/la-petite-cabane-a-sucre-de-quebec",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "toronto",
+    "nameKo": "피밀 베이컨 샌드위치",
+    "nameEn": "Peameal Bacon Sandwich",
+    "reason": "옥수숫가루를 입힌 돼지 등심 베이컨을 빵에 끼운 토론토 대표 샌드위치",
+    "reasonEn": "Cornmeal-crusted back bacon in a bun, Toronto’s signature sandwich",
+    "desc": {
+      "ko": "옥수숫가루를 입힌 돼지 등심 베이컨을 빵에 끼운 토론토 대표 샌드위치",
+      "en": "Cornmeal-crusted back bacon in a bun, Toronto’s signature sandwich",
+      "ja": "コーンミールをまぶした豚ロースのベーコンをパンに挟んだトロント名物のサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Peameal_bacon_sandwich.jpg/960px-Peameal_bacon_sandwich.jpg",
+      "author": "Leventio",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Peameal_bacon_sandwich.jpg"
+    },
+    "nameJa": "高級ベーコンサンドイッチ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination Toronto",
+    "recommendUrl": "https://www.destinationtoronto.com/things-to-do/attractions/must-see-attractions/st-lawrence-market-complex/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "toronto",
+    "nameKo": "버터 타르트",
+    "nameEn": "Butter Tart",
+    "reason": "버터·설탕·달걀로 만든 달콤한 필링을 채운 캐나다식 작은 타르트",
+    "reasonEn": "Small Canadian tart with a sweet butter-sugar-egg filling",
+    "desc": {
+      "ko": "버터·설탕·달걀로 만든 달콤한 필링을 채운 캐나다식 작은 타르트",
+      "en": "Small Canadian tart with a sweet butter-sugar-egg filling",
+      "ja": "バター・砂糖・卵の甘いフィリングを詰めたカナダの小さなタルト"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Butter_Tart_Bar.jpg/960px-Butter_Tart_Bar.jpg",
+      "author": "kim siciliano",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Butter_Tart_Bar.jpg"
+    },
+    "nameJa": "バタータルト",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination Toronto",
+    "recommendUrl": "https://www.destinationtoronto.com/plan-your-trip/trip-ideas-and-itineraries/culinary/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "toronto",
+    "nameKo": "푸틴",
+    "nameEn": "Poutine",
+    "reason": "감자튀김에 치즈 커드와 그레이비 소스를 얹은 캐나다 음식",
+    "reasonEn": "Fries topped with cheese curds and gravy",
+    "desc": {
+      "ko": "감자튀김에 치즈 커드와 그레이비 소스를 얹은 캐나다 음식",
+      "en": "Fries topped with cheese curds and gravy",
+      "ja": "フライドポテトにチーズカードとグレイビーソースをかけたカナダ料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Poutine_with_crispy_bacon_bits!_(53820118902).jpg/960px-Poutine_with_crispy_bacon_bits!_(53820118902).jpg",
+      "author": "young shanahan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Poutine_with_crispy_bacon_bits!_(53820118902).jpg"
+    },
+    "nameJa": "プーチン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination Toronto",
+    "recommendUrl": "https://www.destinationtoronto.com/travel-trade/tools-resources/itineraries/more-ideas/canadian-experiences/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "vancouver",
+    "nameKo": "BC 연어",
+    "nameEn": "BC Salmon",
+    "reason": "태평양에서 잡은 브리티시컬럼비아 연어를 굽거나 훈제한 요리",
+    "reasonEn": "BC's signature salmon",
+    "desc": {
+      "ko": "태평양에서 잡은 브리티시컬럼비아 연어를 굽거나 훈제한 요리",
+      "en": "Pacific salmon from British Columbia, grilled or smoked",
+      "ja": "ブリティッシュコロンビア州産の太平洋サーモンを焼いたり燻製にした料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Salmon_dinner_%284675323331%29.jpg/960px-Salmon_dinner_%284675323331%29.jpg",
+      "author": "Vancouver Bites!",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Salmon_dinner_(4675323331).jpg"
+    },
+    "nameJa": "BCサーモン",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination Vancouver",
+    "recommendUrl": "https://www.destinationvancouver.com/inspirations/food-and-drink/super-canadian-comfort-foods-and-where-you-can-eat-them",
+    "note": "Claude 초안(2026-10-13)"
+  },
+  {
+    "cityId": "vancouver",
+    "nameKo": "푸틴",
+    "nameEn": "Poutine",
+    "reason": "감자튀김에 치즈 커드와 그레이비를 얹은 캐나다 국민 음식",
+    "reasonEn": "Canada's fries with gravy",
+    "desc": {
+      "ko": "감자튀김에 치즈 커드와 그레이비를 얹은 캐나다 국민 음식",
+      "en": "Fries topped with cheese curds and gravy, Canada's comfort food",
+      "ja": "フライドポテトにチーズカードとグレイビーをかけたカナダの定番"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Flickr_dongkwan_124242873--Poutine.jpg/960px-Flickr_dongkwan_124242873--Poutine.jpg",
+      "author": "Ernesto Andrade",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Flickr_dongkwan_124242873--Poutine.jpg"
+    },
+    "nameJa": "プーチン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination Vancouver",
+    "recommendUrl": "https://www.destinationvancouver.com/inspirations/food-and-drink/super-canadian-comfort-foods-and-where-you-can-eat-them",
+    "note": "Claude 초안(2026-10-13)"
+  },
+  {
+    "cityId": "vancouver",
+    "nameKo": "재패도그",
+    "nameEn": "Japadog",
+    "reason": "데리야키·김·무 등 일본식 토핑을 올린 밴쿠버 명물 핫도그",
+    "reasonEn": "Vancouver's Japanese-style hot dog",
+    "desc": {
+      "ko": "데리야키·김·무 등 일본식 토핑을 올린 밴쿠버 명물 핫도그",
+      "en": "Vancouver hot dog with Japanese toppings like teriyaki and seaweed",
+      "ja": "照り焼きや海苔など和風トッピングをのせたバンクーバー名物のホットドッグ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Japadog_%2830376483875%29.jpg/960px-Japadog_%2830376483875%29.jpg",
+      "author": "GoToVan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Japadog_(30376483875).jpg"
+    },
+    "nameJa": "ジャパドグ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination Vancouver",
+    "recommendUrl": "https://www.destinationvancouver.com/inspirations/food-and-drink/super-canadian-comfort-foods-and-where-you-can-eat-them",
+    "note": "Claude 초안(2026-10-13)"
+  },
+  {
+    "cityId": "vancouver",
+    "nameKo": "BC 롤",
+    "nameEn": "BC Roll",
+    "reason": "구운 연어 껍질을 넣은 밴쿠버식 김초밥",
+    "reasonEn": "A Vancouver-born sushi roll",
+    "desc": {
+      "ko": "구운 연어 껍질을 넣은 밴쿠버식 김초밥",
+      "en": "Sushi roll with grilled salmon skin, invented in Vancouver",
+      "ja": "焼いたサーモンの皮を巻いたバンクーバー発祥の巻き寿司"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/BC_Roll.jpg/960px-BC_Roll.jpg",
+      "author": "Underbar dk",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:BC_Roll.jpg"
+    },
+    "nameJa": "BCロール",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Destination Vancouver",
+    "recommendUrl": "https://www.destinationvancouver.com/inspirations/food-and-drink/10-canadian-foods-you-must-try-in-vancouver",
+    "note": "Claude 초안(2026-10-13)"
+  },
+  {
+    "cityId": "victoria",
+    "nameKo": "애프터눈 티",
+    "nameEn": "Afternoon Tea",
+    "reason": "스콘과 샌드위치, 지역 해산물을 곁들인 영국식 오후 차",
+    "reasonEn": "British-style tea with scones, sandwiches and local seafood",
+    "desc": {
+      "ko": "스콘과 샌드위치, 지역 해산물을 곁들인 영국식 오후 차",
+      "en": "British-style tea with scones, sandwiches and local seafood",
+      "ja": "スコーンやサンドイッチ、地元の海産物を添えたイギリス式のティータイム"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/High_tea_at_the_Empress_Hotel.jpg/960px-High_tea_at_the_Empress_Hotel.jpg",
+      "author": "EvinDC",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:High_tea_at_the_Empress_Hotel.jpg"
+    },
+    "nameJa": "アフタヌーンティー",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Victoria",
+    "recommendUrl": "https://www.tourismvictoria.com/plan-your-trip/travel-itineraries/food-lovers-journey",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "victoria",
+    "nameKo": "던저니스 크랩",
+    "nameEn": "Dungeness Crab",
+    "reason": "서해안에서 나는 달큰한 맛의 게 요리",
+    "reasonEn": "Sweet West Coast crab",
+    "desc": {
+      "ko": "서해안에서 나는 달큰한 맛의 게 요리",
+      "en": "Sweet West Coast crab",
+      "ja": "西海岸でとれる甘みのあるカニの料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Baked_Whole_Dungeness_Crab_(13328993305).jpg/960px-Baked_Whole_Dungeness_Crab_(13328993305).jpg",
+      "author": "Prayitno / Thank you for (12 millions +) view",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Baked_Whole_Dungeness_Crab_(13328993305).jpg"
+    },
+    "nameJa": "ダンジャーニスカニ",
+    "budgetBand": "고",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Victoria",
+    "recommendUrl": "https://www.tourismvictoria.com/plan-your-trip/travel-itineraries/food-lovers-journey",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "victoria",
+    "nameKo": "피시 앤드 칩스",
+    "nameEn": "Fish and Chips",
+    "reason": "피셔맨스 워프에서 맛보는 생선 튀김과 감자튀김",
+    "reasonEn": "Fish and chips at Fisherman’s Wharf",
+    "desc": {
+      "ko": "피셔맨스 워프에서 맛보는 생선 튀김과 감자튀김",
+      "en": "Fish and chips at Fisherman’s Wharf",
+      "ja": "フィッシャーマンズ・ワーフで味わうフィッシュ・アンド・チップス"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Gluten_Free_fish_and_chips_(7146612767).jpg/960px-Gluten_Free_fish_and_chips_(7146612767).jpg",
+      "author": "Jen Arrr",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gluten_Free_fish_and_chips_(7146612767).jpg"
+    },
+    "nameJa": "フィッシュ＆チップス",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Victoria",
+    "recommendUrl": "https://www.tourismvictoria.com/plan-your-trip/travel-itineraries/food-lovers-journey",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "winnipeg",
+    "nameKo": "피로기",
+    "nameEn": "Perogies",
+    "reason": "구운 양파와 베이컨을 곁들인 우크라이나식 만두",
+    "reasonEn": "Ukrainian dumplings with fried onions and bacon",
+    "desc": {
+      "ko": "구운 양파와 베이컨을 곁들인 우크라이나식 만두",
+      "en": "Ukrainian dumplings with fried onions and bacon",
+      "ja": "炒めた玉ねぎとベーコンを添えたウクライナ風の餃子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Perogies_(3009985278).jpg/960px-Perogies_(3009985278).jpg",
+      "author": "Geoff Peters",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Perogies_(3009985278).jpg"
+    },
+    "nameJa": "疲労",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Winnipeg",
+    "recommendUrl": "https://www.tourismwinnipeg.com/eat-and-drink/peg-city-grub/read,post/347/winnipeg-s-perogy-fix",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "winnipeg",
+    "nameKo": "파머스 소시지",
+    "nameEn": "Farmer’s Sausage",
+    "reason": "메노나이트 이민자가 전한 냉훈제 돼지고기 소시지",
+    "reasonEn": "Cold-smoked pork sausage from Mennonite tradition",
+    "desc": {
+      "ko": "메노나이트 이민자가 전한 냉훈제 돼지고기 소시지",
+      "en": "Cold-smoked pork sausage from Mennonite tradition",
+      "ja": "メノナイトの移民が伝えた冷燻の豚肉ソーセージ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Farmersausage.jpg/960px-Farmersausage.jpg",
+      "author": "Mennowiki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Farmersausage.jpg"
+    },
+    "nameJa": "ファーマーズソーセージ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Winnipeg",
+    "recommendUrl": "https://www.tourismwinnipeg.com/things-to-do/winnipeg-guides/display,guide/43/guide-to-winnipeg-s-iconic-eats",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "winnipeg",
+    "nameKo": "훈제 골드아이",
+    "nameEn": "Smoked Goldeye",
+    "reason": "매니토바 민물고기를 훈제한 위니펙 명물",
+    "reasonEn": "Smoked local freshwater fish",
+    "desc": {
+      "ko": "매니토바 민물고기를 훈제한 위니펙 명물",
+      "en": "Smoked local freshwater fish",
+      "ja": "マニトバの淡水魚を燻製にしたウィニペグ名物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Smoked_goldeye.jpg/960px-Smoked_goldeye.jpg",
+      "author": "Mzajac",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Smoked_goldeye.jpg"
+    },
+    "nameJa": "スモークゴールドアイ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Winnipeg",
+    "recommendUrl": "https://www.tourismwinnipeg.com/things-to-do/winnipeg-guides/display,guide/43/guide-to-winnipeg-s-iconic-eats",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

@@ -1,0 +1,206 @@
+[
+  {
+    "cityId": "kota-kinabalu",
+    "nameKo": "히나바",
+    "nameEn": "Hinava",
+    "reason": "흰살 생선을 라임·고추·생강에 재운 사바 전통 샐러드",
+    "reasonEn": "Lime-cured fish",
+    "desc": {
+      "ko": "흰살 생선을 라임·고추·생강에 재운 사바 전통 샐러드",
+      "en": "Sabah raw fish salad cured in lime, chilli and ginger",
+      "ja": "白身魚をライム・唐辛子・生姜で和えたサバ州の伝統料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Hinava_Sabah.jpg/960px-Hinava_Sabah.jpg",
+      "author": "Terencetulus",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hinava_Sabah.jpg"
+    },
+    "nameJa": "ひなば",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Sabah Tourism",
+    "recommendUrl": "https://japan.sabahtourism.com/2021/12/19/%E3%82%B5%E3%83%90%E5%B7%9E%E3%81%AE%E5%85%88%E4%BD%8F%E6%B0%91%E6%97%8F%E3%81%AE%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%83%95%E3%83%BC%E3%83%89%E3%82%92%E9%A3%9F%E3%81%B9%E3%82%8B%EF%BC%81/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "kota-kinabalu",
+    "nameKo": "리노폿",
+    "nameEn": "Linopot",
+    "reason": "큰 잎으로 적미 밥을 싼 사바 전통 음식",
+    "reasonEn": "Leaf-wrapped rice",
+    "desc": {
+      "ko": "큰 잎으로 적미 밥을 싼 사바 전통 음식",
+      "en": "Rice wrapped in a large leaf, Sabah style",
+      "ja": "大きな葉でご飯を包んだサバ州の伝統食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Makanan_tradisi(Linopot).jpg/960px-Makanan_tradisi(Linopot).jpg",
+      "author": "EZZLER NYECKRI TONY",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Makanan_tradisi(Linopot).jpg"
+    },
+    "nameJa": "リノポット",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Sabah Tourism",
+    "recommendUrl": "https://japan.sabahtourism.com/2021/12/19/%E3%82%B5%E3%83%90%E5%B7%9E%E3%81%AE%E5%85%88%E4%BD%8F%E6%B0%91%E6%97%8F%E3%81%AE%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%83%95%E3%83%BC%E3%83%89%E3%82%92%E9%A3%9F%E3%81%B9%E3%82%8B%EF%BC%81/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "kota-kinabalu",
+    "nameKo": "투하우 절임",
+    "nameEn": "Tuhau",
+    "reason": "야생 생강류를 고추·라임즙에 절인 반찬",
+    "reasonEn": "Wild ginger relish",
+    "desc": {
+      "ko": "야생 생강류를 고추·라임즙에 절인 반찬",
+      "en": "Wild ginger relish with chilli and lime",
+      "ja": "野生のショウガ類を唐辛子とライムで漬けた付け合わせ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Serunding_Tuhau.jpg/960px-Serunding_Tuhau.jpg",
+      "author": "Maslight",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Serunding_Tuhau.jpg"
+    },
+    "nameJa": "ツハウ漬け",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Sabah Tourism",
+    "recommendUrl": "https://japan.sabahtourism.com/2021/12/19/%E3%82%B5%E3%83%90%E5%B7%9E%E3%81%AE%E5%85%88%E4%BD%8F%E6%B0%91%E6%97%8F%E3%81%AE%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%83%95%E3%83%BC%E3%83%89%E3%82%92%E9%A3%9F%E3%81%B9%E3%82%8B%EF%BC%81/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "kota-kinabalu",
+    "nameKo": "밤방안 절임",
+    "nameEn": "Bambangan",
+    "reason": "보르네오 야생 망고로 만든 절임",
+    "reasonEn": "Wild mango pickle",
+    "desc": {
+      "ko": "보르네오 야생 망고로 만든 절임",
+      "en": "Pickled wild Borneo mango",
+      "ja": "ボルネオの野生マンゴーの漬物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Nonsom_Bambangan.jpg/960px-Nonsom_Bambangan.jpg",
+      "author": "Sweizhong",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nonsom_Bambangan.jpg"
+    },
+    "nameJa": "夜間漬け",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Sabah Tourism",
+    "recommendUrl": "https://japan.sabahtourism.com/2021/12/19/%E3%82%B5%E3%83%90%E5%B7%9E%E3%81%AE%E5%85%88%E4%BD%8F%E6%B0%91%E6%97%8F%E3%81%AE%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%83%95%E3%83%BC%E3%83%89%E3%82%92%E9%A3%9F%E3%81%B9%E3%82%8B%EF%BC%81/",
+    "note": "GPT 관광청 공식 안내 기준(2026-10-15)"
+  },
+  {
+    "cityId": "kuala-lumpur",
+    "nameKo": "나시르막",
+    "nameEn": "Nasi Lemak",
+    "reason": "코코넛 밥에 삼발 소스·멸치·땅콩·달걀을 곁들이는 말레이시아 국민 음식",
+    "reasonEn": "Malaysia's national dish",
+    "desc": {
+      "ko": "코코넛 밀크로 지은 밥에 매콤한 삼발 소스, 튀긴 멸치, 땅콩, 삶은 달걀을 곁들이는 말레이시아 국민 음식",
+      "en": "Malaysia's national dish: coconut-milk rice with spicy sambal, fried anchovies, peanuts and egg",
+      "ja": "ココナッツミルクで炊いたご飯に辛いサンバル、揚げ小魚、ピーナッツ、ゆで卵を添えたマレーシアの国民食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Nasi_Lemak%2C_di_Lapangan_Terbang_Antarabangsa_Kuala_Lumpur_2_%28KLIA_2%29.jpg/960px-Nasi_Lemak%2C_di_Lapangan_Terbang_Antarabangsa_Kuala_Lumpur_2_%28KLIA_2%29.jpg",
+      "author": "Meandkancil2020",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nasi_Lemak,_di_Lapangan_Terbang_Antarabangsa_Kuala_Lumpur_2_(KLIA_2).jpg"
+    },
+    "nameJa": "ナシルマック",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "KUL-FD-101"
+    ],
+    "priceStatus": "확정",
+    "recommendSource": "Tourism Malaysia",
+    "recommendUrl": "https://ebrochures.malaysia.travel/en/kuala-lumpur/45-49-eating-out/",
+    "note": "Claude 초안(2026-10-10)"
+  },
+  {
+    "cityId": "kuala-lumpur",
+    "nameKo": "차퀘티아우",
+    "nameEn": "Char Kway Teow",
+    "reason": "넓적한 쌀국수를 새우·숙주와 센 불에 볶아 내는 노점 대표 메뉴",
+    "reasonEn": "The classic hawker noodle stir-fry",
+    "desc": {
+      "ko": "넓적한 쌀국수를 새우·숙주·달걀과 센 불에 볶아 불맛을 낸 노점 대표 메뉴",
+      "en": "Flat rice noodles stir-fried over high heat with prawns, bean sprouts and egg, a hawker favorite",
+      "ja": "平たい米麺を海老、もやし、卵と強火で炒めた屋台の定番"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cook_Making_Char_Kuey_Teow.jpg/960px-Cook_Making_Char_Kuey_Teow.jpg",
+      "author": "Pavithran",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cook_Making_Char_Kuey_Teow.jpg"
+    },
+    "nameJa": "チャクエティアウ",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "KUL-FD-102"
+    ],
+    "priceStatus": "확정",
+    "recommendSource": "Tourism Malaysia",
+    "recommendUrl": "https://ebrochures.malaysia.travel/en/kuala-lumpur/45-49-eating-out/",
+    "note": "Claude 초안(2026-10-10)"
+  },
+  {
+    "cityId": "kuala-lumpur",
+    "nameKo": "사테",
+    "nameEn": "Satay",
+    "reason": "양념한 닭·소고기 꼬치를 숯불에 구워 땅콩 소스에 찍어 먹는 요리",
+    "reasonEn": "Charcoal-grilled skewers with peanut sauce",
+    "desc": {
+      "ko": "양념에 재운 닭·소고기 꼬치를 숯불에 구워 달콤한 땅콩 소스에 찍어 먹는 요리",
+      "en": "Marinated chicken or beef skewers grilled over charcoal and dipped in sweet peanut sauce",
+      "ja": "下味をつけた鶏肉や牛肉の串を炭火で焼き、甘いピーナッツソースで食べる料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/CHICKEN_SATAY.jpg/960px-CHICKEN_SATAY.jpg",
+      "author": "Elly Suhailee",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:CHICKEN_SATAY.jpg"
+    },
+    "nameJa": "サテ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Malaysia",
+    "recommendUrl": "https://ebrochures.malaysia.travel/en/kuala-lumpur/45-49-eating-out/",
+    "note": "Claude 초안(2026-10-10)"
+  },
+  {
+    "cityId": "kuala-lumpur",
+    "nameKo": "로티 차나이",
+    "nameEn": "Roti Canai",
+    "reason": "얇게 펴 구운 빵을 카레에 찍어 먹는 인도계 말레이시아 아침 메뉴",
+    "reasonEn": "The go-to Malaysian breakfast",
+    "desc": {
+      "ko": "반죽을 얇게 펴 겹겹이 구운 빵을 달·카레 소스에 찍어 먹는 인도계 말레이시아 아침 메뉴",
+      "en": "Flaky, layered flatbread served with dhal or curry, a Malaysian-Indian breakfast staple",
+      "ja": "薄く伸ばして層状に焼いたパンをダールやカレーにつけて食べる、インド系マレーシアの朝食の定番"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Roti_canai_with_dal_in_Kuala_Lumpur%2C_July_2014.jpg/960px-Roti_canai_with_dal_in_Kuala_Lumpur%2C_July_2014.jpg",
+      "author": "Sunnya343",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Roti_canai_with_dal_in_Kuala_Lumpur,_July_2014.jpg"
+    },
+    "nameJa": "ロティ・チャナイ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Tourism Malaysia",
+    "recommendUrl": "https://ebrochures.malaysia.travel/en/kuala-lumpur/45-49-eating-out/",
+    "note": "Claude 초안(2026-10-10)"
+  }
+]

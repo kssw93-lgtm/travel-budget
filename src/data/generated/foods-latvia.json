@@ -1,0 +1,129 @@
+[
+  {
+    "cityId": "riga",
+    "nameKo": "회색 완두콩과 베이컨",
+    "nameEn": "Grey peas with bacon",
+    "reason": "회색 완두콩을 베이컨과 볶은 요리로, 크리스마스 식탁에도 오르는 라트비아 대표 음식",
+    "reasonEn": "Latvia’s classic dish of grey peas with bacon, served even at Christmas",
+    "desc": {
+      "ko": "회색 완두콩을 베이컨과 볶은 요리로, 크리스마스 식탁에도 오르는 라트비아 대표 음식",
+      "en": "Latvia’s classic dish of grey peas with bacon, served even at Christmas",
+      "ja": "灰色エンドウ豆をベーコンと炒めた料理で、クリスマスの食卓にも並ぶラトビアの代表料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Grey_peas_at_restaurant_Milda_in_Riga.jpg/960px-Grey_peas_at_restaurant_Milda_in_Riga.jpg",
+      "author": "JIP",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grey_peas_at_restaurant_Milda_in_Riga.jpg"
+    },
+    "nameJa": "灰色のエンドウ豆とベーコン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "라트비아 관광청",
+    "recommendUrl": "https://www.latvia.travel/en/flavours-latvia",
+    "note": "Claude 크롬 2026-10-17 공식 출처"
+  },
+  {
+    "cityId": "riga",
+    "nameKo": "감자 팬케이크",
+    "nameEn": "Potato pancakes",
+    "reason": "사워크림을 곁들여 먹는 라트비아식 감자전",
+    "reasonEn": "Latvian potato pancakes served with sour cream",
+    "desc": {
+      "ko": "사워크림을 곁들여 먹는 라트비아식 감자전",
+      "en": "Latvian potato pancakes served with sour cream",
+      "ja": "サワークリームを添えて食べるラトビア風ポテトパンケーキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Potato_Pancakes_with_Sour_Cream.jpg/960px-Potato_Pancakes_with_Sour_Cream.jpg",
+      "author": "HeatherMarieKosur",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Potato_Pancakes_with_Sour_Cream.jpg"
+    },
+    "nameJa": "ジャガイモのパンケーキ",
+    "budgetBand": "저",
+    "linkedPriceIds": [
+      "RIX-FD-101"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Liberta 공식 메뉴",
+    "recommendUrl": "https://libertariga.lv/lv/menu",
+    "note": "Claude 크롬 2026-10-17 공식 출처"
+  },
+  {
+    "cityId": "riga",
+    "nameKo": "차가운 비트 수프",
+    "nameEn": "Cold beetroot soup",
+    "reason": "초여름이면 떠오르는 분홍빛 차가운 수프",
+    "reasonEn": "A pink chilled soup Latvians crave in early summer",
+    "desc": {
+      "ko": "초여름이면 떠오르는 분홍빛 차가운 수프",
+      "en": "A pink chilled soup Latvians crave in early summer",
+      "ja": "初夏になると恋しくなるピンク色の冷たいスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Latvian_cold_borscht.jpg/960px-Latvian_cold_borscht.jpg",
+      "author": "Андрей Романенко",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Latvian_cold_borscht.jpg"
+    },
+    "nameJa": "冷たいビートスープ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "라트비아 관광청",
+    "recommendUrl": "https://www.latvia.travel/en/flavours-latvia",
+    "note": "Claude 크롬 2026-10-17 공식 출처"
+  },
+  {
+    "cityId": "riga",
+    "nameKo": "캐러웨이 치즈(야뉴 치즈)",
+    "nameEn": "Caraway cheese (Jāņu cheese)",
+    "reason": "캐러웨이 씨를 넣은 치즈로, 하지 축제 야니의 상징 음식",
+    "reasonEn": "Cheese with caraway seeds, a symbol of the Jāņi midsummer feast",
+    "desc": {
+      "ko": "캐러웨이 씨를 넣은 치즈로, 하지 축제 야니의 상징 음식",
+      "en": "Cheese with caraway seeds, a symbol of the Jāņi midsummer feast",
+      "ja": "キャラウェイシード入りのチーズで、夏至祭ヤーニの象徴的な食べ物"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Caraway_cheese.jpg/960px-Caraway_cheese.jpg",
+      "author": "Xil",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Caraway_cheese.jpg"
+    },
+    "nameJa": "キャラウェイチーズ（ヤニュチーズ）",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "라트비아 관광청",
+    "recommendUrl": "https://www.latvia.travel/en/flavours-latvia",
+    "note": "Claude 크롬 2026-10-17 공식 출처"
+  },
+  {
+    "cityId": "riga",
+    "nameKo": "스클란드라우시",
+    "nameEn": "Sklandrauši",
+    "reason": "쿠르제메 지방의 당근·감자 파이",
+    "reasonEn": "A carrot and potato pie from the Kurzeme region",
+    "desc": {
+      "ko": "쿠르제메 지방의 당근·감자 파이",
+      "en": "A carrot and potato pie from the Kurzeme region",
+      "ja": "クルゼメ地方のにんじんとじゃがいものパイ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Ryga%2C_Sklandrausis.jpg/960px-Ryga%2C_Sklandrausis.jpg",
+      "author": "MOs810",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ryga%2C_Sklandrausis.jpg"
+    },
+    "nameJa": "スクランドラウシ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "라트비아 관광청",
+    "recommendUrl": "https://www.latvia.travel/en/latvian-national-cuisine",
+    "note": "Claude 크롬 2026-10-17 공식 출처"
+  }
+]

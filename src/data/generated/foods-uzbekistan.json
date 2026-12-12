@@ -1,0 +1,77 @@
+[
+  {
+    "cityId": "tashkent",
+    "nameKo": "플로브",
+    "nameEn": "Plov",
+    "reason": "고기·당근·쌀을 큰 솥에 지은 우즈베크 국민 요리",
+    "reasonEn": "Uzbek pilaf",
+    "desc": {
+      "ko": "고기·당근·쌀을 큰 솥에 지은 우즈베크 국민 요리",
+      "en": "Uzbekistan’s national rice dish with meat and carrots",
+      "ja": "肉と人参を炊き込んだウズベキスタンの国民食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Plov_Tashkent.jpg/960px-Plov_Tashkent.jpg",
+      "author": "Ekrem Canli",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Plov_Tashkent.jpg"
+    },
+    "nameJa": "フローブ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Uzbekistan Travel",
+    "recommendUrl": "https://uzbekistan.travel/en/o/the-legend-of-pilaf/",
+    "note": "관광청 페이지는 검색 요약으로만 확인(Claude 크롬 2026-10-14)"
+  },
+  {
+    "cityId": "tashkent",
+    "nameKo": "삼사",
+    "nameEn": "Somsa",
+    "reason": "화덕에 구운 고기 속 페이스트리",
+    "reasonEn": "Tandoor meat pastry",
+    "desc": {
+      "ko": "화덕에 구운 고기 속 페이스트리",
+      "en": "Tandoor-baked pastry filled with meat",
+      "ja": "タンドールで焼いた肉入りパイ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Uyda_tayyorlangan_somsa.jpg/960px-Uyda_tayyorlangan_somsa.jpg",
+      "author": "Panpanchik",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Uyda_tayyorlangan_somsa.jpg"
+    },
+    "nameJa": "サムサ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Uzbekistan Travel",
+    "recommendUrl": "https://uzbekistan.travel/en/o/uzbek-samsa/",
+    "note": "관광청 페이지는 검색 요약으로만 확인(Claude 크롬 2026-10-14)"
+  },
+  {
+    "cityId": "tashkent",
+    "nameKo": "라그만",
+    "nameEn": "Lagman",
+    "reason": "손으로 늘린 면에 고기·채소 국물을 부은 국수",
+    "reasonEn": "Hand-pulled noodles",
+    "desc": {
+      "ko": "손으로 늘린 면에 고기·채소 국물을 부은 국수",
+      "en": "Hand-pulled noodles with meat and vegetable sauce",
+      "ja": "手延べ麺に肉と野菜のスープをかけた麺料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%D0%9B%D0%B0%D0%B3%D0%BC%D0%B0%D0%BD.jpg/960px-%D0%9B%D0%B0%D0%B3%D0%BC%D0%B0%D0%BD.jpg",
+      "author": "Армен Авакян",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B3%D0%BC%D0%B0%D0%BD.jpg"
+    },
+    "nameJa": "ラグマン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Uzbekistan Travel",
+    "recommendUrl": "https://uzbekistan.travel/fr/o/5-plats-de-fast-food-ouzbek/",
+    "note": "관광청 페이지는 검색 요약으로만 확인(Claude 크롬 2026-10-14)"
+  }
+]

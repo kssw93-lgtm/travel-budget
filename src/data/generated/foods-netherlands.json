@@ -1,0 +1,102 @@
+[
+  {
+    "cityId": "amsterdam",
+    "nameKo": "비터발렌",
+    "nameEn": "Bitterballen",
+    "reason": "고기 라구를 동그랗게 빚어 튀긴 네덜란드 술안주",
+    "reasonEn": "Dutch fried meatballs",
+    "desc": {
+      "ko": "고기 라구를 동그랗게 빚어 튀긴 네덜란드 술안주",
+      "en": "Deep-fried meat ragout balls, a classic Dutch bar snack",
+      "ja": "肉のラグーを丸めて揚げたオランダのおつまみ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Bitterballen.JPG/960px-Bitterballen.JPG",
+      "author": "Globered13",
+      "license": "Public domain (PD-self)",
+      "page": "https://commons.wikimedia.org/wiki/File:Bitterballen.JPG"
+    },
+    "nameJa": "ヴィータバレン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "amsterdam",
+    "nameKo": "스트룹와플",
+    "nameEn": "Stroopwafel",
+    "reason": "얇은 와플 두 장 사이에 캐러멜 시럽을 넣은 과자",
+    "reasonEn": "Caramel waffle cookie",
+    "desc": {
+      "ko": "얇은 와플 두 장 사이에 캐러멜 시럽을 넣은 과자",
+      "en": "Two thin waffles sandwiching caramel syrup",
+      "ja": "薄いワッフル2枚でキャラメルシロップを挟んだお菓子"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Stroopwafel.jpg/960px-Stroopwafel.jpg",
+      "author": "Jacques Renier",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Stroopwafel.jpg"
+    },
+    "nameJa": "ストループワッフル",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "amsterdam",
+    "nameKo": "청어",
+    "nameEn": "Haring",
+    "reason": "소금에 절인 생청어를 양파와 함께 먹는 네덜란드 길거리 음식",
+    "reasonEn": "Raw Dutch herring",
+    "desc": {
+      "ko": "소금에 절인 생청어를 양파와 함께 먹는 네덜란드 길거리 음식",
+      "en": "Lightly salted raw herring eaten with onions",
+      "ja": "塩漬けの生ニシンを玉ねぎと食べる屋台料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Herring_in_Amsterdam.JPG/960px-Herring_in_Amsterdam.JPG",
+      "author": "User: (WT-shared) Shoestring at wts wikivoyage",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Herring_in_Amsterdam.JPG"
+    },
+    "nameJa": "ニシン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try",
+    "note": "GPT 수집"
+  },
+  {
+    "cityId": "amsterdam",
+    "nameKo": "키벨링",
+    "nameEn": "Kibbeling",
+    "reason": "흰살생선을 튀겨 소스에 찍어 먹는 간식",
+    "reasonEn": "Fried fish bites",
+    "desc": {
+      "ko": "흰살생선을 튀겨 소스에 찍어 먹는 간식",
+      "en": "Battered fried fish chunks with dipping sauce",
+      "ja": "白身魚を揚げてソースにつけて食べる軽食"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Kibbeling_is_a_famous_Dutch_street_food.jpg/960px-Kibbeling_is_a_famous_Dutch_street_food.jpg",
+      "author": "Flanamsterdam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kibbeling_is_a_famous_Dutch_street_food.jpg"
+    },
+    "nameJa": "キーベリング",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "관광공사·관광청 공식 안내",
+    "recommendUrl": "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try",
+    "note": "GPT 수집"
+  }
+]

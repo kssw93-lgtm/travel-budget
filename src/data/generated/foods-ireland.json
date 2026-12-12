@@ -1,0 +1,231 @@
+[
+  {
+    "cityId": "cork",
+    "nameKo": "스파이스드 비프",
+    "nameEn": "Spiced Beef",
+    "reason": "향신료로 절여 흑맥주에 찌기도 하는 코크식 차가운 소고기",
+    "reasonEn": "Cured, spiced beef served cold, often steamed in stout",
+    "desc": {
+      "ko": "향신료로 절여 흑맥주에 찌기도 하는 코크식 차가운 소고기",
+      "en": "Cured, spiced beef served cold, often steamed in stout",
+      "ja": "スパイスで漬け込み、黒ビールで蒸すこともあるコーク風の冷製牛肉"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Irish_Spiced_Beef.jpg/960px-Irish_Spiced_Beef.jpg",
+      "author": "Charlesolivercork",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Irish_Spiced_Beef.jpg"
+    },
+    "nameJa": "スパイスビーフ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Discover Ireland",
+    "recommendUrl": "https://www.discoverireland.ie/cork/english-market",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "cork",
+    "nameKo": "드리신",
+    "nameEn": "Drisheen",
+    "reason": "코크 전통 선지 소시지(블러드 푸딩)",
+    "reasonEn": "Cork’s traditional blood sausage",
+    "desc": {
+      "ko": "코크 전통 선지 소시지(블러드 푸딩)",
+      "en": "Cork’s traditional blood sausage",
+      "ja": "コークの伝統的な血のソーセージ（ブラッドプディング）"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Drisheen_at_the_English_Market.jpg/960px-Drisheen_at_the_English_Market.jpg",
+      "author": "Dan Curran",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Drisheen_at_the_English_Market.jpg"
+    },
+    "nameJa": "ドリシン",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Discover Ireland",
+    "recommendUrl": "https://www.discoverireland.ie/cork/english-market",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "cork",
+    "nameKo": "코크 루벤 샌드위치",
+    "nameEn": "Cork Reuben",
+    "reason": "스파이스드 비프와 사워크라우트를 사워도우에 끼운 샌드위치",
+    "reasonEn": "Spiced beef, sauerkraut and gherkins on sourdough",
+    "desc": {
+      "ko": "스파이스드 비프와 사워크라우트를 사워도우에 끼운 샌드위치",
+      "en": "Spiced beef, sauerkraut and gherkins on sourdough",
+      "ja": "スパイスドビーフとザワークラウトをサワードウに挟んだサンドイッチ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Corned_Beef_Sandwich_Reuben.jpeg/960px-Corned_Beef_Sandwich_Reuben.jpeg",
+      "author": "Rick",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Corned_Beef_Sandwich_Reuben.jpeg"
+    },
+    "nameJa": "コークルーベンサンドイッチ",
+    "budgetBand": "저",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Discover Ireland",
+    "recommendUrl": "https://www.discoverireland.ie/cork/the-sandwich-stall-at-the-english-market",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "dublin",
+    "nameKo": "아이리시 스튜",
+    "nameEn": "Irish stew",
+    "reason": "양고기와 감자를 푹 끓인 스튜",
+    "reasonEn": "Lamb stew",
+    "desc": {
+      "ko": "양고기와 감자를 푹 끓인 스튜",
+      "en": "Lamb and potato stew",
+      "ja": "羊肉とじゃがいもの煮込み"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Irish_stew.jpg/960px-Irish_stew.jpg",
+      "author": "charles Haynes",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Irish_stew.jpg"
+    },
+    "nameJa": "アイリッシュシチュー",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Ireland.com (관광청 공식 사이트)",
+    "recommendUrl": "https://www.ireland.com/en/magazine/food-and-drink/traditional-irish-food/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "dublin",
+    "nameKo": "더블린 코들",
+    "nameEn": "Dublin coddle",
+    "reason": "소시지·베이컨·감자를 끓인 더블린 가정식",
+    "reasonEn": "Sausage stew",
+    "desc": {
+      "ko": "소시지·베이컨·감자를 끓인 더블린 가정식",
+      "en": "Sausage, bacon and potato stew, a Dublin classic",
+      "ja": "ソーセージとベーコン、じゃがいもを煮込んだダブリンの家庭料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Coddle.jpg/960px-Coddle.jpg",
+      "author": "Coddle head",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Coddle.jpg"
+    },
+    "nameJa": "ダブリンの鼻",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "DUB-FD-502"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Ireland.com (관광청 공식 사이트)",
+    "recommendUrl": "https://www.ireland.com/en/magazine/food-and-drink/traditional-irish-food/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "dublin",
+    "nameKo": "박스티",
+    "nameEn": "Boxty",
+    "reason": "감자 반죽으로 만든 아일랜드식 팬케이크",
+    "reasonEn": "Potato pancake",
+    "desc": {
+      "ko": "감자 반죽으로 만든 아일랜드식 팬케이크",
+      "en": "Irish potato pancake",
+      "ja": "じゃがいも生地のアイルランド風パンケーキ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Ansolas_boxty.jpg/960px-Ansolas_boxty.jpg",
+      "author": "さえぼー",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ansolas_boxty.jpg"
+    },
+    "nameJa": "バクスティ",
+    "budgetBand": "중",
+    "linkedPriceIds": [
+      "DUB-FD-503"
+    ],
+    "priceStatus": "대기",
+    "recommendSource": "Ireland.com (관광청 공식 사이트)",
+    "recommendUrl": "https://www.ireland.com/en/magazine/food-and-drink/traditional-irish-food/",
+    "note": "Claude 초안(관광청 출처 미확인)"
+  },
+  {
+    "cityId": "galway",
+    "nameKo": "골웨이 굴",
+    "nameEn": "Galway Oysters",
+    "reason": "골웨이만에서 나는 굴을 날로 즐기는 요리",
+    "reasonEn": "Galway Bay oysters served raw",
+    "desc": {
+      "ko": "골웨이만에서 나는 굴을 날로 즐기는 요리",
+      "en": "Galway Bay oysters served raw",
+      "ja": "ゴールウェイ湾でとれるカキを生で味わう料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Oysters!_Galway_(6048008376).jpg/960px-Oysters!_Galway_(6048008376).jpg",
+      "author": "Lisa Harbin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oysters!_Galway_(6048008376).jpg"
+    },
+    "nameJa": "ゴールウェイカキ",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Discover Ireland",
+    "recommendUrl": "https://www.discoverireland.ie/galway-city/best-food-galway-city",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "galway",
+    "nameKo": "시푸드 차우더",
+    "nameEn": "Seafood Chowder",
+    "reason": "골웨이만 해산물을 넣은 크림 수프",
+    "reasonEn": "Creamy chowder of Galway Bay seafood",
+    "desc": {
+      "ko": "골웨이만 해산물을 넣은 크림 수프",
+      "en": "Creamy chowder of Galway Bay seafood",
+      "ja": "ゴールウェイ湾の海産物を入れたクリームスープ"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Seafood_Chowder_Bread_Guiness.JPG/960px-Seafood_Chowder_Bread_Guiness.JPG",
+      "author": "Benreis",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seafood_Chowder_Bread_Guiness.JPG"
+    },
+    "nameJa": "シーフードチャウダー",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Galway Tourism",
+    "recommendUrl": "https://www.galwaytourism.ie/best-food-experiences-in-galway/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  },
+  {
+    "cityId": "galway",
+    "nameKo": "홍합찜",
+    "nameEn": "Steamed Mussels",
+    "reason": "아일랜드 서해안의 홍합을 쪄 낸 요리",
+    "reasonEn": "Steamed west-coast mussels",
+    "desc": {
+      "ko": "아일랜드 서해안의 홍합을 쪄 낸 요리",
+      "en": "Steamed west-coast mussels",
+      "ja": "アイルランド西海岸のムール貝を蒸した料理"
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Mussels_at_Oscar's%2C_Galway_(6047434519).jpg/960px-Mussels_at_Oscar's%2C_Galway_(6047434519).jpg",
+      "author": "Lisa Harbin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mussels_at_Oscar%27s,_Galway_(6047434519).jpg"
+    },
+    "nameJa": "ムール貝蒸し",
+    "budgetBand": "중",
+    "linkedPriceIds": [],
+    "priceStatus": "대기",
+    "recommendSource": "Galway Tourism",
+    "recommendUrl": "https://www.galwaytourism.ie/food-drink/restaurants/morans-oyster-cottage/",
+    "note": "관광청 공식 안내 기준(Claude 웹검색 확인 2026-10-18)"
+  }
+]

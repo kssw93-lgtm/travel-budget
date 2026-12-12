@@ -1,5 +1,6 @@
 import { lazy, Suspense, useCallback, useEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
 import { cities, cityById, dataDate } from '../data/catalog';
+import { prefetchCitySamples } from '../data/samples';
 import { I18nProvider, LANG_NAMES, LANGS, detectLang, fmt, messages, type Lang } from '../i18n';
 import { AdSlot } from './AdSlot';
 import { Calculator } from './Calculator';
@@ -9,6 +10,7 @@ import { applyMeta } from './meta';
 import { calculatorPath, calcMemory, readLang, withLang } from './urlState';
 import { currentLoc, isPreview, pushLoc, replaceLoc, type Loc } from './router';
 import { hasPublisherContent } from '../core/ad-policy';
+import { STATIC_RATES } from '../core/rates/static';
 
 /** 머리글 사이트 이름 */
 const BRAND: Record<Lang, string> = { ko: '여행 경비 계산', en: 'Travel Budget', ja: '旅行費用計算' };
@@ -19,6 +21,7 @@ const HowItWorks = lazy(() => import('./HowItWorks').then((module) => ({ default
 const CostComparePage = lazy(() => import('./CostCompare').then((module) => ({ default: module.CostComparePage })));
 const CityGuidePage = lazy(() => import('./CityGuide').then((module) => ({ default: module.CityGuidePage })));
 const GuideIndex = lazy(() => import('./CityGuide').then((module) => ({ default: module.GuideIndex })));
+const CurrencyGuidePage = lazy(() => import('./CurrencyGuide').then((module) => ({ default: module.CurrencyGuidePage })));
 
 
 const current = (): Loc => currentLoc();
@@ -94,6 +97,11 @@ export function App() {
     }
   }, [loc.pathname, loc.hash]);
 
+  // 도시 가이드로 들어오면 화면 조각(CityGuide)과 가격 표본 청크를 나란히 받는다
+  useEffect(() => {
+    if (guideCity) prefetchCitySamples(guideCity);
+  }, [guideCity]);
+
   const calcHref = `${calculatorPath('/', lang)}${calcMemory.search || `?lang=${lang}`}`;
 
   return (
@@ -126,7 +134,7 @@ export function App() {
         <main id="main" className="wrap" tabIndex={-1}>
           {isPreview && (
             <p className="notice preview-banner" role="note" data-testid="preview-banner">
-              {t.preview.banner}
+              {fmt(t.preview.banner, { date: STATIC_RATES.asOf })}
             </p>
           )}
           <Suspense fallback={<p className="card" role="status">{t.home.loadingData}</p>}>
@@ -142,6 +150,8 @@ export function App() {
               <CostComparePage go={go} />
             ) : page === 'method' ? (
               <HowItWorks go={go} />
+            ) : page === 'currency' ? (
+              <CurrencyGuidePage go={go} />
             ) : page === 'guide' && guideCity ? (
               <CityGuidePage city={guideCity} go={go} />
             ) : (
@@ -160,6 +170,7 @@ export function App() {
             {fmt(t.footer.data, { date: dataDate })} ·{' '}
             <InternalLink to={`/compare?lang=${lang}`} go={go}>{t.compare.navLabel}</InternalLink> ·{' '}
             <InternalLink to={`/how-it-works?lang=${lang}`} go={go}>{t.method.navLabel}</InternalLink> ·{' '}
+            <InternalLink to={`/guide/currency?lang=${lang}`} go={go}>{t.cityGuide.currencyNav}</InternalLink> ·{' '}
             <InternalLink to={`/about?lang=${lang}`} go={go}>{t.footer.about}</InternalLink> ·{' '}
             <InternalLink to={`/privacy?lang=${lang}`} go={go}>{t.footer.privacy}</InternalLink> ·{' '}
             <InternalLink to={`/terms?lang=${lang}`} go={go}>{t.footer.terms}</InternalLink>

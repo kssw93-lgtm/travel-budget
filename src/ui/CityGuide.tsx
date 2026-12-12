@@ -1,11 +1,13 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { cityGuide, guidePath, type CityGuide as CityGuideData } from '../core/guide';
-import { costComparison } from '../core/compare';
+import { costRanks } from 'virtual:cost-ranks';
 import { airportBoardingMapUrl, airportBoardingQueries, airportDirectionsUrl, airportOrigins, airportPlannerUrl } from '../core/airport-directions';
 import { formatMoney } from '../core/money';
 import { localizedPagePath } from '../core/site-url';
-import type { City, PriceSample } from '../core/types';
-import { allCities, cities, dataDate, extras, foods, memos, samples } from '../data';
+import type { City, FoodRecommendation, PriceSample } from '../core/types';
+import { allCities, cities, dataDate } from '../data/catalog';
+import { extras, memos } from '../data/shared';
+import { loadCityFoods, loadCitySamples } from '../data/samples';
 import { localizeUnit } from '../i18n/unit';
 import { sourceLabel } from '../i18n/source';
 import { fixEnPlural, ordinal } from '../i18n/display';
@@ -56,6 +58,10 @@ export function GuideIndex({ go }: { go: Go }) {
       <p className="guide-links">
         <InternalLink to={`/compare?lang=${lang}`} go={go}>
           {t.compare.title}
+        </InternalLink>
+        {' · '}
+        <InternalLink to={`/guide/currency?lang=${lang}`} go={go}>
+          {g.currencyNav}
         </InternalLink>
       </p>
       <div className="field guide-search">
@@ -417,19 +423,40 @@ function LocalPriceExamples({ guide }: { guide: CityGuideData }) {
   );
 }
 
-/** 도시 1인 1일 경비(USD 환산) 순위. 전체 도시를 한 번만 계산해 기억한다(가이드 첫 화면에서 1회) */
-let costRankCache: Map<string, { rank: number; count: number }> | null = null;
+/**
+ * 도시 1인 1일 경비(USD 환산) 순위. 전체 도시를 화면에서 계산하면 표본 전체(3MB)를 받아야 하므로
+ * 빌드 때 한 번 계산해 작은 표로 넣는다(vite.config 의 virtual:cost-ranks).
+ */
 function costRank(cityId: string): { rank: number; count: number } | null {
-  if (!costRankCache) {
-    const rows = costComparison(cities, samples, extras, guideRefDate);
-    costRankCache = new Map(rows.filter((r) => r.rankUsd).map((r) => [r.city.id, { rank: r.rankUsd!, count: r.countUsd ?? rows.length }]));
-  }
-  return costRankCache.get(cityId) ?? null;
+  return costRanks[cityId] ?? null;
 }
 
 /** 범위를 한 줄 문장으로: "€12.00 ~ €18.00" */
 function rangeText(range: { min: number; max: number }, currency: string, lang: Lang): string {
   return `${formatMoney(range.min, currency, lang)} ~ ${formatMoney(range.max, currency, lang)}`;
+}
+
+/**
+ * 원화·표시 통화 환산 금액의 환율 기준일과, 자동 갱신이 멈췄을 때의 경고.
+ * 환율은 매일 자동 갱신되므로 기준일이 14일을 넘으면(scripts/rates-update.mjs 중단) 여기서 알린다.
+ */
+function GuideRateNote({ rates }: { rates: RatesState }) {
+  const { t } = useI18n();
+  if (rates.status !== 'ok') return null;
+  const d = rates.data;
+  return (
+    <p className="hint" data-testid="guide-rate-note">
+      {fmt(t.cityGuide.rateNote, { date: d.asOf })}
+      {d.stale && (
+        <>
+          {' '}
+          <span className="notice warn" role="status" data-testid="guide-rate-stale">
+            {fmt(t.rates.stale, { date: d.asOf })}
+          </span>
+        </>
+      )}
+    </p>
+  );
 }
 
 /** 현지에서 하루에 쓸 수 있는 비용 범위를 여행 스타일별로 간단히 보여 준다. */
@@ -639,9 +666,31 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
   const g = t.cityGuide;
   const rates = useRates();
   const display = displayCurrency(lang);
+  // 가격 표본은 이 도시(와 같은 나라)의 동적 청크만 받는다. 받는 동안에는 제목·소개만 먼저 보여 준다.
+  const [samples, setSamples] = useState<PriceSample[] | null>(null);
+  const [cityFoods, setCityFoods] = useState<FoodRecommendation[]>([]);
+  useEffect(() => {
+    let active = true;
+    setSamples(null);
+    Promise.all([loadCitySamples(city), loadCityFoods(city).catch(() => [] as FoodRecommendation[])])
+      .then(([rows, foods]) => {
+        if (!active) return;
+        setCityFoods(foods);
+        setSamples(rows);
+      })
+      .catch(() => {
+        if (active) setSamples([]);
+      });
+    return () => {
+      active = false;
+    };
+  }, [city]);
   const guide = useMemo(
-    () => cityGuide(city, samples, guideRefDate, extras, foods.filter((food) => food.cityId === city.id).flatMap((food) => food.linkedPriceIds)),
-    [city],
+    () =>
+      samples
+        ? cityGuide(city, samples, guideRefDate, extras, cityFoods.flatMap((food) => food.linkedPriceIds))
+        : null,
+    [city, samples, cityFoods],
   );
   const name = cityName(city, lang);
   const intro = CITY_INTROS[city.id];
@@ -652,6 +701,23 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
   const coupleCalc = `${calcBase}&city=${city.id}&nights=${presetNights}&adults=2&children=0&style=standard`;
   const familyCalc = `${calcBase}&city=${city.id}&nights=${presetNights}&adults=2&children=1&style=standard`;
   const ctaText = days ? fmt(g.ctaNights, { city: name, n: days.nights, d: days.nights + 1 }) : fmt(g.cta, { city: name });
+  if (!guide) {
+    return (
+      <section className="hero guide-hero" data-testid="city-guide" data-city={city.id}>
+        <nav className="crumbs" aria-label={g.indexTitle}>
+          <InternalLink to={`/guides?lang=${lang}`} go={go}>
+            {g.indexTitle}
+          </InternalLink>{' '}
+          › <span>{countryName(city, lang)}</span>
+        </nav>
+        <h1 tabIndex={-1}>{fmt(g.title, { city: name })}</h1>
+        {intro && <p className="guide-intro">{intro.o[L(lang)]}</p>}
+        <p className="card" role="status" data-testid="guide-loading">
+          {t.home.loadingData}
+        </p>
+      </section>
+    );
+  }
   const hasTransport = !!guide.prices.find((p) => p.basket === 'ride') && guide.passTips.length > 0;
   const toc: Array<[string, string, boolean]> = [
     ['daily-budget', g.tocDailyBudget, guide.styles.some((style) => style.perDay)],
@@ -661,7 +727,7 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
     ['stay', g.tocStay, !!intro?.s.length],
     ['airport', g.tocAirportAccess, airportTipIndex(city.id) >= 0],
     ['transport', g.tocTransport, hasTransport],
-    ['food', g.tocFood, foods.some((f) => f.cityId === city.id)],
+    ['food', g.tocFood, cityFoods.some((f) => f.cityId === city.id)],
     ['tips', g.tocTips, true],
     ['costs', g.tocCosts, true],
   ];
@@ -714,6 +780,7 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
         </nav>
       </section>
 
+      <GuideRateNote rates={rates} />
       <DailyBudget guide={guide} display={display} rates={rates} />
       <TripScenarios guide={guide} />
       <LocalPriceExamples guide={guide} />
@@ -734,7 +801,7 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
         <PassTips guide={guide} />
       </div>
       <div id="food">
-        <FoodSection city={city} foods={foods} />
+        <FoodSection city={city} foods={cityFoods} />
       </div>
       <TipsAndCautions city={city} />
       <GuideFaq guide={guide} />

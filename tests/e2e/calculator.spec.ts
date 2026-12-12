@@ -1,4 +1,4 @@
-import { expect, fillTrip, mockRates, test } from './helpers';
+import { CURRENCY_COUNT, expect, fillTrip, mockRates, test } from './helpers';
 import { readFileSync } from 'node:fs';
 
 /** data:convert 가 만든 실제 도시 판정. 데이터가 바뀌면 기대값도 자동으로 따라간다. */
@@ -667,7 +667,7 @@ test.describe('글로벌 여행 경비', () => {
     await pair.getByLabel('City A', { exact: true }).selectOption('tokyo');
     await pair.getByLabel('City B', { exact: true }).selectOption('paris');
     await pair.getByLabel('Display currency').selectOption('EUR');
-    await expect(pair.getByLabel('Display currency').locator('option')).toHaveCount(41);
+    await expect(pair.getByLabel('Display currency').locator('option')).toHaveCount(CURRENCY_COUNT);
     await expect(pair.getByRole('columnheader', { name: 'Paris' })).toBeVisible();
     await expect(pair.locator('tbody tr')).toHaveCount(6);
     await expect(pair.locator('tbody tr').first().locator('td').last()).toContainText('%');
@@ -696,6 +696,6 @@ test.describe('글로벌 여행 경비', () => {
     await expect(page.getByTestId('airport-fares')).toContainText('1台・片道');
     await expect(page.getByTestId('local-payment-rules')).toContainText('現地の支払い・チップ・税金');
     await page.goto('/about?lang=ja');
-    await expect(page.getByTestId('about')).toContainText('41種類');
+    await expect(page.getByTestId('about')).toContainText(`${CURRENCY_COUNT}種類`);
   });
 });

@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
 import type { Page } from '@playwright/test';
-import { expect, fillTrip, mockRates, test } from './helpers';
+import { CURRENCY_COUNT, expect, fillTrip, mockRates, test } from './helpers';
 
 const axe = (page: Page) => new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']);
 
@@ -144,7 +144,7 @@ test.describe('SEO 메타', () => {
     await expect(page.locator('meta[property="og:locale:alternate"][content="ja_JP"]')).toHaveCount(1);
     await page.getByRole('button', { name: 'English' }).click();
     await expect(page).toHaveTitle(/Travel Budget Calculator/);
-    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /meals, transit and attraction costs in 189 cities across 41 currencies/);
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', new RegExp(`meals, transit and attraction costs in 189 cities across ${CURRENCY_COUNT} currencies`));
     await expect(page.locator('meta[property="og:locale"]')).toHaveAttribute('content', 'en_US');
     await expect(page.locator('meta[property="og:locale:alternate"]')).toHaveCount(2);
     await expect(page.locator('meta[property="og:locale:alternate"][content="ko_KR"]')).toHaveCount(1);
@@ -177,7 +177,7 @@ test.describe('SEO 메타', () => {
     expect(await (await request.get('/robots.txt')).text()).toContain('User-agent: *');
     const index = await (await request.get('/')).text();
     expect(index).toContain('<title>여행 경비 계산기 | 189개 도시 현지 물가</title>');
-    expect(index).toContain('189개 도시의 식비·교통비·관광지 입장료를 41개 통화로 계산하세요.');
+    expect(index).toContain(`189개 도시의 식비·교통비·관광지 입장료를 ${CURRENCY_COUNT}개 통화로 계산하세요.`);
     expect(index).toContain('<h1>현지에서 얼마나 쓸까?</h1>');
     expect(index).toContain('<h2>이 예상액은 이렇게 만들어집니다</h2>');
     expect(index).toContain('application/ld+json');

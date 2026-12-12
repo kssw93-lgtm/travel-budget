@@ -1,4 +1,16 @@
 import { test as base, expect, type Page } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+
+/**
+ * 화면이 지원한다고 말하는 통화 수. 환율표(data/rates/rates-current.json)에서 세어
+ * ECB 고시 통화 + ECB 미고시 통화 + EUR 이다(src/core/rates/static.ts 와 같은 규칙).
+ * 환율표는 매일 자동 갱신되므로 테스트에 숫자를 박지 않는다.
+ */
+const RATES_TABLE = JSON.parse(readFileSync('data/rates/rates-current.json', 'utf8')) as {
+  ecb: { perEUR: Record<string, number> };
+  perUSD: Record<string, unknown>;
+};
+export const CURRENCY_COUNT = new Set([...Object.keys(RATES_TABLE.ecb.perEUR), ...Object.keys(RATES_TABLE.perUSD), 'EUR']).size;
 
 /** 브라우저가 직접 부르는 공개 환율 API(서버 장애 시 대체). 테스트는 외부 네트워크에 기대지 않도록 모두 가로챈다 */
 export const PUBLIC_RATE_HOSTS = ['open.er-api.com', 'api.frankfurter.dev', 'cdn.jsdelivr.net'];

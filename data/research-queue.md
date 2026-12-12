@@ -243,17 +243,24 @@
 | 웰링턴 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
 | 웰링턴 | 1회권 | 1 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 타이중 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
+| 타이중 | 1회권 | 2 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 코타키나발루 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
 | 장가계 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
+| 장가계 | 1회권 | 1 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 멜버른 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
 | 멜버른 | 간식·음료 | 2 | 간식·음료 공식 메뉴 가격(선택 바스켓) |
 | 피렌체 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
+| 피렌체 | 1회권 | 1 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 피렌체 | 간식·음료 | 0 | 간식·음료 공식 메뉴 가격(선택 바스켓) |
 | 베네치아 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
+| 베네치아 | 1회권 | 2 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 베네치아 | 간식·음료 | 0 | 간식·음료 공식 메뉴 가격(선택 바스켓) |
 | 마드리드 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
+| 마드리드 | 1회권 | 2 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 니스 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
+| 니스 | 1회권 | 1 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 샌프란시스코 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
+| 샌프란시스코 | 1회권 | 1 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 알마티 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
 | 알마티 | 1회권 | 1 | 시내 버스·지하철 등 일상 이동 1회 요금(다른 운영사 또는 다른 교통수단) |
 | 알마티 | 간식·음료 | 2 | 간식·음료 공식 메뉴 가격(선택 바스켓) |
@@ -2516,6 +2523,11 @@
 | HIJ-AT-105 | 히로시마 | 슈케이엔 입장권 (아동) | 0 JPY | A | 예 | 재검증 | [縮景園](https://shukkeien.jp/guide/) |
 | HIJ-AT-106 | 히로시마 | 히로시마시 식물공원 입장권 (성인) | 510 JPY | A | 예 | 재검증 | [広島市](https://www.city.hiroshima.lg.jp/living/park-green/1005983/1026357/1018194.html) |
 | HIJ-AT-107 | 히로시마 | 히로시마시 식물공원 입장권 (아동) | 0 JPY | A | 예 | 재검증 | [広島市](https://www.city.hiroshima.lg.jp/living/park-green/1005983/1026357/1018194.html) |
+| FUK-SN-601 | 후쿠오카 | 패밀리마트 파미치킨(뼈 없는 닭튀김) | 248 JPY | A | 예 | 재검증 | [패밀리마트](https://www.family.co.jp/goods/friedfoods.html) |
+| SPK-SN-601 | 삿포로 | 패밀리마트 파미치킨(뼈 없는 닭튀김) | 248 JPY | A | 예 | 재검증 | [패밀리마트](https://www.family.co.jp/goods/friedfoods.html) |
+| NGO-SN-001 | 나고야 | 패밀리마트 파미치킨(뼈 없는 닭튀김) | 248 JPY | A | 예 | 재검증 | [패밀리마트](https://www.family.co.jp/goods/friedfoods.html) |
+| NGO-SN-002 | 나고야 | 패밀리마트 블렌드 커피 S | 158 JPY | A | 예 | 재검증 | [패밀리마트](https://www.family.co.jp/goods/cafe.html) |
+| KYO-SN-201 | 교토 | 패밀리마트 파미치킨(뼈 없는 닭튀김) | 248 JPY | A | 예 | 재검증 | [패밀리마트](https://www.family.co.jp/goods/friedfoods.html) |
 | KNZ-AT-101 | 가나자와 | 겐로쿠엔 입장권 (성인) | 320 JPY | A | 예 | 재검증 | [VISIT KANAZAWA, JAPAN — Official Travel Guide](https://visitkanazawa.jp/en/attractions/detail_10106.html) |
 | KNZ-AT-102 | 가나자와 | 겐로쿠엔 입장권 (아동) | 100 JPY | A | 예 | 재검증 | [VISIT KANAZAWA, JAPAN — Official Travel Guide](https://visitkanazawa.jp/en/attractions/detail_10106.html) |
 | KNZ-AT-103 | 가나자와 | 야스에 금박공예관 관람료 (성인) | 310 JPY | A | 예 | 재검증 | [金沢市立安江金箔工芸館](https://kanazawa-museum.jp/kinpaku/guide/index.htm) |
@@ -2593,6 +2605,16 @@
 | TLS-AT-004 | 툴루즈 | 에어로스코피아 입장권 (아동) | 13 EUR | A | 예 | 재검증 | [에어로스코피아 공식 요금 안내](https://www.aeroscopia.fr/infospratiques) |
 | VRN-AT-003 | 베로나 | 카스텔베키오 박물관 입장권 (성인) | 12 EUR | A | 예 | 재검증 | [베로나 시민박물관 공식 방문 안내](https://museodistorianaturale.comune.verona.it/nqcontent.cfm?a_id=42561&lang=en) |
 | VRN-AT-004 | 베로나 | 카스텔베키오 박물관 입장권 (아동) | 0 EUR | A | 예 | 재검증 | [베로나 시민박물관 공식 방문 안내](https://museodistorianaturale.comune.verona.it/nqcontent.cfm?a_id=42561&lang=en) |
+| MAD-TR-601 | 마드리드 | 마드리드 지하철 Zone A 1회권(성인) | 1.5 EUR | A | 예 | 재검증 | [CRTM 마드리드 교통컨소시엄](https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/10092026-diaz-ayuso-anuncia-tarifa-unica-de-1-5-euros-para-el-billete-sencillo-de-la-zona-a-de-metro-desde-octubre/) |
+| MAD-TR-602 | 마드리드 | EMT 시내버스 1회권 | 1.5 EUR | A | 예 | 재검증 | [EMT Madrid](https://www.emtmadrid.es/ViajarenBus/Titulosytarifas) |
+| FLR-TR-601 | 피렌체 | 피렌체 시내 버스·트램 90분권(Urbano Capoluogo) | 2 EUR | B | 예 | B등급, 재검증 | [Unicoop Firenze(Autolinee Toscane 공식 판매처 안내)](https://www.coopfirenze.it/servizi-per-tutti/convenzione-autolinee-toscane) |
+| VCE-TR-601 | 베네치아 | 베네치아 수상버스 포함 75분권(Rete Unica) | 9.5 EUR | A | 예 | 재검증 | [ACTV(AVM S.p.A.)](https://actv.avmspa.it/en/content/venice-urban-services-0) |
+| VCE-TR-602 | 베네치아 | 베네치아 육상 버스·트램 75분권 | 1.5 EUR | A | 예 | 재검증 | [ACTV(AVM S.p.A.)](https://actv.avmspa.it/en/content/venice-urban-services-0) |
+| NCE-TR-601 | 니스 | 니스 Lignes d'Azur Ticket Solo | 1.7 EUR | A | 예 | 재검증 | [Lignes d'Azur](https://www.lignesdazur.com/titres-et-tarifs/quel-titre-pour-mon-deplacement/titres-au-voyage/solo/) |
+| SFO-TR-601 | 샌프란시스코 | Muni 싱글라이드(성인, 120분) | 2.85~3 USD | A | 예 | 재검증 | [SFMTA](https://www.sfmta.com/getting-around/muni/fares) |
+| RMQ-TR-601 | 타이중 | 타이중 시내버스 기본구간 운임(성인) | 15~20 TWD | A | 예 | 재검증 | [타이중시 교통국 시내버스 안내](https://citybus.taichung.gov.tw/) |
+| RMQ-TR-602 | 타이중 | 타이중 지하철 그린라인 기본운임(5km까지) | 20 TWD | A | 예 | 재검증 | [타이중 첩운(臺中捷運) 공식 공고](https://www.tmrt.com.tw/announcement/draft-news/detail?id=f2cd07d5-b70a-4061-b721-651fa2564bd5) |
+| DYG-TR-601 | 장가계 | 장가계 시내버스 기본운임(1표제) | 2 CNY | B | 예 | B등급, 재검증 | [장가계시 공공교통발전유한공사(시 발개위 고시)](https://zjj.rednet.cn/content/646743/62/13098775.html) |
 | TSU-TR-001 | 대마도 | 대마도 시내버스 1일 프리패스 | 1040 JPY | A | 예 | 재검증 | [대마도관광물산협회 / 대마도교통](https://www.tsushima-net.org/traffic/tsushima-kotsu) |
 | TSU-TR-002 | 대마도 | 대마도 시내버스 1일 프리패스(어린이) | 520 JPY | A | 예 | 재검증 | [대마도관광물산협회 / 대마도교통](https://www.tsushima-net.org/traffic/tsushima-kotsu) |
 | TSU-AT-001 | 대마도 | 대마도박물관 일반 관람 | 550 JPY | A | 예 | 재검증 | [대마도관광물산협회](https://www.tsushima-net.org/tourism-history/tsushima-museum) |

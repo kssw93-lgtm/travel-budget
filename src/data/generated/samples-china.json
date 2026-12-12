@@ -1906,5 +1906,30 @@
     "sourceUrl": "https://www.expo-museum.cn/sbbwg/n55/n266/n267/index.html",
     "note": "성인 행 SHA-AT-004와 같은 공식 페이지. 입장료는 없지만 관람 티켓은 발급받아야 함. · 원문: No entrance fee is needed to visit the World Expo Museum, but the ticket is required. · 수집: prices-gpt-child-2-2026-10-08.csv",
     "nameJa": "上海万博博物館 一般入場（子ども）"
+  },
+  {
+    "id": "DYG-TR-601",
+    "cityId": "zhangjiajie",
+    "country": "중국",
+    "city": "장가계",
+    "category": "transport",
+    "subtype": "시내버스 1회권",
+    "nameKo": "장가계 시내버스 기본운임(1표제)",
+    "nameEn": "Zhangjiajie city bus flat fare",
+    "min": 2,
+    "max": 2,
+    "currency": "CNY",
+    "unit": "성인 1인 1회",
+    "priceType": "고정형",
+    "target": "일반",
+    "grade": "B",
+    "modelUse": "yes",
+    "status": "확정 1차 재검증(교차 확인 전)",
+    "checkedAt": "2026-12-13",
+    "applied": "2021-11-01 이후",
+    "validFrom": "2021-11-01",
+    "sourceName": "장가계시 공공교통발전유한공사(시 발개위 고시)",
+    "sourceUrl": "https://zjj.rednet.cn/content/646743/62/13098775.html",
+    "note": "2021년 11월 1일부터 시내 20개 노선이 1표제 2위안. 2023-09-28 버스회사 공고에서 같은 기준을 다시 확인. 3개 시외 노선은 구간 요금. · 원문: 市城区公交线路基本票价2元/人·次（一票制） · 수집: prices-gpt-transit-fares-2026-12-13.csv"
   }
 ]

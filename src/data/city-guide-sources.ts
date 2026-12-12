@@ -1534,4 +1534,9 @@ export const GUIDE_SOURCES: Record<string, string> = {
   'florence:t6': 'https://www.uffizi.it/en/events/free-entry-sunday',
   'florence:t7': 'https://mobilita.comune.fi.it/muoversi/muoversi/ztl.html',
   'manchester:t5': 'https://www.visitmanchester.com/visitor-information/travel-information/getting-around/',
+  'san-francisco:t4': 'https://www.sfmta.com/getting-around/muni/fares',
+  'taichung:t5': 'https://citybus.taichung.gov.tw/',
+  'taipei:t5': 'https://www.taoyuan-airport.com/airport_mrt?lang=',
+  'venice:t5': 'https://actv.avmspa.it/en/content/venice-urban-services-0',
+  'nagoya:t5': 'https://www.meitetsu.co.jp/train/centrair/guidance/',
 };

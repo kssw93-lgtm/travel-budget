@@ -145,6 +145,7 @@ export const NOTES_5: Record<string, Compact> = {
       ['나고야 카페에는 오전에 음료를 주문하면 토스트·달걀 등을 곁들이는 모닝 서비스가 있습니다. 가게에 따라 음료 가격에 포함되거나 추가 요금이 붙습니다.', 'Nagoya cafés have a morning service that pairs a drink with toast, eggs or similar food. Depending on the café, it may be included with the drink or cost a little extra.', '名古屋の喫茶店には、朝にドリンクを注文するとトーストやゆで卵などが付くモーニングサービスがあります。ドリンク代に含まれる店も、追加料金がかかる店もあります。'],
       ['공항에서 시내: 주부 센트레어 공항에서 메이테쓰 특급 뮤스카이를 타면 나고야역까지 30분 안팎입니다.', 'Airport to city: the Meitetsu μSKY limited express runs from Chubu Centrair to Nagoya Station in about 30 minutes.', '空港から市内へ：中部国際空港(セントレア)から名鉄特急ミュースカイで名古屋駅まで30分ほどです。'],
       ['도시 간 이동: 나고야역에서 도카이도 신칸센을 타면 교토 35분 안팎, 신오사카 50분 안팎, 도쿄 1시간 40분 안팎이라 간사이·도쿄와 묶기 좋습니다.', 'Between cities: from Nagoya the Tokaido Shinkansen reaches Kyoto in about 35 minutes, Shin-Osaka in about 50 and Tokyo in about 1 hr 40, so it pairs easily with Kansai or Tokyo.', '都市間の移動：名古屋駅から東海道新幹線で京都まで約35分、新大阪まで約50分、東京まで約1時間40分なので、関西や東京と組み合わせやすいです。'],
+      ['주부국제공항(센트레어)과 나고야를 잇는 메이테쓰 뮤스카이는 전 차량이 특별차량이라 승차권과 별도로 특별차량권이 필요합니다. 일반차로 가려면 같은 구간을 다니는 특급·급행을 이용하세요. 가장 빠른 열차로 공항까지 28분 안팎입니다.', 'On the Meitetsu μ-SKY between Nagoya and Chubu Centrair Airport every car is a first-class car, so a first-class ticket is needed on top of the fare. For an ordinary car, take the limited express or rapid trains on the same line. The fastest services reach the airport in about 28 minutes.', '名古屋と中部国際空港(セントレア)を結ぶ名鉄ミュースカイは全車が特別車のため、乗車券とは別に特別車両券が必要です。一般車で行くなら同じ区間を走る特急や急行を利用しましょう。最速で空港まで約28分です。'],
     ],
   },
   hanoi: {

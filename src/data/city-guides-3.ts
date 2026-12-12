@@ -150,6 +150,7 @@ export const NOTES_3: Record<string, Compact> = {
       ['여름에도 안개와 바람으로 쌀쌀한 날이 많아 겉옷이 필요합니다.', 'Fog and wind make even summer days chilly; bring a jacket.', '夏でも霧と風で肌寒い日が多いので、上着が必要です。'],
       ['식당 메뉴 가격에는 판매세와 팁이 빠져 있고, 일부 식당은 직원 복지 부담금을 따로 붙입니다.', 'Menu prices exclude tax and tip, and some restaurants add a staff-benefit surcharge.', 'メニュー価格に税とチップは含まれず、従業員福利の追加料金を加える店もあります。'],
       ['공항에서 시내: SFO 국제선 터미널의 BART역에서 열차를 타면 갈아타지 않고 다운타운(파월 스트리트 등)까지 갑니다.', 'Airport to city: BART from the station at SFO\'s International Terminal runs straight to downtown stops such as Powell Street.', '空港から市内へ：SFO国際線ターミナルのBART駅から乗り換えなしでダウンタウン(パウエル・ストリートなど)へ行けます。'],
+      ['Muni 버스와 지하철은 탈 때 Clipper 카드나 비접촉 은행 카드를 태그해 결제하고, 버스에서 현금을 내면 기사가 환승표를 줍니다. 내릴 때까지 결제 증빙을 갖고 있어야 하며, 없으면 검표 때 과태료가 나옵니다. 케이블카는 요금 체계가 따로입니다.', 'On Muni buses and Metro, tap a Clipper card or a contactless bank card as you board; paying cash on a bus gets a paper transfer from the driver. Keep proof of payment until you leave, as inspectors can cite riders without it. Cable cars are priced separately.', 'Muniのバスと地下鉄は乗車時にClipperカードかタッチ決済の銀行カードをかざして支払い、バスで現金を払うと運転手が乗車証を渡します。降車まで支払いの証明を携帯しないと、検札で違反切符の対象になります。ケーブルカーは運賃体系が別です。'],
     ],
   },
   'siem-reap': {

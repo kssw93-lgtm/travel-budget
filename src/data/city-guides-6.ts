@@ -29,6 +29,7 @@ export const NOTES_6: Record<string, Compact> = {
       ['지우펀·스펀 등 근교 마을은 버스와 기차로 하루에 묶어 다녀오는 여행자가 많습니다.', 'Many combine Jiufen and Shifen in a day by bus and train.', '九份や十分など近郊の町はバスと電車で1日にまとめて回る人が多いです。'],
       ['공항에서 시내: 타오위안 공항에서는 공항 MRT 직통열차로 타이베이역까지 갑니다. 쑹산 공항은 시내 안에 있어 MRT 원후선(갈색 노선)으로 바로 연결됩니다.', 'Airport to city: from Taoyuan, the Airport MRT express runs to Taipei Main Station. Songshan Airport sits inside the city on the Wenhu (brown) MRT line.', '空港から市内へ：桃園空港からは空港MRTの直達車で台北駅へ行けます。松山空港は市内にあり、MRT文湖線(茶色)ですぐです。'],
       ['도시 간 이동: 타이베이역에서 고속철(HSR)을 타면 타이중 1시간 안팎, 가오슝 쭤잉역 1시간 반~2시간입니다.', 'Between cities: the High Speed Rail from Taipei Main Station reaches Taichung in about an hour and Kaohsiung\'s Zuoying in 1.5–2 hours.', '都市間の移動：台北駅から台湾高速鉄道で台中まで約1時間、高雄の左営まで1時間半～2時間です。'],
+      ['타오위안 공항 MRT 직통차는 타이베이역에서 제1터미널까지 35분, 제2터미널까지 39분 걸립니다. 타이베이역에서는 출발 180분 전까지 무료 시내 체크인을 할 수 있고 운영 시간은 오전 6시부터 오후 9시 30분까지입니다. 짐을 부치면 공항에서는 보안검색만 받으면 됩니다.', 'The Taoyuan Airport MRT express takes about 35 minutes from Taipei Main Station to Terminal 1 and 39 minutes to Terminal 2. At Taipei Main Station you can check bags in for free up to 180 minutes before departure, from 6 a.m. to 9:30 p.m.; with bags checked, only security remains at the airport.', '桃園空港MRTの直達車は台北駅から第1ターミナルまで約35分、第2ターミナルまで約39分です。台北駅では出発の180分前まで無料の市内チェックインができ、利用時間は午前6時から午後9時30分までです。荷物を預ければ、空港では保安検査だけを受ければ済みます。'],
     ],
   },
   singapore: {

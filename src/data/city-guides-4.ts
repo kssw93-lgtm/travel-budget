@@ -44,6 +44,7 @@ export const NOTES_4: Record<string, Compact> = {
       ['버블티가 시작된 도시로 알려져 있어 원조 찻집을 찾아가 보는 여행자가 많습니다.', 'Said to be the birthplace of bubble tea; many visitors seek out the original tea house.', 'タピオカミルクティー発祥の地とされ、元祖の店を訪れる旅行者が多いです。'],
       ['도시 간 이동: 고속철(HSR) 타이중역은 시내에서 떨어진 우르에 있어, 시내까지 일반철도(TRA)나 버스로 갈아탑니다. 타이베이까지 고속철로 1시간 안팎입니다.', 'Between cities: the HSR Taichung station is in Wuri, outside the centre, so change to a TRA train or bus; Taipei is about an hour by HSR.', '都市間の移動：高鉄台中駅は市街から離れた烏日にあるため、在来線(台鉄)やバスに乗り換えて市内へ向かいます。台北まで高鉄で約1時間です。'],
       ['타이중공항에서는 555번 급행버스로 시내와 환승 거점에 갈 수 있어요. 목적지에 맞는 정류장을 노선 안내에서 확인하세요.', 'Route 555 connects Taichung Airport with downtown and major transfer points. Check the route guide for the stop that best matches your destination.', '台中国際空港からは555番快速バスで市街地や主要な乗り換え地点へ行けます。目的地に合う停留所を路線案内で確認しましょう。'],
+      ['타이중 시내버스는 전자카드로 탈 때가 현금보다 조금 싸고, 기본 구간을 넘으면 거리에 따라 요금이 붙습니다. 10km 무료 혜택은 타이중 시민으로 등록한 카드에만 적용되니, 여행자는 승차와 하차 때 모두 카드를 찍고 요금을 확인하세요. 지하철 그린라인은 거리제라 역 수에 따라 요금이 달라집니다.', 'On Taichung city buses an electronic card costs a little less than cash, and trips beyond the base distance are charged by distance. The 10-km free ride applies only to cards registered to Taichung citizens, so visitors should tap on and off and check the fare. The Green Line metro is distance-based, so the fare depends on the stations.', '台中の市バスは電子カードのほうが現金より少し安く、基本区間を超えると距離に応じた運賃が加わります。10km無料は台中市民として登録したカードだけが対象なので、旅行者は乗降時に必ずカードをタッチして運賃を確認しましょう。MRTグリーンラインは距離制で、駅数によって運賃が変わります。'],
     ],
   },
   tashkent: {
@@ -126,6 +127,7 @@ export const NOTES_4: Record<string, Compact> = {
       ['수상버스(바포레토)는 1회권보다 1일권이 유리한 경우가 많고, 탑승 전에 꼭 찍어야 합니다.', 'Vaporetto day passes often beat single tickets; validate before boarding.', '水上バスは1回券より1日券がお得なことが多く、乗る前に必ずタッチを。'],
       ['공항에서 시내: 마르코 폴로 공항에서는 버스로 피아찰레 로마까지 가거나, 알릴라구나 수상버스로 바다를 건너 본섬에 들어갑니다.', 'Airport to city: take a bus from Marco Polo Airport to Piazzale Roma, or an Alilaguna water bus across the lagoon to the historic centre.', '空港から市内へ：マルコ・ポーロ空港からバスでローマ広場へ行くか、アリラグーナの水上バスで潟を渡って本島へ入ります。'],
       ['도시 간 이동: 본섬의 산타루치아역에서 고속열차를 타면 피렌체 2시간 안팎, 로마 4시간 안팎입니다. 메스트레역(본토)과 헷갈리지 마세요.', 'Between cities: high-speed trains from Santa Lucia on the island reach Florence in about two hours and Rome in about four; don\'t confuse it with Mestre on the mainland.', '都市間の移動：本島のサンタ・ルチア駅から高速列車でフィレンツェまで約2時間、ローマまで約4時間です。本土のメストレ駅と間違えないように。'],
+      ['수상버스 표는 탈 때마다, 갈아탈 때마다 검표기에 대야 합니다. 배 안에서 표를 사면 카드로만 결제되고 현금은 받지 않습니다. 75분권은 첫 검표 때부터 시간이 시작되니 섬을 여러 곳 돌 계획이면 남은 시간을 확인하며 타세요.', 'Validate your waterbus ticket at the reader every time you board and whenever you change boats. Tickets bought on board are paid by card only, not cash. The 75-minute validity starts at the first validation, so watch the remaining time when visiting several islands.', '水上バスの切符は、乗るたび・乗り換えるたびに検札機にかざします。船内で買う場合はカード決済のみで、現金は使えません。75分の有効時間は最初の検札から始まるので、島をいくつも回るなら残り時間を確認しながら乗りましょう。'],
     ],
   },
   vienna: {

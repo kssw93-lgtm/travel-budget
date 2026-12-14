@@ -596,5 +596,5 @@ export const en: Messages = {
       'If a total looks too high or low, open the day-by-day breakdown to check unit prices and counts, and adjust meals or transport to match your plans.',
     ],
   },
-  footer: { about: 'About', privacy: 'Privacy', terms: 'Terms', disclaimer: 'Amounts are reference ranges built from published price samples and do not guarantee actual spending.', data: 'Price data as of {date}' },
+  footer: { about: 'About', privacy: 'Privacy', terms: 'Terms', columns: 'Trip cost columns (Korean)', disclaimer: 'Amounts are reference ranges built from published price samples and do not guarantee actual spending.', data: 'Price data as of {date}' },
 };

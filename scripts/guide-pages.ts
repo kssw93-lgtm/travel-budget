@@ -32,6 +32,7 @@ import { sourceLabel } from '../src/i18n/source';
 import { fixEnPlural, ordinal } from '../src/i18n/display';
 import { CITY_JA, COUNTRY_JA } from '../src/i18n/places';
 import { allCities } from '../src/data/catalog';
+import { isIndexedCity } from '../src/core/index-policy';
 import { escapeHtml as e, type PageMeta } from './site-files';
 
 export type Lang = 'ko' | 'en' | 'ja';
@@ -328,6 +329,8 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
     description,
     path: guidePath(city.id),
     lang,
+    // 핵심 도시가 아니면 검색 색인에서 빼고 내부 링크만 따라가게 둔다(계산기 기능은 그대로).
+    ...(isIndexedCity(city.id) ? {} : { robots: 'noindex, follow' }),
     ld: {
       '@context': 'https://schema.org',
       '@graph': [

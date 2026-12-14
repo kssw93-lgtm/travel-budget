@@ -22,6 +22,7 @@ const CostComparePage = lazy(() => import('./CostCompare').then((module) => ({ d
 const CityGuidePage = lazy(() => import('./CityGuide').then((module) => ({ default: module.CityGuidePage })));
 const GuideIndex = lazy(() => import('./CityGuide').then((module) => ({ default: module.GuideIndex })));
 const CurrencyGuidePage = lazy(() => import('./CurrencyGuide').then((module) => ({ default: module.CurrencyGuidePage })));
+const ArticleRoute = lazy(() => import('./Articles').then((module) => ({ default: module.ArticleRoute })));
 
 
 const current = (): Loc => currentLoc();
@@ -152,6 +153,8 @@ export function App() {
               <HowItWorks go={go} />
             ) : page === 'currency' ? (
               <CurrencyGuidePage go={go} />
+            ) : page === 'articles' ? (
+              <ArticleRoute go={go} slug={route.slug} />
             ) : page === 'guide' && guideCity ? (
               <CityGuidePage city={guideCity} go={go} />
             ) : (
@@ -171,6 +174,7 @@ export function App() {
             <InternalLink to={`/compare?lang=${lang}`} go={go}>{t.compare.navLabel}</InternalLink> ·{' '}
             <InternalLink to={`/how-it-works?lang=${lang}`} go={go}>{t.method.navLabel}</InternalLink> ·{' '}
             <InternalLink to={`/guide/currency?lang=${lang}`} go={go}>{t.cityGuide.currencyNav}</InternalLink> ·{' '}
+            <InternalLink to={`/articles?lang=${lang}`} go={go}>{t.footer.columns}</InternalLink> ·{' '}
             <InternalLink to={`/about?lang=${lang}`} go={go}>{t.footer.about}</InternalLink> ·{' '}
             <InternalLink to={`/privacy?lang=${lang}`} go={go}>{t.footer.privacy}</InternalLink> ·{' '}
             <InternalLink to={`/terms?lang=${lang}`} go={go}>{t.footer.terms}</InternalLink>

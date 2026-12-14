@@ -13,8 +13,8 @@ function createNonce(): string {
   return btoa(String.fromCharCode(...bytes));
 }
 
-const PAGE_PATHS = new Set(['/', '/en', '/ja', '/guides', '/how-it-works', '/compare', '/about', '/privacy', '/terms', '/guide/currency']);
-const isPage = (p: string) => PAGE_PATHS.has(p) || /^\/guide\/[a-z0-9-]+$/.test(p);
+const PAGE_PATHS = new Set(['/', '/en', '/ja', '/guides', '/how-it-works', '/compare', '/about', '/privacy', '/terms', '/guide/currency', '/articles']);
+const isPage = (p: string) => PAGE_PATHS.has(p) || /^\/guide\/[a-z0-9-]+$/.test(p) || /^\/articles\/[a-z0-9-]+$/.test(p);
 const homeAliasLang = (pathname: string): 'en' | 'ja' | null =>
   pathname === '/en' ? 'en' : pathname === '/ja' ? 'ja' : null;
 
@@ -99,6 +99,12 @@ export async function page(request: Request, assets: Fetcher): Promise<Response>
   }
   // 언어별 정적 파일 폴더는 직접 열 수 없다(같은 내용이 두 주소로 색인되지 않게). .html 주소는 확장자 없는 주소로
   if (url.pathname.startsWith('/_l/')) return assets.fetch(new Request(new URL('/__not_found__', url), request));
+  // 칼럼은 한국어로만 쓴다 → 영어·일본어 주소는 한국어 주소로 돌려 같은 글을 보여 준다(빈 페이지·중복 색인 방지)
+  if (/^\/articles(?:\/[a-z0-9-]+)?$/.test(url.pathname) && (aliasLang || url.searchParams.get('lang') === 'en' || url.searchParams.get('lang') === 'ja')) {
+    const target = new URL(url);
+    target.searchParams.set('lang', 'ko');
+    return Response.redirect(target.toString(), 301);
+  }
   if (url.pathname.endsWith('.html') && url.pathname !== '/404.html') {
     const clean = url.pathname.replace(/(index)?\.html$/, '') || '/';
     return Response.redirect(url.origin + clean + url.search, 301);

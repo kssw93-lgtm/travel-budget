@@ -4,6 +4,9 @@ import react from '@vitejs/plugin-react';
 import { MSG, comparePageMeta, currencyPageMeta, methodPageMeta, guideIndexMeta, guidePageMeta, homeFallbackHtml, type GuideData } from './scripts/guide-pages';
 import { STATIC_RATES, supportedCurrencyCount } from './src/core/rates/static';
 import { SITE_PAGES, adsTxt, escapeHtml, notFoundHtml, adsenseMeta, adsenseScript, headTags, infoFallbackHtml, normalizeSite, pageHtml, replaceFallback, robotsTxt, rssXml, sitemapXml, staticFooter, llmsTxt } from './scripts/site-files';
+import { articleHubMeta, articlePageMeta } from './scripts/article-pages';
+import { ARTICLES, ARTICLE_HUB_PATH, articlePath } from './src/content/articles';
+import { isIndexedCity } from './src/core/index-policy';
 import { ko } from './src/i18n/ko';
 import { guidePath } from './src/core/guide';
 import { costComparison } from './src/core/compare';
@@ -66,6 +69,13 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
       order: 'post',
       handler(_, bundle) {
         const guidePages = [{ file: 'guides.html', path: '/guides' }, { file: 'how-it-works.html', path: '/how-it-works' }, { file: 'compare.html', path: '/compare' }, { file: 'guide/currency.html', path: '/guide/currency' }, ...cities.map((c) => ({ file: `guide/${c.id}.html`, path: guidePath(c.id) }))];
+        // 사이트맵에는 핵심 도시 가이드와 칼럼만 넣는다(나머지 도시는 noindex, follow 로 열어 둔다)
+        const sitemapPages = [
+          ...SITE_PAGES,
+          ...guidePages.filter((p) => !p.path.startsWith('/guide/') || p.path === '/guide/currency' || isIndexedCity(p.path.slice('/guide/'.length))),
+          { file: 'articles.html', path: ARTICLE_HUB_PATH, langs: ['ko' as const] },
+          ...ARTICLES.map((article) => ({ file: `articles/${article.slug}.html`, path: articlePath(article.slug), langs: ['ko' as const] })),
+        ];
         this.emitFile({ type: 'asset', fileName: 'robots.txt', source: robotsTxt(site) });
         // 사이트맵 lastmod: 도시 가이드는 그 도시 표본의 최근 확인일, 나머지 페이지는 가격 자료 기준일
         const lastChecked = new Map<string, string>();
@@ -75,16 +85,24 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
         }
         const lastmod = (p: { path: string }) =>
           p.path.startsWith('/guide/') ? (lastChecked.get(p.path.slice('/guide/'.length)) ?? guideData.updated) : guideData.updated;
-        if (site) this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemapXml(site, [...SITE_PAGES, ...guidePages], lastmod) });
+        if (site) this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemapXml(site, sitemapPages, lastmod) });
         if (ads) this.emitFile({ type: 'asset', fileName: 'ads.txt', source: ads });
-        if (site) this.emitFile({ type: 'asset', fileName: 'llms.txt', source: llmsTxt(site, cities.map((c) => ({ path: guidePath(c.id), name: c.nameEn, country: c.countryEn })), guideData.updated, { asOf: STATIC_RATES.asOf, count: supportedCurrencyCount }) });
+        if (site) this.emitFile({ type: 'asset', fileName: 'llms.txt', source: llmsTxt(site, cities.filter((c) => isIndexedCity(c.id)).map((c) => ({ path: guidePath(c.id), name: c.nameEn, country: c.countryEn })), guideData.updated, { asOf: STATIC_RATES.asOf, count: supportedCurrencyCount }, ARTICLES.map((article) => ({ path: articlePath(article.slug), title: article.title }))) });
         const index = bundle['index.html'];
         if (index?.type !== 'asset' || typeof index.source !== 'string') return;
         const baseIndexHtml = index.source;
         index.source = addPageAdsScript(baseIndexHtml, '/');
         const data = guideData;
         if (site) {
-          const rssItems = [guideIndexMeta(data), methodPageMeta(data), comparePageMeta(data), currencyPageMeta('ko'), ...cities.map((c) => guidePageMeta(c, data))].map((m) => ({ title: m.title, path: m.path, description: m.description }));
+          const rssItems = [
+            guideIndexMeta(data),
+            methodPageMeta(data),
+            comparePageMeta(data),
+            currencyPageMeta('ko'),
+            articleHubMeta(),
+            ...ARTICLES.map((article) => articlePageMeta(article)),
+            ...cities.filter((c) => isIndexedCity(c.id)).map((c) => guidePageMeta(c, data)),
+          ].map((m) => ({ title: m.title, path: m.path, description: m.description }));
           this.emitFile({ type: 'asset', fileName: 'rss.xml', source: rssXml(site, rssItems, data.updated) });
         }
         this.emitFile({ type: 'asset', fileName: 'guides.html', source: addPageAdsScript(pageHtml(baseIndexHtml, guideIndexMeta(data), site), '/guides') });
@@ -93,6 +111,15 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
         this.emitFile({ type: 'asset', fileName: 'guide/currency.html', source: addPageAdsScript(pageHtml(baseIndexHtml, currencyPageMeta('ko'), site), '/guide/currency') });
         for (const c of cities) {
           this.emitFile({ type: 'asset', fileName: 'guide/' + c.id + '.html', source: addPageAdsScript(pageHtml(baseIndexHtml, guidePageMeta(c, data), site), guidePath(c.id)) });
+        }
+        // 여행 경비 칼럼: 목록과 글마다 정적 HTML(한국어만). 영어·일본어 주소는 Worker 가 한국어로 돌린다
+        this.emitFile({ type: 'asset', fileName: 'articles.html', source: addPageAdsScript(pageHtml(baseIndexHtml, articleHubMeta(), site), ARTICLE_HUB_PATH) });
+        for (const article of ARTICLES) {
+          this.emitFile({
+            type: 'asset',
+            fileName: `articles/${article.slug}.html`,
+            source: addPageAdsScript(pageHtml(baseIndexHtml, articlePageMeta(article), site), articlePath(article.slug)),
+          });
         }
         // 영어·일본어 정적 HTML(같은 주소 ?lang=en|ja 로 Worker 가 골라 보낸다). /_l/ 는 직접 열 수 없다
         for (const lang of ['en', 'ja'] as const) {

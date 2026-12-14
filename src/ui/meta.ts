@@ -2,6 +2,8 @@ import type { City } from '../core/types';
 import { localizedPageUrl } from '../core/site-url';
 import { cities } from '../data/catalog';
 import { citySeoCopy } from '../data/city-seo';
+import { isIndexedCity } from '../core/index-policy';
+import { ARTICLE_UI, articleBySlug } from '../content/articles';
 import { fmt, LOCALES, messages, type Lang } from '../i18n';
 import { CURRENCY_GUIDE } from '../content/currency-guide';
 import { cityName } from './TripForm';
@@ -28,7 +30,9 @@ export function applyMeta(lang: Lang, route: Route, city?: City) {
   const t = messages[lang];
   const name = city ? cityName(city, lang) : '';
   const page = route.page;
-  const pageTitle = page === 'guide' ? '' : page === 'currency' ? CURRENCY_GUIDE[lang].title : ({
+  const article = page === 'articles' && route.slug ? articleBySlug(route.slug) : undefined;
+  const articleUi = ARTICLE_UI[lang];
+  const pageTitle = page === 'guide' ? '' : page === 'currency' ? CURRENCY_GUIDE[lang].title : page === 'articles' ? (article?.title ?? articleUi.hubTitle) : ({
     calculator: '',
     about: t.about.title,
     privacy: t.privacy.title,
@@ -36,11 +40,13 @@ export function applyMeta(lang: Lang, route: Route, city?: City) {
     guides: t.cityGuide.indexTitle,
     method: t.method.title,
     compare: t.compare.title,
-  }[page as Exclude<typeof page, 'guide' | 'currency'>]);
+  }[page as Exclude<typeof page, 'guide' | 'currency' | 'articles'>]);
   const guideSeo = page === 'guide' && city ? citySeoCopy(city.id, lang) : undefined;
   const titleText = guideSeo?.title ? fmt(guideSeo.title, { city: name }) : page === 'guide' ? fmt(t.cityGuide.metaTitle, { city: name }) : pageTitle;
   const title = page === 'currency' ? `${CURRENCY_GUIDE[lang].title} — ${t.meta.brand}` : titleText ? `${titleText} — ${t.meta.brand}` : t.meta.title;
-  const description = page === 'currency' ? CURRENCY_GUIDE[lang].description : guideSeo?.description
+  const description = page === 'currency' ? CURRENCY_GUIDE[lang].description : page === 'articles'
+    ? (article?.description ?? articleUi.hubDescription)
+    : guideSeo?.description
     ? fmt(guideSeo.description, { city: name })
     : {
     calculator: t.meta.description,
@@ -51,9 +57,13 @@ export function applyMeta(lang: Lang, route: Route, city?: City) {
     method: t.method.description,
     compare: fmt(t.compare.description, { n: cities.length }),
     guide: fmt(t.cityGuide.metaDescription, { city: name }),
-  }[page as Exclude<typeof page, 'currency'>]!;
-  document.documentElement.lang = lang;
+  }[page as Exclude<typeof page, 'currency' | 'articles'>]!;
+  // 칼럼 본문은 한국어로만 쓴다 → 화면 언어를 바꿔도 문서 언어·canonical 은 한국어 주소를 가리킨다
+  document.documentElement.lang = page === 'articles' ? 'ko' : lang;
   document.title = title;
+  // 핵심 도시가 아닌 가이드, 한국어로만 있는 칼럼의 다른 언어 화면은 색인에서 뺀다(정적 HTML 과 같은 지시)
+  const noindex = (page === 'guide' && city && !isIndexedCity(city.id)) || (page === 'articles' && lang !== 'ko');
+  setMeta('name', 'robots', noindex ? 'noindex, follow' : 'index, follow');
   setMeta('name', 'description', description);
   setMeta('property', 'og:title', title);
   setMeta('property', 'og:description', description);
@@ -79,5 +89,5 @@ export function applyMeta(lang: Lang, route: Route, city?: City) {
   setMeta('name', 'twitter:image:alt', socialCard.alt);
   // canonical 은 빌드 시 SITE_URL 이 있을 때만 존재한다(data-base 에 사이트 주소)
   const canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"][data-base]');
-  if (canonical) canonical.href = localizedPageUrl(canonical.dataset.base ?? '', routePath(route), lang);
+  if (canonical) canonical.href = localizedPageUrl(canonical.dataset.base ?? '', routePath(route), page === 'articles' ? 'ko' : lang);
 }

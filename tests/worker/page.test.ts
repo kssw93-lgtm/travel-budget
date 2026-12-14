@@ -80,6 +80,19 @@ describe('페이지 요청(Worker)', () => {
     expect(html).toContain('<script>untrusted()</script>');
     expect(html).not.toContain('__CSP_NONCE__');
   });
+  it('칼럼은 한국어 정적 HTML 을 보내고 영어·일본어 주소는 한국어로 301 이동한다', async () => {
+    const { fetcher, seen } = fakeAssets({ '/articles': 'KO HUB', '/articles/japan-transit-pass': 'KO ARTICLE' });
+    expect(await (await page(new Request('https://howmuchthere.com/articles'), fetcher)).text()).toBe('KO HUB');
+    expect(await (await page(new Request('https://howmuchthere.com/articles?lang=ko'), fetcher)).text()).toBe('KO HUB');
+    expect(await (await page(new Request('https://howmuchthere.com/articles/japan-transit-pass?lang=ko'), fetcher)).text()).toBe('KO ARTICLE');
+    const en = await page(new Request('https://howmuchthere.com/articles/japan-transit-pass?lang=en'), fetcher);
+    expect(en.status).toBe(301);
+    expect(en.headers.get('location')).toBe('https://howmuchthere.com/articles/japan-transit-pass?lang=ko');
+    const jaHub = await page(new Request('https://howmuchthere.com/articles?lang=ja'), fetcher);
+    expect(jaHub.status).toBe(301);
+    expect(jaHub.headers.get('location')).toBe('https://howmuchthere.com/articles?lang=ko');
+    expect(seen).toEqual(['/articles', '/articles', '/articles/japan-transit-pass']);
+  });
   it('언어 폴더를 직접 열면 404, .html 주소는 확장자 없는 주소로 301 이동', async () => {
     const { fetcher } = fakeAssets({ '/_l/en/guide/tokyo': 'EN' });
     expect((await page(new Request('https://howmuchthere.com/_l/en/guide/tokyo'), fetcher)).status).toBe(404);

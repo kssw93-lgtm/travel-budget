@@ -11,6 +11,8 @@ import { ja } from '../src/i18n/ja';
 export interface SitePage {
   file: string;
   path: string;
+  /** 사이트맵에 넣을 언어(기본 ko·en·ja). 한국어로만 있는 글은 ko 만 둔다 */
+  langs?: SiteLanguage[];
 }
 
 export const SITE_PAGES: SitePage[] = [
@@ -77,6 +79,7 @@ export function llmsTxt(
   guides: Array<{ path: string; name: string; country: string }>,
   date: string,
   rates: { asOf: string; count: number },
+  articles: Array<{ path: string; title: string }> = [],
 ): string {
   const u = (path: string) => localizedPageUrl(site, path, 'en');
   return [
@@ -90,8 +93,12 @@ export function llmsTxt(
     `- [How the estimate is calculated](${u('/how-it-works')})`,
     `- [Compare daily costs between cities](${u('/compare')})`,
     `- [Currency exchange and card payment guide](${u('/guide/currency')})`,
+    '- [Trip cost columns (Korean)](https://howmuchthere.com/articles?lang=ko)',
     `- [About the site](${u('/about')})`,
     '',
+    ...(articles.length
+      ? ['## Trip cost columns (written in Korean)', ...articles.map((a) => `- [${a.title}](https://howmuchthere.com${a.path}?lang=ko)`), '']
+      : []),
     '## City guides',
     ...guides.map((g) => `- [${g.name === g.country ? g.name : `${g.name}, ${g.country}`}](${u(g.path)})`),
     '',
@@ -102,10 +109,11 @@ export function sitemapXml(site: string, pages: SitePage[] = SITE_PAGES, lastmod
   const urls = pages.flatMap((p) => {
     const date = lastmod?.(p);
     const stamp = date ? `<lastmod>${date}</lastmod>` : '';
-    return LANGS.map(
+    const langs = p.langs?.length ? p.langs : LANGS;
+    return langs.map(
       (lang) =>
         `  <url><loc>${localizedPageUrl(site, p.path, lang)}</loc>${stamp}` +
-        LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${localizedPageUrl(site, p.path, l)}"/>`).join('') +
+        langs.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${localizedPageUrl(site, p.path, l)}"/>`).join('') +
         `</url>`,
     );
   });
@@ -139,15 +147,20 @@ export function rssXml(site: string, items: RssItem[], updated: string): string 
   );
 }
 
-export function headTags(site: string, page: SitePage, lang: (typeof LANGS)[number] = 'ko'): string[] {
+export function headTags(
+  site: string,
+  page: SitePage,
+  lang: (typeof LANGS)[number] = 'ko',
+  /** 한국어로만 있는 페이지는 대체 언어를 ko 하나만 알린다 */
+  options: { alternates?: readonly SiteLanguage[] } = {},
+): string[] {
   const url = (l: (typeof LANGS)[number]) => localizedPageUrl(site, page.path, l);
   const card = OG_CARD[lang];
   const image = `${site}/${card.file}`;
+  const alternates = options.alternates?.length ? options.alternates : LANGS;
   return [
     `<link rel="canonical" data-base="${site}" href="${url(lang)}" />`,
-    `<link rel="alternate" hreflang="ko" href="${url('ko')}" />`,
-    `<link rel="alternate" hreflang="en" href="${url('en')}" />`,
-    `<link rel="alternate" hreflang="ja" href="${url('ja')}" />`,
+    ...alternates.map((l) => `<link rel="alternate" hreflang="${l}" href="${url(l)}" />`),
     `<link rel="alternate" hreflang="x-default" href="${url('ko')}" />`,
     `<meta property="og:url" content="${url(lang)}" />`,
     `<meta property="og:image" content="${image}" />`,
@@ -233,6 +246,7 @@ export function staticFooter(lang: SiteLanguage = 'ko'): string {
   const link = (path: string, name: string) => `<a href="${localizedPagePath(path, lang)}?lang=${lang}">${name}</a>`;
   const links = [
     link('/guides', text.guides),
+    link('/articles', lang === 'ko' ? '여행 경비 칼럼' : lang === 'ja' ? '旅行費用コラム（韓国語）' : 'Trip cost columns (Korean)'),
     link('/compare', label.compare.navLabel),
     link('/about', label.footer.about),
     link('/privacy', label.footer.privacy),
@@ -251,6 +265,10 @@ export interface PageMeta {
   fallbackHtml: string;
   /** 본문 언어(기본 ko). 영어·일본어 정적 HTML 은 Worker 가 ?lang= 에 맞춰 보낸다 */
   lang?: (typeof LANGS)[number];
+  /** `noindex, follow` 처럼 검색 로봇 지시를 넣을 때 */
+  robots?: string;
+  /** hreflang 대체 언어(기본 ko·en·ja). 한국어로만 있는 글은 ['ko'] */
+  alternates?: readonly SiteLanguage[];
 }
 
 const OG_LOCALE = { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP' } as const;
@@ -286,6 +304,13 @@ export function pageHtml(indexHtml: string, meta: PageMeta, site: string | undef
   html = html
     .replace(/\s*<meta property="og:locale:alternate"[^>]*\/?>/g, '')
     .replace(/(<meta property="og:locale"[^>]*>)/, (_match, tag: string) => `${tag}\n    ${alternateLocaleTags}`);
+  if (meta.robots) {
+    // 기본 index.html 의 robots 태그를 그대로 두면 지시가 겹치므로 하나로 바꾼다
+    const robotsTag = `<meta name="robots" content="${escapeHtml(meta.robots)}" />`;
+    html = /<meta name="robots"[^>]*>/.test(html)
+      ? html.replace(/<meta name="robots"[^>]*>/, robotsTag)
+      : html.replace('</head>', `    ${robotsTag}\n  </head>`);
+  }
   html = replaceFallback(html, meta.fallbackHtml, staticFooter(lang));
   if (lang !== 'ko') {
     html = html
@@ -298,7 +323,7 @@ export function pageHtml(indexHtml: string, meta: PageMeta, site: string | undef
     .replace(/\s*<link rel="(?:canonical|alternate)"[^>]*>/g, '')
     .replace(/\s*<meta property="og:(?:url|image(?::\w+)?)"[^>]*>/g, '')
     .replace(/\s*<meta name="twitter:image(?::alt)?"[^>]*>/g, '');
-  if (site) html = html.replace('</head>', `    ${headTags(site, { file: '', path: meta.path }, lang).join('\n    ')}\n  </head>`);
+  if (site) html = html.replace('</head>', `    ${headTags(site, { file: '', path: meta.path }, lang, { alternates: meta.alternates }).join('\n    ')}\n  </head>`);
   return html;
 }
 

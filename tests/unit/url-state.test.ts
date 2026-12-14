@@ -64,6 +64,15 @@ describe('페이지 주소', () => {
     expect(routeOf('/terms', ['tokyo'])).toEqual({ page: 'terms' });
     expect(routePath({ page: 'guide', cityId: 'paris' })).toBe('/guide/paris');
   });
+  it('여행 경비 칼럼 목록·개별 글 주소를 알아본다', async () => {
+    const { routeOf, routePath } = await import('../../src/ui/pages');
+    expect(routeOf('/articles', ['tokyo'])).toEqual({ page: 'articles' });
+    expect(routeOf('/articles/', ['tokyo'])).toEqual({ page: 'articles' });
+    expect(routeOf('/articles/japan-transit-pass', ['tokyo'])).toEqual({ page: 'articles', slug: 'japan-transit-pass' });
+    expect(routeOf('/articles/japan-transit-pass.html', ['tokyo'])).toEqual({ page: 'articles', slug: 'japan-transit-pass' });
+    expect(routePath({ page: 'articles' })).toBe('/articles');
+    expect(routePath({ page: 'articles', slug: 'group-size-budget' })).toBe('/articles/group-size-budget');
+  });
   it('자세히 설정(교통 방식·횟수·일수·이용권·끼니)은 기본값이 아닐 때만 담고 다시 읽힌다', () => {
     expect(formToSearch(form, 'ko')).not.toMatch(/tm=|rpd=|tdays=|pass=|meals=|eat=/);
     const search = formToSearch(

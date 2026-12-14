@@ -595,7 +595,7 @@ export const ko = {
       '금액이 생각보다 크거나 작으면 결과 아래 「일차별 내역」에서 단가와 횟수를 확인하고, 끼니 수·교통 방식을 내 일정에 맞게 바꿔 보세요.',
     ],
   },
-  footer: { about: '사이트 소개', privacy: '개인정보처리방침', terms: '이용약관', disclaimer: '표시 금액은 공개된 가격 표본으로 만든 참고용 범위이며 실제 지출을 보장하지 않습니다.', data: '가격 자료 {date} 기준' },
+  footer: { about: '사이트 소개', privacy: '개인정보처리방침', terms: '이용약관', columns: '여행 경비 칼럼', disclaimer: '표시 금액은 공개된 가격 표본으로 만든 참고용 범위이며 실제 지출을 보장하지 않습니다.', data: '가격 자료 {date} 기준' },
 };
 
 export type Messages = typeof ko;

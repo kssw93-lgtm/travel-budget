@@ -1,0 +1,158 @@
+/**
+ * 여행 경비 칼럼(/articles, /articles/{slug})의 정적 HTML.
+ * 화면(src/ui/Articles.tsx)과 같은 글 데이터를 읽어 같은 문단·표·FAQ 를 만든다.
+ * 글 본문은 한국어로만 쓰므로 정적 파일도 한국어 하나만 만들고, 영어·일본어 주소는 Worker 가 한국어 주소로 돌린다.
+ */
+import { ARTICLES, ARTICLE_UI, articlePath, ARTICLE_HUB_PATH, type Article } from '../src/content/articles';
+import { articleCharCount, inlineHtml } from '../src/content/articles/types';
+import { en } from '../src/i18n/en';
+import { ja } from '../src/i18n/ja';
+import { ko } from '../src/i18n/ko';
+import { cityById } from '../src/data/catalog';
+import { guidePath } from '../src/core/guide';
+import { escapeHtml as e, type PageMeta } from './site-files';
+
+const BRAND = { ko: ko.meta.brand, en: en.meta.brand, ja: ja.meta.brand } as const;
+export const ARTICLE_LANG = 'ko' as const;
+
+/** 글 블록 → 정적 HTML. 화면과 같은 표·목록 구조를 쓴다 */
+export function blocksHtml(article: Article): string {
+  const out: string[] = [];
+  for (const block of article.blocks) {
+    if (block.k === 'h2') {
+      out.push(`        <h2>${e(block.text)}</h2>`);
+    } else if (block.k === 'p') {
+      out.push(`        <p>${inlineHtml(block.text, ARTICLE_LANG)}</p>`);
+    } else if (block.k === 'ul' || block.k === 'ol') {
+      out.push(`        <${block.k}>${block.items.map((item) => `<li>${inlineHtml(item, ARTICLE_LANG)}</li>`).join('')}</${block.k}>`);
+    } else {
+      const caption = block.caption ? `<caption>${e(block.caption)}</caption>` : '';
+      const head = `<thead><tr>${block.head.map((cell) => `<th scope="col">${e(cell)}</th>`).join('')}</tr></thead>`;
+      const body = `<tbody>${block.rows
+        .map((row) => `<tr>${row.map((cell, i) => (i === 0 ? `<th scope="row">${e(cell)}</th>` : `<td>${e(cell)}</td>`)).join('')}</tr>`)
+        .join('')}</tbody>`;
+      const note = block.note ? `<p class="hint">${e(block.note)}</p>` : '';
+      out.push(`        <div class="table-wrap" tabindex="0"><table>${caption}${head}${body}</table></div>${note}`);
+    }
+  }
+  return out.join('\n');
+}
+
+/** 글 하단: FAQ → 함께 볼 링크 → 출처 */
+function articleFooterHtml(article: Article): string {
+  const ui = ARTICLE_UI[ARTICLE_LANG];
+  const faq = `        <h2>${e(ui.faqTitle)}</h2><dl>${article.faq
+    .map(([q, a]) => `<dt>${e(q)}</dt><dd>${e(a)}</dd>`)
+    .join('')}</dl>`;
+  const cityLinks = article.cities
+    .map((id) => cityById(id))
+    .filter((city): city is NonNullable<typeof city> => Boolean(city))
+    .map((city) => `<li><a href="${guidePath(city.id)}?lang=${ARTICLE_LANG}">${e(city.nameKo)} 여행 경비</a></li>`)
+    .join('');
+  const related =
+    `        <h2>${e(ui.relatedTitle)}</h2><ul>` +
+    `<li><a href="/?lang=${ARTICLE_LANG}">${e(ui.homeLink)}</a></li>` +
+    `<li><a href="/compare?lang=${ARTICLE_LANG}">도시별 하루 경비 비교</a></li>` +
+    `<li><a href="/guide/currency?lang=${ARTICLE_LANG}">환전·해외결제 가이드</a></li>` +
+    `<li><a href="${ARTICLE_HUB_PATH}?lang=${ARTICLE_LANG}">${e(ui.backToHub)}</a></li>` +
+    cityLinks +
+    '</ul>';
+  const sources = `        <h2>${e(ui.sourcesTitle)}</h2><ul>${article.sources
+    .map((source) => {
+      const href = source.url.startsWith('/') ? `${source.url}${source.url.includes('?') ? '&' : '?'}lang=${ARTICLE_LANG}` : source.url;
+      const external = /^https?:/.test(source.url) ? ' target="_blank" rel="noopener noreferrer"' : '';
+      return `<li><a href="${e(href)}"${external}>${e(source.label)}</a></li>`;
+    })
+    .join('')}</ul>`;
+  return [faq, related, sources].join('\n');
+}
+
+/** 글 본문(정적 HTML 안 `<div class="fallback">`) */
+export function articleBodyHtml(article: Article): string {
+  const ui = ARTICLE_UI[ARTICLE_LANG];
+  return [
+    `        <nav><a href="${ARTICLE_HUB_PATH}?lang=${ARTICLE_LANG}">${e(ui.hubTitle)}</a></nav>`,
+    `        <h1>${e(article.title)}</h1>`,
+    `        <p class="lead">${e(article.lead)}</p>`,
+    `        <p class="hint">${e(ui.updated.replace('{date}', article.updated))} · ${e(ui.readMinutes.replace('{n}', String(article.readMinutes)))}</p>`,
+    blocksHtml(article),
+    articleFooterHtml(article),
+  ].join('\n');
+}
+
+export function articlePageMeta(article: Article): PageMeta {
+  const ui = ARTICLE_UI[ARTICLE_LANG];
+  return {
+    title: `${article.title} — ${BRAND.ko}`,
+    description: article.description,
+    path: articlePath(article.slug),
+    lang: ARTICLE_LANG,
+    alternates: [ARTICLE_LANG],
+    ld: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Article',
+          headline: article.title,
+          description: article.description,
+          inLanguage: ARTICLE_LANG,
+          dateModified: article.updated,
+          author: { '@type': 'Organization', name: BRAND.ko },
+          publisher: { '@type': 'Organization', name: BRAND.ko },
+          mainEntityOfPage: articlePath(article.slug),
+          about: '해외여행 경비와 절약',
+          wordCount: articleCharCount(article),
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: ui.hubTitle, item: `${ARTICLE_HUB_PATH}?lang=${ARTICLE_LANG}` },
+            { '@type': 'ListItem', position: 2, name: article.title },
+          ],
+        },
+        {
+          '@type': 'FAQPage',
+          mainEntity: article.faq.map(([question, answer]) => ({
+            '@type': 'Question',
+            name: question,
+            acceptedAnswer: { '@type': 'Answer', text: answer },
+          })),
+        },
+      ],
+    },
+    fallbackHtml: articleBodyHtml(article),
+  };
+}
+
+export function articleHubMeta(): PageMeta {
+  const ui = ARTICLE_UI[ARTICLE_LANG];
+  const list = ARTICLES.map(
+    (article) =>
+      `          <li><h3><a href="${articlePath(article.slug)}?lang=${ARTICLE_LANG}">${e(article.title)}</a></h3>` +
+      `<p>${e(article.description)}</p>` +
+      `<p class="hint">${e(ui.updated.replace('{date}', article.updated))} · ${e(ui.readMinutes.replace('{n}', String(article.readMinutes)))}</p></li>`,
+  ).join('\n');
+  const body = [
+    `        <h1>${e(ui.hubTitle)}</h1>`,
+    `        <p class="lead">${e(ui.hubLead)}</p>`,
+    `        <h2>${e(ui.hubHowToTitle)}</h2><ol>${ui.hubHowTo.map((item) => `<li>${e(item)}</li>`).join('')}</ol>`,
+    `        <h2>${e(ui.listTitle)}</h2>\n        <ul class="article-list">\n${list}\n        </ul>`,
+    `        <p><a href="/?lang=${ARTICLE_LANG}">${e(ui.homeLink)}</a> · <a href="/guides?lang=${ARTICLE_LANG}">${e(ko.cityGuide.indexTitle)}</a> · <a href="/guide/currency?lang=${ARTICLE_LANG}">${e(ko.cityGuide.currencyNav)}</a></p>`,
+  ].join('\n');
+  return {
+    title: `${ui.hubTitle} — ${BRAND.ko}`,
+    description: ui.hubDescription,
+    path: ARTICLE_HUB_PATH,
+    lang: ARTICLE_LANG,
+    alternates: [ARTICLE_LANG],
+    ld: {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: ui.hubTitle,
+      description: ui.hubDescription,
+      inLanguage: ARTICLE_LANG,
+      hasPart: ARTICLES.map((article) => ({ '@type': 'Article', headline: article.title, url: articlePath(article.slug) })),
+    },
+    fallbackHtml: body,
+  };
+}

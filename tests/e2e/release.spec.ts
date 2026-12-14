@@ -218,6 +218,41 @@ test.describe('SEO 메타', () => {
     }
   });
 
+  test('여행 경비 칼럼: 목록·글 정적 HTML 과 화면이 있고, 색인에서 뺀 도시 가이드는 noindex 다', async ({ page, request }) => {
+    const hub = await (await request.get('/articles?lang=ko')).text();
+    expect(hub).toContain('<title>여행 경비 칼럼 — 여행 경비 계산기</title>');
+    expect(hub).toContain('<h1>여행 경비 칼럼</h1>');
+    for (const slug of ['exchange-and-card-fees', 'japan-transit-pass', 'new-rules-2026-2027']) {
+      expect(hub).toContain(`/articles/${slug}?lang=ko`);
+    }
+    const article = await (await request.get('/articles/japan-transit-pass?lang=ko')).text();
+    expect(article).toContain('<title>도쿄·오사카·교토·후쿠오카 교통패스');
+    expect(article).toContain('<table>');
+    expect(article).toContain('자주 묻는 질문');
+    expect(article).toContain('application/ld+json');
+    expect(article).toContain('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-');
+    expect(article).not.toContain('hreflang="en"');
+
+    const indexed = await (await request.get('/guide/tokyo?lang=ko')).text();
+    expect(indexed).toContain('<meta name="robots" content="index, follow" />');
+    const noindexed = await (await request.get('/guide/berlin?lang=ko')).text();
+    expect(noindexed).toContain('<meta name="robots" content="noindex, follow" />');
+    expect(noindexed.match(/<meta name="robots"/g)).toHaveLength(1);
+    const sitemap = await (await request.get('/sitemap.xml')).text();
+    expect(sitemap.match(/<loc>/g)!.length).toBeLessThan(200);
+    expect(sitemap).not.toContain('/guide/berlin');
+    expect(sitemap).toContain('/articles/japan-transit-pass?lang=ko');
+
+    await mockRates(page);
+    await page.goto('/articles?lang=ko');
+    await expect(page.getByTestId('articles-hub')).toBeVisible();
+    await page.getByRole('link', { name: /교통패스/ }).first().click();
+    await expect(page.getByTestId('article')).toBeVisible();
+    await expect(page).toHaveURL(/\/articles\/japan-transit-pass/);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('교통패스');
+    await expect(page.locator('main table')).toHaveCount(4);
+  });
+
   test('도시 가이드와 번역 홈은 페이지·언어에 맞는 JSON-LD를 내보낸다', async () => {
     // Vite preview does not run the Worker that maps public language URLs to these assets.
     const guideHtml = readFileSync('dist/_l/en/guide/rome.html', 'utf8');

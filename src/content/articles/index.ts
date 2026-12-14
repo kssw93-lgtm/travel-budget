@@ -1,12 +1,13 @@
 import { ARTICLES_A } from './articles-a';
 import { ARTICLES_B } from './articles-b';
+import { ARTICLES_C } from './articles-c';
 import type { Article, Lang } from './types';
 
 export type { Article, ArticleBlock, ArticleSource, Lang } from './types';
 export { articleCharCount, inlineHtml } from './types';
 
 /** 여행 경비 칼럼. 도시 물가표와 별개로 규정·요금표·이 사이트 표본을 해설한 글 */
-export const ARTICLES: Article[] = [...ARTICLES_A, ...ARTICLES_B];
+export const ARTICLES: Article[] = [...ARTICLES_A, ...ARTICLES_B, ...ARTICLES_C];
 
 const BY_SLUG = new Map(ARTICLES.map((article) => [article.slug, article]));
 
@@ -40,7 +41,7 @@ export const ARTICLE_UI: Record<Lang, ArticleUi> = {
     navLabel: '여행 경비 칼럼',
     hubTitle: '여행 경비 칼럼',
     hubDescription:
-      '환전 수수료, 일본 교통패스, 동남아 결제, 유럽 관광세, 2026~2027 새 규정, 인원별 경비 구조, 공항 이동까지. 공식 규정과 요금표로 확인한 여행 경비 해설 모음입니다.',
+      '환전 수수료, 일본 교통패스, 동남아 결제, 유럽 관광세, 2026~2027 새 규정, 인원별 경비 구조, 공항 이동, 여행자보험, 숙소 총액 비교까지. 공식 규정과 요금표로 확인한 여행 경비 해설 모음입니다.',
     hubLead:
       '도시 물가표만으로는 알 수 없는 것들을 정리했습니다. 수수료가 어디서 새는지, 어떤 패스가 본전인지, 새 규정이 내 여행에 얼마를 더하는지 공식 자료로 계산했습니다.',
     hubHowToTitle: '이 칼럼을 쓰는 순서',

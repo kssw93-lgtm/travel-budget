@@ -73,6 +73,8 @@ export const ko = {
   categories: { food: '외식', transport: '현지 교통', attraction: '관광지', souvenir: '기념품', contingency: '예비비 (10%)' },
   result: {
     share: '결과 공유하기',
+    copyBudget: '예산표 복사하기',
+    budgetCopied: '예산표를 복사했어요. 메모·일정표에 붙여 넣어 보세요.',
     shareCopied: '링크를 복사했어요. 붙여 넣어 공유해 보세요.',
     shareFailed: '복사하지 못했어요. 주소창의 주소를 복사해 주세요.',
     title: '예상 현지 체류비',

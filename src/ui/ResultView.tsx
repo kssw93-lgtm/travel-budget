@@ -118,6 +118,39 @@ export function ResultView({ estimate: e, trip, city, display, rates, samples, e
     return `${summary}\n${t.result.total}: ${a === b ? a : `${a} ~ ${b}`}`;
   })();
 
+  // 예산표 복사: 항목별 금액을 메모·일정표에 붙여 넣을 수 있는 텍스트로 만든다
+  const budgetText = (() => {
+    if (!e.computable || !stayTotal) return summary;
+    const fmtRange = (r: Range) => {
+      const shown = display === e.currency ? r : convertRange(r, e.currency, display, ratesData);
+      const cur = shown ? display : e.currency;
+      const v = shown ?? r;
+      const a = formatMoney(v.min, cur, locale);
+      const b = formatMoney(v.max, cur, locale);
+      return a === b ? a : `${a} ~ ${b}`;
+    };
+    const lines = [summary];
+    for (const c of CATEGORIES) {
+      const est = e.categories[c];
+      if (est.total) lines.push(`- ${catName(c)}: ${fmtRange(est.total)}`);
+    }
+    for (const x of e.extras) {
+      lines.push(`- ${x.kind === 'airport' ? t.extras.rowAirport : t.extras.rowRental}: ${fmtRange(x.total)}`);
+    }
+    if (e.contingency) lines.push(`- ${t.categories.contingency}: ${fmtRange(e.contingency)}`);
+    lines.push(`${t.result.total}: ${fmtRange(stayTotal)}`);
+    return lines.join('\n');
+  })();
+  const [budgetCopied, setBudgetCopied] = useState(false);
+  const copyBudget = async () => {
+    try {
+      await navigator.clipboard.writeText(budgetText);
+      setBudgetCopied(true);
+    } catch {
+      setBudgetCopied(false);
+    }
+  };
+
   return (
     <section className="card result" aria-labelledby="result-title" data-testid="result">
       <h2 id="result-title">{t.result.title}</h2>
@@ -133,6 +166,12 @@ export function ResultView({ estimate: e, trip, city, display, rates, samples, e
             </p>
           )}
           <ShareButton text={shareText} />
+          <div className="share">
+            <button type="button" className="share-button" onClick={copyBudget} data-testid="copy-budget">
+              {t.result.copyBudget}
+            </button>
+            <span role="status" className="share-status">{budgetCopied ? t.result.budgetCopied : ''}</span>
+          </div>
         </div>
       ) : (
         <div className="notice hold" role="status" data-testid="hold">

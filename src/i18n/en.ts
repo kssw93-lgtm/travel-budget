@@ -74,6 +74,8 @@ export const en: Messages = {
   categories: { food: 'Dining', transport: 'Local transport', attraction: 'Attractions', souvenir: 'Souvenirs', contingency: 'Contingency (10%)' },
   result: {
     share: 'Share this result',
+    copyBudget: 'Copy budget table',
+    budgetCopied: 'Budget table copied. Paste it into your notes or itinerary.',
     shareCopied: 'Link copied. Paste it to share.',
     shareFailed: "Couldn't copy. Please copy the address from the address bar.",
     title: 'Estimated on-the-ground costs',

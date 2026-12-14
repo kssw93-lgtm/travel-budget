@@ -78,6 +78,8 @@ export const ja: Messages = {
   categories: { food: '外食', transport: '現地交通', attraction: '観光施設', souvenir: 'お土産', contingency: '予備費（10%）' },
   result: {
     share: '結果を共有',
+    copyBudget: '予算表をコピー',
+    budgetCopied: '予算表をコピーしました。メモや旅程表に貼り付けてください。',
     shareCopied: 'リンクをコピーしました。貼り付けて共有できます。',
     shareFailed: 'コピーできませんでした。アドレスバーのURLをコピーしてください。',
     title: '現地滞在費の目安',

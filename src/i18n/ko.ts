@@ -8,7 +8,7 @@ export const ko = {
     privacyDescription: '여행 경비 계산기의 개인정보처리방침: 입력값·브라우저 저장소·광고 쿠키 처리 안내.',
     termsDescription: '여행 경비 계산기 이용약관: 예산 추정의 한계, 외부 링크와 서비스 이용 조건.',
   },
-  nav: { calculator: '계산기', guides: '도시 가이드', language: '언어', skip: '본문으로 건너뛰기', main: '주 메뉴' },
+  nav: { calculator: '계산기', guides: '도시 가이드', columns: '칼럼', language: '언어', skip: '본문으로 건너뛰기', main: '주 메뉴' },
   home: {
     currencySupport: '{currencies}개 표시 통화를 지원합니다.',
     title: '현지에서 얼마나 쓸까?',
@@ -149,6 +149,8 @@ export const ko = {
     indexTitle: '도시별 여행 경비 가이드',
     indexDescription: '도시별 식사·교통 물가 예시와 관광지 입장료, 볼거리를 확인하고 내 일정의 여행 경비를 계산해 보세요.',
     indexLead: '도시별 현지 물가와 관광지 입장료를 살펴보고 내 일정의 여행 경비를 계산해 보세요.',
+    featuredTitle: '먼저 보기 좋은 핵심 도시 가이드',
+    allCitiesTitle: '전체 도시 가이드 보기 ({n}곳)',
     perDayShort: '1인 1일 약 {amount}',
     rateNote: '원화·표시 통화로 환산한 금액은 {date} 환율 기준입니다. 실제 환전·카드 결제 금액과는 다를 수 있습니다.',
     currencyNav: '환전·해외결제 가이드',

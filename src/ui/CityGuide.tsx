@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { cityGuide, guidePath, type CityGuide as CityGuideData } from '../core/guide';
+import { INDEXED_CITY_IDS } from '../core/index-policy';
 import { costRanks } from 'virtual:cost-ranks';
 import { airportBoardingMapUrl, airportBoardingQueries, airportDirectionsUrl, airportOrigins, airportPlannerUrl } from '../core/airport-directions';
 import { formatMoney } from '../core/money';
@@ -42,20 +43,40 @@ function Converted({ range, from, to, rates }: { range: { min: number; max: numb
   );
 }
 
-/** 도시별 가이드 목록(/guides): 나라별로 묶고, 도시·나라 이름으로 검색한다 */
+/** 도시별 가이드 목록(/guides): 핵심 도시를 먼저 보여 주고, 전체 목록은 검색·접기 뒤에 둔다 */
 export function GuideIndex({ go }: { go: Go }) {
   const { t, lang } = useI18n();
   const g = t.cityGuide;
   const [query, setQuery] = useState('');
+  const searching = query.trim() !== '';
   const groups = cityGroups(
     cities.filter((c) => matchCity(c, query)),
     lang,
   ).filter((group) => group.items.length > 0);
+  const featured = INDEXED_CITY_IDS.map((id) => cities.find((c) => c.id === id)).filter((c): c is City => Boolean(c));
+  const groupSections = groups.map((grp) => (
+    <section key={grp.country} className="guide-group" data-country={grp.items[0]!.countryEn}>
+      <h2>{grp.country}</h2>
+      <ul className="guide-index">
+        {grp.items.map((c) => (
+          <li key={c.id} data-city={c.id}>
+            <InternalLink to={`${guidePath(c.id)}?lang=${lang}`} go={go}>
+              {fmt(g.title, { city: cityName(c, lang) })}
+            </InternalLink>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ));
   return (
     <article className="card prose" data-testid="guides">
       <h1 tabIndex={-1}>{g.indexTitle}</h1>
       <p className="lead">{g.indexLead}</p>
       <p className="guide-links">
+        <InternalLink to={`/articles?lang=${lang}`} go={go}>
+          {t.footer.columns}
+        </InternalLink>
+        {' · '}
         <InternalLink to={`/compare?lang=${lang}`} go={go}>
           {t.compare.title}
         </InternalLink>
@@ -73,11 +94,11 @@ export function GuideIndex({ go }: { go: Go }) {
           {g.searchEmpty}
         </p>
       )}
-      {groups.map((grp) => (
-        <section key={grp.country} className="guide-group" data-country={grp.items[0]!.countryEn}>
-          <h2>{grp.country}</h2>
+      {!searching && featured.length > 0 && (
+        <section className="guide-group" data-testid="featured-guides">
+          <h2>{g.featuredTitle}</h2>
           <ul className="guide-index">
-            {grp.items.map((c) => (
+            {featured.map((c) => (
               <li key={c.id} data-city={c.id}>
                 <InternalLink to={`${guidePath(c.id)}?lang=${lang}`} go={go}>
                   {fmt(g.title, { city: cityName(c, lang) })}
@@ -86,7 +107,15 @@ export function GuideIndex({ go }: { go: Go }) {
             ))}
           </ul>
         </section>
-      ))}
+      )}
+      {searching ? (
+        groupSections
+      ) : (
+        <details className="optional">
+          <summary>{fmt(g.allCitiesTitle, { n: cities.length })}</summary>
+          {groupSections}
+        </details>
+      )}
     </article>
   );
 }

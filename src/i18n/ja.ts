@@ -13,7 +13,7 @@ export const ja: Messages = {
     privacyDescription: '旅行費用計算ツールのプライバシーポリシー：入力内容・ブラウザのストレージ・広告 Cookie の取り扱いについて。',
     termsDescription: '旅行費用計算ツールの利用規約：概算の限界、外部リンク、サービス利用条件。',
   },
-  nav: { calculator: '計算ツール', guides: '都市ガイド', language: '言語', skip: '本文へスキップ', main: 'メインメニュー' },
+  nav: { calculator: '計算ツール', guides: '都市ガイド', columns: 'コラム', language: '言語', skip: '本文へスキップ', main: 'メインメニュー' },
   home: {
     currencySupport: '{currencies}種類の表示通貨に対応しています。',
     title: '現地でいくら使う？',
@@ -154,6 +154,8 @@ export const ja: Messages = {
     indexTitle: '都市別旅行費用ガイド',
     indexDescription: '都市ごとの食事・交通の料金例や観光施設の入場料、見どころを確認して、旅行費用を試算できます。',
     indexLead: '現地の物価や観光施設の入場料を見て、自分の旅行費用を試算できます。',
+    featuredTitle: 'まず見たい主要都市ガイド',
+    allCitiesTitle: '全都市ガイドを見る（{n}都市）',
     perDayShort: '1人1日 約{amount}',
     rateNote: '換算額は{date}時点の為替レートによります。実際の両替・カード決済額とは異なる場合があります。',
     currencyNav: '両替・海外決済ガイド',

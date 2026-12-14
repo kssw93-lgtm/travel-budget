@@ -9,7 +9,7 @@ export const en: Messages = {
     privacyDescription: 'Privacy policy of the travel budget calculator: inputs, browser storage and advertising cookies.',
     termsDescription: 'Terms for the travel budget calculator: estimate limits, external links, and service use.',
   },
-  nav: { calculator: 'Calculator', guides: 'City guides', language: 'Language', skip: 'Skip to content', main: 'Main menu' },
+  nav: { calculator: 'Calculator', guides: 'City guides', columns: 'Columns', language: 'Language', skip: 'Skip to content', main: 'Main menu' },
   home: {
     currencySupport: 'Choose from {currencies} display currencies.',
     title: 'How much will you spend there?',
@@ -150,6 +150,8 @@ export const en: Messages = {
     indexTitle: 'Travel cost guides by city',
     indexDescription: 'Check local meal and transport prices, attraction tickets and highlights, then estimate your trip budget for each city.',
     indexLead: 'Explore local prices and attraction tickets, then estimate your own trip budget.',
+    featuredTitle: 'Featured city guides',
+    allCitiesTitle: 'See all city guides ({n} cities)',
     perDayShort: 'about {amount} per person per day',
     rateNote: 'Converted amounts use the exchange rates of {date}. Actual exchange and card charges may differ.',
     currencyNav: 'Currency exchange guide',

@@ -460,6 +460,8 @@ test.describe('관광지 입장료 선택·현지 물가', () => {
     await mockRates(page);
     await page.goto('/guides?lang=ko');
     const list = page.getByTestId('guides');
+    await expect(list.getByTestId('featured-guides').locator('[data-city="osaka"]')).toBeVisible();
+    await list.locator('details.optional > summary').click();
     await expect(list.locator('[data-country="Japan"] [data-city="osaka"]')).toBeVisible();
     const groups = list.locator('section.guide-group');
     for (const group of await groups.all()) {
@@ -541,8 +543,10 @@ test.describe('도시 가이드', () => {
   test('가이드 목록에서 도시 가이드로, 가이드에서 계산기로 이어진다', async ({ page }) => {
     await mockRates(page);
     await page.goto('/guides?lang=ko');
-    await expect(page.getByTestId('guides').locator('li[data-city]')).toHaveCount(Object.keys(status).length);
-    await page.getByRole('link', { name: '파리 여행 경비 가이드' }).click();
+    // 핵심 도시 30곳을 먼저 보여 주고 전체 목록은 접기 안에 둔다(핵심 도시는 두 곳에 나옴)
+    await expect(page.getByTestId('featured-guides').locator('li[data-city]')).toHaveCount(30);
+    await expect(page.getByTestId('guides').locator('li[data-city]')).toHaveCount(Object.keys(status).length + 30);
+    await page.getByTestId('featured-guides').getByRole('link', { name: '파리 여행 경비 가이드' }).click();
     await expect(page).toHaveURL(/\/guide\/paris\?lang=ko$/);
     await expect(page.locator('main h1')).toHaveText('파리 여행 경비 가이드');
     await expect(page).toHaveTitle(/^파리 여행 경비·물가 \| 식비·교통비·관광지 입장료 — 여행 경비 계산기$/);

@@ -117,6 +117,7 @@ export function App() {
           <nav aria-label={t.nav.main}>
             <InternalLink to={calcHref} go={go} aria-current={page === 'calculator' ? 'page' : undefined}>{t.nav.calculator}</InternalLink>
             <InternalLink to={`/guides?lang=${lang}`} go={go} aria-current={page === 'guides' || page === 'guide' || page === 'compare' ? 'page' : undefined}>{t.nav.guides}</InternalLink>
+            <InternalLink to={`/articles?lang=${lang}`} go={go} aria-current={page === 'articles' ? 'page' : undefined}>{t.nav.columns}</InternalLink>
             <InternalLink to={`/about${aboutSearch}`} go={go} aria-current={page === 'about' ? 'page' : undefined}>{t.footer.about}</InternalLink>
           </nav>
           <div className="lang" role="group" aria-label={t.nav.language}>

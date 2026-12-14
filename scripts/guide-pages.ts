@@ -32,7 +32,7 @@ import { sourceLabel } from '../src/i18n/source';
 import { fixEnPlural, ordinal } from '../src/i18n/display';
 import { CITY_JA, COUNTRY_JA } from '../src/i18n/places';
 import { allCities } from '../src/data/catalog';
-import { isIndexedCity } from '../src/core/index-policy';
+import { INDEXED_CITY_IDS, isIndexedCity } from '../src/core/index-policy';
 import { escapeHtml as e, type PageMeta } from './site-files';
 
 export type Lang = 'ko' | 'en' | 'ja';
@@ -380,16 +380,20 @@ function grouped(list: City[], lang: Lang): Array<[string, City[]]> {
 
 export function guideIndexMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
   const t = MSG[lang].cityGuide;
+  const cityLink = (c: City) => `<li><a href="${guidePath(c.id)}?lang=${lang}">${e(fill(t.title, { city: cityLabel(c, lang) }))}</a></li>`;
+  const featured = INDEXED_CITY_IDS.map((id) => d.cities.find((c) => c.id === id)).filter((c): c is City => Boolean(c));
+  const featuredHtml = `        <h2>${e(t.featuredTitle)}</h2><ul>${featured.map(cityLink).join('')}</ul>`;
   const groups = grouped(d.cities, lang)
-    .map(([country, list]) => `        <h2>${e(country)}</h2><ul>${list.map((c) => `<li><a href="${guidePath(c.id)}?lang=${lang}">${e(fill(t.title, { city: cityLabel(c, lang) }))}</a></li>`).join('')}</ul>`)
+    .map(([country, list]) => `        <h3>${e(country)}</h3><ul>${list.map(cityLink).join('')}</ul>`)
     .join('\n');
+  const allHtml = `        <details><summary>${e(fill(t.allCitiesTitle, { n: d.cities.length }))}</summary>\n${groups}\n        </details>`;
   return {
     title: `${t.indexTitle} — ${siteTitle(lang)}`,
     description: t.indexDescription,
     path: '/guides',
     lang,
     ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: t.indexTitle, inLanguage: lang },
-    fallbackHtml: `        <h1>${e(t.indexTitle)}</h1>\n        <p>${e(t.indexLead)}</p>\n        <p><a href="/compare?lang=${lang}">${e(MSG[lang].compare.title)}</a> · <a href="/guide/currency?lang=${lang}">${e(t.currencyNav)}</a></p>\n${groups}`,
+    fallbackHtml: `        <h1>${e(t.indexTitle)}</h1>\n        <p>${e(t.indexLead)}</p>\n        <p><a href="/articles?lang=${lang}">${e(MSG[lang].footer.columns)}</a> · <a href="/compare?lang=${lang}">${e(MSG[lang].compare.title)}</a> · <a href="/guide/currency?lang=${lang}">${e(t.currencyNav)}</a></p>\n${featuredHtml}\n${allHtml}`,
   };
 }
 

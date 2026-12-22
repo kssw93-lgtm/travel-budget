@@ -30,6 +30,8 @@ import { convertRange, RangeText } from './money';
 import { displayCurrency, guideRefDate } from './guide-utils';
 import { cityGroups, cityName, countryName, matchCity } from './TripForm';
 import { useRates, type RatesState } from './useRates';
+import { searchSite, type SiteSearchEntry } from '../core/site-search';
+import type { Article } from '../content/articles/types';
 
 function Converted({ range, from, to, rates }: { range: { min: number; max: number } | null; from: string; to: string; rates: RatesState }) {
   if (!range || from === to || rates.status !== 'ok') return null;
@@ -43,12 +45,90 @@ function Converted({ range, from, to, rates }: { range: { min: number; max: numb
   );
 }
 
-/** 도시별 가이드 목록(/guides): 핵심 도시를 먼저 보여 주고, 전체 목록은 검색·접기 뒤에 둔다 */
+const langIndex = (lang: Lang) => (lang === 'ko' ? 0 : lang === 'en' ? 1 : 2);
+
+/** 도시별 가이드 목록(/guides): 핵심 도시를 먼저 보여 주고, 전체 목록은 검색·접기 뒤에 둔다.
+ * 검색은 도시·나라뿐 아니라 가이드 본문(볼거리·팁·숙소·시기)과 칼럼까지 한 번에 찾는다(허브 검색). */
 export function GuideIndex({ go }: { go: Go }) {
   const { t, lang } = useI18n();
   const g = t.cityGuide;
   const [query, setQuery] = useState('');
+  const [articles, setArticles] = useState<Article[]>([]);
   const searching = query.trim() !== '';
+
+  // 칼럼 본문은 검색을 시작할 때만 받아 초기 화면 무게를 늘리지 않는다
+  useEffect(() => {
+    if (!searching || articles.length > 0) return;
+    let active = true;
+    import('../content/articles').then((m) => { if (active) setArticles(m.ARTICLES); }).catch(() => {});
+    return () => { active = false; };
+  }, [searching, articles.length]);
+
+  const hits = useMemo(() => {
+    if (!searching) return [];
+    const entries: SiteSearchEntry[] = [];
+    for (const c of cities) {
+      const name = cityName(c, lang);
+      entries.push({
+        kind: 'city',
+        title: fmt(g.title, { city: name }),
+        snippet: countryName(c, lang),
+        href: `${guidePath(c.id)}?lang=${lang}`,
+        keywords: [c.nameKo, c.nameEn, c.country, c.countryEn, c.id].join(' '),
+      });
+      const note = CITY_GUIDES[c.id];
+      for (const h of note?.highlights ?? []) {
+        entries.push({
+          kind: 'topic',
+          title: `${name} · ${h.name[lang]}`,
+          snippet: h.text[lang],
+          href: `${guidePath(c.id)}?lang=${lang}#sights`,
+          keywords: [c.nameKo, c.nameEn, h.name.ko, h.name.en, h.name.ja, h.text.ko, h.text.en, h.text.ja].join(' '),
+        });
+      }
+      for (const tip of note?.tips ?? []) {
+        entries.push({
+          kind: 'topic',
+          title: fmt(g.tipsTitle, { city: name }),
+          snippet: tip[lang],
+          href: `${guidePath(c.id)}?lang=${lang}#tips`,
+          keywords: [c.nameKo, c.nameEn, tip.ko, tip.en, tip.ja].join(' '),
+        });
+      }
+      const intro = CITY_INTROS[c.id];
+      for (const area of intro?.s ?? []) {
+        entries.push({
+          kind: 'topic',
+          title: `${fmt(g.stayTitle, { city: name })} · ${area[langIndex(lang)]}`,
+          snippet: area[3 + langIndex(lang)] ?? '',
+          href: `${guidePath(c.id)}?lang=${lang}#stay`,
+          keywords: [c.nameKo, c.nameEn, ...area].join(' '),
+        });
+      }
+      const season = CITY_SEASONS[c.id];
+      if (season) {
+        entries.push({
+          kind: 'topic',
+          title: fmt(g.whenTitle, { city: name }),
+          snippet: season[langIndex(lang)],
+          href: `${guidePath(c.id)}?lang=${lang}#when`,
+          keywords: [c.nameKo, c.nameEn, ...season].join(' '),
+        });
+      }
+    }
+    for (const a of articles) {
+      const body = a.blocks.map((b) => (b.k === 'p' || b.k === 'h2' ? b.text : b.k === 'table' ? [...b.head, ...b.rows.flat()].join(' ') : b.items.join(' '))).join(' ');
+      entries.push({
+        kind: 'article',
+        title: a.title,
+        snippet: a.description,
+        href: `/articles/${a.slug}?lang=${lang}`,
+        keywords: `${a.lead} ${body} ${a.faq.flat().join(' ')}`,
+      });
+    }
+    return searchSite(entries, query, 40);
+  }, [searching, query, lang, g, articles]);
+
   const groups = cityGroups(
     cities.filter((c) => matchCity(c, query)),
     lang,
@@ -86,35 +166,44 @@ export function GuideIndex({ go }: { go: Go }) {
         </InternalLink>
       </p>
       <div className="field guide-search">
-        <label htmlFor="guide-search">{g.searchLabel}</label>
-        <input id="guide-search" type="search" value={query} placeholder={g.searchPlaceholder} onChange={(e) => setQuery(e.target.value)} />
+        <label htmlFor="guide-search">{g.siteSearchLabel}</label>
+        <input id="guide-search" type="search" value={query} placeholder={g.siteSearchPlaceholder} onChange={(e) => setQuery(e.target.value)} />
       </div>
-      {groups.length === 0 && (
-        <p className="muted" role="status">
-          {g.searchEmpty}
-        </p>
-      )}
-      {!searching && featured.length > 0 && (
-        <section className="guide-group" data-testid="featured-guides">
-          <h2>{g.featuredTitle}</h2>
-          <ul className="guide-index">
-            {featured.map((c) => (
-              <li key={c.id} data-city={c.id}>
-                <InternalLink to={`${guidePath(c.id)}?lang=${lang}`} go={go}>
-                  {fmt(g.title, { city: cityName(c, lang) })}
-                </InternalLink>
+      {searching ? (
+        hits.length === 0 ? (
+          <p className="muted" role="status">{g.siteSearchEmpty}</p>
+        ) : (
+          <ul className="guide-index site-search-results" data-testid="site-search-results">
+            {hits.map((hit) => (
+              <li key={`${hit.href}-${hit.title}-${hit.snippet.slice(0, 24)}`}>
+                <span className="chip">{g.siteSearchKinds[hit.kind]}</span>{' '}
+                <InternalLink to={hit.href} go={go}>{hit.title}</InternalLink>
+                <p className="muted">{hit.snippet}</p>
               </li>
             ))}
           </ul>
-        </section>
-      )}
-      {searching ? (
-        groupSections
+        )
       ) : (
-        <details className="optional">
-          <summary>{fmt(g.allCitiesTitle, { n: cities.length })}</summary>
-          {groupSections}
-        </details>
+        <>
+          {featured.length > 0 && (
+            <section className="guide-group" data-testid="featured-guides">
+              <h2>{g.featuredTitle}</h2>
+              <ul className="guide-index">
+                {featured.map((c) => (
+                  <li key={c.id} data-city={c.id}>
+                    <InternalLink to={`${guidePath(c.id)}?lang=${lang}`} go={go}>
+                      {fmt(g.title, { city: cityName(c, lang) })}
+                    </InternalLink>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+          <details className="optional">
+            <summary>{fmt(g.allCitiesTitle, { n: cities.length })}</summary>
+            {groupSections}
+          </details>
+        </>
       )}
     </article>
   );

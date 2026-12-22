@@ -26,6 +26,16 @@ const cards = [
     titleSize: 78,
     font: 'Arial, Meiryo, Yu Gothic, sans-serif',
   },
+  {
+    file: 'og-image-zh-tw.png',
+    title: '旅遊預算計算機',
+    line1: '選擇城市與日期，依官方價格估算',
+    line2: '當地花費的最低～最高範圍。',
+    label: '餐飲 · 當地交通 · 景點門票',
+    labelWidth: 500,
+    titleSize: 78,
+    font: 'Noto Sans CJK TC, Microsoft JhengHei, PingFang TC, sans-serif',
+  },
 ];
 
 function svg(card) {

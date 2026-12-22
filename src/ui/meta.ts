@@ -10,9 +10,10 @@ import { cityName } from './TripForm';
 import { routePath, type Route } from './pages';
 
 const OG_LOCALE_ALTERNATES = {
-  ko: ['en_US', 'ja_JP'],
-  en: ['ko_KR', 'ja_JP'],
-  ja: ['ko_KR', 'en_US'],
+  ko: ['en_US', 'ja_JP', 'zh_TW'],
+  en: ['ko_KR', 'ja_JP', 'zh_TW'],
+  ja: ['ko_KR', 'en_US', 'zh_TW'],
+  'zh-TW': ['ko_KR', 'en_US', 'ja_JP'],
 } as const;
 
 function setMeta(attr: 'name' | 'property', key: string, content: string) {
@@ -82,6 +83,7 @@ export function applyMeta(lang: Lang, route: Route, city?: City) {
     ko: { image: '/og-image.png?v=20261110', alt: '여행 경비 계산기 — 식비·교통·관광지 입장료' },
     en: { image: '/og-image-en.png?v=20261110', alt: 'Travel Budget Calculator — meals, transit, and attraction tickets' },
     ja: { image: '/og-image-ja.png?v=20261110', alt: '旅行費用計算機 — 食事・交通・観光施設の入場料' },
+    'zh-TW': { image: '/og-image-en.png', alt: '旅遊預算計算機 — 餐飲、當地交通與景點門票' },
   }[lang];
   setMeta('property', 'og:image', new URL(socialCard.image, window.location.origin).href);
   setMeta('property', 'og:image:alt', socialCard.alt);

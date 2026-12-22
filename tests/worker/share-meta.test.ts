@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { shareMeta } from '../../worker/share-meta';
 import cities from '../../src/data/generated/cities.json';
 import type { City } from '../../src/core/types';
-import { CITY_JA } from '../../src/i18n/places';
+import { CITY_JA, CITY_ZH_TW } from '../../src/i18n/places';
 
 const html = readFileSync('index.html', 'utf8');
 const list = cities as City[];
@@ -21,6 +21,11 @@ describe('공유 링크 미리보기(제목·설명)', () => {
   it('영어·일본어 링크는 그 언어로', () => {
     expect(meta(shareMeta(html, new URL('https://x.dev/?city=osaka&nights=2&lang=en'), list, CITY_JA), 'og:title')).toBe('Osaka 3-day trip budget — Travel Budget Calculator');
     expect(meta(shareMeta(html, new URL('https://x.dev/?city=osaka&lang=ja'), list, CITY_JA), 'og:title')).toBe('大阪の旅行費用 — 旅行費用計算機');
+  });
+  it('번체 링크는 핵심 도시 번체 이름, 나머지는 영문 이름으로', () => {
+    expect(meta(shareMeta(html, new URL('https://x.dev/?city=taipei&nights=2&lang=zh-TW'), list, CITY_JA, CITY_ZH_TW), 'og:title')).toBe('台北 3 天旅遊預算 — 旅遊預算計算機');
+    const berlin = shareMeta(html, new URL('https://x.dev/?city=berlin&lang=zh-TW'), list, CITY_JA, CITY_ZH_TW);
+    expect(meta(berlin, 'og:title')).toContain('Berlin');
   });
   it('도시가 없거나 숨김·모르는 도시면 원본 그대로', () => {
     expect(shareMeta(html, new URL('https://x.dev/'), list)).toBe(html);

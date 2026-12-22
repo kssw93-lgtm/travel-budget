@@ -24,28 +24,31 @@ describe('배포 보조 파일', () => {
     // 계산기 조합 URL 은 차단
     for (const url of ['/?lang=ko&city=york&nights=1', '/en?lang=en&city=tokyo&adults=2', '/?city=paris', '/?lang=ko&style=comfort&cur=USD']) expect(blocked(url)).toBe(true);
     // 언어별 정상 주소는 허용
-    for (const url of ['/guides?lang=ko', '/guide/tokyo?lang=en', '/compare?lang=ja', '/?lang=ko', '/how-it-works?lang=en']) expect(blocked(url)).toBe(false);
+    for (const url of ['/guides?lang=ko', '/guide/tokyo?lang=en', '/compare?lang=ja', '/?lang=ko', '/how-it-works?lang=en', '/?lang=zh-TW', '/guide/taipei?lang=zh-TW']) expect(blocked(url)).toBe(false);
   });
 
-  it('사이트 주소가 있으면 robots 에 sitemap, sitemap 에 4개 안내 페이지 × 3개 언어', () => {
+  it('사이트 주소가 있으면 robots 에 sitemap, sitemap 에 4개 안내 페이지 × 4개 언어', () => {
     const site = normalizeSite('https://example.com/')!;
     expect(robotsTxt(site)).toContain('Sitemap: https://example.com/sitemap.xml');
     const xml = sitemapXml(site);
-    expect(xml.match(/<loc>/g)).toHaveLength(SITE_PAGES.length * 3);
+    expect(xml.match(/<loc>/g)).toHaveLength(SITE_PAGES.length * 4);
     expect(xml).toContain('<loc>https://example.com/en?lang=en</loc>');
     expect(xml).toContain('<loc>https://example.com/ja?lang=ja</loc>');
     expect(xml).toContain('hreflang="en" href="https://example.com/en?lang=en"');
     for (const p of ['/about', '/privacy', '/terms']) expect(xml).toContain(`<loc>https://example.com${p}?lang=en</loc>`);
     expect(xml).toContain('hreflang="ja"');
+    expect(xml).toContain('<loc>https://example.com/?lang=zh-TW</loc>');
+    expect(xml).toContain('hreflang="zh-TW" href="https://example.com/?lang=zh-TW"');
+    expect(xml).not.toContain('/zh-TW?lang=zh-TW');
     expect(xml).not.toContain('<lastmod>');
   });
 
   it('사이트맵 lastmod 는 페이지별 날짜가 있을 때만 넣고 언어 주소마다 같은 값을 준다', () => {
     const xml = sitemapXml('https://example.com', SITE_PAGES, (p) => (p.path === '/about' ? '2026-11-30' : undefined));
-    expect(xml.match(/<lastmod>2026-11-30<\/lastmod>/g)).toHaveLength(3);
-    for (const lang of ['ko', 'en', 'ja'])
+    expect(xml.match(/<lastmod>2026-11-30<\/lastmod>/g)).toHaveLength(4);
+    for (const lang of ['ko', 'en', 'ja', 'zh-TW'])
       expect(xml).toContain(`<loc>https://example.com/about?lang=${lang}</loc><lastmod>2026-11-30</lastmod>`);
-    expect(xml.match(/<lastmod>/g)).toHaveLength(3);
+    expect(xml.match(/<lastmod>/g)).toHaveLength(4);
   });
 
   it('정적 푸터는 소개·정책·가이드·비교 링크를 JS 없이 보이는 자리에 둔다', () => {
@@ -53,6 +56,8 @@ describe('배포 보조 파일', () => {
     for (const path of ['/guides', '/compare', '/about', '/privacy', '/terms']) expect(koFooter).toContain(`href="${path}?lang=ko"`);
     expect(staticFooter('en')).toContain('href="/privacy?lang=en"');
     expect(staticFooter('ja')).toContain('href="/terms?lang=ja"');
+    expect(staticFooter('zh-TW')).toContain('href="/guides?lang=zh-TW"');
+    expect(staticFooter('zh-TW')).toContain('旅遊花費專欄（韓文）');
     const html = replaceFallback('<div class="fallback"><h1>x</h1><noscript>js</noscript></div>', '<h1>y</h1>', koFooter);
     expect(html).toContain('<h1>y</h1>');
     expect(html).toContain('data-static-footer');
@@ -72,6 +77,9 @@ describe('배포 보조 파일', () => {
     expect(en).toContain('<link rel="alternate" hreflang="ko" href="https://example.com/?lang=ko" />');
     expect(en).toContain('<link rel="alternate" hreflang="ja" href="https://example.com/ja?lang=ja" />');
     expect(ja[0]).toBe('<link rel="canonical" data-base="https://example.com" href="https://example.com/ja?lang=ja" />');
+    const zh = headTags('https://example.com', home, 'zh-TW');
+    expect(zh[0]).toBe('<link rel="canonical" data-base="https://example.com" href="https://example.com/?lang=zh-TW" />');
+    expect(zh).toContain('<link rel="alternate" hreflang="en" href="https://example.com/en?lang=en" />');
   });
 
   it('공유 이미지는 언어별 파일을 가리킨다', () => {
@@ -79,6 +87,7 @@ describe('배포 보조 파일', () => {
     expect(headTags('https://example.com', page, 'ko')).toContain('<meta property="og:image" content="https://example.com/og-image.png?v=20261110" />');
     expect(headTags('https://example.com', page, 'en')).toContain('<meta property="og:image" content="https://example.com/og-image-en.png?v=20261110" />');
     expect(headTags('https://example.com', page, 'ja')).toContain('<meta name="twitter:image" content="https://example.com/og-image-ja.png?v=20261110" />');
+    expect(headTags('https://example.com', page, 'zh-TW')).toContain('<meta property="og:image" content="https://example.com/og-image-en.png" />');
   });
 
   it('ads.txt 는 게시자 ID 가 있을 때만, 형식이 맞을 때만 만든다', () => {
@@ -128,7 +137,7 @@ describe('정적 페이지 HTML', () => {
     expect(html).toContain('content="Meal $12.52 · range $212.52–$279.34"');
   });
 
-  it('영어·일본어 정적 공유 메타데이터에도 해당 언어 이미지를 넣는다', () => {
+  it('영어·일본어·번체 정적 공유 메타데이터에도 해당 언어 이미지를 넣는다', () => {
     const en = pageHtml(index, { title: 'Travel Budget', description: 'Estimate local trip costs.', path: '/', lang: 'en', ld: {}, fallbackHtml: '<h1>Travel Budget</h1>' }, 'https://a.com');
     const ja = pageHtml(index, { title: '旅行費用計算機', description: '現地の旅行費用を計算します。', path: '/', lang: 'ja', ld: {}, fallbackHtml: '<h1>旅行費用計算機</h1>' }, 'https://a.com');
     expect(en).toContain('<meta property="og:site_name" content="Travel Budget Calculator" />');
@@ -141,8 +150,15 @@ describe('정적 페이지 HTML', () => {
     expect(ja).toContain('<meta property="og:locale:alternate" content="ko_KR" />');
     expect(ja).toContain('<meta property="og:locale:alternate" content="en_US" />');
     expect(ja).not.toContain('<meta property="og:locale:alternate" content="ja_JP" />');
-    expect(en.match(/property="og:locale:alternate"/g)).toHaveLength(2);
-    expect(ja.match(/property="og:locale:alternate"/g)).toHaveLength(2);
+    expect(en).toContain('<meta property="og:locale:alternate" content="zh_TW" />');
+    expect(en.match(/property="og:locale:alternate"/g)).toHaveLength(3);
+    expect(ja.match(/property="og:locale:alternate"/g)).toHaveLength(3);
+    const zh = pageHtml(index, { title: '旅遊預算計算機', description: '估算當地旅遊花費。', path: '/', lang: 'zh-TW', ld: {}, fallbackHtml: '<h1>旅遊預算計算機</h1>' }, 'https://a.com');
+    expect(zh).toContain('<html lang="zh-TW">');
+    expect(zh).toContain('<meta property="og:locale" content="zh_TW" />');
+    expect(zh).toContain('<meta property="og:image" content="https://a.com/og-image-en.png" />');
+    expect(zh).toContain('href="https://a.com/?lang=zh-TW"');
+    expect(zh.match(/property="og:locale:alternate"/g)).toHaveLength(3);
     expect(en.match(/name="twitter:image:alt"/g)).toHaveLength(1);
   });
 });

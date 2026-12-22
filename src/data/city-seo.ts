@@ -1,4 +1,4 @@
-type Lang = 'ko' | 'en' | 'ja';
+type Lang = 'ko' | 'en' | 'ja' | 'zh-TW';
 
 type CitySeoCopy = { title: string; description: string };
 

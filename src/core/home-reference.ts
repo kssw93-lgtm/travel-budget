@@ -3,7 +3,7 @@ import { estimateTrip } from './estimate';
 import { METHOD_EXAMPLE, methodExample } from './method';
 import { MODEL } from './model-config';
 import type { City, ExtraSample, PriceSample, Range } from './types';
-import { CITY_JA } from '../i18n/places';
+import { CITY_JA, CITY_ZH_TW } from '../i18n/places';
 
 const HOME_CITIES = [
   ['tokyo', 'TYO-AT-001'],
@@ -16,17 +16,17 @@ const HOME_CITIES = [
 
 export interface HomeReferenceRow {
   cityId: string;
-  cityName: { ko: string; en: string; ja: string };
+  cityName: { ko: string; en: string; ja: string; 'zh-TW': string };
   currency: string;
   food: Range;
   transport: Range;
-  attraction: { name: { ko: string; en: string; ja: string }; price: Range; sourceUrl: string };
+  attraction: { name: { ko: string; en: string; ja: string; 'zh-TW': string }; price: Range; sourceUrl: string };
   total: Range;
 }
 
 export interface HomeTripExample {
   cityId: string;
-  cityName: { ko: string; en: string; ja: string };
+  cityName: { ko: string; en: string; ja: string; 'zh-TW': string };
   currency: string;
   nights: number;
   days: number;
@@ -52,7 +52,7 @@ export interface HomeReferenceData {
 
 const add = (a: Range, b: Range): Range => ({ min: a.min + b.min, max: a.max + b.max });
 const scale = (a: Range, factor: number): Range => ({ min: a.min * factor, max: a.max * factor });
-const localizedCity = (city: City) => ({ ko: city.nameKo, en: city.nameEn, ja: CITY_JA[city.id] ?? city.nameEn });
+const localizedCity = (city: City) => ({ ko: city.nameKo, en: city.nameEn, ja: CITY_JA[city.id] ?? city.nameEn, 'zh-TW': CITY_ZH_TW[city.id] ?? city.nameEn });
 
 /** 홈 가격 표: 계산기와 같은 표본·가정을 쓰는 성인 1명 표준형 1일 계산(3끼·간식·교통 3회·대표 입장권 1장).
  * 계산은 refDate(표본 기준일)로 하고, 화면에 보이는 기준일은 priceDate(가장 최근 확인일)를 쓴다. */
@@ -91,7 +91,7 @@ export function buildHomeReferenceData(
       food,
       transport,
       attraction: {
-        name: { ko: name.nameKo, en: name.nameEn, ja: name.nameJa ?? name.nameEn },
+        name: { ko: name.nameKo, en: name.nameEn, ja: name.nameJa ?? name.nameEn, 'zh-TW': name.nameEn },
         price: admission,
         sourceUrl: name.sourceUrl,
       },

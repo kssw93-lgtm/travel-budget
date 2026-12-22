@@ -1,5 +1,5 @@
 import type { City, FoodRecommendation } from '../core/types';
-import { fmt, localName, useI18n } from '../i18n';
+import { contentLang, fmt, localName, useI18n } from '../i18n';
 import { ExternalLink } from './ExternalLink';
 import { cityName } from './TripForm';
 
@@ -49,7 +49,7 @@ export function FoodSection({ city, foods }: Props) {
                   {name}
                   {sub && sub !== name && <small>{sub}</small>}
                 </h3>
-                {f.desc && <p>{f.desc[lang]}</p>}
+                {f.desc && <p>{f.desc[contentLang(lang)]}</p>}
               </div>
             </li>
           );

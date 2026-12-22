@@ -112,7 +112,7 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
         for (const c of cities) {
           this.emitFile({ type: 'asset', fileName: 'guide/' + c.id + '.html', source: addPageAdsScript(pageHtml(baseIndexHtml, guidePageMeta(c, data), site), guidePath(c.id)) });
         }
-        // 여행 경비 칼럼: 목록과 글마다 정적 HTML(한국어만). 영어·일본어 주소는 Worker 가 한국어로 돌린다
+        // 여행 경비 칼럼: 목록과 글마다 정적 HTML(한국어만). 그 밖의 언어 주소는 Worker 가 한국어로 돌린다
         this.emitFile({ type: 'asset', fileName: 'articles.html', source: addPageAdsScript(pageHtml(baseIndexHtml, articleHubMeta(), site), ARTICLE_HUB_PATH) });
         for (const article of ARTICLES) {
           this.emitFile({
@@ -121,8 +121,8 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
             source: addPageAdsScript(pageHtml(baseIndexHtml, articlePageMeta(article), site), articlePath(article.slug)),
           });
         }
-        // 영어·일본어 정적 HTML(같은 주소 ?lang=en|ja 로 Worker 가 골라 보낸다). /_l/ 는 직접 열 수 없다
-        for (const lang of ['en', 'ja'] as const) {
+        // 영어·일본어·번체 정적 HTML(같은 주소 ?lang=en|ja|zh-TW 로 Worker 가 골라 보낸다). /_l/ 는 직접 열 수 없다
+        for (const lang of ['en', 'ja', 'zh-TW'] as const) {
           const m = MSG[lang];
           const pageLd = (name: string, description: string, type: 'AboutPage' | 'WebPage' = 'WebPage') => ({ '@context': 'https://schema.org', '@type': type, name, description, inLanguage: lang });
           const appLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: m.meta.brand, applicationCategory: 'TravelApplication', operatingSystem: 'Any', inLanguage: lang, isAccessibleForFree: true, description: m.meta.description };

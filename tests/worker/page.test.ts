@@ -25,12 +25,14 @@ describe('페이지 요청(Worker)', () => {
     expect(res.status).toBe(301);
     expect(res.headers.get('location')).toBe(`${CANONICAL_ORIGIN}/guide/tokyo?lang=en`);
   });
-  it('?lang=en|ja 는 그 언어 정적 HTML 을 같은 주소로 보낸다', async () => {
-    const { fetcher, seen } = fakeAssets({ '/_l/en/guide/tokyo': 'EN', '/_l/ja/': 'JA', '/guide/tokyo': 'KO' });
+  it('?lang=en|ja|zh-TW 는 그 언어 정적 HTML 을 같은 주소로 보낸다', async () => {
+    const { fetcher, seen } = fakeAssets({ '/_l/en/guide/tokyo': 'EN', '/_l/ja/': 'JA', '/_l/zh-TW/guide/taipei': 'ZH', '/_l/zh-TW/': 'ZH HOME', '/guide/tokyo': 'KO' });
     expect(await (await page(new Request('https://howmuchthere.com/guide/tokyo?lang=en'), fetcher)).text()).toBe('EN');
     expect(await (await page(new Request('https://howmuchthere.com/?lang=ja'), fetcher)).text()).toBe('JA');
     expect(await (await page(new Request('https://howmuchthere.com/guide/tokyo?lang=ko'), fetcher)).text()).toBe('KO');
-    expect(seen).toEqual(['/_l/en/guide/tokyo', '/_l/ja/', '/guide/tokyo']);
+    expect(await (await page(new Request('https://howmuchthere.com/guide/taipei?lang=zh-TW'), fetcher)).text()).toBe('ZH');
+    expect(await (await page(new Request('https://howmuchthere.com/?lang=zh-TW'), fetcher)).text()).toBe('ZH HOME');
+    expect(seen).toEqual(['/_l/en/guide/tokyo', '/_l/ja/', '/guide/tokyo', '/_l/zh-TW/guide/taipei', '/_l/zh-TW/']);
   });
   it('영어·일본어 홈 OG 주소를 캐시 분리용 언어 경로로 고정한다', async () => {
     const source = '<html><head><link rel="canonical" href="https://howmuchthere.com/?lang=ko"><link rel="alternate" hreflang="ko" href="https://howmuchthere.com/?lang=ko"><link rel="alternate" hreflang="en" href="https://howmuchthere.com/?lang=en"><link rel="alternate" hreflang="ja" href="https://howmuchthere.com/?lang=ja"><link rel="alternate" hreflang="x-default" href="https://howmuchthere.com/?lang=ko"><meta property="og:url" content="https://howmuchthere.com/?lang=ko"><meta property="og:image" content="https://howmuchthere.com/og-image-ja.png"><meta name="twitter:image" content="https://howmuchthere.com/og-image-ja.png"><meta name="twitter:image:alt" content="古い日本語カード"></head></html>';
@@ -91,6 +93,9 @@ describe('페이지 요청(Worker)', () => {
     const jaHub = await page(new Request('https://howmuchthere.com/articles?lang=ja'), fetcher);
     expect(jaHub.status).toBe(301);
     expect(jaHub.headers.get('location')).toBe('https://howmuchthere.com/articles?lang=ko');
+    const zhHub = await page(new Request('https://howmuchthere.com/articles?lang=zh-TW'), fetcher);
+    expect(zhHub.status).toBe(301);
+    expect(zhHub.headers.get('location')).toBe('https://howmuchthere.com/articles?lang=ko');
     expect(seen).toEqual(['/articles', '/articles', '/articles/japan-transit-pass']);
   });
   it('언어 폴더를 직접 열면 404, .html 주소는 확장자 없는 주소로 301 이동', async () => {

@@ -1,7 +1,7 @@
 /**
  * 여행 경비 칼럼(/articles, /articles/{slug})의 정적 HTML.
  * 화면(src/ui/Articles.tsx)과 같은 글 데이터를 읽어 같은 문단·표·FAQ 를 만든다.
- * 글 본문은 한국어로만 쓰므로 정적 파일도 한국어 하나만 만들고, 영어·일본어 주소는 Worker 가 한국어 주소로 돌린다.
+ * 글 본문은 한국어로만 쓰므로 정적 파일도 한국어 하나만 만들고, 그 밖의 언어 주소는 Worker 가 한국어 주소로 돌린다.
  */
 import { ARTICLES, ARTICLE_UI, articlePath, ARTICLE_HUB_PATH, type Article } from '../src/content/articles';
 import { articleCharCount, inlineHtml } from '../src/content/articles/types';

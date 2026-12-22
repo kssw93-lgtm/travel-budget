@@ -98,4 +98,23 @@ export const ARTICLE_UI: Record<Lang, ArticleUi> = {
     koreanOnlyNotice: 'このコラムは韓国語で書かれています。都市ガイドと計算機は英語・日本語でもご利用いただけます。',
     homeLink: '旅行費用計算機',
   },
+  'zh-TW': {
+    navLabel: '旅遊花費專欄',
+    hubTitle: '旅遊花費專欄',
+    hubDescription:
+      '以官方規定與價目表整理的換匯手續費、交通票券、付款方式、觀光稅與機場接送說明。文章以韓文撰寫。',
+    hubLead:
+      '這些專欄補足城市物價表看不到的部分：手續費從哪裡產生、哪種票券划算、新規定會讓行程多花多少。文章以韓文撰寫。',
+    hubHowToTitle: '如何使用這些專欄',
+    hubHowTo: [],
+    listTitle: '專欄列表',
+    readMinutes: '約 {n} 分鐘',
+    updated: '{date} 查證',
+    faqTitle: '常見問題',
+    sourcesTitle: '來源與查證日期',
+    relatedTitle: '計算機與城市指南',
+    backToHub: '全部專欄',
+    koreanOnlyNotice: '本專欄以韓文撰寫。城市指南與計算機提供繁體中文、英文與日文。',
+    homeLink: '旅遊預算計算機',
+  },
 };

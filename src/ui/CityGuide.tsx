@@ -19,7 +19,8 @@ import { CITY_SEASONS } from '../data/city-seasons';
 import { CITY_WHEN } from '../data/city-when';
 import { COUNTRY_GUIDES } from '../data/country-guides';
 import { travelSafetySource } from '../core/travel-safety';
-import { fmt, localName, useI18n, type Lang } from '../i18n';
+import { contentLang, fmt, localName, useI18n, type Lang } from '../i18n';
+import { CITY_INTRO_ZH_TW, CITY_ZH_TW, COUNTRY_ZH_TW } from '../i18n/places';
 import { InternalLink, type Go } from './App';
 import { CityMemos } from './CityMemos';
 import { AirportFares, LocalPaymentRules } from './LocalCosts';
@@ -45,7 +46,8 @@ function Converted({ range, from, to, rates }: { range: { min: number; max: numb
   );
 }
 
-const langIndex = (lang: Lang) => (lang === 'ko' ? 0 : lang === 'en' ? 1 : 2);
+/** [ko,en,ja] 튜플 인덱스. zh-TW 본문은 en fallback */
+const langIndex = (lang: Lang) => (lang === 'ko' ? 0 : lang === 'ja' ? 2 : 1);
 
 /** 도시별 가이드 목록(/guides): 핵심 도시를 먼저 보여 주고, 전체 목록은 검색·접기 뒤에 둔다.
  * 검색은 도시·나라뿐 아니라 가이드 본문(볼거리·팁·숙소·시기)과 칼럼까지 한 번에 찾는다(허브 검색). */
@@ -74,14 +76,14 @@ export function GuideIndex({ go }: { go: Go }) {
         title: fmt(g.title, { city: name }),
         snippet: countryName(c, lang),
         href: `${guidePath(c.id)}?lang=${lang}`,
-        keywords: [c.nameKo, c.nameEn, c.country, c.countryEn, c.id].join(' '),
+        keywords: [c.nameKo, c.nameEn, c.country, c.countryEn, c.id, CITY_ZH_TW[c.id] ?? '', COUNTRY_ZH_TW[c.countryEn] ?? '', CITY_INTRO_ZH_TW[c.id] ?? ''].join(' '),
       });
       const note = CITY_GUIDES[c.id];
       for (const h of note?.highlights ?? []) {
         entries.push({
           kind: 'topic',
-          title: `${name} · ${h.name[lang]}`,
-          snippet: h.text[lang],
+          title: `${name} · ${h.name[contentLang(lang)]}`,
+          snippet: h.text[contentLang(lang)],
           href: `${guidePath(c.id)}?lang=${lang}#sights`,
           keywords: [c.nameKo, c.nameEn, h.name.ko, h.name.en, h.name.ja, h.text.ko, h.text.en, h.text.ja].join(' '),
         });
@@ -90,7 +92,7 @@ export function GuideIndex({ go }: { go: Go }) {
         entries.push({
           kind: 'topic',
           title: fmt(g.tipsTitle, { city: name }),
-          snippet: tip[lang],
+          snippet: tip[contentLang(lang)],
           href: `${guidePath(c.id)}?lang=${lang}#tips`,
           keywords: [c.nameKo, c.nameEn, tip.ko, tip.en, tip.ja].join(' '),
         });
@@ -209,7 +211,7 @@ export function GuideIndex({ go }: { go: Go }) {
   );
 }
 
-const L = (lang: Lang) => (lang === 'ko' ? 0 : lang === 'en' ? 1 : 2);
+const L = langIndex;
 
 /** 추천 일정(일수)과 그에 맞춘 박 수. 소개 데이터가 없으면 null */
 export function tripDays(cityId: string): { min: number; max: number; nights: number } | null {
@@ -231,7 +233,7 @@ function Highlights({ city }: { city: City }) {
       <ol className="highlights">
         {note.highlights.map((h) => (
           <li key={h.name.en}>
-            <strong>{h.name[lang]}</strong> {h.text[lang]}
+            <strong>{h.name[contentLang(lang)]}</strong> {h.text[contentLang(lang)]}
           </li>
         ))}
       </ol>
@@ -266,7 +268,7 @@ function AirportAccess({ city }: { city: City }) {
   return (
     <section id="airport" className="card prose airport-access" aria-labelledby="guide-airport-title" data-testid="guide-airport">
       <h2 id="guide-airport-title">{t.cityGuide.airportAccessTitle}</h2>
-      <p>{note.tips[index]![lang]}</p>
+      <p>{note.tips[index]![contentLang(lang)]}</p>
       <h3>{t.cityGuide.airportDirectionsTitle}</h3>
       {origins.map((origin) => (
         <div className="airport-route-group" key={origin.query}>
@@ -424,7 +426,7 @@ function TipsAndCautions({ city }: { city: City }) {
           <ul>
             {localTips.map(({ tip }) => (
               <li key={tip.en}>
-                {tip[lang]}
+                {tip[contentLang(lang)]}
               </li>
             ))}
           </ul>
@@ -829,7 +831,7 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
           › <span>{countryName(city, lang)}</span>
         </nav>
         <h1 tabIndex={-1}>{fmt(g.title, { city: name })}</h1>
-        {intro && <p className="guide-intro">{intro.o[L(lang)]}</p>}
+        {intro && <p className="guide-intro">{lang === 'zh-TW' ? (CITY_INTRO_ZH_TW[city.id] ?? intro.o[L(lang)]) : intro.o[L(lang)]}</p>}
         <p className="card" role="status" data-testid="guide-loading">
           {t.home.loadingData}
         </p>
@@ -861,7 +863,7 @@ export function CityGuidePage({ city, go }: { city: City; go: Go }) {
         <h1 tabIndex={-1}>{fmt(g.title, { city: name })}</h1>
         {intro && (
           <p className="guide-intro" data-testid="guide-intro">
-            {intro.o[L(lang)]}
+            {lang === 'zh-TW' ? (CITY_INTRO_ZH_TW[city.id] ?? intro.o[L(lang)]) : intro.o[L(lang)]}
           </p>
         )}
         {days && (

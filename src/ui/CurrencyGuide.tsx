@@ -40,17 +40,17 @@ export function CurrencyGuidePage({ go }: { go: Go }) {
             <thead>
               <tr>
                 <th scope="col">{c.tableTitle}</th>
-                <th scope="col">KRW</th>
+                <th scope="col">{lang === 'zh-TW' ? 'TWD' : 'KRW'}</th>
               </tr>
             </thead>
             <tbody>
-              {conversionRows(locale).map((row) => (
+              {conversionRows(locale, lang === 'zh-TW' ? 'TWD' : 'KRW').map((row) => (
                 <tr key={row.from}>
                   <th scope="row">{row.from}</th>
                   <td>≈ {row.to}</td>
                 </tr>
               ))}
-              {reverseRows(locale).map((row) => (
+              {reverseRows(locale, lang === 'zh-TW' ? 'TWD' : 'KRW').map((row) => (
                 <tr key={row.from}>
                   <th scope="row">{row.from}</th>
                   <td>≈ {row.to}</td>

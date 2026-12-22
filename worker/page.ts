@@ -1,6 +1,6 @@
 import cities from '../src/data/generated/cities.json';
 import type { City } from '../src/core/types';
-import { CITY_JA } from '../src/i18n/places';
+import { CITY_JA, CITY_ZH_TW } from '../src/i18n/places';
 import { shareMeta } from './share-meta';
 import { pageContentSecurityPolicy } from './security';
 import { localizedPagePath, type SiteLanguage } from '../src/core/site-url';
@@ -22,7 +22,7 @@ const homeAliasLang = (pathname: string): 'en' | 'ja' | null =>
 function localizedOgUrl(html: string, url: URL): string {
   const aliasLang = homeAliasLang(url.pathname);
   const queryLang = url.searchParams.get('lang');
-  const lang = aliasLang ?? (queryLang === 'en' || queryLang === 'ja' ? queryLang : null);
+  const lang = aliasLang ?? (queryLang === 'en' || queryLang === 'ja' || queryLang === 'zh-TW' ? queryLang : null);
   if (!lang) return html;
 
   const cardUrl = new URL(url);
@@ -34,7 +34,8 @@ function localizedOgUrl(html: string, url: URL): string {
   const card = {
     en: { image: 'og-image-en.png?v=20261110', alt: 'Travel Budget Calculator — meals, transit, and attraction tickets' },
     ja: { image: 'og-image-ja.png?v=20261110', alt: '旅行費用計算機 — 食事・交通・観光施設の入場料' },
-  }[lang as 'en' | 'ja'];
+    'zh-TW': { image: 'og-image-en.png', alt: '旅遊預算計算機 — 餐飲、當地交通與景點門票' },
+  }[lang as 'en' | 'ja' | 'zh-TW'];
   if (card) {
     const imageUrl = `${url.origin}/${card.image}`;
     const imageTags = [
@@ -65,7 +66,7 @@ function localizedOgUrl(html: string, url: URL): string {
       alternateUrl.searchParams.set('lang', language);
       return alternateUrl.toString().replace(/&/g, '&amp;');
     };
-    for (const language of ['ko', 'en', 'ja'] as const) {
+    for (const language of ['ko', 'en', 'ja', 'zh-TW'] as const) {
       const escapedAlternate = homeLanguageUrl(language);
       result = result.replace(
         new RegExp(`(<link rel="alternate" hreflang="${language}" href=")[^"]*(")`),
@@ -94,13 +95,13 @@ export async function page(request: Request, assets: Fetcher): Promise<Response>
   if (legacyChristmasPath === '/christmas-markets' || legacyChristmasPath === '/christmas-markets.html') {
     const target = new URL('/guides', url);
     const lang = url.searchParams.get('lang');
-    if (lang === 'ko' || lang === 'en' || lang === 'ja') target.searchParams.set('lang', lang);
+    if (lang === 'ko' || lang === 'en' || lang === 'ja' || lang === 'zh-TW') target.searchParams.set('lang', lang);
     return Response.redirect(target.toString(), 301);
   }
   // 언어별 정적 파일 폴더는 직접 열 수 없다(같은 내용이 두 주소로 색인되지 않게). .html 주소는 확장자 없는 주소로
   if (url.pathname.startsWith('/_l/')) return assets.fetch(new Request(new URL('/__not_found__', url), request));
-  // 칼럼은 한국어로만 쓴다 → 영어·일본어 주소는 한국어 주소로 돌려 같은 글을 보여 준다(빈 페이지·중복 색인 방지)
-  if (/^\/articles(?:\/[a-z0-9-]+)?$/.test(url.pathname) && (aliasLang || url.searchParams.get('lang') === 'en' || url.searchParams.get('lang') === 'ja')) {
+  // 칼럼은 한국어로만 쓴다 → 그 밖의 언어 주소는 한국어 주소로 돌려 같은 글을 보여 준다(빈 페이지·중복 색인 방지)
+  if (/^\/articles(?:\/[a-z0-9-]+)?$/.test(url.pathname) && (aliasLang || url.searchParams.get('lang') === 'en' || url.searchParams.get('lang') === 'ja' || url.searchParams.get('lang') === 'zh-TW')) {
     const target = new URL(url);
     target.searchParams.set('lang', 'ko');
     return Response.redirect(target.toString(), 301);
@@ -111,7 +112,7 @@ export async function page(request: Request, assets: Fetcher): Promise<Response>
   }
   const lang = aliasLang ?? url.searchParams.get('lang');
   let res: Response;
-  if ((lang === 'en' || lang === 'ja') && isPage(url.pathname)) {
+  if ((lang === 'en' || lang === 'ja' || lang === 'zh-TW') && isPage(url.pathname)) {
     const target = new URL(aliasLang ? '/_l/' + aliasLang + '/' : url.pathname === '/' ? '/_l/' + lang + '/' : '/_l/' + lang + url.pathname, url);
     res = await assets.fetch(new Request(target, request));
   } else {
@@ -124,7 +125,7 @@ export async function page(request: Request, assets: Fetcher): Promise<Response>
   html = localizedOgUrl(html, url);
   // 첫 화면: 공유 링크의 도시·일정을 미리보기 제목·설명에 넣는다
   if ((url.pathname === '/' || aliasLang) && url.searchParams.has('city')) {
-    html = shareMeta(html, url, cities as City[], CITY_JA);
+    html = shareMeta(html, url, cities as City[], CITY_JA, CITY_ZH_TW);
   }
   // 본문을 읽은 Response 는 그대로 반환할 수 없으므로 새 응답으로 감싼다.
   const headers = new Headers(res.headers);

@@ -3,6 +3,7 @@ import { hasPublisherContent } from '../src/core/ad-policy';
 import { ko } from '../src/i18n/ko';
 import { en } from '../src/i18n/en';
 import { ja } from '../src/i18n/ja';
+import { zhTW } from '../src/i18n/zh-tw';
 
 /**
  * 배포용 보조 파일(robots.txt, sitemap.xml, ads.txt)과 canonical 태그를 만든다.
@@ -11,7 +12,7 @@ import { ja } from '../src/i18n/ja';
 export interface SitePage {
   file: string;
   path: string;
-  /** 사이트맵에 넣을 언어(기본 ko·en·ja). 한국어로만 있는 글은 ko 만 둔다 */
+  /** 사이트맵에 넣을 언어(기본 ko·en·ja·zh-TW). 한국어로만 있는 글은 ko 만 둔다 */
   langs?: SiteLanguage[];
 }
 
@@ -22,12 +23,13 @@ export const SITE_PAGES: SitePage[] = [
   { file: 'terms.html', path: '/terms' },
 ];
 
-const LANGS = ['ko', 'en', 'ja'] as const;
-const OG_SITE_NAME = { ko: '여행 경비 계산기', en: 'Travel Budget Calculator', ja: '旅行費用計算機' } as const;
+const LANGS = ['ko', 'en', 'ja', 'zh-TW'] as const;
+const OG_SITE_NAME = { ko: '여행 경비 계산기', en: 'Travel Budget Calculator', ja: '旅行費用計算機', 'zh-TW': '旅遊預算計算機' } as const;
 const OG_CARD = {
   ko: { file: 'og-image.png?v=20261110', alt: '여행 경비 계산기 — 식비·교통·관광지 입장료' },
   en: { file: 'og-image-en.png?v=20261110', alt: 'Travel Budget Calculator — meals, transit, and attraction tickets' },
   ja: { file: 'og-image-ja.png?v=20261110', alt: '旅行費用計算機 — 食事・交通・観光施設の入場料' },
+  'zh-TW': { file: 'og-image-en.png', alt: '旅遊預算計算機 — 餐飲、當地交通與景點門票' },
 } as const;
 
 export function normalizeSite(siteUrl: string | undefined): string | undefined {
@@ -36,7 +38,7 @@ export function normalizeSite(siteUrl: string | undefined): string | undefined {
 }
 
 /**
- * 계산기 입력을 담은 조합 쿼리 파라미터(무한 조합 URL). 언어(`?lang=ko|en|ja`)만 붙은 주소는 막지 않는다.
+ * 계산기 입력을 담은 조합 쿼리 파라미터(무한 조합 URL). 언어(`?lang=ko|en|ja|zh-TW`)만 붙은 주소는 막지 않는다.
  * 2026-12-09 서치콘솔: 미색인 805건 중 764건이 `/?lang=ko&city=york&nights=1` 같은 계산기 조합이라
  * `/guide/*` 크롤링 예산이 밀림 → 계산기 파라미터 URL 만 robots 로 차단한다(scripts/ui/urlState.ts KEYS 와 맞춤).
  */
@@ -85,7 +87,7 @@ export function llmsTxt(
   return [
     '# Travel Budget Calculator (howmuchthere.com)',
     '',
-    `> Free calculator and city guides for on-the-ground travel costs — meals, local transport and attraction tickets — in ${guides.length} cities. Every price comes from an official source (transit operators, attractions, restaurant menus) with its source and check date. Results are min–max ranges; flights and accommodation are added only if the user enters them. Pages are available in Korean, English and Japanese (?lang=ko|en|ja). Price data as of ${date}; exchange rates as of ${rates.asOf} (${rates.count} currencies, refreshed daily from ECB reference rates and official sources). Currency conversion is a planning reference, not a bank or exchange-counter quote.`,
+    `> Free calculator and city guides for on-the-ground travel costs — meals, local transport and attraction tickets — in ${guides.length} cities. Every price comes from an official source (transit operators, attractions, restaurant menus) with its source and check date. Results are min–max ranges; flights and accommodation are added only if the user enters them. Pages are available in Korean, English, Japanese and Traditional Chinese (?lang=ko|en|ja|zh-TW; city-guide body text beyond core-city names/intros falls back to English in zh-TW, and columns are Korean only). Price data as of ${date}; exchange rates as of ${rates.asOf} (${rates.count} currencies, refreshed daily from ECB reference rates and official sources). Currency conversion is a planning reference, not a bank or exchange-counter quote.`,
     '',
     '## Key pages',
     `- [Travel budget calculator](${u('/')})`,
@@ -234,6 +236,7 @@ const FOOTER_TEXT: Record<SiteLanguage, { nav: string; guides: string }> = {
   ko: { nav: '사이트 안내', guides: ko.nav.guides },
   en: { nav: 'Site links', guides: en.nav.guides },
   ja: { nav: 'サイト案内', guides: ja.nav.guides },
+  'zh-TW': { nav: '網站連結', guides: zhTW.nav.guides },
 };
 
 /**
@@ -242,11 +245,11 @@ const FOOTER_TEXT: Record<SiteLanguage, { nav: string; guides: string }> = {
  */
 export function staticFooter(lang: SiteLanguage = 'ko'): string {
   const text = FOOTER_TEXT[lang];
-  const label = { ko, en, ja }[lang];
+  const label = { ko, en, ja, 'zh-TW': zhTW }[lang];
   const link = (path: string, name: string) => `<a href="${localizedPagePath(path, lang)}?lang=${lang}">${name}</a>`;
   const links = [
     link('/guides', text.guides),
-    link('/articles', lang === 'ko' ? '여행 경비 칼럼' : lang === 'ja' ? '旅行費用コラム（韓国語）' : 'Trip cost columns (Korean)'),
+    link('/articles', lang === 'ko' ? '여행 경비 칼럼' : lang === 'ja' ? '旅行費用コラム（韓国語）' : lang === 'zh-TW' ? '旅遊花費專欄（韓文）' : 'Trip cost columns (Korean)'),
     link('/compare', label.compare.navLabel),
     link('/about', label.footer.about),
     link('/privacy', label.footer.privacy),
@@ -263,19 +266,20 @@ export interface PageMeta {
   ld: Record<string, unknown>;
   /** `<div class="fallback">` 안에 넣을 정적 본문(이미 이스케이프된 HTML) */
   fallbackHtml: string;
-  /** 본문 언어(기본 ko). 영어·일본어 정적 HTML 은 Worker 가 ?lang= 에 맞춰 보낸다 */
+  /** 본문 언어(기본 ko). 그 밖의 언어 정적 HTML 은 Worker 가 ?lang= 에 맞춰 보낸다 */
   lang?: (typeof LANGS)[number];
   /** `noindex, follow` 처럼 검색 로봇 지시를 넣을 때 */
   robots?: string;
-  /** hreflang 대체 언어(기본 ko·en·ja). 한국어로만 있는 글은 ['ko'] */
+  /** hreflang 대체 언어(기본 ko·en·ja·zh-TW). 한국어로만 있는 글은 ['ko'] */
   alternates?: readonly SiteLanguage[];
 }
 
-const OG_LOCALE = { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP' } as const;
+const OG_LOCALE = { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP', 'zh-TW': 'zh_TW' } as const;
 const OG_LOCALE_ALTERNATES = {
-  ko: ['en_US', 'ja_JP'],
-  en: ['ko_KR', 'ja_JP'],
-  ja: ['ko_KR', 'en_US'],
+  ko: ['en_US', 'ja_JP', 'zh_TW'],
+  en: ['ko_KR', 'ja_JP', 'zh_TW'],
+  ja: ['ko_KR', 'en_US', 'zh_TW'],
+  'zh-TW': ['ko_KR', 'en_US', 'ja_JP'],
 } as const;
 
 export const escapeHtml = (s: string) =>
@@ -316,7 +320,7 @@ export function pageHtml(indexHtml: string, meta: PageMeta, site: string | undef
     html = html
       .replace(/<html lang="[^"]*"/, `<html lang="${lang}"`)
       .replace(/(<meta property="og:locale" content=")[^"]*(")/, `$1${OG_LOCALE[lang]}$2`)
-      .replace(/<p>이 계산기는 JavaScript가 필요합니다\. \/ /, '<p>');
+      .replace(/<p>이 계산기는 JavaScript가 필요합니다\. \/ [^<]*/, lang === 'zh-TW' ? '<p>此計算機需要 JavaScript。' : '<p>This calculator requires JavaScript.');
   }
   // 계산기용 canonical·hreflang·og:url·공유 이미지 태그를 이 페이지 것으로 교체(두 번 들어가지 않게)
   html = html
@@ -350,7 +354,7 @@ export function notFoundHtml(esc: (s: string) => string = escapeHtml): string {
     <main>
       <h1>페이지를 찾을 수 없습니다</h1>
       <p>주소가 바뀌었거나 아직 준비되지 않은 페이지입니다. / This page does not exist.</p>
-      <p><a href="/?lang=ko">여행 경비 계산기</a> · <a href="/guides?lang=ko">도시별 여행 가이드</a> · <a href="/en?lang=en">Travel Budget (English)</a> · <a href="/ja?lang=ja">日本語</a></p>
+      <p><a href="/?lang=ko">여행 경비 계산기</a> · <a href="/guides?lang=ko">도시별 여행 가이드</a> · <a href="/en?lang=en">Travel Budget (English)</a> · <a href="/ja?lang=ja">日本語</a> · <a href="/?lang=zh-TW">繁體中文</a></p>
     </main>
   </body>
 </html>

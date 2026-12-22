@@ -16,6 +16,10 @@ test.describe('계산기 핵심 흐름', () => {
     await page.getByRole('button', { name: '日本語' }).click();
     await expect(page).toHaveURL(/\/ja\?lang=ja(?:&|$)/);
     await expect(page.locator('html')).toHaveAttribute('lang', 'ja');
+    await page.getByRole('button', { name: '繁體中文' }).click();
+    await expect(page).toHaveURL(/\/\?lang=zh-TW(?:&|$)/);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'zh-TW');
+    await expect(page.locator('main h1')).toContainText('當地');
     await page.getByRole('button', { name: '한국어' }).click();
     await expect(page).toHaveURL(/\/\?lang=ko(?:&|$)/);
     await expect(page.locator('html')).toHaveAttribute('lang', 'ko');
@@ -614,6 +618,17 @@ test.describe('도시 가이드', () => {
     await expect(page.locator('main h1')).toHaveText('現地でいくら使う？');
     await page.locator('#city-search').fill('上海');
     await expect(page.locator('#city')).toHaveValue('shanghai');
+  });
+
+  test('zh-TW core guide and site search use Traditional Chinese UI', async ({ page }) => {
+    await mockRates(page);
+    await page.goto('/guide/tokyo?lang=zh-TW');
+    await expect(page.locator('html')).toHaveAttribute('lang', 'zh-TW');
+    await expect(page.locator('main h1')).toContainText('東京');
+    await expect(page.getByTestId('guide-intro')).toContainText('東京');
+    await page.goto('/guides?lang=zh-TW');
+    await page.locator('#guide-search').fill('台北');
+    await expect(page.getByTestId('site-search-results')).toContainText('台北');
   });
 });
 

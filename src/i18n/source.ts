@@ -1,10 +1,10 @@
-type Lang = 'ko' | 'en' | 'ja';
+type Lang = 'ko' | 'en' | 'ja' | 'zh-TW';
 
 const HANGUL = /[\uac00-\ud7a3]/;
 
 /**
  * 가격 출처 이름을 화면 언어에 맞춰 보여 준다.
- * 한국어 이름은 한국어 화면에서만 그대로 쓰고, 영어·일본어 화면에서는 출처 사이트의 도메인을 보여 준다.
+ * 한국어 이름은 한국어 화면에서만 그대로 쓰고, 그 밖의 언어 화면에서는 출처 사이트의 도메인을 보여 준다.
  * (출처 이름은 조사할 때 적은 한국어 설명이라 번역본이 없고, 그대로 두면 다른 언어 화면에 한국어가 섞인다)
  */
 export function sourceLabel(lang: Lang, name: string | undefined | null, url: string | undefined | null): string {

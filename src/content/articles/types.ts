@@ -4,7 +4,7 @@
  * 같은 문단·표·FAQ 를 만든다. 도시별 물가표를 복사하지 않고, 공식 규정·공식 요금표·이 사이트의
  * 가격 표본을 근거로 사람이 읽을 해설을 담는다.
  */
-export type Lang = 'ko' | 'en' | 'ja';
+export type Lang = 'ko' | 'en' | 'ja' | 'zh-TW';
 
 export type ArticleBlock =
   | { k: 'p'; text: string }

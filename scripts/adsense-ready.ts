@@ -36,12 +36,12 @@ export function checkAdsenseReady(dir: string): CheckResult[] {
   const pages = ['index.html', 'about.html', 'privacy.html', 'terms.html', 'guides.html', 'how-it-works.html', 'compare.html'];
   const guideDir = join(dir, 'guide');
   const guides = existsSync(guideDir) ? readdirSync(guideDir).filter((f) => f.endsWith('.html')).map((f) => `guide/${f}`) : [];
-  // /_l/en|ja/ 경로의 실제 서비스 HTML도 빠짐없이 확인한다.
+  // /_l/en|ja|zh-TW/ 경로의 실제 서비스 HTML도 빠짐없이 확인한다.
   const all = htmlFiles(dir);
   const html = Object.fromEntries(all.map((f) => [f, read(dir, f)]));
   const adsScript = 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-';
   const pagePath = (file: string) => {
-    const local = file.replace(/^_l\/(?:en|ja)\//, '').replace(/\.html$/, '');
+    const local = file.replace(/^_l\/(?:en|ja|zh-TW)\//, '').replace(/\.html$/, '');
     return local === 'index' ? '/' : '/' + local;
   };
 

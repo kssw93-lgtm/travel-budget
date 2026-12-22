@@ -1,7 +1,7 @@
 import { MODEL, STYLES } from '../core/model-config';
 import type { City, RatesPayload } from '../core/types';
 import { useState } from 'react';
-import { COUNTRY_JA, CITY_JA } from '../i18n/places';
+import { COUNTRY_JA, CITY_JA, CITY_ZH_TW, COUNTRY_ZH_TW } from '../i18n/places';
 import { fmt, localName, useI18n, type Lang } from '../i18n';
 import { currencyLabel, currencyOptions } from './currencies';
 import { PartnerLink } from './PartnerLink';
@@ -19,12 +19,15 @@ interface Props {
 
 export function cityName(c: City, lang: Lang): string {
   if (lang === 'ja') return CITY_JA[c.id] ?? c.nameEn;
+  // zh-TW 는 핵심 30곳만 번체 이름, 나머지는 영문 fallback
+  if (lang === 'zh-TW') return CITY_ZH_TW[c.id] ?? c.nameEn;
   return localName(lang, c.nameKo, c.nameEn);
 }
 
 /** 도시의 나라 이름(화면 언어) */
 export function countryName(c: City, lang: Lang): string {
   if (lang === 'ja') return COUNTRY_JA[c.countryEn] ?? c.countryEn;
+  if (lang === 'zh-TW') return COUNTRY_ZH_TW[c.countryEn] ?? c.countryEn;
   return localName(lang, c.country, c.countryEn);
 }
 
@@ -34,7 +37,7 @@ const norm = (v: string) => v.toLowerCase().normalize('NFKC').replace(/[\s\-·.,
 export function matchCity(c: City, query: string): boolean {
   const q = norm(query);
   if (!q) return true;
-  return [c.nameKo, c.nameEn, c.country, c.countryEn, c.id, CITY_JA[c.id] ?? '', COUNTRY_JA[c.countryEn] ?? ''].some((v) => norm(v).includes(q));
+  return [c.nameKo, c.nameEn, c.country, c.countryEn, c.id, CITY_JA[c.id] ?? '', COUNTRY_JA[c.countryEn] ?? '', CITY_ZH_TW[c.id] ?? '', COUNTRY_ZH_TW[c.countryEn] ?? ''].some((v) => norm(v).includes(q));
 }
 
 /** 나라별로 묶는다(나라·도시 이름순, 현재 언어 기준). 사용자 위치와 무관하게 같은 규칙 */

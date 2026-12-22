@@ -1,7 +1,7 @@
 import { COUNTRY_GUIDES } from '../data/country-guides';
 import type { City, CityMemo } from './types';
 
-type Language = 'ko' | 'en' | 'ja';
+type Language = 'ko' | 'en' | 'ja' | 'zh-TW';
 
 const topics = [
   /^(팁|식당 팁)|^tipping\b|^restaurant tips?\b/i,
@@ -30,12 +30,12 @@ export function localPaymentRules(city: City, memos: CityMemo[], lang: Language,
         const lodgingTax = /tourist tax|accommodation tax|occupancy tax|city tax/i;
         return Number(lodgingTax.test(b.itemEn)) - Number(lodgingTax.test(a.itemEn)) || b.checkedAt.localeCompare(a.checkedAt);
       })
-      .find((row) => (lang === 'ko' && row.value) || (lang === 'en' && row.valueEn) || (lang === 'ja' && row.valueJa));
+      .find((row) => (lang === 'ko' && row.value) || ((lang === 'en' || lang === 'zh-TW') && row.valueEn) || (lang === 'ja' && row.valueJa));
     if (memo) {
-      const value = lang === 'ko' ? memo.value : lang === 'en' ? memo.valueEn : memo.valueJa;
+      const value = lang === 'ko' ? memo.value : lang === 'ja' ? memo.valueJa : memo.valueEn;
       return { value, source: memo.sourceUrl };
     }
     const fallback = country.find((note) => countryTopics[index]!.test(note[1]));
-    return { value: fallback?.[lang === 'ko' ? 0 : lang === 'en' ? 1 : 2], source: fallback?.[3] };
+    return { value: fallback?.[lang === 'ko' ? 0 : lang === 'ja' ? 2 : 1], source: fallback?.[3] };
   });
 }

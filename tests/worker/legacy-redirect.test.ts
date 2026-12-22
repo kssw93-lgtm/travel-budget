@@ -8,6 +8,8 @@ describe('worker page redirects', () => {
 
     expect(response.status).toBe(301);
     expect(response.headers.get('location')).toBe('https://howmuchthere.com/guides?lang=ja');
+    const zh = await page(new Request('https://howmuchthere.com/christmas-markets?lang=zh-TW'), assets);
+    expect(zh.headers.get('location')).toBe('https://howmuchthere.com/guides?lang=zh-TW');
     expect(assets.fetch).not.toHaveBeenCalled();
   });
 

@@ -15,20 +15,21 @@ export const CONVERSION_ROWS = [
 export const REVERSE_ROWS = [100000, 500000] as const;
 export const REVERSE_CURRENCIES = ['USD', 'JPY', 'EUR'] as const;
 
-/** 환전 가이드 표: 현지 금액 → 원화 */
-export function conversionRows(locale: string): Array<{ from: string; to: string }> {
+/** 환전 가이드 표: 현지 금액 → 기준 통화(기본 원화, zh-TW 는 TWD) */
+export function conversionRows(locale: string, target = 'KRW'): Array<{ from: string; to: string }> {
   return CONVERSION_ROWS.map(({ amount, currency }) => {
-    const krw = convert(amount, currency, 'KRW', STATIC_RATES);
-    return { from: formatMoney(amount, currency, locale), to: krw === null ? '–' : formatMoney(krw, 'KRW', locale) };
+    const converted = convert(amount, currency, target, STATIC_RATES);
+    return { from: formatMoney(amount, currency, locale), to: converted === null ? '–' : formatMoney(converted, target, locale) };
   });
 }
 
-/** 환전 가이드 표: 원화 → 주요 외화 */
-export function reverseRows(locale: string): Array<{ from: string; to: string }> {
-  return REVERSE_ROWS.map((amount) => ({
-    from: formatMoney(amount, 'KRW', locale),
+/** 환전 가이드 표: 기준 통화 → 주요 외화 */
+export function reverseRows(locale: string, base = 'KRW'): Array<{ from: string; to: string }> {
+  const amounts = base === 'TWD' ? [10000, 50000] : REVERSE_ROWS;
+  return amounts.map((amount) => ({
+    from: formatMoney(amount, base, locale),
     to: REVERSE_CURRENCIES.map((code) => {
-      const value = convert(amount, 'KRW', code, STATIC_RATES);
+      const value = convert(amount, base, code, STATIC_RATES);
       return value === null ? null : formatMoney(value, code, locale);
     })
       .filter((value): value is string => value !== null)

@@ -1,6 +1,7 @@
 /**
  * 도시 가이드의 정적 HTML(검색엔진·광고 심사용 본문). 화면(React)과 같은 엔진·같은 표본·같은 문구로 만든다.
- * 언어마다(ko·en·ja) 따로 만든다: 한국어는 기본 주소, 영어·일본어는 Worker 가 ?lang= 에 맞춰 골라 보낸다.
+ * 언어마다(ko·en·ja·zh-TW) 따로 만든다: 한국어는 기본 주소, 그 밖의 언어는 Worker 가 ?lang= 에 맞춰 골라 보낸다.
+ * zh-TW 는 핵심 30곳 도시명·소개와 UI 만 번체이고, 가이드 본문 나머지는 en fallback 이다.
  */
 import { cityGuide, guidePath } from '../src/core/guide';
 import { airportBoardingMapUrl, airportBoardingQueries, airportDirectionsUrl, airportFareRows, airportOrigins, airportPlannerUrl } from '../src/core/airport-directions';
@@ -26,19 +27,22 @@ import { travelSafetySource } from '../src/core/travel-safety';
 import type { City, CityMemo, ExtraSample, FoodRecommendation, PriceSample, Range } from '../src/core/types';
 import { en } from '../src/i18n/en';
 import { ja } from '../src/i18n/ja';
+import { zhTW } from '../src/i18n/zh-tw';
 import { ko } from '../src/i18n/ko';
 import { localizeUnit } from '../src/i18n/unit';
 import { sourceLabel } from '../src/i18n/source';
 import { fixEnPlural, ordinal } from '../src/i18n/display';
-import { CITY_JA, COUNTRY_JA } from '../src/i18n/places';
+import { CITY_JA, COUNTRY_JA, CITY_ZH_TW, COUNTRY_ZH_TW, CITY_INTRO_ZH_TW } from '../src/i18n/places';
 import { allCities } from '../src/data/catalog';
 import { INDEXED_CITY_IDS, isIndexedCity } from '../src/core/index-policy';
 import { escapeHtml as e, type PageMeta } from './site-files';
 
-export type Lang = 'ko' | 'en' | 'ja';
-export const MSG = { ko, en, ja } as const;
-const LOCALE: Record<Lang, string> = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP' };
-const IDX: Record<Lang, 0 | 1 | 2> = { ko: 0, en: 1, ja: 2 };
+export type Lang = 'ko' | 'en' | 'ja' | 'zh-TW';
+export const MSG = { ko, en, ja, 'zh-TW': zhTW } as const;
+const LOCALE: Record<Lang, string> = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP', 'zh-TW': 'zh-TW' };
+/** [ko,en,ja] 튜플 인덱스. zh-TW 본문은 en fallback */
+const IDX: Record<Lang, 0 | 1 | 2> = { ko: 0, en: 1, ja: 2, 'zh-TW': 1 };
+const contentLang = (lang: Lang): 'ko' | 'en' | 'ja' => (lang === 'zh-TW' ? 'en' : lang);
 export const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (m, k: string) => (k in v ? String(v[k]) : m));
 const pick = (lang: Lang, k = '', en_ = '', ja_ = '') => (lang === 'ko' ? k : lang === 'ja' ? ja_ || en_ || k : en_ || k);
 const AIRPORT_TIP_PATTERN = /airport|airports|공항|空港|aéroport|aeropuerto|flughafen|lufthavn|lentokenttä|luchthaven/i;
@@ -50,8 +54,10 @@ const comparisonRows = (d: GuideData, lang: Lang) => {
   if (!comparisonCache || comparisonCache.key !== key) comparisonCache = { key, rows: costComparison(d.cities, d.samples, d.extras, d.refDate) };
   return comparisonCache.rows;
 };
-export const cityLabel = (c: City, lang: Lang) => (lang === 'ja' ? (CITY_JA[c.id] ?? c.nameEn) : pick(lang, c.nameKo, c.nameEn));
-export const countryLabel = (c: City, lang: Lang) => (lang === 'ja' ? (COUNTRY_JA[c.countryEn] ?? c.countryEn) : pick(lang, c.country, c.countryEn));
+export const cityLabel = (c: City, lang: Lang) =>
+  lang === 'ja' ? (CITY_JA[c.id] ?? c.nameEn) : lang === 'zh-TW' ? (CITY_ZH_TW[c.id] ?? c.nameEn) : pick(lang, c.nameKo, c.nameEn);
+export const countryLabel = (c: City, lang: Lang) =>
+  lang === 'ja' ? (COUNTRY_JA[c.countryEn] ?? c.countryEn) : lang === 'zh-TW' ? (COUNTRY_ZH_TW[c.countryEn] ?? c.countryEn) : pick(lang, c.country, c.countryEn);
 
 /** 화면 i18n 에 없는 정적 본문 전용 문구 */
 const S = {
@@ -84,6 +90,16 @@ const S = {
     ride: '公共交通1回 {v}',
     perDay: '1人1日 {v}',
     descTail: '参考物価：{facts}（代表値）。',
+  },
+  'zh-TW': {
+    menuTitle: '{city}餐廳真實菜單價格',
+    menuLead: '餐廳官方菜單上的一人一餐價格（稅金與小費另計的城市，計算時會加上）。',
+    child: '兒童',
+    borrowed: '{city}的餐廳價格仍在收集。估算也使用在{country}其他城市查證的部分官方餐飲與交通價格。',
+    meal: '一餐 {v}',
+    ride: '大眾運輸單程 {v}',
+    perDay: '每人每天 {v}',
+    descTail: '參考物價：{facts}。',
   },
 } satisfies Record<Lang, Record<string, string | string[]>>;
 
@@ -120,7 +136,7 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
   const facts = [meal && fill(s.meal, { v: money(meal.median, cur) }), ride && fill(s.ride, { v: money(ride.median, cur) }), std?.perDay && fill(s.perDay, { v: range(std.perDay, cur) })].filter(Boolean);
   const intro = CITY_INTROS[city.id];
   const days = intro ? { min: intro.d[0], max: intro.d[1], nights: Math.max(1, intro.d[1] - 1) } : null;
-  const lead = intro ? intro.o[IDX[lang]] : fill(t.metaDescription, { city: name });
+  const lead = lang === 'zh-TW' && CITY_INTRO_ZH_TW[city.id] ? CITY_INTRO_ZH_TW[city.id]! : intro ? intro.o[IDX[lang]] : fill(t.metaDescription, { city: name });
   const seoCopy = citySeoCopy(city.id, lang);
   const description = seoCopy?.description
     ? fill(seoCopy.description, { city: name })
@@ -131,7 +147,7 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
   const airportIndex = note?.tips.findIndex(isAirportTip) ?? -1;
   const airportTip = airportIndex >= 0 ? note?.tips[airportIndex] : undefined;
   const airportArea = intro?.s[0]?.[1] ?? `${city.nameEn} city centre`;
-  const airportAreaLabel = intro?.s[0]?.[IDX[lang]] ?? (lang === 'ko' ? `${name} 중심부` : lang === 'ja' ? `${name}中心部` : `${name} city centre`);
+  const airportAreaLabel = intro?.s[0]?.[IDX[lang]] ?? (lang === 'ko' ? `${name} 중심부` : lang === 'ja' ? `${name}中心部` : lang === 'zh-TW' ? `${name}市中心` : `${name} city centre`);
   const local = MSG[lang].localCosts;
   const localRules = localPaymentRules(city, d.memos, lang, d.refDate)
     .map(({ value, source }, index) => `<li><strong>${e(local.ruleLabels[index] ?? '')}</strong> · ${e(value ?? local.ruleFallbacks[index] ?? '')}${source ? ` <a href="${e(source)}" rel="noopener noreferrer">${e(local.source)}</a>` : ''}</li>`)
@@ -170,10 +186,10 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
         .join('')}</div><p>${e(t.airportDirectionsNote)}</p><h3>${e(t.airportBoardingTitle)}</h3><div class="airport-map-groups">${boardingMaps}</div>${airportFareTable}`
     : '';
   const airportAccess = airportIndex >= 0
-    ? `        <h2>${e(t.airportAccessTitle)}</h2><p>${e(note!.tips[airportIndex]![lang])}</p>${airportDirections}<p>${e(t.airportAccessHint)}</p>`
+    ? `        <h2>${e(t.airportAccessTitle)}</h2><p>${e(note!.tips[airportIndex]![contentLang(lang)])}</p>${airportDirections}<p>${e(t.airportAccessHint)}</p>`
     : '';
   const sights = note
-    ? `        <h2>${e(fill(t.highlightsTitle, { city: name }))}</h2><ol>${note.highlights.map((h) => `<li><strong>${e(h.name[lang])}</strong> ${e(h.text[lang])}</li>`).join('')}</ol>`
+    ? `        <h2>${e(fill(t.highlightsTitle, { city: name }))}</h2><ol>${note.highlights.map((h) => `<li><strong>${e(h.name[contentLang(lang)])}</strong> ${e(h.text[contentLang(lang)])}</li>`).join('')}</ol>`
     : '';
   const stay = intro?.s.length
     ? `        <h2>${e(fill(t.stayTitle, { city: name }))}</h2><dl>${intro.s.map((a) => `<dt>${e(a[IDX[lang]])}</dt><dd>${e(a[3 + IDX[lang]] ?? "")}</dd>`).join('')}</dl>`
@@ -195,7 +211,7 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
         `<p>${e(t.seasonHint)}</p>`
       : '';
   const cityTips = note?.tips.some((_, k) => k !== airportIndex)
-    ? `<h3>${e(fill(t.tipsTitle, { city: name }))}</h3><ul>${note.tips.map((x, k) => (k === airportIndex ? '' : `<li>${e(x[lang])}</li>`)).join('')}</ul>`
+    ? `<h3>${e(fill(t.tipsTitle, { city: name }))}</h3><ul>${note.tips.map((x, k) => (k === airportIndex ? '' : `<li>${e(x[contentLang(lang)])}</li>`)).join('')}</ul>`
     : '';
   const cn = COUNTRY_GUIDES[city.countryEn];
   const i = IDX[lang];
@@ -219,7 +235,7 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
   const foods = d.foods
     .filter((f) => f.cityId === city.id)
     .map((f) => {
-      const desc = f.desc?.[lang] ?? (lang === 'ko' ? f.reason : lang === 'ja' ? (f.reasonJa ?? f.reasonEn) : f.reasonEn);
+      const desc = f.desc?.[contentLang(lang)] ?? (lang === 'ko' ? f.reason : lang === 'ja' ? (f.reasonJa ?? f.reasonEn) : f.reasonEn);
       return `<li>${e(pick(lang, f.nameKo, f.nameEn, f.nameJa))}${desc ? ` — ${e(desc)}` : ''}</li>`;
     })
     .join('');
@@ -397,10 +413,10 @@ export function guideIndexMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
   };
 }
 
-/** 도시별 하루 경비 비교(/compare)의 정적 HTML. 표시 통화는 언어 기본값(ko 원, en 달러, ja 엔) */
+/** 도시별 하루 경비 비교(/compare)의 정적 HTML. 표시 통화는 언어 기본값(ko 원, en 달러, ja 엔, zh-TW 대만달러) */
 export function comparePageMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
   const m = MSG[lang].compare;
-  const display = ({ ko: 'KRW', en: 'USD', ja: 'JPY' } as const)[lang];
+  const display = ({ ko: 'KRW', en: 'USD', ja: 'JPY', 'zh-TW': 'TWD' } as const)[lang];
   const rates = STATIC_RATES.rates;
   const money = (n: number, cur: string) => formatCompareMoney(n, cur, LOCALE[lang]);
   const rows = costComparison(d.cities, d.samples, d.extras, d.refDate)
@@ -475,7 +491,8 @@ export function currencyPageMeta(lang: Lang = 'ko'): PageMeta {
   const rows = (items: Array<{ from: string; to: string }>) =>
     items.map((row) => `<tr><th scope="row">${e(row.from)}</th><td>≈ ${e(row.to)}</td></tr>`).join('');
   const list = (items: string[]) => `<ul>${items.map((item) => `<li>${e(item)}</li>`).join('')}</ul>`;
-  const table = `<h2>${e(c.tableTitle)}</h2><p>${e(c.rateLead)}</p><table><thead><tr><th>${e(c.tableTitle)}</th><th>KRW</th></tr></thead><tbody>${rows(conversionRows(locale))}${rows(reverseRows(locale))}</tbody></table><p>${e(c.tableNote)}</p>`;
+  const tableTarget = lang === 'zh-TW' ? 'TWD' : 'KRW';
+  const table = `<h2>${e(c.tableTitle)}</h2><p>${e(c.rateLead)}</p><table><thead><tr><th>${e(c.tableTitle)}</th><th>${tableTarget}</th></tr></thead><tbody>${rows(conversionRows(locale, tableTarget))}${rows(reverseRows(locale, tableTarget))}</tbody></table><p>${e(c.tableNote)}</p>`;
   const body = [
     `        <h1>${e(c.title)}</h1>`,
     `        <p>${e(c.lead)}</p>`,

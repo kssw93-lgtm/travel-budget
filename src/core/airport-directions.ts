@@ -276,12 +276,12 @@ export function airportOrigins(city: City, airportTipEn = ''): AirportOrigin[] {
   return [{ label: `${city.nameEn} Airport`, query: `${city.nameEn} Airport` }];
 }
 
-export function airportDirectionsUrl(origin: string, destination: string, lang: 'ko' | 'en' | 'ja'): string {
+export function airportDirectionsUrl(origin: string, destination: string, lang: 'ko' | 'en' | 'ja' | 'zh-TW'): string {
   const params = new URLSearchParams({ api: '1', origin, destination, travelmode: 'transit', hl: lang });
   return `https://www.google.com/maps/dir/?${params.toString()}`;
 }
 
-export function airportBoardingMapUrl(query: string, lang: 'ko' | 'en' | 'ja'): string {
+export function airportBoardingMapUrl(query: string, lang: 'ko' | 'en' | 'ja' | 'zh-TW'): string {
   const params = new URLSearchParams({ api: '1', query, hl: lang });
   return `https://www.google.com/maps/search/?${params.toString()}`;
 }
@@ -301,7 +301,7 @@ export function airportBoardingQueries(origin: AirportOrigin, tipKo: string): Ar
   return [...new Set(modes)].map((mode) => ({ mode, query: `${origin.query} ${mode}` }));
 }
 
-export function airportPlannerUrl(url: string, lang: 'ko' | 'en' | 'ja'): string {
+export function airportPlannerUrl(url: string, lang: 'ko' | 'en' | 'ja' | 'zh-TW'): string {
   const plannerUrl = new URL(url);
   plannerUrl.searchParams.set('locale', lang);
   return plannerUrl.href;

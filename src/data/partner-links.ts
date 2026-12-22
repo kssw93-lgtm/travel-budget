@@ -1,5 +1,7 @@
 export type PartnerLinkKind = 'flight' | 'train' | 'hotel' | 'tours' | 'flightHotel' | 'carRental' | 'airportPickup';
 type LinkLang = 'ko' | 'en' | 'ja';
+/** 畫面語言。zh-TW 尚無專用核發連結，使用英文核發連結（不自行改追蹤參數） */
+export type PartnerLang = LinkLang | 'zh-TW';
 
 /** Set VITE_TRIP_AFFILIATE_LINKS_ENABLED=true after the AdSense review is complete. */
 export function affiliateLinksEnabled(value: string | undefined): boolean {
@@ -112,10 +114,11 @@ const cityTourLinks: Record<string, Record<LinkLang, string>> = {
   },
 };
 
-export function tripPartnerLink(lang: LinkLang, kind: PartnerLinkKind, cityId?: string): string {
-  if (kind === 'hotel' && cityId && cityHotelLinks[cityId]) return cityHotelLinks[cityId][lang];
-  if (kind === 'tours' && cityId && cityTourLinks[cityId]) return cityTourLinks[cityId][lang];
-  return links[lang][kind] ?? links.en[kind];
+export function tripPartnerLink(lang: PartnerLang, kind: PartnerLinkKind, cityId?: string): string {
+  const issued: LinkLang = lang === 'zh-TW' ? 'en' : lang;
+  if (kind === 'hotel' && cityId && cityHotelLinks[cityId]) return cityHotelLinks[cityId][issued];
+  if (kind === 'tours' && cityId && cityTourLinks[cityId]) return cityTourLinks[cityId][issued];
+  return links[issued][kind] ?? links.en[kind];
 }
 
 export function hasCitySpecificPartnerLink(kind: PartnerLinkKind, cityId?: string): boolean {

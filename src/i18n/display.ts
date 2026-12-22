@@ -1,4 +1,4 @@
-type Lang = 'ko' | 'en' | 'ja';
+type Lang = 'ko' | 'en' | 'ja' | 'zh-TW';
 
 /** 영어 서수 표기: 1st, 2nd, 3rd, 4th, 11th, 21st … */
 export function ordinal(n: number): string {

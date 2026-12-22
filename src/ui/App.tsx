@@ -13,7 +13,7 @@ import { hasPublisherContent } from '../core/ad-policy';
 import { STATIC_RATES } from '../core/rates/static';
 
 /** 머리글 사이트 이름 */
-const BRAND: Record<Lang, string> = { ko: '여행 경비 계산', en: 'Travel Budget', ja: '旅行費用計算' };
+const BRAND: Record<Lang, string> = { ko: '여행 경비 계산', en: 'Travel Budget', ja: '旅行費用計算', 'zh-TW': '旅遊預算計算' };
 
 export type Go = (to: string) => void;
 

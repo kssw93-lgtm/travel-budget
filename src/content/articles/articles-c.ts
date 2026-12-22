@@ -86,6 +86,8 @@ export const ARTICLES_C: Article[] = [
         k: 'p',
         text: '보험료는 [여행 경비 계산기](/)의 현지 체류비와 별도로 잡는 고정비입니다. 도시별 하루 경비는 [도쿄](/guide/tokyo)·[방콕](/guide/bangkok) 같은 도시 가이드에서 확인하세요.',
       },
+      { k: 'h2', text: '함께 읽으면 경비가 더 정확해집니다' },
+      { k: 'p', text: '[2026~2027 새 규정](/articles/new-rules-2026-2027) · [숙소 총액 비교](/articles/hotel-total-price) 글에서 이어지는 비용을 확인하세요.' },
     ],
     faq: [
       [
@@ -186,6 +188,8 @@ export const ARTICLES_C: Article[] = [
         k: 'p',
         text: '숙소 총액을 정했으면 [여행 경비 계산기](/)에 직접 입력해 현지 체류비와 합산할 수 있습니다. 도시별 숙박세는 [뉴욕](/guide/new-york)·[호놀룰루](/guide/honolulu)·[파리](/guide/paris) 가이드의 숙박 항목을 함께 보세요.',
       },
+      { k: 'h2', text: '함께 읽으면 경비가 더 정확해집니다' },
+      { k: 'p', text: '[인원별 1인당 경비 구조](/articles/group-size-budget) · [유럽 관광세·팁 계산](/articles/europe-city-tax-and-tips) 글에서 이어지는 비용을 확인하세요.' },
     ],
     faq: [
       [

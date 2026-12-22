@@ -79,7 +79,7 @@ describe('여행 경비 칼럼', () => {
   });
 
   it('본문 안의 내부 링크는 이 사이트의 실제 주소만 가리킨다', () => {
-    const known = new Set(['/', '/guides', '/compare', '/how-it-works', '/guide/currency', '/articles', ...cityIds.map((id) => `/guide/${id}`)]);
+    const known = new Set(['/', '/guides', '/compare', '/how-it-works', '/guide/currency', '/articles', ...ARTICLES.map((a) => `/articles/${a.slug}`), ...cityIds.map((id) => `/guide/${id}`)]);
     for (const article of ARTICLES) {
       const text = article.blocks
         .map((b) => (b.k === 'p' ? b.text : b.k === 'ul' || b.k === 'ol' ? b.items.join(' ') : ''))

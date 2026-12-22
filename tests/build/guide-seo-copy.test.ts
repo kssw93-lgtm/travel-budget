@@ -5,6 +5,7 @@ import { cityGuide } from '../../src/core/guide';
 import { STATIC_RATES } from '../../src/core/rates/static';
 import { CITY_INTROS } from '../../src/data/city-intros';
 import { CITY_SEO_COPY } from '../../src/data/city-seo';
+import { INDEXED_CITY_IDS } from '../../src/core/index-policy';
 import type { City, Range } from '../../src/core/types';
 
 /**
@@ -31,9 +32,9 @@ const toKrw = (value: number, currency: string): number => {
 /** '5만8천', '6만', '23만', '8,000원', '370원' 같은 표기를 숫자로 읽는다 */
 function amountsIn(text: string): number[] {
   const out: number[] = [];
-  const pattern = /(?:(\d[\d,]*)만)?\s*(?:(\d[\d,]*)천)?\s*(?:(\d[\d,]*)원)?/g;
-  const stripped = text.replace(/\d[\d,]*\s*(?:MYR|MNT|USD|JPY|EUR)/g, ' ');
-  for (const match of stripped.matchAll(/(\d[\d,]*만(?:\s*\d[\d,]*천)?|\d[\d,]*천|\d[\d,]*원)/g)) {
+  const pattern = /(?:(\d[\d,]*(?:\.\d+)?)만)?\s*(?:(\d[\d,]*)천)?\s*(?:(\d[\d,]*)원)?/g;
+  const stripped = text.replace(/\d[\d,]*\s*(?:MYR|MNT|USD|JPY|EUR)/g, ' ').replace(/(\d+(?:\.\d+)?)~(?=[\d.]+만원)/g, '$1만원~');
+  for (const match of stripped.matchAll(/(\d[\d,]*(?:\.\d+)?만(?:\s*\d[\d,]*천)?|\d[\d,]*천|\d[\d,]*원)/g)) {
     const token = match[0];
     const part = new RegExp(pattern.source).exec(token);
     if (!part) continue;
@@ -114,6 +115,19 @@ describe('도시 가이드 제목·설명', () => {
           expect(tokens.every((token) => token === 'city'), `${cityId}/${lang}: ${text}`).toBe(true);
         }
       }
+    }
+  });
+
+  it('핵심 도시 30곳 한국어 제목·설명에 표본 금액이 있다', () => {
+    for (const id of INDEXED_CITY_IDS) {
+      const city = cityById(id);
+      const meta = guidePageMeta(city, data);
+      const { perDay, trip } = perDayAndTrip(city);
+      expect(perDay && trip, id).toBeTruthy();
+      expectCredible(meta.title, `${id} 제목 총액`, toKrw(trip!.min, city.currency));
+      expectCredible(meta.description, `${id} 설명 1일 최소`, toKrw(perDay!.min, city.currency));
+      const body = meta.title.replace(/ — .*$/, '');
+      expect(body.length, `${id}: ${body}`).toBeLessThanOrEqual(45);
     }
   });
 

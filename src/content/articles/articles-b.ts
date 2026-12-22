@@ -110,6 +110,8 @@ export const ARTICLES_B: Article[] = [
         k: 'p',
         text: '이런 비용은 도시별 하루 경비에 잘 드러나지 않습니다. [도쿄](/guide/tokyo)·[교토](/guide/kyoto)·[삿포로](/guide/sapporo)·[런던](/guide/london) 가이드의 숙박세·입장료 항목을 함께 보세요.',
       },
+      { k: 'h2', text: '함께 읽으면 경비가 더 정확해집니다' },
+      { k: 'p', text: '[유럽 관광세·팁 계산](/articles/europe-city-tax-and-tips) · [일본 교통패스 손익분기](/articles/japan-transit-pass) 글에서 이어지는 비용을 확인하세요.' },
     ],
     faq: [
       [
@@ -246,6 +248,8 @@ export const ARTICLES_B: Article[] = [
         k: 'p',
         text: '계산기에 인원과 숙박비를 넣으면 이 구조가 그대로 반영됩니다. [여행 경비 계산기](/)에서 도시와 인원을 고르고 숙박비를 직접 입력해 보세요.',
       },
+      { k: 'h2', text: '함께 읽으면 경비가 더 정확해집니다' },
+      { k: 'p', text: '[숙소 총액 비교](/articles/hotel-total-price) · [환전·트래블카드 수수료](/articles/exchange-and-card-fees) 글에서 이어지는 비용을 확인하세요.' },
     ],
     faq: [
       [
@@ -363,6 +367,8 @@ export const ARTICLES_B: Article[] = [
         k: 'p',
         text: '결국 공항 이동은 요금표만으로 결정되지 않습니다. 같은 도시에서도 도착 시간과 짐의 양에 따라 답이 바뀌므로, 요금을 먼저 보고 후보를 두 개로 줄인 뒤 동선과 막차 시간으로 하나를 고르는 순서가 안전합니다.',
       },
+      { k: 'h2', text: '함께 읽으면 경비가 더 정확해집니다' },
+      { k: 'p', text: '[일본 교통패스 손익분기](/articles/japan-transit-pass) · [동남아 현금·QR 결제 준비](/articles/southeast-asia-payments) 글에서 이어지는 비용을 확인하세요.' },
     ],
     faq: [
       [

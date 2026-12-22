@@ -122,6 +122,8 @@ export const ARTICLES_A: Article[] = [
         k: 'p',
         text: '현지 식비·교통비가 얼마인지 먼저 잡아 두면 환전 금액을 정하기 쉬워집니다. [도시별 하루 경비 비교](/compare)에서 같은 조건으로 도시를 나란히 볼 수 있습니다.',
       },
+      { k: 'h2', text: '함께 읽으면 경비가 더 정확해집니다' },
+      { k: 'p', text: '[동남아 현금·QR 결제 준비](/articles/southeast-asia-payments) · [숙소 총액 비교](/articles/hotel-total-price) 글에서 이어지는 비용을 확인하세요.' },
     ],
     faq: [
       [
@@ -275,6 +277,8 @@ export const ARTICLES_A: Article[] = [
         k: 'p',
         text: '패스는 사고 나서 후회하기 쉬운 상품입니다. 하루 동선을 먼저 그리고, 그 동선의 1회 요금을 더한 뒤 패스 가격과 비교하세요. 도시별 1일 경비는 [비교 페이지](/compare)에서 확인할 수 있습니다.',
       },
+      { k: 'h2', text: '함께 읽으면 경비가 더 정확해집니다' },
+      { k: 'p', text: '[공항에서 시내까지 요금 비교](/articles/airport-to-city) · [2026~2027 새 규정](/articles/new-rules-2026-2027) 글에서 이어지는 비용을 확인하세요.' },
     ],
     faq: [
       [
@@ -395,6 +399,8 @@ export const ARTICLES_A: Article[] = [
         k: 'p',
         text: '식비가 예상보다 많이 나오는 경우가 많습니다. [도시 가이드](/guides)에서 그 도시의 실제 메뉴 가격 표본을 먼저 보고, 하루 식비 상한을 정해 두면 현금 관리가 쉬워집니다.',
       },
+      { k: 'h2', text: '함께 읽으면 경비가 더 정확해집니다' },
+      { k: 'p', text: '[환전·트래블카드 수수료](/articles/exchange-and-card-fees) · [공항에서 시내까지 요금 비교](/articles/airport-to-city) 글에서 이어지는 비용을 확인하세요.' },
     ],
     faq: [
       [
@@ -514,6 +520,8 @@ export const ARTICLES_A: Article[] = [
         k: 'p',
         text: '관광세는 1박에 몇 유로라 작게 보이지만, 4박 2인이면 40~100유로입니다. 식비 하루치에 맞먹는 금액이라 처음부터 예산에 넣는 편이 좋습니다.',
       },
+      { k: 'h2', text: '함께 읽으면 경비가 더 정확해집니다' },
+      { k: 'p', text: '[2026~2027 새 규정](/articles/new-rules-2026-2027) · [숙소 총액 비교](/articles/hotel-total-price) 글에서 이어지는 비용을 확인하세요.' },
     ],
     faq: [
       [

@@ -38,6 +38,22 @@ export function blocksHtml(article: Article): string {
       out.push(`        <h2>${e(block.text)}</h2>`);
     } else if (block.k === 'p') {
       out.push(`        <p>${inlineHtml(block.text, ARTICLE_LANG)}</p>`);
+    } else if (block.k === 'image') {
+      out.push(
+        `        <figure class="article-photo"><img src="${e(block.src)}" alt="${e(block.alt)}" loading="lazy" />` +
+          `<figcaption>${e(block.caption)} <a href="${e(block.creditUrl)}" target="_blank" rel="noopener noreferrer">사진: ${e(block.credit)} / ${e(block.license)}</a></figcaption></figure>`,
+      );
+    } else if (block.k === 'partner') {
+      const items = block.items
+        .map(
+          (item) =>
+            `<li><a href="${e(item.href)}" target="_blank" rel="sponsored noopener noreferrer" class="partner-link-action">${e(item.label)}</a> <small>${e(item.hint)}</small></li>`,
+        )
+        .join('');
+      out.push(
+        `        <section class="article-partner"><h3>${e(block.title)}</h3><p>${e(block.note)}</p><ul>${items}</ul>` +
+          `<p class="muted partner-link-disclosure">위 링크로 예약하면 이 사이트가 트립닷컴에서 수수료를 받을 수 있습니다. 예약 가격은 날짜·조건에 따라 달라지니 결제 전에 최종 금액을 확인하세요.</p></section>`,
+      );
     } else if (block.k === 'ul' || block.k === 'ol') {
       out.push(`        <${block.k}>${block.items.map((item) => `<li>${inlineHtml(item, ARTICLE_LANG)}</li>`).join('')}</${block.k}>`);
     } else {

@@ -1,13 +1,14 @@
 import { ARTICLES_A } from './articles-a';
 import { ARTICLES_B } from './articles-b';
 import { ARTICLES_C } from './articles-c';
+import { ARTICLES_D } from './articles-d';
 import type { Article, Lang } from './types';
 
 export type { Article, ArticleBlock, ArticleSource, Lang } from './types';
 export { articleCharCount, inlineHtml } from './types';
 
 /** 여행 경비 칼럼. 도시 물가표와 별개로 규정·요금표·이 사이트 표본을 해설한 글 */
-export const ARTICLES: Article[] = [...ARTICLES_A, ...ARTICLES_B, ...ARTICLES_C];
+export const ARTICLES: Article[] = [...ARTICLES_D, ...ARTICLES_A, ...ARTICLES_B, ...ARTICLES_C];
 
 const BY_SLUG = new Map(ARTICLES.map((article) => [article.slug, article]));
 

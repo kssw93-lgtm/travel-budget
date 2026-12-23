@@ -60,6 +60,40 @@ function Blocks({ article, lang, go }: { article: Article; lang: Lang; go: Go })
         if (block.k === 'hotelCuration') return <HotelCuration key={index} lang={lang} go={go} />;
         if (block.k === 'h2') return <h2 key={index}>{block.text}</h2>;
         if (block.k === 'p') return <p key={index} dangerouslySetInnerHTML={{ __html: inlineHtml(block.text, lang) }} />;
+        if (block.k === 'image') {
+          return (
+            <figure key={index} className="article-photo">
+              <img src={block.src} alt={block.alt} loading="lazy" />
+              <figcaption>
+                {block.caption}{' '}
+                <a href={block.creditUrl} target="_blank" rel="noopener noreferrer">
+                  사진: {block.credit} / {block.license}
+                </a>
+              </figcaption>
+            </figure>
+          );
+        }
+        if (block.k === 'partner') {
+          return (
+            <section key={index} className="article-partner" aria-label={block.title}>
+              <h3>{block.title}</h3>
+              <p>{block.note}</p>
+              <ul>
+                {block.items.map((item) => (
+                  <li key={item.href + item.label}>
+                    <a href={item.href} target="_blank" rel="sponsored noopener noreferrer" className="partner-link-action">
+                      {item.label}
+                    </a>{' '}
+                    <small>{item.hint}</small>
+                  </li>
+                ))}
+              </ul>
+              <p className="muted partner-link-disclosure">
+                위 링크로 예약하면 이 사이트가 트립닷컴에서 수수료를 받을 수 있습니다. 예약 가격은 날짜·조건에 따라 달라지니 결제 전에 최종 금액을 확인하세요.
+              </p>
+            </section>
+          );
+        }
         if (block.k === 'ul' || block.k === 'ol') {
           const List = block.k;
           return (

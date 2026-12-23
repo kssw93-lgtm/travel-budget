@@ -13,7 +13,11 @@ export type ArticleBlock =
   | { k: 'ol'; items: string[] }
   | { k: 'table'; caption?: string; head: string[]; rows: string[][]; note?: string }
   /** Trip.com 제휴 숙소 큐레이션(src/data/hotel-curation.ts). 리뷰·가격은 링크에서 확인 */
-  | { k: 'hotelCuration' };
+  | { k: 'hotelCuration' }
+  /** 실제 사진. 라이선스 확인된 것만, 출처 필드 필수 */
+  | { k: 'image'; src: string; alt: string; caption: string; credit: string; creditUrl: string; license: string }
+  /** 트립닷컴 제휴 예약 묶음. href 는 공식 플랫폼 발급 URL 그대로 */
+  | { k: 'partner'; title: string; note: string; items: Array<{ label: string; href: string; hint: string }> };
 
 export interface ArticleSource {
   label: string;
@@ -64,6 +68,8 @@ export function articleCharCount(article: Article): number {
       if (b.k === 'p' || b.k === 'h2') return b.text;
       if (b.k === 'ul' || b.k === 'ol') return b.items.join(' ');
       if (b.k === 'table') return [...b.head, ...b.rows.flat(), b.note ?? ''].join(' ');
+      if (b.k === 'image') return b.caption;
+      if (b.k === 'partner') return [b.title, b.note, ...b.items.flatMap((i) => [i.label, i.hint])].join(' ');
       return '';
     })
     .join(' ');

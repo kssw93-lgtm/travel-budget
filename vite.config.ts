@@ -83,8 +83,10 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
           const prev = lastChecked.get(s.cityId);
           if (!prev || s.checkedAt > prev) lastChecked.set(s.cityId, s.checkedAt);
         }
+        const articleUpdated = new Map(ARTICLES.map((a) => [articlePath(a.slug), a.updated]));
         const lastmod = (p: { path: string }) =>
-          p.path.startsWith('/guide/') ? (lastChecked.get(p.path.slice('/guide/'.length)) ?? guideData.updated) : guideData.updated;
+          articleUpdated.get(p.path) ??
+          (p.path.startsWith('/guide/') ? (lastChecked.get(p.path.slice('/guide/'.length)) ?? guideData.updated) : guideData.updated);
         if (site) this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemapXml(site, sitemapPages, lastmod) });
         if (ads) this.emitFile({ type: 'asset', fileName: 'ads.txt', source: ads });
         if (site) this.emitFile({ type: 'asset', fileName: 'llms.txt', source: llmsTxt(site, cities.filter((c) => isIndexedCity(c.id)).map((c) => ({ path: guidePath(c.id), name: c.nameEn, country: c.countryEn })), guideData.updated, { asOf: STATIC_RATES.asOf, count: supportedCurrencyCount }, ARTICLES.map((article) => ({ path: articlePath(article.slug), title: article.title }))) });

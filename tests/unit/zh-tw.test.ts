@@ -73,7 +73,7 @@ describe('zh-TW 번체판', () => {
     expect(localizeUnit('zh-TW', '성인 1인 1회', 'food')).not.toMatch(/[가-힣]/);
     expect(localizeUnit('zh-TW', '1잔 (중)')).not.toMatch(/[가-힣]/);
     expect(sourceLabel('zh-TW', '공식 사이트', 'https://example.com/x')).toBe('example.com');
-    expect(tripPartnerLink('zh-TW', 'hotel', 'tokyo')).toBe(tripPartnerLink('en', 'hotel', 'tokyo'));
+    expect(tripPartnerLink('zh-TW', 'hotel', 'tokyo')).toContain('https://tw.trip.com/hotels/list?city=228');
     expect(ARTICLE_UI['zh-TW'].koreanOnlyNotice).toContain('韓文');
   });
 });

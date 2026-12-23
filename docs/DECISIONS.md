@@ -1,5 +1,8 @@
 # 주요 결정 기록
 
+## 2026-12-23: Trip.com 숙소 링크 언어별 발급본 교체(5도시)
+- 도쿄·방콕·파리·런던·코타키나발루 숙소 링크를 언어별로 발급받은 링크로 교체했다. en은 `www.trip.com`, ja는 `jp.trip.com`, zh-TW는 `tw.trip.com`이며 경로는 `/hotels/list?city=<도시번호>`, 추적값은 `Allianceid=11407425`, `SID=336341650`, `trip_sub3=D22535641`이다. 한국어 링크와 그 밖의 도시·상품 링크는 기존 발급본을 유지하고, zh-TW 전용 링크가 없는 곳은 기존처럼 영어 발급본을 쓴다.
+
 ## 2026-12-12: 환율 매일 자동 갱신·표본 분할·환전 가이드
 - **환율 자동 갱신**: `scripts/rates-update.mjs` + `.github/workflows/rates.yml`(매일 08:30 KST, `workflow_dispatch` 포함). ECB 일일 기준환율 29개를 원값으로 받고, ECB 미고시 12개 통화(AED·EGP·GEL·KZT·LAK·MAD·MNT·MOP·SAR·TWD·UZS·VND)는 ExchangeRate-API 1 USD당 시장 환율로 채운다. MOP는 ECB EUR/HKD와 AMCM 고정관계(HKD 1 = MOP 1.03)로 교차 계산하고, SAR·AED 고정 환율, USD/KRW 상식 범위, 도시 통화 누락, 전일 대비 10% 변동을 검증한다. 기준일이 이미 반영돼 있으면(주말·공휴일) 커밋하지 않는다. 검사(lint·typecheck·test·build)는 워크플로 안에서 돌린 뒤 커밋한다(GITHUB_TOKEN push는 다른 워크플로를 다시 트리거하지 않음).
 - 화면은 `data/rates/rates-current.json` 하나만 읽는다(`src/core/rates/static.ts`). 자동화 이전 표(2026-11-27 기준)가 15일 낡아 있었고 12-07 갱신이 누락돼 있었으므로, 2026-12-11 ECB 기준으로 즉시 갱신했다. 이때 **MAD(모로코 디르함)가 빠져 있어 마라케시 환산이 불가능했던 문제도 함께 해결**됐다(42개 통화).

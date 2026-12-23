@@ -9,18 +9,25 @@ describe('Trip.com 숙소 제휴 링크', () => {
   });
 
   it.each([
-    ['tokyo', 'tokyo-hotels-list-228'],
-    ['london', 'london-hotels-list-338'],
-    ['paris', 'paris-hotels-list-192'],
-    ['bangkok', 'bangkok-hotels-list-359'],
-  ])('%s 목적지 링크에 발급된 추적 정보가 유지된다', (cityId, slug) => {
-    for (const lang of ['ko', 'en', 'ja'] as const) {
+    ['tokyo', 'tokyo-hotels-list-228', '228'],
+    ['london', 'london-hotels-list-338', '338'],
+    ['paris', 'paris-hotels-list-192', '192'],
+    ['bangkok', 'bangkok-hotels-list-359', '359'],
+    ['kota-kinabalu', 'list', '1393'],
+  ])('%s 목적지 링크에 발급된 추적 정보가 유지된다', (cityId, slug, destinationId) => {
+    const ko = new URL(tripPartnerLink('ko', 'hotel', cityId));
+    expect(ko.pathname).toContain(slug);
+    expect(ko.searchParams.get('Allianceid')).toBe('11407425');
+    expect(ko.searchParams.get('SID')).toBe('336341650');
+    // en·ja·zh-TW는 2026-12-23 언어별로 발급받은 링크(도메인만 언어별)다.
+    for (const [lang, host] of [['en', 'www.trip.com'], ['ja', 'jp.trip.com'], ['zh-TW', 'tw.trip.com']] as const) {
       const url = new URL(tripPartnerLink(lang, 'hotel', cityId));
-      expect(url.pathname).toContain(slug);
+      expect(url.host).toBe(host);
+      expect(url.pathname).toBe('/hotels/list');
+      expect(url.searchParams.get('city')).toBe(destinationId);
       expect(url.searchParams.get('Allianceid')).toBe('11407425');
       expect(url.searchParams.get('SID')).toBe('336341650');
-      expect(url.searchParams.get('trip_sub1')).toContain(`howmuchthere_${cityId}_hotel`);
-      expect(url.searchParams.get('trip_sub3')).toBe('D21288913');
+      expect(url.searchParams.get('trip_sub3')).toBe('D22535641');
     }
   });
 
@@ -33,7 +40,6 @@ describe('Trip.com 숙소 제휴 링크', () => {
   });
 
   it.each([
-    ['kota-kinabalu', '1393', 'howmuchthere_kk_hotel'],
     ['florence', '687', 'howmuchthere_florence_hotel'],
     ['manchester', '722', 'howmuchthere_manchester_hotel'],
     ['edinburgh', '706', 'howmuchthere_edinburgh_hotel'],

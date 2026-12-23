@@ -7,8 +7,8 @@ export const ARTICLES_D: Article[] = [
     title: '도쿄 3박4일 여행코스·경비, 동네별로 나눠 보는 일정과 숙소 동네',
     description: '도쿄 3박4일 코스를 아사쿠사·우에노, 하라주쿠·시부야, 긴자·도요스 권역으로 나눠 날짜별로 정리했습니다. 숙소 동네 고르는 기준, 예약이 필요한 전망·전시, 공항 이동과 경비 계산 순서까지 한 번에 봅니다.',
     lead: '도쿄는 명소를 한 줄로 꿰는 도시가 아니라 권역별로 나눠야 동선이 짧아지는 도시입니다. 동쪽 전통 지구, 서쪽 번화가, 중앙·남쪽 전시와 전망으로 나누고 마지막 날은 숙소 근처에서 끝내는 일정이 3박4일에 가장 무리가 없습니다.',
-    updated: '2026-12-23',
-    readMinutes: 7,
+    updated: '2026-12-24',
+    readMinutes: 8,
     blocks: [
       { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg/960px-Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg', alt: '해 질 무렵 시부야 스크램블 교차로를 건너는 사람들', caption: '시부야 스크램블 교차로. 서쪽 일정은 하라주쿠에서 시부야로 내려오는 흐름이 자연스럽습니다.', credit: 'Benh LIEU SONG / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg', license: 'CC BY-SA 2.0' },
       { k: 'h2', text: '먼저 정할 것: 숙소 동네가 동선의 절반입니다' },
@@ -20,6 +20,7 @@ export const ARTICLES_D: Article[] = [
         ['신주쿠', '서쪽 일정, 하코네·후지 방향, 밤 시간 활용', '역이 커서 출구 기준으로 위치 확인 필수'],
         ['시부야', '쇼핑·카페·SHIBUYA SKY 늦은 예약', '공항·동쪽 관광지 이동은 불리할 수 있음'],
       ], note: '숙소 가격은 날짜·요일·행사에 따라 크게 달라집니다. 아래 트립닷컴 링크에서 날짜를 넣어 최종 금액을 확인하세요.' },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Asakusa_skyline.jpg/960px-Asakusa_skyline.jpg', alt: '아사쿠사 일대 스카이라인과 스카이트리', caption: '아사쿠사 일대. 동쪽 숙소를 잡으면 센소지 아침·밤 풍경을 도보권에서 봅니다.', credit: 'Nacaru / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Asakusa_skyline.jpg', license: 'CC BY-SA 4.0' },
       { k: 'partner', title: '항공·숙소부터 잡기 (트립닷컴)', note: '항공과 숙소를 따로 볼지 묶음으로 볼지 같은 날짜로 비교해 보세요. 도쿄 숙소는 동네를 먼저 정한 뒤 역 거리 순으로 좁히는 편이 실패가 적습니다.', items: [
         { label: '도쿄 항공+숙소 묶음 보기', href: 'https://kr.trip.com/packages?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_flight_hotel&trip_sub3=D21268459', hint: '총액 의도가 분명할 때 먼저 비교' },
         { label: '도쿄 숙소 보기', href: 'https://kr.trip.com/hotels/tokyo-hotels-list-228/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_tokyo_hotel&trip_sub3=D21288913', hint: '우에노·아사쿠사·신주쿠 등 동네로 좁혀 보기' },
@@ -32,7 +33,10 @@ export const ARTICLES_D: Article[] = [
         ['3일차', 'teamLab Planets(도요스) 또는 Borderless(아자부다이) 중 하나 → 긴자·도쿄역 쇼핑', '두 전시는 같은 날 넣지 않기, 입장 시간 예약 필수'],
         ['4일차', '숙소 근처 쇼핑·기념품·면세 절차 → 공항 이동', '멀리 이동하지 말고 공항 시간에 여유 크게 두기'],
       ], note: '동네별 상세 코스는 아사쿠사·우에노 칼럼부터 차례로 늘려 갑니다.' },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%E4%B8%8A%E9%87%8E%E6%81%A9%E8%B3%9C%E5%85%AC%E5%9C%92_-_panoramio_%287%29.jpg/960px-%E4%B8%8A%E9%87%8E%E6%81%A9%E8%B3%9C%E5%85%AC%E5%9C%92_-_panoramio_%287%29.jpg', alt: '우에노 공원 산책로와 나무 그늘', caption: '우에노 공원. 첫날 동쪽 일정에서 박물관과 시장 사이에 넣기 좋습니다.', credit: '運転太郎 / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E9%87%8E%E6%81%A9%E8%B3%9C%E5%85%AC%E5%9C%92_-_panoramio_(7).jpg', license: 'CC BY 3.0' },
       { k: 'p', text: '첫날 동쪽을 먼저 보는 이유는 도착 피로가 있어도 걷는 거리가 짧고, 센소지처럼 마감 시간이 있는 곳을 먼저 처리할 수 있기 때문입니다. [아사쿠사·우에노 반나절 코스](/articles/asakusa-ueno-half-day-course) 글에 맛집·쇼핑·사진 포인트까지 따로 정리했습니다. 현지에서 쓸 돈은 [도쿄 여행 경비 가이드](/guide/tokyo)와 계산기로 인원·박수·스타일을 넣어 계산하고, 항공·숙박은 예약 화면의 최종 금액을 더하는 순서가 정확합니다.' },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Meiji_Jingu_%2824727530638%29.jpg/960px-Meiji_Jingu_%2824727530638%29.jpg', alt: '메이지신궁 숲길과 신사 건물', caption: '메이지신궁. 하라주쿠 번화가와 붙어 있어 2일차 오전을 차분하게 시작하기 좋습니다.', credit: 'pohjolanpoluilla / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Meiji_Jingu_(24727530638).jpg', license: 'CC BY-SA 2.0' },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Harajuku_Station_in_2021.jpg/960px-Harajuku_Station_in_2021.jpg', alt: '하라주쿠역 건물과 앞 거리', caption: '하라주쿠역. 메이지신궁에서 다케시타 거리와 오모테산도로 이어지는 출발점입니다.', credit: 'Syced / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Harajuku_Station_in_2021.jpg', license: 'CC0' },
       { k: 'h2', text: '예약이 필요한 곳은 날짜가 고정됩니다' },
       { k: 'ul', items: [
         'SHIBUYA SKY: 공식 안내 기준 성인 웹 티켓은 입장 시간대에 따라 요금이 다르고, 판매는 2주 앞 날짜까지입니다. 일몰 30분 전 전후가 인기라 예약 오픈 날짜를 달력에 표시해 두세요.',
@@ -40,11 +44,15 @@ export const ARTICLES_D: Article[] = [
         '도쿄 스카이트리: 온라인 사전 구매가 창구보다 유리한 구조입니다. 날씨가 나쁘면 전망 가치가 떨어지니 일정 변경 가능 조건을 확인하세요.',
         '지브리 미술관: 현장 구매가 아니라 사전 예약이 전제입니다. 공식 티켓 페이지 안내만 따르세요.',
       ] },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing%2C_Aerial.jpg/960px-Shibuya_Crossing%2C_Aerial.jpg', alt: '위에서 내려다본 시부야 교차로와 건물들', caption: '시부야를 위에서 본 풍경. 전망 예약은 일몰 시간대부터 확인하세요.', credit: 'David Kernan / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Aerial.jpg', license: 'CC BY 4.0' },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Image-skytree-1.jpg/960px-Image-skytree-1.jpg', alt: '도쿄 스카이트리 타워 전경', caption: '도쿄 스카이트리. 날씨가 나쁘면 전망 가치가 떨어지니 예보를 보고 정하세요.', credit: 'Purna Lal Chakma / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Image-skytree-1.jpg', license: 'CC BY 4.0' },
       { k: 'partner', title: '입장권·투어·근교 이동 예약 (트립닷컴)', note: '전망·전시는 날짜가 고정되니 숙소와 항공을 정한 뒤 바로 예약 가능 날짜를 확인하세요. 가마쿠라·하코네 같은 근교를 넣을 때만 기차와 렌터카를 비교하면 됩니다. 도쿄 시내 이동은 전철이 렌터카보다 낫습니다.', items: [
         { label: '도쿄 투어·입장권 보기', href: 'https://kr.trip.com/things-to-do/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_tours&trip_sub3=D21260304', hint: '전망·전시·당일 투어 날짜 확인' },
         { label: '일본 기차표 보기', href: 'https://kr.trip.com/trains?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_trains_ko&trip_sub3=D21260381', hint: '가마쿠라·하코네·후지 방향 근교 이동용' },
         { label: '렌터카 보기', href: 'https://kr.trip.com/carhire/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_car_rental&trip_sub3=D21268459', hint: '도쿄 시내는 비추천, 근교 드라이브 때만 비교' },
       ] },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg/960px-Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg', alt: '해 질 무렵 불 켜진 긴자 거리 건물', caption: '긴자 거리. 3일차 쇼핑은 해 질 무렵 조명이 켜질 때 사진이 가장 좋습니다.', credit: 'Basile Morin / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg', license: 'CC BY-SA 4.0' },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Toyosu_Market_Tokyo_2.jpg/960px-Toyosu_Market_Tokyo_2.jpg', alt: '도요스 시장 건물 외관', caption: '도요스 일대. teamLab Planets를 넣는 날은 이 권역에서 오전을 보내는 흐름이 자연스럽습니다.', credit: 'Arne Müseler / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Toyosu_Market_Tokyo_2.jpg', license: 'CC BY-SA 3.0 DE' },
       { k: 'h2', text: '공항 이동: 도착 공항에 따라 답이 다릅니다' },
       { k: 'p', text: '나리타공항에서 우에노·닛포리 숙소라면 게이세이 스카이라이너가 가장 빠릅니다. 도쿄역·시부야·신주쿠 숙소라면 JR 나리타 익스프레스가 환승 부담을 줄입니다. 외국 여권 소지자용 왕복권은 무제한 패스가 아니라 14일 이내 왕복 1회 조건이니, 귀국 공항이 다르면 왕복권이 맞지 않을 수 있습니다. 하네다공항은 게이큐선과 도쿄 모노레일이 기본이고, 심야 도착이면 버스·택시 선택지가 달라지므로 도착 시간을 먼저 보세요. 짐이 많거나 아이·부모님과 함께라면 공항 픽업으로 숙소 앞까지 가는 쪽이 체력을 아낍니다.' },
       { k: 'partner', title: '공항 이동 예약 (트립닷컴)', note: '늦은 도착, 짐이 많은 가족 여행, 숙소 앞 하차가 필요할 때 비교해 보세요. 철도가 빠른 구간에서는 철도가 낫고, 픽업은 환승과 계단을 없애는 값입니다.', items: [
@@ -77,8 +85,8 @@ export const ARTICLES_D: Article[] = [
     title: '아사쿠사·우에노 반나절 코스, 센소지 맛집·쇼핑·사진 포인트',
     description: '아사쿠사 센소지와 나카미세, 우에노 공원과 아메요코를 반나절에 잇는 동선입니다. 텐동·스키야키·장어·라멘 맛집, 갓파바시와 아메요코 쇼핑팁, 사진 찍기 좋은 시간대와 숨은 전망 포인트까지 정리했습니다.',
     lead: '아사쿠사와 우에노는 도쿄에서 전통 지구와 시장, 공원과 박물관을 한 번에 볼 수 있는 동쪽 권역입니다. 이른 아침 센소지 사진, 오전 늦게 나카미세 쇼핑, 점심 맛집, 오후 우에노와 아메요코로 나누면 반나절 안에서도 밀도가 생깁니다.',
-    updated: '2026-12-23',
-    readMinutes: 6,
+    updated: '2026-12-24',
+    readMinutes: 7,
     blocks: [
       { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Kaminarimon_%28outer_gate%29%2C_Sensoji_Temple%2C_Akakusa%2C_Tokyo.jpg/960px-Kaminarimon_%28outer_gate%29%2C_Sensoji_Temple%2C_Akakusa%2C_Tokyo.jpg', alt: '아사쿠사 센소지 카미나리몬과 붉은 대형 등', caption: '센소지 카미나리몬. 사람 적은 정면 사진은 이른 아침이 유리합니다.', credit: 'Daderot / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Kaminarimon_(outer_gate),_Sensoji_Temple,_Akakusa,_Tokyo.jpg', license: 'Public domain' },
       { k: 'h2', text: '반나절 동선: 아침 사진, 오전 쇼핑, 오후 우에노' },
@@ -89,6 +97,7 @@ export const ARTICLES_D: Article[] = [
         '오후에는 긴자선으로 우에노로 이동해 우에노 공원과 아메요코를 봅니다. 갓파바시 도구 거리를 끼워 걸으면 쇼핑 동선이 되지만 반나절 일정에서는 체력을 많이 씁니다.',
         '저녁에는 아사쿠사 문화관광센터 8층 전망 테라스나 스미다강변에서 스카이트리 야경을 보고 마무리합니다.',
       ] },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/August_2007_Asakusa_temple_2.jpg/960px-August_2007_Asakusa_temple_2.jpg', alt: '센소지 본당과 경내 풍경', caption: '센소지 경내. 본당은 17:00에 닫으니 사진과 참배는 오전에 마치는 편이 좋습니다.', credit: 'Syced / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:August_2007_Asakusa_temple_2.jpg', license: 'CC0' },
       { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Asakusa_sensoji07s3200.jpg/960px-Asakusa_sensoji07s3200.jpg', alt: '센소지 나카미세 거리의 상점들과 붉은 등', caption: '나카미세 거리. 낮에는 쇼핑, 밤에는 셔터 그림이 볼거리입니다.', credit: '663highland / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Asakusa_sensoji07s3200.jpg', license: 'CC BY-SA 3.0' },
       { k: 'h2', text: '맛집 4곳: 장르가 겹치지 않게 고르기' },
       { k: 'table', caption: '아사쿠사·우에노 맛집 후보', head: ['가게', '장르와 위치', '줄·예약·결제 주의'], rows: [
@@ -97,6 +106,7 @@ export const ARTICLES_D: Article[] = [
         ['이즈에이 본점', '장어·우나주, 우에노. 공원 산책 뒤 식사 후보', '예약은 전화 안내, 주말 점심 조건 확인'],
         ['요로이야', '라멘, 아사쿠사. 가볍게 한 끼 해결하는 후보', '센소지 근처라 점심 피크 대기 고려'],
       ], note: '영업시간과 메뉴, 결제 수단은 바뀔 수 있습니다. 출발 전 각 가게 공식 페이지에서 확인하세요. 이름이 비슷한 가게가 있어 주소까지 같이 확인하는 편이 안전합니다.' },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Asakusa_Imahan_Kokusai-dori_main_branch.jpg/960px-Asakusa_Imahan_Kokusai-dori_main_branch.jpg', alt: '아사쿠사 이마한 국제도리 본점 외관', caption: '아사쿠사 이마한 국제도리 본점. 이름이 비슷한 가게가 있어 주소까지 확인하고 가세요.', credit: '毒島みるく / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Asakusa_Imahan_Kokusai-dori_main_branch.jpg', license: 'CC0' },
       { k: 'h2', text: '쇼핑팁: 나카미세, 갓파바시, 아메요코는 성격이 다릅니다' },
       { k: 'ul', items: [
         '나카미세: 기념품·전통 소품·간식 중심입니다. 붐빌 때는 평행한 오렌지 거리로 우회하면 공예품 가게와 레트로 카페를 덜 붐비게 볼 수 있습니다.',
@@ -105,6 +115,7 @@ export const ARTICLES_D: Article[] = [
         '면세를 노리면 한 가게에서 기준 금액을 맞추고 여권 원본과 영수증을 보관하세요. 출국 공항에서 체크인 전 세관 확인이 필요할 수 있어 공항 도착 시간을 넉넉히 잡아야 합니다.',
       ] },
       { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Ameyoko_June_2022.jpg/960px-Ameyoko_June_2022.jpg', alt: '우에노 아메요코 시장의 상점 거리', caption: '우에노 아메요코. 식품·의류·잡화가 섞여 있어 가격 비교가 중요합니다.', credit: 'Syced / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Ameyoko_June_2022.jpg', license: 'CC0' },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Chopsticks_for_sale_in_bulk_%2814163826889%29.jpg/960px-Chopsticks_for_sale_in_bulk_%2814163826889%29.jpg', alt: '갓파바시 도구 거리 가게에 진열된 젓가락', caption: '갓파바시 도구 거리. 그릇·칼·젓가락 같은 주방용품을 비교하며 사기 좋습니다.', credit: 'Steven-L-Johnson / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Chopsticks_for_sale_in_bulk_(14163826889).jpg', license: 'CC BY 2.0' },
       { k: 'h2', text: '사진 포인트와 숨은 명소' },
       { k: 'ul', items: [
         '카미나리몬과 센소지 본당·오층탑: 이른 아침이 사람 적고 빛이 부드럽습니다.',
@@ -114,6 +125,8 @@ export const ARTICLES_D: Article[] = [
         '야나카·네즈: 시간이 남으면 우에노에서 조금 떨어진 옛 동네 산책으로 이어집니다. 네즈 신사 도리이 길은 이른 시간이 사람 적습니다.',
       ] },
       { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Sumida_River_%2B_Tokyo_Skytree_%40_Asakusa_%2813824463095%29.jpg/960px-Sumida_River_%2B_Tokyo_Skytree_%40_Asakusa_%2813824463095%29.jpg', alt: '스미다강에서 본 도쿄 스카이트리와 아사쿠사', caption: '스미다강에서 본 스카이트리. 저녁 일정 마무리에 넣기 좋습니다.', credit: 'Guilhem Vellut / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Sumida_River_%2B_Tokyo_Skytree_@_Asakusa_(13824463095).jpg', license: 'CC BY 2.0' },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Toshogu_Shrine_%40_Ueno_Park_%2814038395872%29.jpg/960px-Toshogu_Shrine_%40_Ueno_Park_%2814038395872%29.jpg', alt: '우에노 동조궁의 금빛 장식 건물', caption: '우에노 동조궁. 공원 산책 중 짧게 들르기 좋은 숨은 포인트입니다.', credit: 'Guilhem Vellut / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Toshogu_Shrine_@_Ueno_Park_(14038395872).jpg', license: 'CC BY 2.0' },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Nezu_Shrine_2010.jpg/960px-Nezu_Shrine_2010.jpg', alt: '네즈 신사 경내와 붉은 건물', caption: '네즈 신사. 시간이 남으면 우에노에서 옛 동네 산책으로 이어 가기 좋습니다.', credit: 'Wiiii / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Nezu_Shrine_2010.jpg', license: 'CC BY-SA 3.0' },
       { k: 'h2', text: '이 동네에 숙소 잡을까, 예약은 뭘 할까' },
       { k: 'p', text: '아사쿠사 숙소는 하네다공항에서 도에이 아사쿠사선 흐름을 이용하기 좋고 센소지 아침·밤 풍경을 보기 쉽습니다. 우에노 숙소는 나리타공항 스카이라이너와 JR·지하철 선택지가 많아 첫날과 마지막 날 동선이 편합니다. 반대로 신주쿠·시부야 중심 일정이면 매일 서쪽으로 이동해야 하니, [도쿄 3박4일 코스](/articles/tokyo-3nights-4days-course)에서 전체 권역 배치를 먼저 보고 정하세요. 현지 경비는 [도쿄 여행 경비 가이드](/guide/tokyo)와 계산기로 확인합니다.' },
       { k: 'partner', title: '아사쿠사·우에노 예약 (트립닷컴)', note: '이 동네에 숙소를 잡거나 스카이트리·투어를 넣을 때만 예약하면 됩니다. 센소지와 우에노 공원 자체는 예약 없이 볼 수 있습니다.', items: [

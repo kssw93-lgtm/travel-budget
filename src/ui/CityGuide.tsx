@@ -119,7 +119,7 @@ export function GuideIndex({ go }: { go: Go }) {
       }
     }
     for (const a of articles) {
-      const body = a.blocks.map((b) => (b.k === 'p' || b.k === 'h2' ? b.text : b.k === 'table' ? [...b.head, ...b.rows.flat()].join(' ') : b.items.join(' '))).join(' ');
+      const body = a.blocks.map((b) => (b.k === 'p' || b.k === 'h2' ? b.text : b.k === 'table' ? [...b.head, ...b.rows.flat()].join(' ') : b.k === 'hotelCuration' ? '숙소 큐레이션 트립닷컴 리뷰 예산 적합도' : b.items.join(' '))).join(' ');
       entries.push({
         kind: 'article',
         title: a.title,

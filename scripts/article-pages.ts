@@ -10,16 +10,31 @@ import { ja } from '../src/i18n/ja';
 import { ko } from '../src/i18n/ko';
 import { cityById } from '../src/data/catalog';
 import { guidePath } from '../src/core/guide';
+import { BUDGET_FIT_RUBRIC, HOTEL_CURATION, HOTEL_CURATION_CHECKED } from '../src/data/hotel-curation';
+import { tripPartnerLink } from '../src/data/partner-links';
 import { escapeHtml as e, type PageMeta } from './site-files';
 
 const BRAND = { ko: ko.meta.brand, en: en.meta.brand, ja: ja.meta.brand } as const;
 export const ARTICLE_LANG = 'ko' as const;
 
+
+/** 숙소 큐레이션 정적 HTML. 화면(src/ui/Articles.tsx)과 같은 데이터·링크·고지 */
+function hotelCurationHtml(): string {
+  const rubric = BUDGET_FIT_RUBRIC.map((r) => `<tr><th scope="row">${e(r.item)}</th><td>${r.points}점</td><td>${e(r.how)}</td></tr>`).join('');
+  const cities = HOTEL_CURATION.map((city) => {
+    const tiers = city.tiers.map((tier) => `<li><strong>${e(tier.tier)} · ${e(tier.area)}</strong> — ${e(tier.why)}. 주의: ${e(tier.watch)}.</li>`).join('');
+    return `<div class="hotel-curation-city"><h3>${e(city.cityKo)} 숙소, 예산 등급별로 어디부터 볼까</h3><ul>${tiers}</ul><p><a href="${e(tripPartnerLink('ko', 'hotel', city.cityId))}" target="_blank" rel="sponsored noopener noreferrer" class="partner-link-action">Trip.com에서 ${e(city.cityKo)} 숙소 리뷰·총액 확인</a> <a href="${guidePath(city.cityId)}?lang=ko">${e(city.cityKo)} 여행 경비 가이드</a></p></div>`;
+  }).join('');
+  return `<section class="hotel-curation" aria-label="도시별 숙소 큐레이션"><p class="hint">${HOTEL_CURATION_CHECKED} 확인 · 숙소 평점·리뷰·실시간 총액은 각 링크의 Trip.com 화면이 기준입니다. 아래 동네·등급은 이 사이트가 예산 기준으로 고른 출발점이며 숙박 후기가 아닙니다.</p><div class="table-wrap" tabindex="0"><table><caption>예산 적합도 100점 산식</caption><thead><tr><th scope="col">항목</th><th scope="col">배점</th><th scope="col">보는 법</th></tr></thead><tbody>${rubric}</tbody></table></div>${cities}<p class="muted partner-link-disclosure">광고·제휴 링크입니다. 예약이 완료되면 이 사이트가 수수료를 받을 수 있습니다. 수수료는 숙소 순위·예산 적합도 산식에 영향을 주지 않습니다.</p></section>`;
+}
+
 /** 글 블록 → 정적 HTML. 화면과 같은 표·목록 구조를 쓴다 */
 export function blocksHtml(article: Article): string {
   const out: string[] = [];
   for (const block of article.blocks) {
-    if (block.k === 'h2') {
+    if (block.k === 'hotelCuration') {
+      out.push(hotelCurationHtml());
+    } else if (block.k === 'h2') {
       out.push(`        <h2>${e(block.text)}</h2>`);
     } else if (block.k === 'p') {
       out.push(`        <p>${inlineHtml(block.text, ARTICLE_LANG)}</p>`);

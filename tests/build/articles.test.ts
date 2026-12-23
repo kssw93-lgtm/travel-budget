@@ -137,3 +137,16 @@ describe('여행 경비 칼럼', () => {
   });
 });
 
+
+describe('숙소 큐레이션 칼럼 연동', () => {
+  it('숙소 총액 칼럼에 큐레이션·제휴 고지·sponsored 링크가 있다', () => {
+    const article = articleBySlug('hotel-total-price')!;
+    expect(article.blocks.some((b) => b.k === 'hotelCuration')).toBe(true);
+    const html = articlePageMeta(article).fallbackHtml;
+    expect(html).toContain('예산 적합도 100점 산식');
+    expect(html).toContain('광고·제휴 링크입니다');
+    expect(html).toContain('rel="sponsored noopener noreferrer"');
+    expect(html).toContain('kr.trip.com/hotels/tokyo-hotels-list-228');
+    expect(html).not.toContain('AggregateRating');
+  });
+});

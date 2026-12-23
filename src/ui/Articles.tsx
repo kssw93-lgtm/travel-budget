@@ -5,6 +5,9 @@ import { guidePath } from '../core/guide';
 import { localizedPagePath } from '../core/site-url';
 import { fmt, useI18n } from '../i18n';
 import { InternalLink, type Go } from './App';
+import { BUDGET_FIT_RUBRIC, HOTEL_CURATION, HOTEL_CURATION_CHECKED } from '../data/hotel-curation';
+import { tripPartnerLink } from '../data/partner-links';
+import { ExternalLink } from './ExternalLink';
 
 /** 목록에서 쓰는 날짜·읽기 시간 안내 */
 function MetaLine({ article, lang }: { article: Article; lang: Lang }) {
@@ -16,11 +19,45 @@ function MetaLine({ article, lang }: { article: Article; lang: Lang }) {
   );
 }
 
+
+/** 숙소 큐레이션: 동네·예산등급·산식은 우리가, 리뷰·총액은 Trip.com 링크에서 확인 */
+function HotelCuration({ lang, go }: { lang: Lang; go: Go }) {
+  const { t } = useI18n();
+  return (
+    <section className="hotel-curation" data-testid="hotel-curation" aria-label="도시별 숙소 큐레이션">
+      <p className="hint">{HOTEL_CURATION_CHECKED} 확인 · 숙소 평점·리뷰·실시간 총액은 각 링크의 Trip.com 화면이 기준입니다. 아래 동네·등급은 이 사이트가 예산 기준으로 고른 출발점이며 숙박 후기가 아닙니다.</p>
+      <div className="table-wrap" tabIndex={0}><table>
+        <caption>예산 적합도 100점 산식</caption>
+        <thead><tr><th scope="col">항목</th><th scope="col">배점</th><th scope="col">보는 법</th></tr></thead>
+        <tbody>{BUDGET_FIT_RUBRIC.map((r) => (<tr key={r.item}><th scope="row">{r.item}</th><td>{r.points}점</td><td>{r.how}</td></tr>))}</tbody>
+      </table></div>
+      {HOTEL_CURATION.map((city) => (
+        <div key={city.cityId} className="hotel-curation-city">
+          <h3>{city.cityKo} 숙소, 예산 등급별로 어디부터 볼까</h3>
+          <ul>
+            {city.tiers.map((tier) => (
+              <li key={tier.tier}><strong>{tier.tier} · {tier.area}</strong> — {tier.why}. 주의: {tier.watch}.</li>
+            ))}
+          </ul>
+          <p>
+            <ExternalLink href={tripPartnerLink(lang, 'hotel', city.cityId)} className="partner-link-action" rel="sponsored">
+              Trip.com에서 {city.cityKo} 숙소 리뷰·총액 확인
+            </ExternalLink>{' '}
+            <InternalLink to={`${guidePath(city.cityId)}?lang=${lang}`} go={go}>{city.cityKo} 여행 경비 가이드</InternalLink>
+          </p>
+        </div>
+      ))}
+      <p className="muted partner-link-disclosure">광고·제휴 링크입니다. {t.partners.disclosure} 수수료는 숙소 순위·예산 적합도 산식에 영향을 주지 않습니다.</p>
+    </section>
+  );
+}
+
 /** 글 블록 렌더러. 정적 HTML(scripts/article-pages.ts)과 같은 구조를 만든다 */
-function Blocks({ article, lang }: { article: Article; lang: Lang }) {
+function Blocks({ article, lang, go }: { article: Article; lang: Lang; go: Go }) {
   return (
     <>
       {article.blocks.map((block, index) => {
+        if (block.k === 'hotelCuration') return <HotelCuration key={index} lang={lang} go={go} />;
         if (block.k === 'h2') return <h2 key={index}>{block.text}</h2>;
         if (block.k === 'p') return <p key={index} dangerouslySetInnerHTML={{ __html: inlineHtml(block.text, lang) }} />;
         if (block.k === 'ul' || block.k === 'ol') {
@@ -138,7 +175,7 @@ export function ArticlePage({ go, article }: { go: Go; article: Article }) {
       <h1 tabIndex={-1}>{article.title}</h1>
       <p className="lead">{article.lead}</p>
       <MetaLine article={article} lang={lang} />
-      <Blocks article={article} lang={lang} />
+      <Blocks article={article} lang={lang} go={go} />
       <h2>{ui.faqTitle}</h2>
       <dl>
         {article.faq.map(([question, answer]) => (

@@ -11,7 +11,9 @@ export type ArticleBlock =
   | { k: 'h2'; text: string }
   | { k: 'ul'; items: string[] }
   | { k: 'ol'; items: string[] }
-  | { k: 'table'; caption?: string; head: string[]; rows: string[][]; note?: string };
+  | { k: 'table'; caption?: string; head: string[]; rows: string[][]; note?: string }
+  /** Trip.com 제휴 숙소 큐레이션(src/data/hotel-curation.ts). 리뷰·가격은 링크에서 확인 */
+  | { k: 'hotelCuration' };
 
 export interface ArticleSource {
   label: string;
@@ -61,7 +63,8 @@ export function articleCharCount(article: Article): number {
     .map((b) => {
       if (b.k === 'p' || b.k === 'h2') return b.text;
       if (b.k === 'ul' || b.k === 'ol') return b.items.join(' ');
-      return [...b.head, ...b.rows.flat(), b.note ?? ''].join(' ');
+      if (b.k === 'table') return [...b.head, ...b.rows.flat(), b.note ?? ''].join(' ');
+      return '';
     })
     .join(' ');
   const faq = article.faq.flat().join(' ');

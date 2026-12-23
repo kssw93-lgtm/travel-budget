@@ -313,3 +313,7 @@ details:not([open]) > summary .toggle-hint .when-open, details[open] > summary .
   margin-block: 1rem;
 }
 .site-search-results p { margin: 4px 0 0; }
+
+.hotel-curation { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 6px; }
+.hotel-curation-city { border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 12px 0; }
+.hotel-curation-city h3 { margin: 4px 0 8px; }

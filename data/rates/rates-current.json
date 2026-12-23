@@ -1,114 +1,114 @@
 {
-  "asOf": "2026-12-22",
-  "researchedAt": "2026-12-22",
-  "note": "2026-12-22 ECB 기준환율 29개를 원값 그대로 보존하고, ECB 표에 없는 12개 통화는 ExchangeRate-API 무료 엔드포인트의 1 USD 당 시장 환율로 채웠다. 사이트 표시값은 1 USD 기준이며 EUR 는 EUR/USD 의 역수다. 자동 갱신 스크립트(scripts/rates-update.mjs)가 만든 파일이며, 환율은 예산 참고값이라 실제 환전 매매율·수수료와 다를 수 있다.",
+  "asOf": "2026-12-23",
+  "researchedAt": "2026-12-23",
+  "note": "2026-12-23 ECB 기준환율 29개를 원값 그대로 보존하고, ECB 표에 없는 12개 통화는 ExchangeRate-API 무료 엔드포인트의 1 USD 당 시장 환율로 채웠다. 사이트 표시값은 1 USD 기준이며 EUR 는 EUR/USD 의 역수다. 자동 갱신 스크립트(scripts/rates-update.mjs)가 만든 파일이며, 환율은 예산 참고값이라 실제 환전 매매율·수수료와 다를 수 있다.",
   "ecb": {
     "name": "European Central Bank euro foreign exchange reference rates",
     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "perEUR": {
-      "USD": 1.069,
-      "JPY": 172.84,
-      "CZK": 24.435,
-      "DKK": 7.4757,
-      "GBP": 0.83609,
-      "HUF": 366.55,
-      "PLN": 4.4338,
-      "RON": 5.349,
-      "SEK": 11.2555,
-      "CHF": 0.9247,
-      "ISK": 136,
-      "NOK": 10.609,
-      "TRY": 55.0132,
-      "AUD": 1.6458,
-      "BRL": 6.0686,
-      "CAD": 1.5345,
-      "CNY": 7.1692,
-      "HKD": 8.3749,
-      "IDR": 19702.15,
-      "ILS": 3.582,
-      "INR": 99.1975,
-      "KRW": 1431.26,
-      "MXN": 21.4137,
-      "MYR": 4.4636,
+      "USD": 1.0678,
+      "JPY": 172.73,
+      "CZK": 24.47,
+      "DKK": 7.4756,
+      "GBP": 0.8367,
+      "HUF": 366.83,
+      "PLN": 4.4325,
+      "RON": 5.3489,
+      "SEK": 11.2235,
+      "CHF": 0.9249,
+      "ISK": 135.8,
+      "NOK": 10.625,
+      "TRY": 54.9524,
+      "AUD": 1.6437,
+      "BRL": 6.0352,
+      "CAD": 1.5356,
+      "CNY": 7.1575,
+      "HKD": 8.3685,
+      "IDR": 19674.91,
+      "ILS": 3.5329,
+      "INR": 99.145,
+      "KRW": 1429.46,
+      "MXN": 21.4044,
+      "MYR": 4.4527,
       "NZD": 1.987,
-      "PHP": 68.657,
-      "SGD": 1.3909,
-      "THB": 36.448,
-      "ZAR": 19.0987
+      "PHP": 68.591,
+      "SGD": 1.3894,
+      "THB": 36.348,
+      "ZAR": 18.9923
     }
   },
   "perUSD": {
     "AED": {
       "rate": 3.6725,
       "url": "https://www.exchangerate-api.com/docs/free",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "name": "아랍에미리트 디르함 — ECB 미고시 통화, UAE 중앙은행 고정 환율(3.6725 AED/USD) (ExchangeRate-API 시장 환율)"
     },
     "EGP": {
-      "rate": 53.931851,
+      "rate": 53.82674,
       "url": "https://www.exchangerate-api.com/docs/free",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "name": "이집트 파운드 — ECB 미고시 통화, 이집트 중앙은행 시장 환율 (ExchangeRate-API 시장 환율)"
     },
     "GEL": {
-      "rate": 2.584132,
+      "rate": 2.583798,
       "url": "https://www.exchangerate-api.com/docs/free",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "name": "조지아 라리 — ECB 미고시 통화, 조지아 국립은행 공식 환율 (ExchangeRate-API 시장 환율)"
     },
     "KZT": {
-      "rate": 464.382642,
+      "rate": 463.537126,
       "url": "https://www.exchangerate-api.com/docs/free",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "name": "카자흐스탄 텡게 — ECB 미고시 통화, 카자흐스탄 국립은행 공식 시장 환율 (ExchangeRate-API 시장 환율)"
     },
     "LAK": {
-      "rate": 22435.802417,
+      "rate": 22457.187465,
       "url": "https://www.exchangerate-api.com/docs/free",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "name": "라오스 킵 — ECB 미고시 통화, 라오스 중앙은행 기준환율 (ExchangeRate-API 시장 환율)"
     },
     "MAD": {
-      "rate": 10.339771,
+      "rate": 10.32124,
       "url": "https://www.exchangerate-api.com/docs/free",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "name": "모로코 디르함 — ECB 미고시 통화, 모로코 중앙은행(Bank Al-Maghrib) 기준 시장 환율 (ExchangeRate-API 시장 환율)"
     },
     "MNT": {
-      "rate": 3603.736493,
+      "rate": 3614.335358,
       "url": "https://www.exchangerate-api.com/docs/free",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "name": "몽골 투그릭 — ECB 미고시 통화, 몽골 중앙은행 공식 환율 (ExchangeRate-API 시장 환율)"
     },
     "MOP": {
-      "rate": 8.06936109,
+      "rate": 8.07225604,
       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html; https://cdn.amcm.gov.mo/uploads/media/research_and_stats/annual_reports/2024/annual_report_2024_en_web.pdf",
-      "date": "2026-12-22",
-      "name": "마카오 파타카 — ECB EUR/HKD 와 AMCM 고정 관계(HKD 1 = MOP 1.03)로 교차 계산 (ECB EUR/HKD 7.8343, EUR/USD 1.069)"
+      "date": "2026-12-23",
+      "name": "마카오 파타카 — ECB EUR/HKD 와 AMCM 고정 관계(HKD 1 = MOP 1.03)로 교차 계산 (ECB EUR/HKD 7.8371, EUR/USD 1.0678)"
     },
     "SAR": {
       "rate": 3.75,
       "url": "https://www.exchangerate-api.com/docs/free",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "name": "사우디 리얄 — ECB 미고시 통화, SAMA 고정 환율(3.7500 SAR/USD) (ExchangeRate-API 시장 환율)"
     },
     "TWD": {
-      "rate": 33.043897,
+      "rate": 33.103167,
       "url": "https://www.exchangerate-api.com/docs/free",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "name": "대만 달러 — ECB 미고시 통화, 대만 중앙은행 은행간 환율 (ExchangeRate-API 시장 환율)"
     },
     "UZS": {
-      "rate": 12027.707703,
+      "rate": 12010.640488,
       "url": "https://www.exchangerate-api.com/docs/free",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "name": "우즈베키스탄 숨 — ECB 미고시 통화, 우즈베키스탄 중앙은행 공식 환율 (ExchangeRate-API 시장 환율)"
     },
     "VND": {
-      "rate": 26082.433176,
+      "rate": 26071.876599,
       "url": "https://www.exchangerate-api.com/docs/free",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "name": "베트남 동 — ECB 미고시 통화, 베트남 중앙은행(NHNN) 평균 은행간 환율 (ExchangeRate-API 시장 환율)"
     }
   }

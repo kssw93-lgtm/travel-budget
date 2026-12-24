@@ -137,7 +137,7 @@ const seo = (siteUrl: string | undefined, publisherId: string | undefined, conta
           ];
           for (const p of info) {
             const ld = p.file === 'index.html' ? appLd : pageLd(p.title, p.description, p.file === 'about.html' ? 'AboutPage' : 'WebPage');
-            const localizedHtml = pageHtml(baseIndexHtml, { title: p.title, description: p.description, path: p.path, lang, ld, fallbackHtml: p.html }, site);
+            const localizedHtml = pageHtml(baseIndexHtml, { title: p.title, description: p.description, path: p.path, lang, ld, fallbackHtml: p.html, ...(lang === 'zh-TW' ? { robots: 'noindex, follow' } : {}) }, site);
             this.emitFile({ type: 'asset', fileName: `_l/${lang}/${p.file}`, source: addPageAdsScript(localizedHtml, p.path) });
           }
           this.emitFile({ type: 'asset', fileName: `_l/${lang}/guides.html`, source: pageHtml(baseIndexHtml, guideIndexMeta(data, lang), site) });

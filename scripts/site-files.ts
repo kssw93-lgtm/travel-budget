@@ -23,7 +23,9 @@ export const SITE_PAGES: SitePage[] = [
   { file: 'terms.html', path: '/terms' },
 ];
 
-const LANGS = ['ko', 'en', 'ja', 'zh-TW'] as const;
+type LangCode = 'ko' | 'en' | 'ja' | 'zh-TW';
+/** 색인 대상 언어. zh-TW는 본문 en fallback 시험판이라 완성 전까지 sitemap·hreflang에서 뺀다(2026-12-24) */
+const INDEXED_LANGS = ['ko', 'en', 'ja'] as const;
 const OG_SITE_NAME = { ko: '여행 경비 계산기', en: 'Travel Budget Calculator', ja: '旅行費用計算機', 'zh-TW': '旅遊預算計算機' } as const;
 const OG_CARD = {
   ko: { file: 'og-image.png?v=20261110', alt: '여행 경비 계산기 — 식비·교통·관광지 입장료' },
@@ -87,7 +89,7 @@ export function llmsTxt(
   return [
     '# Travel Budget Calculator (howmuchthere.com)',
     '',
-    `> Free calculator and city guides for on-the-ground travel costs — meals, local transport and attraction tickets — in ${guides.length} cities. Every price comes from an official source (transit operators, attractions, restaurant menus) with its source and check date. Results are min–max ranges; flights and accommodation are added only if the user enters them. Pages are available in Korean, English, Japanese and Traditional Chinese (?lang=ko|en|ja|zh-TW; city-guide body text beyond core-city names/intros falls back to English in zh-TW, and columns are Korean only). Price data as of ${date}; exchange rates as of ${rates.asOf} (${rates.count} currencies, refreshed daily from ECB reference rates and official sources). Currency conversion is a planning reference, not a bank or exchange-counter quote.`,
+    `> Free calculator and city guides for on-the-ground travel costs — meals, local transport and attraction tickets — in ${guides.length} cities. Every price comes from an official source (transit operators, attractions, restaurant menus) with its source and check date. Results are min–max ranges; flights and accommodation are added only if the user enters them. Pages are available in Korean, English, Japanese and Traditional Chinese (?lang=ko|en|ja|zh-TW; zh-TW is an unfinished trial kept out of the sitemap, and columns are Korean only). Price data as of ${date}; exchange rates as of ${rates.asOf} (${rates.count} currencies, refreshed daily from ECB reference rates and official sources). Currency conversion is a planning reference, not a bank or exchange-counter quote.`,
     '',
     '## Key pages',
     `- [Travel budget calculator](${u('/')})`,
@@ -111,7 +113,7 @@ export function sitemapXml(site: string, pages: SitePage[] = SITE_PAGES, lastmod
   const urls = pages.flatMap((p) => {
     const date = lastmod?.(p);
     const stamp = date ? `<lastmod>${date}</lastmod>` : '';
-    const langs = p.langs?.length ? p.langs : LANGS;
+    const langs = (p.langs?.length ? p.langs : INDEXED_LANGS).filter((l) => l !== 'zh-TW');
     return langs.map(
       (lang) =>
         `  <url><loc>${localizedPageUrl(site, p.path, lang)}</loc>${stamp}` +
@@ -152,14 +154,14 @@ export function rssXml(site: string, items: RssItem[], updated: string): string 
 export function headTags(
   site: string,
   page: SitePage,
-  lang: (typeof LANGS)[number] = 'ko',
+  lang: LangCode = 'ko',
   /** 한국어로만 있는 페이지는 대체 언어를 ko 하나만 알린다 */
   options: { alternates?: readonly SiteLanguage[] } = {},
 ): string[] {
-  const url = (l: (typeof LANGS)[number]) => localizedPageUrl(site, page.path, l);
+  const url = (l: LangCode) => localizedPageUrl(site, page.path, l);
   const card = OG_CARD[lang];
   const image = `${site}/${card.file}`;
-  const alternates = options.alternates?.length ? options.alternates : LANGS;
+  const alternates = (options.alternates?.length ? options.alternates : INDEXED_LANGS).filter((l) => l !== 'zh-TW');
   return [
     `<link rel="canonical" data-base="${site}" href="${url(lang)}" />`,
     ...alternates.map((l) => `<link rel="alternate" hreflang="${l}" href="${url(l)}" />`),
@@ -267,7 +269,7 @@ export interface PageMeta {
   /** `<div class="fallback">` 안에 넣을 정적 본문(이미 이스케이프된 HTML) */
   fallbackHtml: string;
   /** 본문 언어(기본 ko). 그 밖의 언어 정적 HTML 은 Worker 가 ?lang= 에 맞춰 보낸다 */
-  lang?: (typeof LANGS)[number];
+  lang?: LangCode;
   /** `noindex, follow` 처럼 검색 로봇 지시를 넣을 때 */
   robots?: string;
   /** hreflang 대체 언어(기본 ko·en·ja·zh-TW). 한국어로만 있는 글은 ['ko'] */

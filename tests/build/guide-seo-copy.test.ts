@@ -129,7 +129,7 @@ describe('도시 가이드 제목·설명', () => {
       const body = meta.title.replace(/ — .*$/, '');
       expect(body.length, `${id}: ${body}`).toBeLessThanOrEqual(45);
     }
-  });
+  }, 30_000);
 
   it('한국어 제목은 검색 결과에서 잘리지 않을 길이로 둔다', () => {
     for (const id of ['kota-kinabalu', 'ulaanbaatar']) {

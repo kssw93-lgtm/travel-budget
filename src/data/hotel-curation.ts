@@ -21,6 +21,10 @@ export const BUDGET_FIT_RUBRIC = [
   { item: '취소·결제', points: 15, how: '무료 취소 마감, 현지 결제·보증금 조건이 일정과 맞는가' },
 ] as const;
 
+/** AdSense 승인 전까지 칼럼당 제휴 링크를 2개로 줄여 앞 2개 도시만 노출한다(2026-12-24).
+ * 승인 후 이 값을 HOTEL_CURATION.length로 되돌리면 5개 도시 전부 복원된다. 데이터는 지우지 않았다. */
+export const HOTEL_CURATION_VISIBLE = 2;
+
 export const HOTEL_CURATION: HotelCurationCity[] = [
   {
     cityId: 'tokyo', cityKo: '도쿄',

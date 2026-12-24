@@ -460,22 +460,17 @@ test.describe('관광지 입장료 선택·현지 물가', () => {
     await expect(page.getByTestId('total')).toBeVisible();
   });
 
-  test('가이드 목록은 나라별로 묶이고 도시·나라 이름으로 검색된다', async ({ page }) => {
+  test('가이드 목록은 핵심 도시만 보여 주고 검색된다', async ({ page }) => {
     await mockRates(page);
     await page.goto('/guides?lang=ko');
     const list = page.getByTestId('guides');
     await expect(list.getByTestId('featured-guides').locator('[data-city="osaka"]')).toBeVisible();
-    await list.locator('details.optional > summary').click();
-    await expect(list.locator('[data-country="Japan"] [data-city="osaka"]')).toBeVisible();
-    const groups = list.locator('section.guide-group');
-    for (const group of await groups.all()) {
-      await expect(group.locator('h2')).toBeVisible();
-      expect(await group.locator('li[data-city]').count()).toBeGreaterThan(0);
-    }
-    await page.getByLabel('도시·나라 검색').fill('이탈리아');
-    await expect(list.locator('[data-city="rome"]')).toBeVisible();
-    await expect(list.locator('[data-city="osaka"]')).toHaveCount(0);
-    await page.getByLabel('도시·나라 검색').fill('없는도시zz');
+    // 비핵심 도시는 목록·검색 링크에 없다(계산기에서만 접근, 2026-12-24 AdSense 수정)
+    await expect(list.locator('details.optional')).toHaveCount(0);
+    await expect(list.locator('li[data-city]')).toHaveCount(30);
+    await page.getByLabel('사이트 안 검색 (도시·볼거리·팁·칼럼)').fill('이탈리아');
+    await expect(page.getByTestId('site-search-results')).toContainText('로마');
+    await page.getByLabel('사이트 안 검색 (도시·볼거리·팁·칼럼)').fill('없는도시zz');
     await expect(list.getByRole('status')).toBeVisible();
   });
 });
@@ -547,13 +542,13 @@ test.describe('도시 가이드', () => {
   test('가이드 목록에서 도시 가이드로, 가이드에서 계산기로 이어진다', async ({ page }) => {
     await mockRates(page);
     await page.goto('/guides?lang=ko');
-    // 핵심 도시 30곳을 먼저 보여 주고 전체 목록은 접기 안에 둔다(핵심 도시는 두 곳에 나옴)
+    // 핵심 도시 30곳만 보여 준다(비핵심 링크 제거, 2026-12-24)
     await expect(page.getByTestId('featured-guides').locator('li[data-city]')).toHaveCount(30);
-    await expect(page.getByTestId('guides').locator('li[data-city]')).toHaveCount(Object.keys(status).length + 30);
+    await expect(page.getByTestId('guides').locator('li[data-city]')).toHaveCount(30);
     await page.getByTestId('featured-guides').getByRole('link', { name: '파리 여행 경비 가이드' }).click();
     await expect(page).toHaveURL(/\/guide\/paris\?lang=ko$/);
     await expect(page.locator('main h1')).toHaveText('파리 여행 경비 가이드');
-    await expect(page).toHaveTitle(/^파리 여행 경비·물가 \| 식비·교통비·관광지 입장료 — 여행 경비 계산기$/);
+    await expect(page).toHaveTitle(/^파리 여행 경비·물가 \| 4박 5일 약 .+ — 여행 경비 계산기$/);
     await expect(page.getByTestId('guide-attractions')).toContainText('에펠탑');
     // 위·아래 두 곳에 같은 버튼: 누르면 도시와 추천 박 수를 채운 계산기로 간다(날짜는 사용자가 입력)
     await expect(page.getByRole('link', { name: '파리 4박 5일 여행 경비 계산해 보기' })).toHaveCount(2);
@@ -565,7 +560,7 @@ test.describe('도시 가이드', () => {
 
   test('정적 HTML 에 도시별 제목·본문이 있고, 없는 도시는 계산기로 간다', async ({ page, request }) => {
     const html = await (await request.get('/guide/osaka.html')).text();
-    expect(html).toContain('<title>오사카 여행 경비·물가 | 식비·교통비·관광지 입장료 — 여행 경비 계산기</title>');
+    expect(html).toMatch(/<title>오사카 여행 경비·물가 \| 3박 4일 약 [^<]+ — 여행 경비 계산기<\/title>/);
     expect(html).toContain('<h1>오사카 여행 경비 가이드</h1>');
     expect(html).toContain('오사카 3박 4일 여행 경비 계산해 보기');
     expect(html).toContain('오사카 숙소, 어디에 잡을까');
@@ -625,7 +620,7 @@ test.describe('도시 가이드', () => {
     await page.goto('/guide/tokyo?lang=zh-TW');
     await expect(page.locator('html')).toHaveAttribute('lang', 'zh-TW');
     await expect(page.locator('main h1')).toContainText('東京');
-    await expect(page.getByTestId('guide-intro')).toContainText('東京');
+    await expect(page.getByTestId('guide-intro')).toContainText('淺草');
     await page.goto('/guides?lang=zh-TW');
     await page.locator('#guide-search').fill('台北');
     await expect(page.getByTestId('site-search-results')).toContainText('台北');

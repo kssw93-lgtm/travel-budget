@@ -22,9 +22,7 @@ export const ARTICLES_D: Article[] = [
       ], note: '숙소 가격은 날짜·요일·행사에 따라 크게 달라집니다. 아래 트립닷컴 링크에서 날짜를 넣어 최종 금액을 확인하세요.' },
       { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Asakusa_skyline.jpg/960px-Asakusa_skyline.jpg', alt: '아사쿠사 일대 스카이라인과 스카이트리', caption: '아사쿠사 일대. 동쪽 숙소를 잡으면 센소지 아침·밤 풍경을 도보권에서 봅니다.', credit: 'Nacaru / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Asakusa_skyline.jpg', license: 'CC BY-SA 4.0' },
       { k: 'partner', title: '항공·숙소부터 잡기 (트립닷컴)', note: '항공과 숙소를 따로 볼지 묶음으로 볼지 같은 날짜로 비교해 보세요. 도쿄 숙소는 동네를 먼저 정한 뒤 역 거리 순으로 좁히는 편이 실패가 적습니다.', items: [
-        { label: '도쿄 항공+숙소 묶음 보기', href: 'https://kr.trip.com/packages?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_flight_hotel&trip_sub3=D21268459', hint: '총액 의도가 분명할 때 먼저 비교' },
         { label: '도쿄 숙소 보기', href: 'https://kr.trip.com/hotels/tokyo-hotels-list-228/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_tokyo_hotel&trip_sub3=D21288913', hint: '우에노·아사쿠사·신주쿠 등 동네로 좁혀 보기' },
-        { label: '도쿄 항공권 보기', href: 'https://kr.trip.com/flights?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_flights&trip_sub3=D21260381', hint: '나리타·하네다 도착 시간까지 같이 확인' },
       ] },
       { k: 'h2', text: '날짜별 코스: 권역으로 묶으면 이동이 줄어듭니다' },
       { k: 'table', caption: '도쿄 3박4일 권역별 일정', head: ['날짜', '권역과 코스', '예약·주의'], rows: [
@@ -48,16 +46,12 @@ export const ARTICLES_D: Article[] = [
       { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Image-skytree-1.jpg/960px-Image-skytree-1.jpg', alt: '도쿄 스카이트리 타워 전경', caption: '도쿄 스카이트리. 날씨가 나쁘면 전망 가치가 떨어지니 예보를 보고 정하세요.', credit: 'Purna Lal Chakma / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Image-skytree-1.jpg', license: 'CC BY 4.0' },
       { k: 'partner', title: '입장권·투어·근교 이동 예약 (트립닷컴)', note: '전망·전시는 날짜가 고정되니 숙소와 항공을 정한 뒤 바로 예약 가능 날짜를 확인하세요. 가마쿠라·하코네 같은 근교를 넣을 때만 기차와 렌터카를 비교하면 됩니다. 도쿄 시내 이동은 전철이 렌터카보다 낫습니다.', items: [
         { label: '도쿄 투어·입장권 보기', href: 'https://kr.trip.com/things-to-do/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_tours&trip_sub3=D21260304', hint: '전망·전시·당일 투어 날짜 확인' },
-        { label: '일본 기차표 보기', href: 'https://kr.trip.com/trains?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_trains_ko&trip_sub3=D21260381', hint: '가마쿠라·하코네·후지 방향 근교 이동용' },
-        { label: '렌터카 보기', href: 'https://kr.trip.com/carhire/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_car_rental&trip_sub3=D21268459', hint: '도쿄 시내는 비추천, 근교 드라이브 때만 비교' },
       ] },
       { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg/960px-Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg', alt: '해 질 무렵 불 켜진 긴자 거리 건물', caption: '긴자 거리. 3일차 쇼핑은 해 질 무렵 조명이 켜질 때 사진이 가장 좋습니다.', credit: 'Basile Morin / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg', license: 'CC BY-SA 4.0' },
       { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Toyosu_Market_Tokyo_2.jpg/960px-Toyosu_Market_Tokyo_2.jpg', alt: '도요스 시장 건물 외관', caption: '도요스 일대. teamLab Planets를 넣는 날은 이 권역에서 오전을 보내는 흐름이 자연스럽습니다.', credit: 'Arne Müseler / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Toyosu_Market_Tokyo_2.jpg', license: 'CC BY-SA 3.0 DE' },
       { k: 'h2', text: '공항 이동: 도착 공항에 따라 답이 다릅니다' },
       { k: 'p', text: '나리타공항에서 우에노·닛포리 숙소라면 게이세이 스카이라이너가 가장 빠릅니다. 도쿄역·시부야·신주쿠 숙소라면 JR 나리타 익스프레스가 환승 부담을 줄입니다. 외국 여권 소지자용 왕복권은 무제한 패스가 아니라 14일 이내 왕복 1회 조건이니, 귀국 공항이 다르면 왕복권이 맞지 않을 수 있습니다. 하네다공항은 게이큐선과 도쿄 모노레일이 기본이고, 심야 도착이면 버스·택시 선택지가 달라지므로 도착 시간을 먼저 보세요. 짐이 많거나 아이·부모님과 함께라면 공항 픽업으로 숙소 앞까지 가는 쪽이 체력을 아낍니다.' },
-      { k: 'partner', title: '공항 이동 예약 (트립닷컴)', note: '늦은 도착, 짐이 많은 가족 여행, 숙소 앞 하차가 필요할 때 비교해 보세요. 철도가 빠른 구간에서는 철도가 낫고, 픽업은 환승과 계단을 없애는 값입니다.', items: [
-        { label: '공항 픽업 보기', href: 'https://kr.trip.com/airport-transfers/index/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_airport_pickup&trip_sub3=D21268459', hint: '나리타·하네다에서 숙소까지' },
-      ] },
+      { k: 'p', text: '공항 픽업은 늦은 도착, 짐이 많은 가족 여행, 숙소 앞 하차가 필요할 때 비교해 보세요. 철도가 빠른 구간에서는 철도가 낫고, 픽업은 환승과 계단을 없애는 값입니다.' },
       { k: 'h2', text: '경비는 이렇게 나눠 계산하세요' },
       { k: 'ol', items: [
         '항공·숙박은 예약 화면 최종 금액으로 확정합니다. 취소 조건과 세금 포함 여부를 같이 봅니다.',
@@ -132,8 +126,6 @@ export const ARTICLES_D: Article[] = [
       { k: 'partner', title: '아사쿠사·우에노 예약 (트립닷컴)', note: '이 동네에 숙소를 잡거나 스카이트리·투어를 넣을 때만 예약하면 됩니다. 센소지와 우에노 공원 자체는 예약 없이 볼 수 있습니다.', items: [
         { label: '도쿄 숙소 보기', href: 'https://kr.trip.com/hotels/tokyo-hotels-list-228/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_tokyo_hotel&trip_sub3=D21288913', hint: '아사쿠사·우에노 동네로 좁혀 역 거리 확인' },
         { label: '도쿄 투어·입장권 보기', href: 'https://kr.trip.com/things-to-do/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_tours&trip_sub3=D21260304', hint: '스카이트리 등 날짜 지정 입장권 확인' },
-        { label: '공항 픽업 보기', href: 'https://kr.trip.com/airport-transfers/index/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_airport_pickup&trip_sub3=D21268459', hint: '하네다·나리타에서 숙소 앞까지' },
-        { label: '일본 기차표 보기', href: 'https://kr.trip.com/trains?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_trains_ko&trip_sub3=D21260381', hint: '근교 당일치기를 붙일 때' },
       ] },
     ],
     faq: [

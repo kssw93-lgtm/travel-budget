@@ -27,28 +27,27 @@ describe('배포 보조 파일', () => {
     for (const url of ['/guides?lang=ko', '/guide/tokyo?lang=en', '/compare?lang=ja', '/?lang=ko', '/how-it-works?lang=en', '/?lang=zh-TW', '/guide/taipei?lang=zh-TW']) expect(blocked(url)).toBe(false);
   });
 
-  it('사이트 주소가 있으면 robots 에 sitemap, sitemap 에 4개 안내 페이지 × 4개 언어', () => {
+  it('사이트 주소가 있으면 robots 에 sitemap, sitemap 에 4개 안내 페이지 × 3개 언어(zh-TW 시험판 제외)', () => {
     const site = normalizeSite('https://example.com/')!;
     expect(robotsTxt(site)).toContain('Sitemap: https://example.com/sitemap.xml');
     const xml = sitemapXml(site);
-    expect(xml.match(/<loc>/g)).toHaveLength(SITE_PAGES.length * 4);
+    expect(xml.match(/<loc>/g)).toHaveLength(SITE_PAGES.length * 3);
     expect(xml).toContain('<loc>https://example.com/en?lang=en</loc>');
     expect(xml).toContain('<loc>https://example.com/ja?lang=ja</loc>');
     expect(xml).toContain('hreflang="en" href="https://example.com/en?lang=en"');
     for (const p of ['/about', '/privacy', '/terms']) expect(xml).toContain(`<loc>https://example.com${p}?lang=en</loc>`);
     expect(xml).toContain('hreflang="ja"');
-    expect(xml).toContain('<loc>https://example.com/?lang=zh-TW</loc>');
-    expect(xml).toContain('hreflang="zh-TW" href="https://example.com/?lang=zh-TW"');
+    expect(xml).not.toContain('zh-TW');
     expect(xml).not.toContain('/zh-TW?lang=zh-TW');
     expect(xml).not.toContain('<lastmod>');
   });
 
   it('사이트맵 lastmod 는 페이지별 날짜가 있을 때만 넣고 언어 주소마다 같은 값을 준다', () => {
     const xml = sitemapXml('https://example.com', SITE_PAGES, (p) => (p.path === '/about' ? '2026-11-30' : undefined));
-    expect(xml.match(/<lastmod>2026-11-30<\/lastmod>/g)).toHaveLength(4);
-    for (const lang of ['ko', 'en', 'ja', 'zh-TW'])
+    expect(xml.match(/<lastmod>2026-11-30<\/lastmod>/g)).toHaveLength(3);
+    for (const lang of ['ko', 'en', 'ja'])
       expect(xml).toContain(`<loc>https://example.com/about?lang=${lang}</loc><lastmod>2026-11-30</lastmod>`);
-    expect(xml.match(/<lastmod>/g)).toHaveLength(4);
+    expect(xml.match(/<lastmod>/g)).toHaveLength(3);
   });
 
   it('정적 푸터는 소개·정책·가이드·비교 링크를 JS 없이 보이는 자리에 둔다', () => {

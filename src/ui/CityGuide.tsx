@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { cityGuide, guidePath, type CityGuide as CityGuideData } from '../core/guide';
-import { INDEXED_CITY_IDS } from '../core/index-policy';
+import { INDEXED_CITY_IDS, isIndexedCity } from '../core/index-policy';
 import { costRanks } from 'virtual:cost-ranks';
 import { airportBoardingMapUrl, airportBoardingQueries, airportDirectionsUrl, airportOrigins, airportPlannerUrl } from '../core/airport-directions';
 import { formatMoney } from '../core/money';
@@ -29,7 +29,7 @@ import { PartnerLink } from './PartnerLink';
 import { FoodSection } from './FoodSection';
 import { convertRange, RangeText } from './money';
 import { displayCurrency, guideRefDate } from './guide-utils';
-import { cityGroups, cityName, countryName, matchCity } from './TripForm';
+import { cityName, countryName } from './TripForm';
 import { useRates, type RatesState } from './useRates';
 import { searchSite, type SiteSearchEntry } from '../core/site-search';
 import type { Article } from '../content/articles/types';
@@ -69,7 +69,8 @@ export function GuideIndex({ go }: { go: Go }) {
   const hits = useMemo(() => {
     if (!searching) return [];
     const entries: SiteSearchEntry[] = [];
-    for (const c of cities) {
+    // 비핵심 도시는 계산기에서만 접근하게 두고 가이드 목록·검색 링크에서는 뺀다(2026-12-24 AdSense 수정)
+    for (const c of cities.filter((city) => isIndexedCity(city.id))) {
       const name = cityName(c, lang);
       entries.push({
         kind: 'city',
@@ -131,25 +132,7 @@ export function GuideIndex({ go }: { go: Go }) {
     return searchSite(entries, query, 40);
   }, [searching, query, lang, g, articles]);
 
-  const groups = cityGroups(
-    cities.filter((c) => matchCity(c, query)),
-    lang,
-  ).filter((group) => group.items.length > 0);
   const featured = INDEXED_CITY_IDS.map((id) => cities.find((c) => c.id === id)).filter((c): c is City => Boolean(c));
-  const groupSections = groups.map((grp) => (
-    <section key={grp.country} className="guide-group" data-country={grp.items[0]!.countryEn}>
-      <h2>{grp.country}</h2>
-      <ul className="guide-index">
-        {grp.items.map((c) => (
-          <li key={c.id} data-city={c.id}>
-            <InternalLink to={`${guidePath(c.id)}?lang=${lang}`} go={go}>
-              {fmt(g.title, { city: cityName(c, lang) })}
-            </InternalLink>
-          </li>
-        ))}
-      </ul>
-    </section>
-  ));
   return (
     <article className="card prose" data-testid="guides">
       <h1 tabIndex={-1}>{g.indexTitle}</h1>
@@ -201,10 +184,6 @@ export function GuideIndex({ go }: { go: Go }) {
               </ul>
             </section>
           )}
-          <details className="optional">
-            <summary>{fmt(g.allCitiesTitle, { n: cities.length })}</summary>
-            {groupSections}
-          </details>
         </>
       )}
     </article>

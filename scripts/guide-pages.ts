@@ -346,7 +346,8 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
     path: guidePath(city.id),
     lang,
     // 핵심 도시가 아니면 검색 색인에서 빼고 내부 링크만 따라가게 둔다(계산기 기능은 그대로).
-    ...(isIndexedCity(city.id) ? {} : { robots: 'noindex, follow' }),
+    // zh-TW는 본문 en fallback이 섞인 시험판이라 완성 전까지 noindex (2026-12-24)
+    ...(!isIndexedCity(city.id) || lang === 'zh-TW' ? { robots: 'noindex, follow' } : {}),
     ld: {
       '@context': 'https://schema.org',
       '@graph': [
@@ -384,32 +385,19 @@ export function guidePageMeta(city: City, d: GuideData, lang: Lang = 'ko'): Page
   };
 }
 
-/** 나라별로 묶은 도시 목록(나라·도시 이름순, 그 언어 기준) */
-function grouped(list: City[], lang: Lang): Array<[string, City[]]> {
-  const map = new Map<string, City[]>();
-  for (const c of list) map.set(countryLabel(c, lang), [...(map.get(countryLabel(c, lang)) ?? []), c]);
-  return [...map.entries()]
-    .filter(([, cities]) => cities.length > 0)
-    .sort(([a], [b]) => a.localeCompare(b, lang))
-    .map(([k, v]) => [k, v.sort((a, b) => cityLabel(a, lang).localeCompare(cityLabel(b, lang), lang))]);
-}
-
 export function guideIndexMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
   const t = MSG[lang].cityGuide;
   const cityLink = (c: City) => `<li><a href="${guidePath(c.id)}?lang=${lang}">${e(fill(t.title, { city: cityLabel(c, lang) }))}</a></li>`;
   const featured = INDEXED_CITY_IDS.map((id) => d.cities.find((c) => c.id === id)).filter((c): c is City => Boolean(c));
   const featuredHtml = `        <h2>${e(t.featuredTitle)}</h2><ul>${featured.map(cityLink).join('')}</ul>`;
-  const groups = grouped(d.cities, lang)
-    .map(([country, list]) => `        <h3>${e(country)}</h3><ul>${list.map(cityLink).join('')}</ul>`)
-    .join('\n');
-  const allHtml = `        <details><summary>${e(fill(t.allCitiesTitle, { n: d.cities.length }))}</summary>\n${groups}\n        </details>`;
   return {
     title: `${t.indexTitle} — ${siteTitle(lang)}`,
     description: t.indexDescription,
     path: '/guides',
     lang,
+    ...(lang === 'zh-TW' ? { robots: 'noindex, follow' } : {}),
     ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: t.indexTitle, inLanguage: lang },
-    fallbackHtml: `        <h1>${e(t.indexTitle)}</h1>\n        <p>${e(t.indexLead)}</p>\n        <p><a href="/articles?lang=${lang}">${e(MSG[lang].footer.columns)}</a> · <a href="/compare?lang=${lang}">${e(MSG[lang].compare.title)}</a> · <a href="/guide/currency?lang=${lang}">${e(t.currencyNav)}</a></p>\n${featuredHtml}\n${allHtml}`,
+    fallbackHtml: `        <h1>${e(t.indexTitle)}</h1>\n        <p>${e(t.indexLead)}</p>\n        <p><a href="/articles?lang=${lang}">${e(MSG[lang].footer.columns)}</a> · <a href="/compare?lang=${lang}">${e(MSG[lang].compare.title)}</a> · <a href="/guide/currency?lang=${lang}">${e(t.currencyNav)}</a></p>\n${featuredHtml}`,
   };
 }
 
@@ -438,6 +426,7 @@ export function comparePageMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
     description,
     path: '/compare',
     lang,
+    ...(lang === 'zh-TW' ? { robots: 'noindex, follow' } : {}),
     ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: m.title, description, inLanguage: lang },
     fallbackHtml: [
       `        <h1>${e(m.title)}</h1>`,
@@ -477,6 +466,7 @@ export function methodPageMeta(d: GuideData, lang: Lang = 'ko'): PageMeta {
     description: m.description,
     path: '/how-it-works',
     lang,
+    ...(lang === 'zh-TW' ? { robots: 'noindex, follow' } : {}),
     ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: m.title, description: m.description, inLanguage: lang },
     fallbackHtml: body,
   };
@@ -508,6 +498,7 @@ export function currencyPageMeta(lang: Lang = 'ko'): PageMeta {
     description: c.description,
     path: '/guide/currency',
     lang,
+    ...(lang === 'zh-TW' ? { robots: 'noindex, follow' } : {}),
     ld: {
       '@context': 'https://schema.org',
       '@graph': [

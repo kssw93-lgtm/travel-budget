@@ -10,7 +10,7 @@ import { ja } from '../src/i18n/ja';
 import { ko } from '../src/i18n/ko';
 import { cityById } from '../src/data/catalog';
 import { guidePath } from '../src/core/guide';
-import { BUDGET_FIT_RUBRIC, HOTEL_CURATION, HOTEL_CURATION_CHECKED } from '../src/data/hotel-curation';
+import { BUDGET_FIT_RUBRIC, HOTEL_CURATION, HOTEL_CURATION_CHECKED, HOTEL_CURATION_VISIBLE } from '../src/data/hotel-curation';
 import { tripPartnerLink } from '../src/data/partner-links';
 import { escapeHtml as e, type PageMeta } from './site-files';
 
@@ -21,7 +21,7 @@ export const ARTICLE_LANG = 'ko' as const;
 /** 숙소 큐레이션 정적 HTML. 화면(src/ui/Articles.tsx)과 같은 데이터·링크·고지 */
 function hotelCurationHtml(): string {
   const rubric = BUDGET_FIT_RUBRIC.map((r) => `<tr><th scope="row">${e(r.item)}</th><td>${r.points}점</td><td>${e(r.how)}</td></tr>`).join('');
-  const cities = HOTEL_CURATION.map((city) => {
+  const cities = HOTEL_CURATION.slice(0, HOTEL_CURATION_VISIBLE).map((city) => {
     const tiers = city.tiers.map((tier) => `<li><strong>${e(tier.tier)} · ${e(tier.area)}</strong> — ${e(tier.why)}. 주의: ${e(tier.watch)}.</li>`).join('');
     return `<div class="hotel-curation-city"><h3>${e(city.cityKo)} 숙소, 예산 등급별로 어디부터 볼까</h3><ul>${tiers}</ul><p><a href="${e(tripPartnerLink('ko', 'hotel', city.cityId))}" target="_blank" rel="sponsored noopener noreferrer" class="partner-link-action">Trip.com에서 ${e(city.cityKo)} 숙소 리뷰·총액 확인</a> <a href="${guidePath(city.cityId)}?lang=ko">${e(city.cityKo)} 여행 경비 가이드</a></p></div>`;
   }).join('');

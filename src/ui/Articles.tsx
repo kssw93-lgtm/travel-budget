@@ -5,7 +5,7 @@ import { guidePath } from '../core/guide';
 import { localizedPagePath } from '../core/site-url';
 import { fmt, useI18n } from '../i18n';
 import { InternalLink, type Go } from './App';
-import { BUDGET_FIT_RUBRIC, HOTEL_CURATION, HOTEL_CURATION_CHECKED } from '../data/hotel-curation';
+import { BUDGET_FIT_RUBRIC, HOTEL_CURATION, HOTEL_CURATION_CHECKED, HOTEL_CURATION_VISIBLE } from '../data/hotel-curation';
 import { tripPartnerLink } from '../data/partner-links';
 import { ExternalLink } from './ExternalLink';
 
@@ -31,7 +31,7 @@ function HotelCuration({ lang, go }: { lang: Lang; go: Go }) {
         <thead><tr><th scope="col">항목</th><th scope="col">배점</th><th scope="col">보는 법</th></tr></thead>
         <tbody>{BUDGET_FIT_RUBRIC.map((r) => (<tr key={r.item}><th scope="row">{r.item}</th><td>{r.points}점</td><td>{r.how}</td></tr>))}</tbody>
       </table></div>
-      {HOTEL_CURATION.map((city) => (
+      {HOTEL_CURATION.slice(0, HOTEL_CURATION_VISIBLE).map((city) => (
         <div key={city.cityId} className="hotel-curation-city">
           <h3>{city.cityKo} 숙소, 예산 등급별로 어디부터 볼까</h3>
           <ul>

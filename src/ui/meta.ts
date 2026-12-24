@@ -63,7 +63,7 @@ export function applyMeta(lang: Lang, route: Route, city?: City) {
   document.documentElement.lang = page === 'articles' ? 'ko' : lang;
   document.title = title;
   // 핵심 도시가 아닌 가이드, 한국어로만 있는 칼럼의 다른 언어 화면은 색인에서 뺀다(정적 HTML 과 같은 지시)
-  const noindex = (page === 'guide' && city && !isIndexedCity(city.id)) || (page === 'articles' && lang !== 'ko');
+  const noindex = lang === 'zh-TW' || (page === 'guide' && city && !isIndexedCity(city.id)) || (page === 'articles' && lang !== 'ko');
   setMeta('name', 'robots', noindex ? 'noindex, follow' : 'index, follow');
   setMeta('name', 'description', description);
   setMeta('property', 'og:title', title);

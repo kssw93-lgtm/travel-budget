@@ -56,9 +56,9 @@ describe('색인 정책(핵심 도시만 색인)', () => {
 });
 
 describe('여행 경비 칼럼', () => {
-  it('7편이 있고 주소가 겹치지 않는다', () => {
-    expect(ARTICLES).toHaveLength(11);
-    expect(new Set(ARTICLES.map((a) => a.slug)).size).toBe(11);
+  it('12편이 있고 주소가 겹치지 않는다', () => {
+    expect(ARTICLES).toHaveLength(12);
+    expect(new Set(ARTICLES.map((a) => a.slug)).size).toBe(12);
     for (const article of ARTICLES) {
       expect(articleBySlug(article.slug)).toBe(article);
       expect(articlePath(article.slug)).toBe(`/articles/${article.slug}`);

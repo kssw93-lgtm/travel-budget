@@ -1,6 +1,6 @@
 import type { Article } from './types';
 
-/** 칼럼 10~11. 도쿄 여행코스 허브와 아사쿠사·우에노 동네 칼럼 (실제 사진·트립닷컴 제휴 포함) */
+/** 칼럼 10~12. 도쿄 여행코스 허브와 아사쿠사·우에노, 시부야·하라주쿠 동네 칼럼 (실제 사진·트립닷컴 제휴 포함) */
 export const ARTICLES_D: Article[] = [
   {
     slug: 'tokyo-3nights-4days-course',
@@ -142,6 +142,69 @@ export const ARTICLES_D: Article[] = [
       { label: '아사쿠사 이마한 공식', url: 'https://www.asakusaimahan.co.jp/kokusai' },
       { label: '이즈에이 공식', url: 'https://izuei.co.jp/' },
       { label: '요로이야 공식', url: 'https://yoroiya.jp/' },
+    ],
+  },
+  {
+    slug: 'shibuya-harajuku-half-day-course',
+    title: '시부야·하라주쿠 반나절 코스, 스크램블·쇼핑·사진 포인트',
+    description: '메이지신궁에서 다케시타 거리와 오모테산도를 지나 시부야 스크램블 교차로까지 잇는 반나절 동선입니다. 맛집 4곳, 쇼핑팁, 사진 찍기 좋은 시간대와 숨은 골목, SHIBUYA SKY 예약 주의까지 정리했습니다.',
+    lead: '하라주쿠와 시부야는 한 정거장 거리지만 분위기가 정반대입니다. 오전 숲속 신사에서 시작해 패션 거리와 가로수길을 지나 해 질 무렵 스크램블 교차로에서 끝내면, 반나절 안에 도쿄 서쪽의 두 얼굴을 다 봅니다.',
+    updated: '2026-12-24',
+    readMinutes: 7,
+    blocks: [
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Ground_level_at_Shibuya_Crossing_in_Shibuya%2C_Tokyo%2C_Japan%2C_2024_May.jpg/960px-Ground_level_at_Shibuya_Crossing_in_Shibuya%2C_Tokyo%2C_Japan%2C_2024_May.jpg', alt: '시부야 스크램블 교차로를 건너는 사람들', caption: '시부야 스크램블 교차로. 이 코스의 마무리는 해 질 무렵 이곳이 가장 좋습니다.', credit: 'Simo Räsänen / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Ground_level_at_Shibuya_Crossing_in_Shibuya,_Tokyo,_Japan,_2024_May.jpg', license: 'CC BY-SA' },
+      { k: 'h2', text: '반나절 동선: 신사 오전, 거리 낮, 교차로 저녁' },
+      { k: 'ol', items: [
+        '하라주쿠역 → 메이지신궁. 경내는 무료이고 문 여닫는 시간은 일출·일몰에 맞춰 달마다 다릅니다. 12월은 06:40~16:00, 1월은 06:40~16:20이니 겨울에는 오전에 먼저 보세요.',
+        '다케시타 거리. 하라주쿠역 다케시타 출구 바로 앞 거리로, 11:00~18:00에는 보행자 전용 도로가 됩니다. 가게는 오전 늦게 여는 곳이 많아 점심 전후가 현실적입니다.',
+        '오모테산도 → 캣스트리트 방향으로 시부야까지 걷기. 가로수길 플래그십 스토어와 뒷골목 편집숍을 번갈아 보는 구간입니다.',
+        '미야시타파크와 시부야 파르코에서 쇼핑을 마무리하고, 하치코 동상과 스크램블 교차로는 해 질 무렵 전광판이 켜질 때 사진이 가장 좋습니다.',
+        'SHIBUYA SKY를 넣는다면 이 동선의 끝입니다. 날짜·시간 지정 티켓이라 일몰 시간대는 예약 오픈 직후부터 확인하세요.',
+      ] },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Meiji_Jingu_%2824727530638%29.jpg/960px-Meiji_Jingu_%2824727530638%29.jpg', alt: '메이지신궁 숲길과 신사 건물', caption: '메이지신궁. 번화가와 붙어 있지만 숲길에 들어서면 소리가 확 줄어듭니다.', credit: 'pohjolanpoluilla / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Meiji_Jingu_(24727530638).jpg', license: 'CC BY-SA 2.0' },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Takeshita_Street_in_Harajuku.jpg/960px-Takeshita_Street_in_Harajuku.jpg', alt: '하라주쿠 다케시타 거리의 상점들과 사람들', caption: '다케시타 거리. 주말 낮에는 인파가 몰리니 사진은 거리 입구 간판 아래가 무난합니다.', credit: 'Dylan McGannon / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Takeshita_Street_in_Harajuku.jpg', license: 'CC0' },
+      { k: 'h2', text: '맛집 4곳: 장르와 대기 방식이 다릅니다' },
+      { k: 'table', caption: '시부야·하라주쿠 맛집 후보', head: ['가게', '장르와 위치', '줄·예약·주의'], rows: [
+        ['우오베이 시부야 도겐자카점', '터치패널 주문 스시, 도겐자카', '예약 없이 현장 대기, 회전이 빠른 편'],
+        ['이치란 시부야점', '돈코츠 라멘, 센터가이 근처', '혼밥 칸막이 구조, 피크 시간 대기 고려'],
+        ['하라주쿠 교자로', '교자 전문, 오모테산도 뒷골목', '소액 현금 준비, 저녁 시간 대기 고려'],
+        ['시부야 요코초', '지역별 향토요리 포장마차 골목, 미야시타파크 1층', '여럿이 나눠 먹기 좋고 늦은 시간까지 영업'],
+      ], note: '영업시간과 메뉴, 결제 수단은 바뀔 수 있습니다. 출발 전 각 가게 공식 페이지에서 확인하세요.' },
+      { k: 'h2', text: '쇼핑팁: 거리마다 성격이 다릅니다' },
+      { k: 'ul', items: [
+        '다케시타 거리: 10대 패션·잡화·크레이프 중심입니다. 호객에 응하지 말라는 상점회 안내가 있으니 말을 걸어오는 사람은 무시하고 지나가세요.',
+        '오모테산도: 명품 플래그십과 건축이 볼거리입니다. 사기보다 구경 구간으로 잡고, 뒷골목(우라하라)으로 들어가면 편집숍과 카페가 나옵니다.',
+        '캣스트리트: 하라주쿠에서 시부야로 이어지는 골목 상권으로 스트리트 브랜드가 모여 있습니다. 걷는 동선 자체가 쇼핑이 됩니다.',
+        '시부야 파르코·미야시타파크: 닌텐도 도쿄, 포켓몬 센터 같은 캐릭터 스토어와 옥상 공원이 있어 비 오는 날 대안으로도 좋습니다.',
+        '면세를 노리면 한 가게에서 기준 금액을 맞추고 여권 원본을 챙기세요. 출국 공항에서 체크인 전 세관 확인이 필요할 수 있습니다.',
+      ] },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Harajuku_Station_in_2021.jpg/960px-Harajuku_Station_in_2021.jpg', alt: '하라주쿠역 건물과 앞 거리', caption: '하라주쿠역. 메이지신궁 입구와 다케시타 거리가 역 양쪽에 붙어 있습니다.', credit: 'Syced / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Harajuku_Station_in_2021.jpg', license: 'CC0' },
+      { k: 'h2', text: '사진 포인트와 숨은 명소' },
+      { k: 'ul', items: [
+        '스크램블 교차로: 지상에서 건너는 장면과 위에서 내려다보는 장면이 다릅니다. 전망은 SHIBUYA SKY 예약이 전제이고, 예약이 없으면 교차로 주변 건물 카페 창가도 대안이 됩니다.',
+        '하치코 동상: 만남의 장소라 항상 붐빕니다. 정면 사진은 이른 아침이 유리합니다.',
+        '논베이 요코초: 시부야역 동쪽 철길 옆 좁은 골목에 작은 술집이 이어지는 숨은 구간입니다. 낮보다 저녁 분위기가 좋고, 가게마다 자릿세와 결제 방식이 달라 입구 안내를 확인하세요.',
+        '메이지신궁 숲길과 사케통 벽: 참배길 중간 사진 포인트입니다. 경내에서는 조용히 걷는 것이 예의입니다.',
+      ] },
+      { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Shibuya_Crossing._Tokyo._%2843460991501%29.jpg/960px-Shibuya_Crossing._Tokyo._%2843460991501%29.jpg', alt: '밤 조명이 켜진 시부야 스크램블 교차로', caption: '밤의 스크램블 교차로. 전광판 조명 덕분에 해 진 뒤가 사진으로는 더 강합니다.', credit: 'Bernard Spragg / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Shibuya_Crossing._Tokyo._(43460991501).jpg', license: 'Public domain' },
+      { k: 'h2', text: '이 동네에 숙소 잡을까, 예약은 뭘 할까' },
+      { k: 'p', text: '시부야 숙소는 쇼핑과 늦은 예약 일정에 강하지만 공항 이동과 동쪽 관광지는 불리할 수 있습니다. 전체 권역 배치는 [도쿄 3박4일 코스](/articles/tokyo-3nights-4days-course)에서 먼저 보고, 동쪽 일정은 [아사쿠사·우에노 반나절 코스](/articles/asakusa-ueno-half-day-course)와 나눠 보세요. 현지 경비는 [도쿄 여행 경비 가이드](/guide/tokyo)와 계산기로 확인합니다. SHIBUYA SKY는 공식 안내 기준 판매가 2주 앞 날짜까지이고 입장 시간대에 따라 요금이 다릅니다. 해외 거주자 구매분은 여권 확인으로 입장하는 방식이니 예약자 전원 여권을 챙기세요.' },
+      { k: 'partner', title: '시부야·하라주쿠 예약 (트립닷컴)', note: '이 동네에 숙소를 잡거나 SHIBUYA SKY 같은 날짜 지정 입장권을 넣을 때만 예약하면 됩니다. 메이지신궁과 거리 구경 자체는 예약 없이 볼 수 있습니다.', items: [
+        { label: '도쿄 숙소 보기', href: 'https://kr.trip.com/hotels/tokyo-hotels-list-228/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_tokyo_hotel&trip_sub3=D21288913', hint: '시부야 동네로 좁혀 역 거리 확인' },
+        { label: '도쿄 투어·입장권 보기', href: 'https://kr.trip.com/things-to-do/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_tours&trip_sub3=D21260304', hint: 'SHIBUYA SKY 등 날짜 지정 입장권 확인' },
+      ] },
+    ],
+    faq: [
+      ['시부야와 하라주쿠를 반나절에 볼 수 있나요?', '메이지신궁, 다케시타 거리, 오모테산도, 스크램블 교차로 핵심만 보면 반나절이 가능합니다. 쇼핑을 본격적으로 하면 하루로 늘리는 편이 낫습니다.'],
+      ['메이지신궁은 몇 시에 가야 하나요?', '문 여닫는 시간이 일출·일몰에 맞춰 달마다 다릅니다. 겨울에는 16:00 전후에 닫으니 오전에 먼저 보세요. 경내 입장은 무료입니다.'],
+      ['SHIBUYA SKY는 현장에서 살 수 있나요?', '날짜·시간 지정 티켓이고 온라인 매진이면 창구도 매진인 구조입니다. 판매는 2주 앞 날짜까지이니 일몰 시간대는 예약 오픈 날짜에 맞춰 확인하세요.'],
+    ],
+    cities: ['tokyo'],
+    sources: [
+      { label: 'GO TOKYO 시부야 가이드', url: 'https://www.gotokyo.org/en/destinations/western-tokyo/shibuya/index.html' },
+      { label: '메이지신궁 공식 참배 안내', url: 'https://www.meijijingu.or.jp/en/visit/' },
+      { label: 'SHIBUYA SKY 공식 티켓', url: 'https://shibuya-scramble-square.com/sky/ticket/' },
+      { label: '도쿄 여행 경비 가이드', url: '/guide/tokyo' },
     ],
   },
 ];

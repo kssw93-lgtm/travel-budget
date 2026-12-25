@@ -7,7 +7,7 @@ export const ARTICLES_D: Article[] = [
     title: '도쿄 3박4일 여행코스·경비, 동네별로 나눠 보는 일정과 숙소 동네',
     description: '도쿄 3박4일 코스를 아사쿠사·우에노, 하라주쿠·시부야, 긴자·도요스 권역으로 나눠 날짜별로 정리했습니다. 숙소 동네 고르는 기준, 예약이 필요한 전망·전시, 공항 이동과 경비 계산 순서까지 한 번에 봅니다.',
     lead: '도쿄는 명소를 한 줄로 꿰는 도시가 아니라 권역별로 나눠야 동선이 짧아지는 도시입니다. 동쪽 전통 지구, 서쪽 번화가, 중앙·남쪽 전시와 전망으로 나누고 마지막 날은 숙소 근처에서 끝내는 일정이 3박4일에 가장 무리가 없습니다.',
-    updated: '2026-12-24',
+    updated: '2026-12-25',
     readMinutes: 8,
     blocks: [
       { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg/960px-Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg', alt: '해 질 무렵 시부야 스크램블 교차로를 건너는 사람들', caption: '시부야 스크램블 교차로. 서쪽 일정은 하라주쿠에서 시부야로 내려오는 흐름이 자연스럽습니다.', credit: 'Benh LIEU SONG / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg', license: 'CC BY-SA 2.0' },
@@ -23,6 +23,7 @@ export const ARTICLES_D: Article[] = [
       { k: 'image', src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Asakusa_skyline.jpg/960px-Asakusa_skyline.jpg', alt: '아사쿠사 일대 스카이라인과 스카이트리', caption: '아사쿠사 일대. 동쪽 숙소를 잡으면 센소지 아침·밤 풍경을 도보권에서 봅니다.', credit: 'Nacaru / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Asakusa_skyline.jpg', license: 'CC BY-SA 4.0' },
       { k: 'partner', title: '항공·숙소부터 잡기 (트립닷컴)', note: '항공과 숙소를 따로 볼지 묶음으로 볼지 같은 날짜로 비교해 보세요. 도쿄 숙소는 동네를 먼저 정한 뒤 역 거리 순으로 좁히는 편이 실패가 적습니다.', items: [
         { label: '도쿄 숙소 보기', href: 'https://kr.trip.com/hotels/tokyo-hotels-list-228/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_tokyo_hotel&trip_sub3=D21288913', hint: '우에노·아사쿠사·신주쿠 등 동네로 좁혀 보기' },
+        { label: '날짜 넣고 항공+숙소 총액 보기', href: 'https://kr.trip.com/packages?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_flight_hotel&trip_sub3=D21268459', hint: '따로 예약한 총액과 같은 날짜로 비교' },
       ] },
       { k: 'h2', text: '날짜별 코스: 권역으로 묶으면 이동이 줄어듭니다' },
       { k: 'table', caption: '도쿄 3박4일 권역별 일정', head: ['날짜', '권역과 코스', '예약·주의'], rows: [
@@ -52,6 +53,9 @@ export const ARTICLES_D: Article[] = [
       { k: 'h2', text: '공항 이동: 도착 공항에 따라 답이 다릅니다' },
       { k: 'p', text: '나리타공항에서 우에노·닛포리 숙소라면 게이세이 스카이라이너가 가장 빠릅니다. 도쿄역·시부야·신주쿠 숙소라면 JR 나리타 익스프레스가 환승 부담을 줄입니다. 외국 여권 소지자용 왕복권은 무제한 패스가 아니라 14일 이내 왕복 1회 조건이니, 귀국 공항이 다르면 왕복권이 맞지 않을 수 있습니다. 하네다공항은 게이큐선과 도쿄 모노레일이 기본이고, 심야 도착이면 버스·택시 선택지가 달라지므로 도착 시간을 먼저 보세요. 짐이 많거나 아이·부모님과 함께라면 공항 픽업으로 숙소 앞까지 가는 쪽이 체력을 아낍니다.' },
       { k: 'p', text: '공항 픽업은 늦은 도착, 짐이 많은 가족 여행, 숙소 앞 하차가 필요할 때 비교해 보세요. 철도가 빠른 구간에서는 철도가 낫고, 픽업은 환승과 계단을 없애는 값입니다.' },
+      { k: 'partner', title: '공항 픽업 비교 (트립닷컴)', note: '늦은 도착이거나 짐이 많을 때만 철도 요금과 같은 조건으로 비교하세요. 숙소 앞 하차 여부와 대기 조건을 예약 화면에서 확인하세요.', items: [
+        { label: '공항 픽업 총액 보기', href: 'https://kr.trip.com/airport-transfers/index/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_airport_pickup&trip_sub3=D21268459', hint: '인원·짐 개수 넣고 숙소 앞 하차 조건 확인' },
+      ] },
       { k: 'h2', text: '경비는 이렇게 나눠 계산하세요' },
       { k: 'ol', items: [
         '항공·숙박은 예약 화면 최종 금액으로 확정합니다. 취소 조건과 세금 포함 여부를 같이 봅니다.',

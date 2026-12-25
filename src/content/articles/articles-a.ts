@@ -434,7 +434,7 @@ export const ARTICLES_A: Article[] = [
       '2026년 요금표로 파리·로마·바르셀로나 관광세와 런던의 세금 구조, 도시별 교통 1회 요금과 팁 문화를 4박 2인 기준으로 계산했습니다.',
     lead:
       '유럽 도시 여행에서 예산을 조용히 밀어 올리는 것은 관광세와 교통 요금입니다. 2026년 요금표로 4박 2인 기준 실제 부담을 계산했습니다.',
-    updated: '2026-12-14',
+    updated: '2026-12-25',
     readMinutes: 8,
     blocks: [
       { k: 'h2', text: '1. 1박에 붙는 관광세' },
@@ -505,6 +505,15 @@ export const ARTICLES_A: Article[] = [
       {
         k: 'p',
         text: '이 사이트 계산기에서는 숙박비를 직접 입력하고 현지 식비·교통은 표본으로 계산합니다. 관광세는 숙박비에 포함해 입력해 두면 실제 지출과 가까워집니다. [파리 가이드](/guide/paris)와 [로마 가이드](/guide/rome)에서 도시별 하루 경비도 볼 수 있습니다.',
+      },
+      {
+        k: 'partner',
+        title: '파리·런던 숙소 총액 비교 (트립닷컴)',
+        note: '관광세 포함 여부는 숙소와 예약 화면마다 다릅니다. 날짜와 인원을 넣고 세금 포함 총액으로 비교하세요.',
+        items: [
+          { label: '파리 숙소 날짜 넣고 세금 포함 총액 보기', href: 'https://kr.trip.com/hotels/paris-hotels-list-192/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_paris_hotel&trip_sub3=D21288913', hint: '관광세 포함 여부와 취소 조건 확인' },
+          { label: '런던 숙소 날짜 넣고 세금 포함 총액 보기', href: 'https://kr.trip.com/hotels/london-hotels-list-338/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_london_hotel&trip_sub3=D21288913', hint: '관광세 포함 여부와 취소 조건 확인' },
+        ],
       },
       { k: 'h2', text: '6. 출발 전 확인' },
       {

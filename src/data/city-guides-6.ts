@@ -14,6 +14,7 @@ export const NOTES_6: Record<string, Compact> = {
       ['주말 밤 용다리(드래곤 브리지)에서 불과 물을 뿜는 쇼가 열립니다.', 'On weekend nights the Dragon Bridge breathes fire and water.', '週末の夜、ドラゴンブリッジで火と水を噴くショーがあります。'],
       ['그랩카처럼 앱에 확정 요금이 표시되는 차량 호출 서비스를 쓰면 흥정할 필요가 없습니다. 그랩택시는 미터 요금이 적용될 수 있습니다.', 'With ride-hailing services such as GrabCar that show a fixed fare in the app, there is no need to haggle. GrabTaxi may use a metered fare.', 'GrabCarのようにアプリで確定運賃が表示される配車サービスなら、料金交渉は不要です。GrabTaxiはメーター料金になる場合があります。'],
       ['다낭공항을 경유하는 12번 시내버스가 시내 여러 지역을 연결합니다. 공항 안내에서 최신 노선과 운행 시간을 확인하세요.', 'City bus route 12 serves Da Nang Airport and connects it with several parts of the city. Check the airport’s latest route and schedule information.', 'ダナン空港には市内各地を結ぶ12番市内バスが乗り入れます。空港の最新案内で経路と運行時間を確認しましょう。'],
+      ['바나힐 기본 입장권은 비거주자 기준 키 1~1.4m 어린이와 70세 초과 고령자가 ₫800,000이고, 키 1m 미만은 무료입니다. 2026년에는 매표소에서 3일권으로 업그레이드하고 첫 입장 전에 얼굴 인식을 등록하면 3일 연속 케이블카를 이용할 수 있습니다.', 'For non-residents, the basic Ba Na Hills ticket is ₫800,000 for children 1–1.4 m tall and visitors over 70, and free for children under 1 m. In 2026, upgrade to a 3-day ticket at the ticket office and register face ID before first entry to use the cable car on 3 consecutive days.', 'バーナーヒルズの基本入場券は、非居住者の場合、身長1〜1.4mの子どもと70歳超の方は₫800,000、身長1m未満は無料です。2026年はチケット売り場で3日券にアップグレードし、初回入場前に顔認証を登録すると、3日連続でロープウェイを利用できます。'],
     ],
   },
   taipei: {

@@ -1390,6 +1390,7 @@ export const GUIDE_SOURCES: Record<string, string> = {
   'hanoi:t3': 'https://www.noibaiairport.vn/en/public-transportations-nid1.html',
   'ho-chi-minh-city:t3': 'https://sgtcc.hochiminhcity.gov.vn/Files/1115/V2.TB-TT-Tam%20dieu%20chinh%20ky%20niem%2050%20nam%2030-4-2025.signed.signed.pdf',
   'da-nang:t3': 'https://danangairport.vn/en/airport-guide-arrival-guide?t=2',
+  'da-nang:t4': 'https://sunworld.vn/en/banahills/sunworld-news/price-list-tickets-services-sun-world-ba-na-hills-year-2026-19796',
   'nha-trang:t3': 'https://www.camranh.aero/en/airport-guide/transport/parking',
   'phu-quoc:t3': 'https://sunairport.com/en/phuquoc/experiences/transportation/bus',
   'da-lat:t3': 'https://www.vietnamairport.vn/lienkhuongairport/vi/tin-tuc/tin-tuc/cang-hang-khong-quoc-te-lien-khuong-san-sang-khai-thac-cao-diem-he',

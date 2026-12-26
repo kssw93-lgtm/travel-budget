@@ -43,6 +43,7 @@ export const ko = {
   },
   form: {
     title: '여행 조건',
+    quickPreset: '빠른 조건', quickPresetHint: '자주 쓰는 조건을 한 번에 채웁니다. 방문일은 비어 있을 때만 한 달 뒤로 채웁니다.',
     city: '도시', citySearch: '도시·나라 검색', citySearchPlaceholder: '도시·나라 검색 (예: 도쿄, 일본, Paris)', cityMatches: '{n}개 도시', cityNoMatch: '아직 없는 도시입니다. 조사가 끝나는 대로 추가됩니다.', cityUpcoming: '{names}: 공식 가격을 모으는 중이라 곧 추가됩니다.', cityPlaceholder: '도시를 선택하세요', nightsPlaceholder: '예: 3', adultsPlaceholder: '예: 2', visitDate: '방문일', nights: '숙박 수', adults: '성인', children: '어린이',
     style: '여행 스타일',
     drinks: '음주 포함 (성인)',

@@ -164,6 +164,8 @@ export const KEYWORDS = {
   weekday: /평일|weekday/i,
   weekend: /주말|공휴일|weekend|holiday/i,
   dailyPass: /1일|당일|영업종료|일일|\bday\b|one-day|daily/i,
+  /** 주간권(월~일 고정 주간 포함). 덮는 일수는 7일로 환산한다 */
+  weeklyPass: /주간|\bweekly\b/i,
   hours: /(\d+)\s*(?:시간|-?\s*hour)/i,
   /** N일권(2일권·7일권, 2-day 등). 시간 표기가 없을 때 이용권이 덮는 일수 */
   days: /(\d+)\s*일\s*(?:권|이용권|패스)|(\d+)\s*-?\s*day\b/i,

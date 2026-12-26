@@ -73,6 +73,7 @@ export function transportPassDays(s: PriceSample): number | null {
   const days = KEYWORDS.days.exec(text);
   const n = Number(days?.[1] ?? days?.[2]);
   if (n >= 1) return n;
+  if (KEYWORDS.weeklyPass.test(text)) return 7;
   if (KEYWORDS.dailyPass.test(text)) return 1;
   return null;
 }

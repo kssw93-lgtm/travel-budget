@@ -174,7 +174,7 @@
       "attraction": 13
     },
     "baskets": {
-      "pass": 1,
+      "pass": 2,
       "ride": 3,
       "meal": 4,
       "snack": 3,
@@ -183,7 +183,7 @@
       "souvenir": 4
     },
     "basketRows": {
-      "pass": 1,
+      "pass": 2,
       "ride": 3,
       "meal": 4,
       "snack": 3,

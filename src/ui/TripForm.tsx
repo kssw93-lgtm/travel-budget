@@ -104,6 +104,26 @@ export function TripForm({ form, onChange, errors, cities, upcoming = [], rates 
   return (
     <form className="card form" onSubmit={(e) => e.preventDefault()} aria-labelledby="form-title">
       <h2 id="form-title">{t.form.title}</h2>
+      <div className="quick-presets" role="group" aria-label={t.form.quickPreset}>
+        {[
+          { nights: '2', adults: '2', label: '2\u00b73' },
+          { nights: '3', adults: '2', label: '3\u00b74' },
+          { nights: '4', adults: '1', label: '4\u00b75' },
+        ].map((preset) => (
+          <button
+            key={preset.label}
+            type="button"
+            onClick={() => {
+              const d = new Date();
+              d.setDate(d.getDate() + 30);
+              onChange({ nights: preset.nights, adults: preset.adults, ...(form.visitDate ? {} : { visitDate: d.toISOString().slice(0, 10) }) });
+            }}
+          >
+            {preset.nights} {t.form.nights} · {preset.adults} {t.form.adults}
+          </button>
+        ))}
+        <p className="hint">{t.form.quickPresetHint}</p>
+      </div>
 
       <div className="grid">
         <div className="field wide">

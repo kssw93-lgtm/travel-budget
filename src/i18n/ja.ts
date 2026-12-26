@@ -48,6 +48,7 @@ export const ja: Messages = {
   },
   form: {
     title: '旅行の条件',
+    quickPreset: 'クイック設定', quickPresetHint: 'よく使う条件を一度に入力します。訪問日は空の場合のみ1か月後に設定します。',
     city: '都市', citySearch: '都市・国を検索', citySearchPlaceholder: '都市・国を検索（例：東京、日本、Paris）', cityMatches: '{n}都市', cityNoMatch: 'まだ対応していない都市です。調査が終わり次第追加します。', cityUpcoming: '{names}：公式価格を調査中です。近日追加予定です。', cityPlaceholder: '都市を選んでください', nightsPlaceholder: '例：3', adultsPlaceholder: '例：2', visitDate: '訪問日', nights: '泊数', adults: '大人', children: '子ども',
     style: '旅行スタイル',
     drinks: '飲酒を含める（大人）',

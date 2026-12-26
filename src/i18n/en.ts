@@ -44,6 +44,7 @@ export const en: Messages = {
   },
   form: {
     title: 'Trip details',
+    quickPreset: 'Quick presets', quickPresetHint: 'Fill common trip settings in one tap. The visit date is set one month ahead only if empty.',
     city: 'City', citySearch: 'Search city or country', citySearchPlaceholder: 'Search city or country (e.g. Tokyo, Japan, Paris)', cityMatches: '{n} cities', cityNoMatch: 'Not available yet. More cities are added as research is completed.', cityUpcoming: "{names}: we're collecting official prices. Coming soon.", cityPlaceholder: 'Choose a city', nightsPlaceholder: 'e.g. 3', adultsPlaceholder: 'e.g. 2', visitDate: 'Visit date', nights: 'Nights', adults: 'Adults', children: 'Children',
     style: 'Travel style',
     drinks: 'Include drinks (adults)',

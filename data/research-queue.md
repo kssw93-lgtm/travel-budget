@@ -20,7 +20,7 @@
 | 타이베이 | 1일 이용권 | 1 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
 | 싱가포르 | 1일 이용권 | 2 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
 | 싱가포르 | 간식·음료 | 2 | 간식·음료 공식 메뉴 가격(선택 바스켓) |
-| 파리 | 1일 이용권 | 1 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
+| 파리 | 1일 이용권 | 2 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
 | 런던 | 1일 이용권 | 2 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
 | 세부 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
 | 리옹 | 1일 이용권 | 0 | 다른 운영사·다른 상품의 1일(24시간) 이용권 공식 가격 |
@@ -2954,6 +2954,7 @@
 | OKA-AT-104 | 오키나와 | 오키나와 월드 입장권(아동) | 1000 JPY | A | 예 | 재검증 | [오키나와 월드 공식 요금·영업시간](https://www.gyokusendo.co.jp/okinawaworld/fee/) |
 | OKA-AT-105 | 오키나와 | 슈리성 유료구역(성인, 2026-11-23부터) | 1000 JPY | A | 조건부 | 조건부, 재검증, 시작가 표기 | [슈리성 공원 공식 공지(요금 개정)](https://oki-park.jp/shurijo/information/detail/11164) |
 | OKA-AT-106 | 오키나와 | 슈리성 유료구역(초·중학생, 2026-11-23부터) | 370 JPY | A | 조건부 | 조건부, 재검증, 시작가 표기 | [슈리성 공원 공식 공지(요금 개정)](https://oki-park.jp/shurijo/information/detail/11164) |
+| PAR-TR-WEEK-001 | 파리 | 나비고 주간권 전 구역(월~일) | 32.4 EUR | A | 예 | 재검증 | [Île-de-France Mobilités](https://www.iledefrance-mobilites.fr/en/tarifs-titre-de-transport-en-commun-2026) |
 | OSA-FD-901 | 오사카 | 이치란 돈코츠 라멘 | 1180 JPY | A | 예 | 재검증 | [一蘭 心斎橋店](https://ichiran.com/shop/kinki/shinsaibashi/) |
 | OSA-FD-902 | 오사카 | 호텔 뉴오타니 오사카 SATSUKI 연어 허브버터 구이 | 3800 JPY | A | 예 | 재검증 | [ホテルニューオータニ大阪 SATSUKI](https://www.newotani.co.jp/en/osaka/restaurant/satsuki/) |
 | BKK-SV-901 | 방콕 | 짐 톰슨 코끼리 실크 스카프 52인치 | 8500 THB | A | 예 | 재검증 | [Jim Thompson Official Shop](https://www.jimthompson.com/products/elephant-bath-silk-scarf-52-green) |

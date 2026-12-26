@@ -50,6 +50,7 @@ export const zhTW: Messages = {
   },
   form: {
     title: '行程條件',
+    quickPreset: '快速條件', quickPresetHint: '一鍵填入常用條件。造訪日期僅在空白時設為一個月後。',
     city: '城市', citySearch: '搜尋城市或國家', citySearchPlaceholder: '搜尋城市或國家（例如：東京、日本、Paris）', cityMatches: '{n} 座城市', cityNoMatch: '尚未提供。調查完成後會陸續新增城市。', cityUpcoming: '{names}：正在收集官方價格，即將推出。', cityPlaceholder: '請選擇城市', nightsPlaceholder: '例如：3', adultsPlaceholder: '例如：2', visitDate: '造訪日期', nights: '住宿晚數', adults: '成人', children: '兒童',
     style: '旅遊風格',
     drinks: '包含酒類（成人）',

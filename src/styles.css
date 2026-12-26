@@ -325,3 +325,8 @@ details:not([open]) > summary .toggle-hint .when-open, details[open] > summary .
 .article-partner h3 { margin: 0 0 6px; }
 .article-partner ul { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 8px; }
 .article-partner li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+
+.quick-presets { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 16px; }
+.quick-presets button { min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--brand); background: var(--panel, transparent); color: var(--brand); font: inherit; font-weight: 700; cursor: pointer; }
+.quick-presets button:hover { background: var(--accent-bg); }
+.quick-presets .hint { flex-basis: 100%; margin: 0; }

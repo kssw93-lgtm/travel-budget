@@ -586,6 +586,7 @@ describe('교통 이용권 일수', () => {
     expect(transportPassDays(mk('성인 1인 7일권', '기후동행카드 관광권 7일권'))).toBe(7);
     expect(transportPassDays(mk('성인 1인', 'Pass', '3-day pass'))).toBe(3);
     expect(transportPassDays(mk('성인 1인 1일', '부산 도시철도 1일권'))).toBe(1);
+    expect(transportPassDays(mk('성인 1인 1주', '나비고 주간권 전 구역(월~일)', 'Navigo Weekly Pass'))).toBe(7);
     expect(transportPassDays(mk('성인 1인 1회', '지하철 1회권'))).toBeNull();
   });
 });

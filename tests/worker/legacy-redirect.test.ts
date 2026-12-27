@@ -24,4 +24,33 @@ describe('worker page redirects', () => {
 
     expect(assets.fetch).not.toHaveBeenCalled();
   });
+  it('moves legacy /city/<id> URLs to the guide and defaults to Korean canonical', async () => {
+    const assets = { fetch: vi.fn() } as unknown as Fetcher;
+    for (const [from, to] of [
+      ['https://howmuchthere.com/city/ulaanbaatar', 'https://howmuchthere.com/guide/ulaanbaatar?lang=ko'],
+      ['https://howmuchthere.com/city/kota-kinabalu?lang=ja', 'https://howmuchthere.com/guide/kota-kinabalu?lang=ja'],
+      ['https://howmuchthere.com/city/tokyo.html', 'https://howmuchthere.com/guide/tokyo?lang=ko'],
+    ] as const) {
+      const response = await page(new Request(from), assets);
+      expect(response.status).toBe(301);
+      expect(response.headers.get('location')).toBe(to);
+    }
+    expect(assets.fetch).not.toHaveBeenCalled();
+  });
+
+  it('canonicalizes bare and trailing-slash page URLs to ?lang=ko', async () => {
+    const assets = { fetch: vi.fn() } as unknown as Fetcher;
+    for (const [from, to] of [
+      ['https://howmuchthere.com/', 'https://howmuchthere.com/?lang=ko'],
+      ['https://howmuchthere.com/?city=tokyo&nights=3', 'https://howmuchthere.com/?city=tokyo&nights=3&lang=ko'],
+      ['https://howmuchthere.com/guides/', 'https://howmuchthere.com/guides?lang=ko'],
+      ['https://howmuchthere.com/guide/tokyo/', 'https://howmuchthere.com/guide/tokyo?lang=ko'],
+      ['https://howmuchthere.com/guide/tokyo.html', 'https://howmuchthere.com/guide/tokyo?lang=ko'],
+    ] as const) {
+      const response = await page(new Request(from), assets);
+      expect(response.status).toBe(301);
+      expect(response.headers.get('location')).toBe(to);
+    }
+    expect(assets.fetch).not.toHaveBeenCalled();
+  });
 });

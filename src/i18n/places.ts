@@ -36,7 +36,7 @@ export const COUNTRY_JA: Record<string, string> = {
 };
 
 /**
- * 繁體中文（台灣）試行版：僅核心 30 座城市（src/core/index-policy.ts 的 INDEXED_CITY_IDS）
+ * 繁體中文（台灣）試行版：僅核心 32 座城市（src/core/index-policy.ts 的 INDEXED_CITY_IDS）
  * 有繁體城市名、國家名與簡介。其餘城市在繁體介面顯示英文名稱與英文指南內容（en fallback）。
  * 表記採台灣常用譯名（例如雪梨、峇里島、宿霧、峴港）。
  */
@@ -48,6 +48,7 @@ export const CITY_ZH_TW: Record<string, string> = {
   cebu: '宿霧', singapore: '新加坡', taipei: '台北', 'hong-kong': '香港', bali: '峇里島', 'kuala-lumpur': '吉隆坡',
   guam: '關島', honolulu: '檀香山', 'los-angeles': '洛杉磯', 'new-york': '紐約', sydney: '雪梨',
   paris: '巴黎', london: '倫敦', rome: '羅馬', barcelona: '巴塞隆納',
+  'kota-kinabalu': '亞庇', ulaanbaatar: '烏蘭巴托',
 };
 
 /** 英文國家名稱 → 繁體中文（核心城市所屬國家） */
@@ -55,10 +56,10 @@ export const COUNTRY_ZH_TW: Record<string, string> = {
   'South Korea': '韓國', Japan: '日本', Thailand: '泰國', Vietnam: '越南', Philippines: '菲律賓',
   Singapore: '新加坡', Taiwan: '台灣', 'Hong Kong': '香港', Indonesia: '印尼', Malaysia: '馬來西亞',
   Guam: '關島', Hawaii: '夏威夷', 'United States': '美國', Australia: '澳洲',
-  France: '法國', 'United Kingdom': '英國', Italy: '義大利', Spain: '西班牙',
+  France: '法國', 'United Kingdom': '英國', Italy: '義大利', Spain: '西班牙', Mongolia: '蒙古',
 };
 
-/** 核心 30 座城市的繁體簡介（不含金額；金額一律來自價格樣本）。其餘城市簡介以英文顯示。 */
+/** 核心 32 座城市的繁體簡介（不含金額；金額一律來自價格樣本）。其餘城市簡介以英文顯示。 */
 export const CITY_INTRO_ZH_TW: Record<string, string> = {
   seoul: '韓國首都，古宮、傳統市場與流行商圈並存。地鐵網絡密集，第一次來可把景福宮、明洞與弘大分區安排。',
   busan: '韓國最大港口城市，海雲台與廣安里海灘、甘川文化村與海鮮市場是代表行程，適合與首爾分開安排慢遊。',
@@ -90,4 +91,6 @@ export const CITY_INTRO_ZH_TW: Record<string, string> = {
   london: '英國首都，大英博物館、西敏寺與泰晤士河沿岸景點密集。地鐵方便，許多博物館免費入場。',
   rome: '義大利首都，羅馬競技場、梵蒂岡與古城區遺跡集中。熱門景點人潮多，事先訂票能省下排隊時間。',
   barcelona: '西班牙加泰隆尼亞首府，聖家堂等高第建築、地中海海灘與老城區是主軸。景點門票建議事先預約。',
+  'kota-kinabalu': '馬來西亞沙巴州首府，跳島浮潛、神山與中央市場海鮮是代表行程，機場離市區近。',
+  ulaanbaatar: '蒙古首都，博物館、寺院與近郊草原行程可一併安排。冬季嚴寒，夏季那達慕期間最熱鬧。',
 };

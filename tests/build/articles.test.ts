@@ -12,8 +12,8 @@ const guideData = { cities, samples, foods, extras, memos, refDate: dataMeta.dat
 const cityIds = cities.map((c) => c.id);
 
 describe('색인 정책(핵심 도시만 색인)', () => {
-  it('핵심 도시는 30곳이고 모두 공개 도시에 있다', () => {
-    expect(INDEXED_CITY_COUNT).toBe(30);
+  it('핵심 도시는 32곳이고 모두 공개 도시에 있다', () => {
+    expect(INDEXED_CITY_COUNT).toBe(32);
     for (const id of ['tokyo', 'osaka', 'bangkok', 'da-nang', 'paris', 'new-york', 'sydney', 'seoul']) {
       expect(isIndexedCity(id)).toBe(true);
       expect(cityIds).toContain(id);

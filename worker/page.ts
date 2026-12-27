@@ -91,6 +91,25 @@ export async function page(request: Request, assets: Fetcher): Promise<Response>
     target.searchParams.set('lang', aliasLang);
     return Response.redirect(target.toString(), 301);
   }
+  // 옛 도시 주소(/city/<id>)는 네이버에 색인된 채 404 였다 → 현재 가이드 주소로 영구 이동한다.
+  // 언어 없는 페이지 주소도 canonical(?lang=ko)과 같은 주소로 모아 중복 제목·메타·canonical 경고를 없앤다.
+  if (request.method === 'GET' || request.method === 'HEAD') {
+    const validLang = ['ko', 'en', 'ja', 'zh-TW'].includes(url.searchParams.get('lang') ?? '');
+    const cityMatch = /^\/city\/([a-z0-9-]+?)(?:\.html|\/)?$/.exec(url.pathname);
+    if (cityMatch) {
+      const target = new URL(url);
+      target.pathname = `/guide/${cityMatch[1]}`;
+      if (!validLang) target.searchParams.set('lang', 'ko');
+      return Response.redirect(target.toString(), 301);
+    }
+    const cleanPath = url.pathname.length > 1 ? url.pathname.replace(/\/+$/, '') : url.pathname;
+    if (isPage(cleanPath) && (cleanPath !== url.pathname || !validLang)) {
+      const target = new URL(url);
+      target.pathname = cleanPath;
+      if (!validLang) target.searchParams.set('lang', 'ko');
+      return Response.redirect(target.toString(), 301);
+    }
+  }
   const legacyChristmasPath = url.pathname.replace(/\/+$/, '');
   if (legacyChristmasPath === '/christmas-markets' || legacyChristmasPath === '/christmas-markets.html') {
     const target = new URL('/guides', url);
@@ -108,7 +127,10 @@ export async function page(request: Request, assets: Fetcher): Promise<Response>
   }
   if (url.pathname.endsWith('.html') && url.pathname !== '/404.html') {
     const clean = url.pathname.replace(/(index)?\.html$/, '') || '/';
-    return Response.redirect(url.origin + clean + url.search, 301);
+    const target = new URL(clean, url);
+    target.search = url.search;
+    if (isPage(clean) && !['ko', 'en', 'ja', 'zh-TW'].includes(target.searchParams.get('lang') ?? '')) target.searchParams.set('lang', 'ko');
+    return Response.redirect(target.toString(), 301);
   }
   const lang = aliasLang ?? url.searchParams.get('lang');
   let res: Response;

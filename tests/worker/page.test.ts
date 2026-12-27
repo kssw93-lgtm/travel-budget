@@ -70,7 +70,7 @@ describe('페이지 요청(Worker)', () => {
   it('AdSense 스크립트에는 요청별 CSP nonce가 붙고 표시되지 않은 인라인 스크립트는 신뢰하지 않는다', async () => {
     const source = '<html><head><script nonce="__CSP_NONCE__" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script><script nonce="__CSP_NONCE__" type="application/ld+json">{}</script></head><body><script>untrusted()</script></body></html>';
     const { fetcher } = fakeAssets({ '/': source });
-    const response = await page(new Request('https://howmuchthere.com/'), fetcher);
+    const response = await page(new Request('https://howmuchthere.com/?lang=ko'), fetcher);
     const html = await response.text();
     const csp = response.headers.get('content-security-policy') ?? '';
     const nonce = /script-src 'nonce-([^']+)'/.exec(csp)?.[1];
@@ -84,7 +84,9 @@ describe('페이지 요청(Worker)', () => {
   });
   it('칼럼은 한국어 정적 HTML 을 보내고 영어·일본어 주소는 한국어로 301 이동한다', async () => {
     const { fetcher, seen } = fakeAssets({ '/articles': 'KO HUB', '/articles/japan-transit-pass': 'KO ARTICLE' });
-    expect(await (await page(new Request('https://howmuchthere.com/articles'), fetcher)).text()).toBe('KO HUB');
+    const bareHub = await page(new Request('https://howmuchthere.com/articles'), fetcher);
+    expect(bareHub.status).toBe(301);
+    expect(bareHub.headers.get('location')).toBe('https://howmuchthere.com/articles?lang=ko');
     expect(await (await page(new Request('https://howmuchthere.com/articles?lang=ko'), fetcher)).text()).toBe('KO HUB');
     expect(await (await page(new Request('https://howmuchthere.com/articles/japan-transit-pass?lang=ko'), fetcher)).text()).toBe('KO ARTICLE');
     const en = await page(new Request('https://howmuchthere.com/articles/japan-transit-pass?lang=en'), fetcher);
@@ -96,7 +98,7 @@ describe('페이지 요청(Worker)', () => {
     const zhHub = await page(new Request('https://howmuchthere.com/articles?lang=zh-TW'), fetcher);
     expect(zhHub.status).toBe(301);
     expect(zhHub.headers.get('location')).toBe('https://howmuchthere.com/articles?lang=ko');
-    expect(seen).toEqual(['/articles', '/articles', '/articles/japan-transit-pass']);
+    expect(seen).toEqual(['/articles', '/articles/japan-transit-pass']);
   });
   it('언어 폴더를 직접 열면 404, .html 주소는 확장자 없는 주소로 301 이동', async () => {
     const { fetcher } = fakeAssets({ '/_l/en/guide/tokyo': 'EN' });

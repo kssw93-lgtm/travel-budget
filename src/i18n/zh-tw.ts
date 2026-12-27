@@ -3,7 +3,7 @@ import type { Messages } from './ko';
 /**
  * 繁體中文（台灣）試行版文案。
  * 計算機與搜尋介面完整翻譯；城市指南的長篇內容（景點、訣竅、季節、住宿區等）
- * 目前僅核心 30 座城市有繁體城市名與簡介，其餘內容以英文顯示（見 places.ts 的 CITY_ZH_TW / CITY_INTRO_ZH_TW）。
+ * 目前僅核心 32 座城市有繁體城市名與簡介，其餘內容以英文顯示（見 places.ts 的 CITY_ZH_TW / CITY_INTRO_ZH_TW）。
  * 專欄（/articles）維持韓文，介面會顯示韓文專用提示。
  */
 export const zhTW: Messages = {

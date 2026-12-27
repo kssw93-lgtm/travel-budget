@@ -42,7 +42,7 @@ describe('zh-TW 번체판', () => {
     expect(readLang('?lang=zh-TW')).toBe('zh-TW');
   });
 
-  it('핵심 도시 30곳만 번체 이름·소개가 있고 금액이 없다', () => {
+  it('핵심 도시 32곳만 번체 이름·소개가 있고 금액이 없다', () => {
     expect(Object.keys(CITY_ZH_TW).sort()).toEqual([...INDEXED_CITY_IDS].sort());
     expect(Object.keys(CITY_INTRO_ZH_TW).sort()).toEqual([...INDEXED_CITY_IDS].sort());
     for (const intro of Object.values(CITY_INTRO_ZH_TW)) expect(intro).not.toMatch(/[0-9]/);

@@ -118,7 +118,7 @@ describe('도시 가이드 제목·설명', () => {
     }
   });
 
-  it('핵심 도시 30곳 한국어 제목·설명에 표본 금액이 있다', () => {
+  it('핵심 도시 32곳 한국어 제목·설명에 표본 금액이 있다', () => {
     for (const id of INDEXED_CITY_IDS) {
       const city = cityById(id);
       const meta = guidePageMeta(city, data);

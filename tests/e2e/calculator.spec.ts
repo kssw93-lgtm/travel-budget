@@ -467,7 +467,7 @@ test.describe('관광지 입장료 선택·현지 물가', () => {
     await expect(list.getByTestId('featured-guides').locator('[data-city="osaka"]')).toBeVisible();
     // 비핵심 도시는 목록·검색 링크에 없다(계산기에서만 접근, 2026-12-24 AdSense 수정)
     await expect(list.locator('details.optional')).toHaveCount(0);
-    await expect(list.locator('li[data-city]')).toHaveCount(30);
+    await expect(list.locator('li[data-city]')).toHaveCount(32);
     await page.getByLabel('사이트 안 검색 (도시·볼거리·팁·칼럼)').fill('이탈리아');
     await expect(page.getByTestId('site-search-results')).toContainText('로마');
     await page.getByLabel('사이트 안 검색 (도시·볼거리·팁·칼럼)').fill('없는도시zz');
@@ -542,9 +542,9 @@ test.describe('도시 가이드', () => {
   test('가이드 목록에서 도시 가이드로, 가이드에서 계산기로 이어진다', async ({ page }) => {
     await mockRates(page);
     await page.goto('/guides?lang=ko');
-    // 핵심 도시 30곳만 보여 준다(비핵심 링크 제거, 2026-12-24)
-    await expect(page.getByTestId('featured-guides').locator('li[data-city]')).toHaveCount(30);
-    await expect(page.getByTestId('guides').locator('li[data-city]')).toHaveCount(30);
+    // 핵심 도시 32곳만 보여 준다(비핵심 링크 제거, 2026-12-24)
+    await expect(page.getByTestId('featured-guides').locator('li[data-city]')).toHaveCount(32);
+    await expect(page.getByTestId('guides').locator('li[data-city]')).toHaveCount(32);
     await page.getByTestId('featured-guides').getByRole('link', { name: '파리 여행 경비 가이드' }).click();
     await expect(page).toHaveURL(/\/guide\/paris\?lang=ko$/);
     await expect(page.locator('main h1')).toHaveText('파리 여행 경비 가이드');

@@ -1,6 +1,6 @@
 import type { Article } from './types';
 
-/** 칼럼 10~12. 도쿄 여행코스 허브와 아사쿠사·우에노, 시부야·하라주쿠 동네 칼럼 (실제 사진·트립닷컴 제휴 포함) */
+/** 칼럼 10~13. 도쿄·오사카 여행코스 허브와 아사쿠사·우에노, 시부야·하라주쿠 동네 칼럼 (실제 사진·트립닷컴 제휴 포함) */
 export const ARTICLES_D: Article[] = [
   {
     slug: 'tokyo-3nights-4days-course',
@@ -209,6 +209,88 @@ export const ARTICLES_D: Article[] = [
       { label: '메이지신궁 공식 참배 안내', url: 'https://www.meijijingu.or.jp/en/visit/' },
       { label: 'SHIBUYA SKY 공식 티켓', url: 'https://shibuya-scramble-square.com/sky/ticket/' },
       { label: '도쿄 여행 경비 가이드', url: '/guide/tokyo' },
+    ],
+  },
+  {
+    slug: 'osaka-3nights-4days-course',
+    title: '오사카 3박4일 여행코스·경비, 숙소 동네와 교토·나라 당일치기',
+    description: '오사카 3박4일 코스를 난바·도톤보리, 오사카성·우메다, 교토 또는 나라 당일치기로 나눠 날짜별로 정리했습니다. 숙소 동네 고르는 기준, USJ와 주유패스 예약 판단, 간사이공항 이동과 경비 계산 순서까지 한 번에 봅니다.',
+    lead: '오사카는 명소를 한 줄로 꿰는 도시가 아니라 남쪽 미나미와 북쪽 우메다, 그리고 기차로 닿는 교토·나라를 날짜별로 나눠야 동선이 짧아지는 도시입니다. 숙소 동네를 먼저 정하면 공항 이동과 당일치기 출발역까지 같이 정해집니다.',
+    updated: '2026-12-27',
+    readMinutes: 8,
+    blocks: [
+      { k: 'image', src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Dotonbori%2C_Osaka%2C_at_night%2C_November_2016.jpg/960px-Dotonbori%2C_Osaka%2C_at_night%2C_November_2016.jpg', alt: '밤의 도톤보리 운하와 대형 간판들', caption: '도톤보리 야경(2016년 촬영). 글리코 간판은 2026년 11월 30일 6대째 게시가 끝나 2027년 봄 7대째 공개까지 리뉴얼 공사 중이니, 이 사진과 같은 장면은 당분간 찍을 수 없습니다.', credit: 'Martin Falbisoner / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Dotonbori,_Osaka,_at_night,_November_2016.jpg', license: 'CC BY-SA 4.0' },
+      { k: 'h2', text: '먼저 정할 것: 숙소 동네가 공항 이동까지 정합니다' },
+      { k: 'p', text: '오사카 숙소는 가격보다 어느 역으로 들어와 어느 권역을 주로 볼지로 정하는 편이 낫습니다. 난바·신사이바시 숙소면 간사이공항에서 난카이 전철로 바로 닿고 도톤보리 저녁을 걸어서 즐깁니다. 우메다 숙소면 JR 오사카역과 한큐 우메다역이 붙어 있어 교토·고베 당일치기 출발이 편합니다. 같은 난바·우메다라도 회사마다 역이 따로 있으니, 숙소 위치는 동네 이름이 아니라 가장 가까운 역 출구 기준으로 확인하세요. 방 크기와 침대 구성, 짐 보관 가능 여부도 같이 봅니다.' },
+      { k: 'table', caption: '숙소 동네 고르는 기준', head: ['동네', '이런 일정에 맞습니다', '주의할 점'], rows: [
+        ['난바·도톤보리', '첫 방문, 먹거리·밤 시간, 간사이공항 난카이 직행', '번화가 한복판은 밤 소음과 인파를 감안'],
+        ['신사이바시', '쇼핑 아케이드 중심, 도톤보리 도보권', '공항 열차는 난바에서 갈아타거나 걸어서 이동'],
+        ['우메다(오사카역)', '교토·고베 당일치기, 백화점 쇼핑, 신칸센 환승', '역이 커서 출구 기준으로 위치 확인 필수'],
+        ['덴노지·신세카이', '하루카스300·쓰텐카쿠, 공항 하루카 이동', '밤 번화가는 난바보다 차분한 편'],
+        ['교바시', '오사카성·게이한선 교토 이동', '공항 직행은 느린 편, 숙소 선택지 확인 필요'],
+      ], note: '숙소 가격은 날짜·요일·행사에 따라 크게 달라집니다. 아래 트립닷컴 링크에서 날짜를 넣어 최종 금액을 확인하세요.' },
+      { k: 'image', src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/View_of_Shinsaibashi-suji_Shopping_Street_from_Ebisubashi_Bridge.jpg/960px-View_of_Shinsaibashi-suji_Shopping_Street_from_Ebisubashi_Bridge.jpg', alt: '에비스바시에서 본 신사이바시스지 쇼핑 아케이드', caption: '신사이바시스지 아케이드. 도톤보리에서 북쪽으로 이어지는 쇼핑 축이라 숙소 동네 판단에도 같이 걸립니다.', credit: 'そらみみ / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:View_of_Shinsaibashi-suji_Shopping_Street_from_Ebisubashi_Bridge.jpg', license: 'CC BY-SA 4.0' },
+      { k: 'partner', title: '항공·숙소부터 잡기 (트립닷컴)', note: '항공과 숙소를 따로 볼지 묶음으로 볼지 같은 날짜로 비교해 보세요. 오사카 숙소는 동네를 먼저 정한 뒤 역 거리 순으로 좁히는 편이 실패가 적습니다.', items: [
+        { label: '날짜 넣고 오사카 숙소 총액 보기', href: 'https://kr.trip.com/hotels?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_hotels&trip_sub3=D21260381', hint: '오사카로 검색해 난바·우메다 등 동네로 좁혀 보기' },
+        { label: '날짜 넣고 항공+숙소 총액 보기', href: 'https://kr.trip.com/packages?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_flight_hotel&trip_sub3=D21268459', hint: '따로 예약한 총액과 같은 날짜로 비교' },
+      ] },
+      { k: 'h2', text: '날짜별 코스: 미나미, 성·우메다, 당일치기 순서' },
+      { k: 'table', caption: '오사카 3박4일 권역별 일정', head: ['날짜', '권역과 코스', '예약·주의'], rows: [
+        ['1일차', '간사이공항 → 숙소 체크인 → 구로몬시장 또는 신사이바시스지 쇼핑 → 도톤보리 저녁, 호젠지요코초 골목', '도착이 늦으면 쇼핑을 빼고 도톤보리 저녁만. 글리코 간판은 리뉴얼 공사 중'],
+        ['2일차', '오사카성 천수각·공원 오전 → 덴노지·신세카이 쓰텐카쿠와 쿠시카츠 → 우메다 스카이빌딩 공중정원', '천수각은 9:00 개관, 12월 28일~1월 1일 휴관. 전망대는 날씨 보고 정하기'],
+        ['3일차', '교토 또는 나라 중 한 곳 당일치기', '두 도시를 같은 날 넣지 않기. USJ를 넣으면 이 날과 바꾸기'],
+        ['4일차', '숙소 근처 쇼핑·기념품 → 공항 이동', '멀리 이동하지 말고 공항 시간에 여유 크게 두기'],
+      ], note: '도톤보리·신사이바시 동네 상세 코스는 다음 칼럼에서 따로 다룹니다.' },
+      { k: 'image', src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Osaka_Castle_03bs3200.jpg/960px-Osaka_Castle_03bs3200.jpg', alt: '오사카성 천수각과 해자', caption: '오사카성 천수각. 공원은 넓어 역에서 천수각까지 걷는 시간을 일정에 넣어야 합니다.', credit: '663highland / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg', license: 'CC BY-SA 3.0' },
+      { k: 'p', text: '첫날 미나미를 먼저 보는 이유는 도착 피로가 있어도 걷는 거리가 짧고, 먹거리와 쇼핑을 숙소 근처에서 끝낼 수 있기 때문입니다. 타코야키·오코노미야키·쿠시카츠는 도톤보리와 신세카이에 가게가 몰려 있어 메뉴를 나눠 고르기 쉽고, 쿠시카츠 소스는 함께 쓰는 것이라 한 번 베어 문 꼬치를 다시 찍지 않는 것이 규칙입니다. 구로몬시장은 점포마다 여는 시간과 쉬는 날이 달라 아침 일찍보다 오전 늦게가 현실적이고, 가격표를 보고 고르는 편이 안전합니다. 현지에서 쓸 돈은 [오사카 여행 경비 가이드](/guide/osaka)와 계산기로 인원·박수·스타일을 넣어 계산하고, 항공·숙박은 예약 화면의 최종 금액을 더하는 순서가 정확합니다.' },
+      { k: 'image', src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/New_Tsutenkaku%2C_Osaka.jpg/500px-New_Tsutenkaku%2C_Osaka.jpg', alt: '신세카이 거리 위로 솟은 쓰텐카쿠 타워', caption: '신세카이 쓰텐카쿠. 쿠시카츠 가게가 모인 옛 번화가라 저녁 동선에 넣기 좋습니다.', credit: 'Sakai Yayoi / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:New_Tsutenkaku,_Osaka.jpg', license: 'CC0' },
+      { k: 'image', src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Umeda_Sky_Building%2C_Osaka%2C_November_2016_-01.jpg/960px-Umeda_Sky_Building%2C_Osaka%2C_November_2016_-01.jpg', alt: '우메다 스카이빌딩 두 건물과 꼭대기 전망대', caption: '우메다 스카이빌딩. 공중정원 전망대는 일몰과 야경이 좋지만, 주유패스 무료 입장은 시간 조건이 있어 아래 판단을 먼저 보세요.', credit: 'Martin Falbisoner / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building,_Osaka,_November_2016_-01.jpg', license: 'CC BY-SA 4.0' },
+      { k: 'h2', text: '예약이 필요한 곳은 날짜가 고정됩니다' },
+      { k: 'ul', items: [
+        '유니버설 스튜디오 재팬(USJ): 입장권인 스튜디오 패스는 날짜 지정이고 날짜마다 가격이 다릅니다. 게이트 매표소 판매는 종료돼 사전 구매가 전제이며, 익스프레스 패스는 입장권과 별도입니다. 슈퍼 닌텐도 월드 시간 지정 입장은 익스프레스 상품 포함 여부와 공식 앱 안내를 구매 전에 확인하세요. USJ를 넣으면 하루 전체를 잡으니 당일치기나 2일차를 빼는 조건으로 넣어야 합니다.',
+        '오사카성 천수각: 공식 안내 기준 9:00~18:00, 입관은 17:30까지이고 12월 28일~1월 1일은 휴관입니다. 연말 일정이면 공원 산책만 가능한 날을 분리해 두세요.',
+        '오사카 주유패스: 스마트폰 QR 디지털 티켓으로, 오사카 메트로·시버스와 시내 사철, 약 40곳 시설 입장이 묶인 패스입니다. 하루는 새벽 3:00부터 다음 날 2:59까지로 세고, JR은 포함되지 않습니다. 유료 시설을 같은 날 여러 곳 넣는 시내 관광일에만 본전 계산이 서고, 교토·나라 당일치기 날과 USJ 날에는 가치가 떨어집니다. 우메다 스카이빌딩 공중정원은 패스 무료 입장에 시간 조건이 있어 야경과 동시에 잡기 어려우니 공식 페이지에서 조건을 확인하세요.',
+        '전망대는 하나만 고르세요. 우메다 스카이빌딩 공중정원은 우메다 동선에, 아베노 하루카스 하루카스300은 덴노지 동선에 붙습니다. 날씨가 나쁘면 전망 가치가 떨어지니 예보를 보고 정하세요.',
+      ] },
+      { k: 'partner', title: '입장권·투어 예약 (트립닷컴)', note: 'USJ처럼 날짜가 고정되는 입장권은 숙소와 항공을 정한 뒤 바로 예약 가능 날짜를 확인하세요. 오사카성 공원과 도톤보리 거리 자체는 예약 없이 볼 수 있습니다.', items: [
+        { label: '오사카 투어·입장권 보기', href: 'https://kr.trip.com/things-to-do/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_tours&trip_sub3=D21260304', hint: 'USJ 등 날짜 지정 입장권 확인' },
+      ] },
+      { k: 'h2', text: '교토와 나라, 한 곳만 고르는 기준' },
+      { k: 'p', text: '교토는 볼거리가 흩어져 있어 하루로 부족한 도시이고, 나라는 공원과 도다이지 중심으로 반나절에서 하루가 닫히는 도시입니다. 처음 간사이 여행이면 교토, 아이와 함께거나 여유 있는 일정이면 나라가 맞습니다. 두 도시를 같은 날 넣으면 열차 이동만 두 시간 안팎에 역 이동까지 붙어 양쪽 다 겉핥기가 됩니다. 둘 다 가려면 숙박을 늘리거나 USJ를 빼는 조건이 필요합니다. 교토 경비는 [교토 여행 경비 가이드](/guide/kyoto)에서 따로 확인하세요.' },
+      { k: 'ul', items: [
+        '교토행은 도착 지점으로 고릅니다. JR 신쾌속은 오사카역에서 교토역까지 약 30분, 한큐 특급은 우메다에서 교토카와라마치까지 약 45분, 게이한 특급은 요도야바시에서 기온시조까지 약 50분입니다. 기온·히가시야마 중심이면 게이한, 시내 중심과 니시키시장이면 한큐, 아라시야마·후시미이나리 환승이면 JR이 편합니다.',
+        '나라행은 난바 숙소면 긴테쓰 오사카난바역에서 긴테쓰나라역까지 쾌속급행 약 40분이 기본입니다. 역에서 나라공원까지 걸어서 닿고, 도다이지까지는 공원을 지나 약 20분 걷습니다. 사슴은 야생동물이라 전용 과자 외 먹이를 주지 마세요.',
+        '당일치기 날은 주유패스를 사지 말고 교통카드로 타는 편이 단순합니다. 패스 판단은 시내 관광일 기준으로만 하세요.',
+      ] },
+      { k: 'image', src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20181110_Fushimi_Inari_Torii_12.jpg/960px-20181110_Fushimi_Inari_Torii_12.jpg', alt: '교토 후시미이나리 신사의 붉은 도리이 길', caption: '교토 후시미이나리 센본토리이. 교토 당일치기는 권역을 하나로 좁혀야 하루가 닫힙니다.', credit: 'Balon Greyjoy / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:20181110_Fushimi_Inari_Torii_12.jpg', license: 'CC0' },
+      { k: 'image', src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Nara07.jpg/500px-Nara07.jpg', alt: '나라 공원의 사슴과 고후쿠지 탑', caption: '나라 공원 사슴. 긴테쓰나라역에서 걸어 들어가며, 도다이지까지는 공원을 지나 이동합니다.', credit: 'Nanosanchez / Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Nara07.jpg', license: 'Public domain' },
+      { k: 'h2', text: '공항 이동: 숙소 동네에 따라 답이 다릅니다' },
+      { k: 'p', text: '간사이공항 공식 안내 기준 난바까지는 난카이 라피트 약 34~39분, 공항급행 약 43분입니다. 덴노지까지는 JR 하루카 약 30분, 신오사카까지 하루카 약 50분, 오사카역까지 JR 간쿠쾌속 약 65분입니다. 난바·신사이바시 숙소면 난카이, 우메다·신오사카 숙소면 JR, 덴노지 숙소면 하루카가 기본입니다. 제2터미널에는 철도역이 없어 무료 셔틀로 제1터미널·간사이공항역까지 이동한 뒤 열차를 타야 하니, 이용 터미널을 먼저 확인하세요. 짐이 많거나 아이·부모님과 함께라면 공항 픽업으로 숙소 앞까지 가는 쪽이 체력을 아낍니다.' },
+      { k: 'partner', title: '공항 픽업 비교 (트립닷컴)', note: '늦은 도착이거나 짐이 많을 때만 철도 요금과 같은 조건으로 비교하세요. 숙소 앞 하차 여부와 대기 조건을 예약 화면에서 확인하세요.', items: [
+        { label: '공항 픽업 총액 보기', href: 'https://kr.trip.com/airport-transfers/index/?Allianceid=11407425&SID=336341650&trip_sub1=howmuchthere_airport_pickup&trip_sub3=D21268459', hint: '인원·짐 개수 넣고 숙소 앞 하차 조건 확인' },
+      ] },
+      { k: 'h2', text: '경비는 이렇게 나눠 계산하세요' },
+      { k: 'ol', items: [
+        '항공·숙박은 예약 화면 최종 금액으로 확정합니다. 취소 조건과 세금 포함 여부를 같이 봅니다.',
+        '현지 체류비는 계산기에서 인원·박수·여행 스타일을 넣어 식비·교통·관광 범위를 잡습니다. 도쿄 일정과 비교하려면 [도쿄 3박4일 코스](/articles/tokyo-3nights-4days-course)와 같은 기준으로 보세요.',
+        'USJ 입장권과 익스프레스 패스처럼 날짜가 고정되는 예약은 현지비와 따로 더합니다. 주유패스는 시내 관광일에 유료 시설을 몇 곳 넣는지로 본전을 판단합니다.',
+        '면세 쇼핑을 할 계획이면 출국 공항에서 체크인 전 세관 확인 시간이 필요하니 마지막 날 공항 도착을 넉넉히 잡습니다. 제도와 절차는 출발 전 공식 안내로 다시 확인하세요.',
+      ] },
+    ],
+    faq: [
+      ['오사카 3박4일 숙소는 어디가 제일 편한가요?', '첫 방문과 먹거리 중심이면 난바·신사이바시, 교토·고베 당일치기와 백화점 쇼핑이면 우메다가 편합니다. 공항 이동 수단까지 같이 정해지니 동네를 먼저 고르세요.'],
+      ['교토와 나라를 같은 날 볼 수 있나요?', '권하지 않습니다. 열차 이동만 두 시간 안팎이라 양쪽 다 겉핥기가 됩니다. 처음이면 교토, 여유 있는 일정이면 나라 중 한 곳만 고르세요.'],
+      ['USJ를 넣으면 일정이 어떻게 달라지나요?', 'USJ는 하루 전체를 잡습니다. 3일차 당일치기를 빼거나 2일차 오사카성·우메다를 줄여야 하고, 스튜디오 패스는 날짜 지정 사전 구매가 전제입니다.'],
+      ['오사카 주유패스는 사야 하나요?', '시내 관광일에 오사카성·전망대·유람선 같은 유료 시설을 같은 날 여러 곳 넣을 때만 본전 계산이 섭니다. 당일치기 날과 USJ 날에는 교통카드가 단순합니다.'],
+    ],
+    cities: ['osaka', 'kyoto'],
+    sources: [
+      { label: '오사카관광국 도톤보리', url: 'https://osaka-info.jp/en/spot/dotonbori/' },
+      { label: '오사카성 천수각 공식 이용안내', url: 'https://www.osakacastle.net/guide/' },
+      { label: '오사카 주유패스 공식 안내', url: 'https://osaka-amazing-pass.com/en/howto_about_1day.html' },
+      { label: '간사이공항 공식 철도 접근', url: 'https://www.kansai-airport.or.jp/en/access/train' },
+      { label: '유니버설 스튜디오 재팬 공식', url: 'https://www.usj.co.jp/web/en/us' },
+      { label: '오사카 여행 경비 가이드', url: '/guide/osaka' },
     ],
   },
 ];
